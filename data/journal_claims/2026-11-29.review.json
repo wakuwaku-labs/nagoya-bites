@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-29",
+  "slug": "2026-11-29-sakae-osu-wine-solo-glass-5",
+  "recorded_at": "2026-11-29T00:33:26.209Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "f9be92afa99dbdb7",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ001258194/",
+      "lines": 13
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ004067892/",
+      "lines": 13
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ003605000/",
+      "lines": 13
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ004493367/",
+      "lines": 16
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ003828849/",
+      "lines": 13
+    },
+    {
+      "id": "E6",
+      "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+      "lines": 8
+    },
+    {
+      "id": "E7",
+      "url": "https://www.nagoya-info.jp/area/sakae/",
+      "lines": 4
+    },
+    {
+      "id": "E8",
+      "url": "https://www.nagoya-info.jp/spot/detail/19/",
+      "lines": 5
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 22,
+  "findings": [
+    {
+      "sentence": "平日は17時からです。",
+      "kind": "number_mismatch",
+      "quote": "平日はOPENの15時から17時までハッピーアワー!! グラスワインを半額でご提供しております。",
+      "reason": "抜粋に平日15時開店とある一節があり17時と合わない（営業時間欄は17時で出典内でも不一致）",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

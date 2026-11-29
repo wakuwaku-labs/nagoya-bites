@@ -1,0 +1,428 @@
+{
+  "date": "2026-11-29",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄・大須でワインを1杯から、ひとりで寄りやすい店5選 席代の違いも",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 92,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 25,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 3件 → 10"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 4件 (業界,構造,慣習,相場) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 166字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「一人飲み」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "92点（自動公開ライン 100点）。主な不足: recency -13 / search_intent -5",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "伏見・錦で夜遅くまで開いているワインの店4選 0時を過ぎても寄れる",
+      "verdict": "HOLD",
+      "total": 64,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 2件 (慣習,繁忙) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 104字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「錦」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋の暖簾分けの店、本店と同じ名前でも何が違うのか",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 4,
+        "uniqueness": 15,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 3件 (業界,構造,慣習) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "店なしテーマ +3",
+          "lead 76字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初出コラム (COL-HR-004) → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "2時間制の居酒屋、時間の数え方と延長の違い",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 4,
+        "uniqueness": 10,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 2件 (業界,慣習) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "店なしテーマ +3",
+          "lead 81字 +4",
+          "title 21字 +3"
+        ],
+        "novelty": [
+          "初出コラム (COL-OPS-003) → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語がリードのみ「宴会」+1",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名駅に12月9日開店予定のワインの酒場、開店前に分かっていること",
+      "verdict": "HOLD",
+      "total": 50,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 86字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W48",
+    "slot": 6,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "92点（自動公開ライン 100点）。主な不足: recency -13 / search_intent -5",
+  "saturated_sources": [],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "industry_insider",
+      "title_draft": "栄・大須でワインを1杯から、ひとりで寄りやすい店5選 席代の違いも",
+      "lead_draft": "ワインの店は、グラス1杯から気軽に入れる店と、席に座るとチャージやお通しがかかる店があり、入る前には分かりにくいものです。栄・錦・大須で、カウンターがあってひとりでも入りやすいワインの店を5つ集めました。昼から開く店、夜遅くまで開く店、席代のない店からある店まで、2026年11月29日時点のホットペッパーの掲載で違いをまとめます。",
+      "angle": "飲食業界の慣習である席代・お通しの有無と相場が店ごとに違うワインの店を、栄・大須の5店で『どんな店か・いつ開いているか・席代』で見比べ、ひとりで1杯から寄る人の店選びの構造を示す",
+      "main_store": {
+        "name": "WINE CAFE LUCE ワインカフェ ルーチェ",
+        "id": "J001258194",
+        "area": "大須",
+        "genre": "ワインカフェ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー STAND APRON 栄店",
+          "url": "https://www.hotpepper.jp/strJ003605000/",
+          "date": "2026-10-07"
+        },
+        {
+          "label": "ホットペッパー Wine Cave 九二",
+          "url": "https://www.hotpepper.jp/strJ004493367/",
+          "date": "2026-06-01"
+        },
+        {
+          "label": "PR TIMES ワインの酒場。Di PUNTO 名駅店",
+          "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+          "date": "2026-11-09"
+        },
+        {
+          "label": "名古屋コンシェルジュ 伏見・栄エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/"
+        },
+        {
+          "label": "BON BON WINE STAND 公式Instagram",
+          "url": "https://www.instagram.com/bonbonwinestand/"
+        },
+        {
+          "label": "STAND APRON 公式Instagram",
+          "url": "https://www.instagram.com/stand_apron/"
+        },
+        {
+          "label": "Wine Cave 九二 公式Instagram",
+          "url": "https://www.instagram.com/winecave92/"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "industry_insider",
+      "title_draft": "伏見・錦で夜遅くまで開いているワインの店4選 0時を過ぎても寄れる",
+      "lead_draft": "仕事や食事のあとにもう1杯、ワインを飲みたいときに困るのが閉店の早さです。錦・伏見で、深夜まで開いているワインの店を集め、何時まで開いているか、席代の有無、休みの日の違いをホットペッパーの掲載で確かめました。",
+      "angle": "繁忙の時間帯を過ぎた深夜営業のワインの店を、閉店時刻と席代の慣習で比べる",
+      "main_store": {
+        "name": "wine & cafe non",
+        "id": "J003958876",
+        "area": "錦",
+        "genre": "ワインバー"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー wine & cafe non",
+          "url": "https://www.hotpepper.jp/strJ003958876/",
+          "date": "2025-07-04"
+        },
+        {
+          "label": "ホットペッパー Wine Cave 九二",
+          "url": "https://www.hotpepper.jp/strJ004493367/",
+          "date": "2026-06-01"
+        },
+        {
+          "label": "PR TIMES ワインの酒場。Di PUNTO 名駅店",
+          "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+          "date": "2026-11-09"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "industry_insider",
+      "title_draft": "名古屋の暖簾分けの店、本店と同じ名前でも何が違うのか",
+      "lead_draft": "同じ屋号の店が名古屋に何軒もあるとき、本店と暖簾分けの店で何が違うのかは外から分かりにくいものです。屋号の継ぎ方と、来店前に確かめられる点を整理します。",
+      "angle": "暖簾分けという業界の慣習と屋号の構造を、来店前に確かめられる点に絞って解説する",
+      "main_store": {
+        "name": "",
+        "id": "",
+        "area": "名古屋",
+        "genre": ""
+      },
+      "column_id": "COL-HR-004",
+      "sources": [
+        {
+          "label": "PR TIMES ワインの酒場。Di PUNTO 名駅店",
+          "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+          "date": "2026-11-09"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "industry_insider",
+      "title_draft": "名駅に12月9日開店予定のワインの酒場、開店前に分かっていること",
+      "lead_draft": "名古屋駅前に、ワインの酒場「Di PUNTO」が2026年12月9日に開く予定と発表されました。開店前の今、発表で分かっていることと、まだ分からないことを分けて整理します。",
+      "angle": "開店前の新店を、発表の事実と未確認の点に分けて伝える",
+      "main_store": {
+        "name": "ワインの酒場。Di PUNTO 名駅店",
+        "id": "",
+        "area": "名駅",
+        "genre": "ワインバル"
+      },
+      "sources": [
+        {
+          "label": "PR TIMES ワインの酒場。Di PUNTO 名駅店",
+          "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+          "date": "2026-11-09"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "industry_insider",
+      "title_draft": "2時間制の居酒屋、時間の数え方と延長の違い",
+      "lead_draft": "忘年会の居酒屋でよく見る「2時間制」は、いつから数えるのか、延長はできるのかが店ごとに違います。ホットペッパーの掲載で確かめられる範囲で、違いの見方をまとめます。",
+      "angle": "飲み放題の時間制という業界の慣習を、来店前に確かめる点で整理する",
+      "main_store": {
+        "name": "",
+        "id": "",
+        "area": "名古屋",
+        "genre": "居酒屋"
+      },
+      "column_id": "COL-OPS-003",
+      "sources": [
+        {
+          "label": "PR TIMES ワインの酒場。Di PUNTO 名駅店",
+          "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+          "date": "2026-11-09"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}

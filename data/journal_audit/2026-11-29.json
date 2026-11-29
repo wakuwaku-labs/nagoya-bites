@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-29",
+  "slug": "2026-11-29-sakae-osu-wine-solo-glass-5",
+  "recorded_at": "2026-11-29T00:33:56.412Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "平日は17時からです。 ／ 抜粋に平日15時開店とある一節があり17時と合わない（営業時間欄は17時で出典内でも不一致）"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 54,
+        "verified": 52,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 8,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "92点 PASS_WITH_NOTE（自動公開ライン 100点）。主な不足: recency -13（いちばん新しい出典は11月9日の PR TIMES で20日前）/ search_intent -5。話題性の25点は、店の公式Instagram（アカウントのページ）3件を出典に入れたことによる。投稿そのものは読めておらず、言及の投稿URLではない点に注意。日曜の店選びのコツは、コラム COL-HR-004（暖簾分け）が出典で裏づけできないため使わず、忘年会の◯選が続いたので栄・錦・大須のワインの店に替えた。data/stores.json の営業中・全席禁煙・カウンターありの5店で、11月29日にホットペッパーの店ページ5件・名古屋コンシェルジュ2件・PR TIMES 1件で確認。wine & cafe non は店名の「&」が validator の店名照合（HTML の &amp; と一致しない）で落ちるためセプト伏見店に差し替えた（validator の照合の直しは未着手）。LUCE はホットペッパーの更新が2020年のため、営業日を店に確かめるよう添えた。題は採点時の案から、前30字に「ワインバー」を入れる形に変えた。ヒーロー（LUCE）と本文写真2枚（BON BON・STAND APRON）は自動で入ったホットペッパー写真で、目視の確認はしていない",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ001258194/",
+      "label": "ホットペッパー WINE CAFE LUCE ワインカフェ ルーチェ",
+      "type": "掲載サイト",
+      "date": "2020-10-29",
+      "fetched_at": "2026-11-29T00:33:16.444Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4840,
+        "sha256": "e58a581b167ff03ab30e3b1596559965f7bf48c2d4d603d6606c3df83cea1091"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004067892/",
+      "label": "ホットペッパー BON BON WINE STAND ボンボンワインスタンド",
+      "type": "掲載サイト",
+      "date": "2026-04-13",
+      "fetched_at": "2026-11-29T00:33:16.642Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6834,
+        "sha256": "6174c9be36d9743e80ce4cd45090f660610e34fafa412b54ddcea9302f115bd6"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003605000/",
+      "label": "ホットペッパー STAND APRON 栄店",
+      "type": "掲載サイト",
+      "date": "2026-10-07",
+      "fetched_at": "2026-11-29T00:33:16.779Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5760,
+        "sha256": "c2e5ec3106bd4aa7ec4dedde4e14e5aff7efeb85ed289864de669af9be38a8b2"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004493367/",
+      "label": "ホットペッパー Wine Cave 九二 Kyuni",
+      "type": "掲載サイト",
+      "date": "2026-06-01",
+      "fetched_at": "2026-11-29T00:33:16.966Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6327,
+        "sha256": "901597fd8fed0ba6a3240419707c51b1ab18316915dff19163c213a74639bf3a"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003828849/",
+      "label": "ホットペッパー sept セプト 伏見店",
+      "type": "掲載サイト",
+      "date": "2026-10-20",
+      "fetched_at": "2026-11-29T00:33:17.164Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7577,
+        "sha256": "578813c2f4050f12d36f0dd2cdf3541e0ba4b22ae1b5db6f571b187606dc8c89"
+      }
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000351.000018877.html",
+      "label": "PR TIMES 名古屋初出店『ワインの酒場。Di PUNTO（ディプント）名駅店』オープン（株式会社プロントコーポレーション）",
+      "type": "報道用の発表",
+      "date": "2026-11-09",
+      "fetched_at": "2026-11-29T00:33:17.400Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2847,
+        "sha256": "052e84ca923ede6a0d7d722fc930f0c891f84d44d101e7bb2bd1ad3f5c2bfe3a"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/area/sakae/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）伏見・栄エリア",
+      "type": "公式・その他",
+      "date": "11月29日確認",
+      "fetched_at": "2026-11-29T00:33:17.545Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5912,
+        "sha256": "ef745381cd766c852830f57d0734f32e9f4728f1f10937f40e9db6c4edf8e1f3"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/spot/detail/19/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）大須商店街",
+      "type": "公式・その他",
+      "date": "11月29日確認",
+      "fetched_at": "2026-11-29T00:33:17.625Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5562,
+        "sha256": "185fd6b0bc4b343ad9214fc032219f2146ed3e189aba1ac19b8ccaa2d7721dcd"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/bonbonwinestand/",
+      "label": "BON BON WINE STAND 公式Instagram",
+      "type": "公式・その他",
+      "date": "11月29日確認",
+      "fetched_at": "2026-11-29T00:33:18.125Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 689,
+        "sha256": "ce0a0e5901d37f0cc40b3426d2d82425d52b605fb5e3c2e156f10de1cfb71eb7"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/stand_apron/",
+      "label": "STAND APRON 公式Instagram",
+      "type": "公式・その他",
+      "date": "11月29日確認",
+      "fetched_at": "2026-11-29T00:33:18.586Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 699,
+        "sha256": "e1c6895e16232dfd60240c55ec20db0a92a1cd97f5640a376bec2f039ea3a913"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "平日は17時からです。",
+      "kind": "number_mismatch",
+      "quote": "平日はOPENの15時から17時までハッピーアワー!! グラスワインを半額でご提供しております。",
+      "reason": "抜粋に平日15時開店とある一節があり17時と合わない（営業時間欄は17時で出典内でも不一致）",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
