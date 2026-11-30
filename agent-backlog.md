@@ -8,7 +8,7 @@
 
 ### [SEO-155] 味噌煮込み特集の「山本屋 本店と総本家の違い」の節を出典つきの事実で書き直し、1ページ目に上げる
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: in_progress
 - **detected**: 2026-11-30
 - **due**: 2026-12-14
 - **category**: SEO
@@ -499,7 +499,7 @@
 - **due**: 2026-11-07
 - **detected**: 2026-10-24
 - **category**: SNS / 表現
-- **owner**: オーナー（見出し画像を外すか差し替えるかの判断と操作）
+- **owner**: 片桐 ← Marketer（note の見出し画像変更はオーナー本人の操作が必要。「業界人が選ぶ！」の文字除去か画像差し替えかの判断も必要）
 - **source**: SNS-006 の作業中に確認（2026-10-24）
 - **背景**: オーナーの指示（2026-10-11）で、店を人が選んだと読める言い方（「業界人」など）を使わないことになっている。2026-10-24 に、本人の了承を得て note の5月の記事2本（ne0697f4a39e2・n79659b041af5）の題・タグ・本文から「業界人」を外した。ただし https://note.com/nagoya_bites/n/ne0697f4a39e2 の見出し画像には「業界人が選ぶ！」の文字が画像として入っている。外す操作は了承の範囲（題・タグ・本文）の外として自動操作では止められたため、残っている。元の画像の URL は https://assets.st-note.com/production/uploads/images/278978546/rectangle_large_type_2_90219ad52edd57f2353179c5dc6975b7.png
 - **acceptance**:
@@ -799,7 +799,7 @@
 - **priority**: P1 → **status**: ready
 - **detected**: 2026-10-09
 - **category**: data-quality / trust
-- **owner**: オーナー確認 ← DataKeeper
+- **owner**: 片桐 ← DataKeeper（外した食べログページから取った Instagram アカウントの照合・判断にオーナー確認が必要）
 - **source**: [[ISSUE-160]] の作業中に発見（外した42件のうち13件の Instagram が、外した食べログのページから取ったものだった）
 - **brand-filter**: ✅ 適合 — 実在保証（店舗ページの Instagram と埋め込み投稿が別の店のものになっている可能性）
 - **エスカレーション（2026-10-10）**: 達成条件1に「ブランド共通の公式を残すかはオーナーの判断を仰ぐ」とあり、350件のうち226件がブランド共通・別支店アカウントの可能性がある。自動処理を始める前にオーナーが「ブランド共通アカウントをどう扱うか」の方針を決める必要がある。`data/instagram_resolved.json` の `tabelogUrl` フィールドから対象350件は `node -e "const d=require('./data/instagram_resolved.json');const s=new Set(require('./data/stores.json').map(x=>x.食べログURL||''));console.log(d.filter(r=>r.tabelogUrl&&!s.has(r.tabelogUrl)).length)" ` で確認できる。オーナーが方針を決めたら DataKeeper が着手する
@@ -2102,7 +2102,7 @@
 - **priority**: P3 → **status**: ready
 - **detected**: 2026-10-09
 - **category**: SEO / 技術
-- **owner**: オーナー（公式アカウントの URL を示す）→ Builder
+- **owner**: 片桐 ← Builder（公式アカウントの URL をオーナーが確認・特定した後、Builder が sameAs を実装する）
 - **source**: [[SEO-135]] の達成条件3を分けた。親は [[SEO-133]]
 - **brand-filter**: ✅ 適合 — 実在するアカウントだけを結びつける
 - **背景**: トップページ（`index.html`）の Organization の構造化データに `sameAs` が無い。リポジトリとサイトには公式アカウントの URL が無く、候補のハンドル（`docs/instagram-launch-kit.md` の `@nagoyabites`・`@nagoya_bites`・`@nagoyabites.jp`、`docs/sns-content-template.md` の「Instagram @nagoya_bites（要・ユーザー判断）」）があるだけで、どれが実在する公式アカウントかを確かめられない。推測で書くと別人のアカウントを公式として示すおそれがある
