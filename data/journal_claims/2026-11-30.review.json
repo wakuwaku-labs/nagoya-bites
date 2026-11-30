@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "slug": "2026-11-30-meieki-ramen-taiwan-vietcong-tantan-5",
+  "recorded_at": "2026-11-30T00:22:04.852Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "314ff6f39ba35ced",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ000430284/",
+      "lines": 12
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ000028918/",
+      "lines": 14
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ001280704/",
+      "lines": 11
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ001283454/",
+      "lines": 10
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ004613167/",
+      "lines": 9
+    },
+    {
+      "id": "E6",
+      "url": "https://www.nagoya-info.jp/feature/detail/26/",
+      "lines": 22
+    },
+    {
+      "id": "E7",
+      "url": "https://www.nagoya-info.jp/area/nagoya/",
+      "lines": 2
+    },
+    {
+      "id": "E8",
+      "url": "https://bestcalendar.jp/press/165396",
+      "lines": 18
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 20,
+  "findings": [
+    {
+      "sentence": "席は 21席 で、カウンターとテーブルがあり、「お一人でもお気軽に」と案内されています。",
+      "kind": "other",
+      "quote": "お席 総席数 21席 最大宴会収容人数 21人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "抜粋ではカウンターは「なし」なのに、記事はカウンターがあると書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "席は 40席 で、カウンターと4人がけのテーブルが2つあります。",
+      "kind": "other",
+      "quote": "お席 総席数 40席 最大宴会収容人数 40人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "抜粋ではカウンターは「なし」なのに、記事はカウンターがあると書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "直近では2026年11月16日に、鶏と鴨のスープの「らぁ麵 じん兵平」が栄駅のそばに開きました（ ベストカレンダー ）。",
+      "kind": "assertion_from_guess",
+      "quote": "ラーメン店「らぁ麵 じん兵平(じんべい)」が2026年11月16日(月)にグランドオープンします。",
+      "reason": "抜粋は開店予定の告知で、実際に開いたことは確認できないのに言い切っている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

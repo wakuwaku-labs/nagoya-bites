@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-30",
+  "slug": "2026-11-30-meieki-ramen-taiwan-vietcong-tantan-5",
+  "recorded_at": "2026-11-30T00:22:24.870Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:other",
+      "detail": "席は 21席 で、カウンターとテーブルがあり、「お一人でもお気軽に」と案内されています。 ／ 抜粋ではカウンターは「なし」なのに、記事はカウンターがあると書いている"
+    },
+    {
+      "type": "review:other",
+      "detail": "席は 40席 で、カウンターと4人がけのテーブルが2つあります。 ／ 抜粋ではカウンターは「なし」なのに、記事はカウンターがあると書いている"
+    },
+    {
+      "type": "review:assertion_from_guess",
+      "detail": "直近では2026年11月16日に、鶏と鴨のスープの「らぁ麵 じん兵平」が栄駅のそばに開きました（ ベストカレンダー ）。 ／ 抜粋は開店予定の告知で、実際に開いたことは確認できないのに言い切っている"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 38,
+        "verified": 35,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 4,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 8,
+        "ok": 8,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 3,
+      "verified_findings": 3
+    }
+  },
+  "score": "87点 PASS_WITH_NOTE（自動公開ライン 100点）。主な不足: topicality -13（X・note の言及URLなし）/ brand_fit -4（一次報道なし）/ search_intent -4。月曜の◯選は、忘年会・カフェ・ワインが続いたため名古屋駅のラーメンに替えた（名駅は11月21日に鍋の◯選があるが、ラーメンは9月3日の舎鈴1店以来）。data/stores.json の営業中・名古屋駅と亀島駅から歩いて10分以内のラーメン店から、全国チェーンを避けて味が重ならない5店を選び、11月30日にホットペッパーの店ページ5件・名古屋コンシェルジュ2件（麺特集は11月26日更新）・ベストカレンダー1件で確認。江南（2020年）・江楽（2021年）・ふくろう（2021年）はホットペッパーの更新が古いため、値段を書かず営業時間を店に確かめるよう添えた。ふくろうの支払い方法は掲載（カード等不可）と口コミ（電子決済あり）が食い違うため、現金を持つよう書いた。ベトコンラーメンは名古屋発祥の出典が店の自己申告だけのため「発祥をうたう店」と書いた。にぼしらーめん88は更新が2022年で子ども連れ不可のため外した。ヒーロー（江南）と本文写真2枚（想吃担担面・江楽）は自動で入ったホットペッパー写真で、目視の確認はしていない",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ000430284/",
+      "label": "ホットペッパー 江南 JRセントラルタワーズ店",
+      "type": "掲載サイト",
+      "date": "2020-01-07",
+      "fetched_at": "2026-11-30T00:21:54.960Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3887,
+        "sha256": "40c9b5df4ac344a85aed2db7c93e4499a080522fd7fd1580828988bd907ad728"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000028918/",
+      "label": "ホットペッパー 想吃担担面 シャンツーダンダンミェン 名駅南店",
+      "type": "掲載サイト",
+      "date": "2026-08-19",
+      "fetched_at": "2026-11-30T00:21:55.136Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4820,
+        "sha256": "cf2d23ba99e2a1930bf94159df4d204a96aed1d282c864d8366d3da81834f09d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001280704/",
+      "label": "ホットペッパー 台湾ラーメン 江楽 名駅店",
+      "type": "掲載サイト",
+      "date": "2021-10-04",
+      "fetched_at": "2026-11-30T00:21:55.268Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3396,
+        "sha256": "e676612ec19d19c75349a5a4d19fc0861bb52caff87ffbcc8f7027da8c17b9c1"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001283454/",
+      "label": "ホットペッパー からみそラーメンふくろう 名駅店",
+      "type": "掲載サイト",
+      "date": "2021-11-16",
+      "fetched_at": "2026-11-30T00:21:55.403Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3342,
+        "sha256": "9d76057fc5f1e998bd9d154ee7fd52f47d1ffa4fe93f295417b783ef939415b4"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004613167/",
+      "label": "ホットペッパー ベトコンラーメン新京 菊井店",
+      "type": "掲載サイト",
+      "date": "2026-11-20",
+      "fetched_at": "2026-11-30T00:21:55.571Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5723,
+        "sha256": "675972238f23dfafc23dae3b2623c1c250f510d448ddce20f15af6f382f4f935"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/feature/detail/26/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）寒い冬に食べたいなごやめし 麺特集",
+      "type": "公式・その他",
+      "date": "2026-11-26",
+      "fetched_at": "2026-11-30T00:21:55.761Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 9848,
+        "sha256": "06920c0c137ef74eab862dfd9450f8cc7868de4921643e4f968d39fd4deeb21a"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/area/nagoya/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）名駅エリア",
+      "type": "公式・その他",
+      "date": "11月30日確認",
+      "fetched_at": "2026-11-30T00:21:55.840Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5800,
+        "sha256": "c85eff4540830d97f84d18d330ff2f5243997b266738c6c99a40696cf4f6eb1d"
+      }
+    },
+    {
+      "url": "https://bestcalendar.jp/press/165396",
+      "label": "ベストカレンダー 名古屋・栄に「らぁ麵 じん兵平」11月16日開店",
+      "type": "公式・その他",
+      "date": "2026-11-11",
+      "fetched_at": "2026-11-30T00:21:56.049Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4446,
+        "sha256": "156c86c4badc5d9b6efcac24febf6d3340517118bdfd01639bcc553b2219448c"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "席は 21席 で、カウンターとテーブルがあり、「お一人でもお気軽に」と案内されています。",
+      "kind": "other",
+      "quote": "お席 総席数 21席 最大宴会収容人数 21人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "抜粋ではカウンターは「なし」なのに、記事はカウンターがあると書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "席は 40席 で、カウンターと4人がけのテーブルが2つあります。",
+      "kind": "other",
+      "quote": "お席 総席数 40席 最大宴会収容人数 40人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "抜粋ではカウンターは「なし」なのに、記事はカウンターがあると書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "直近では2026年11月16日に、鶏と鴨のスープの「らぁ麵 じん兵平」が栄駅のそばに開きました（ ベストカレンダー ）。",
+      "kind": "assertion_from_guess",
+      "quote": "ラーメン店「らぁ麵 じん兵平(じんべい)」が2026年11月16日(月)にグランドオープンします。",
+      "reason": "抜粋は開店予定の告知で、実際に開いたことは確認できないのに言い切っている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

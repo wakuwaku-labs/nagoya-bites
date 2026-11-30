@@ -1,0 +1,466 @@
+{
+  "date": "2026-11-30",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅のラーメンおすすめ5選、台湾ラーメン・ベトコン・担担麺 寒い日に寄れる店",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 87,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 5件 (比較,エリア,予約,雰囲気,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 120字 +4",
+          "title 40字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "gate_note": "87点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / search_intent -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "亀島・名駅西で台湾ラーメンとからみそ、ひとりで寄れる2店",
+      "verdict": "HOLD",
+      "total": 67,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 1件 (比較) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 106字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋駅で寒い日のなごやめし麺、きしめん・味噌煮込み・台湾ラーメン",
+      "verdict": "HOLD",
+      "total": 62,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 97字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "名古屋駅で家族と入りやすいラーメン店、子ども連れ歓迎の店と席の数",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 4,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 10日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 1件 (比較) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 96字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "栄に開いた「らぁ麵 じん兵平」、鶏と鴨のスープの醤油らぁ麺",
+      "verdict": "HOLD",
+      "total": 56,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 4,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 19日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 2件 (新店,看板) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 115字 +4",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W49",
+    "slot": 0,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "87点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / search_intent -4",
+  "saturated_sources": [],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅のラーメンおすすめ5選、台湾ラーメン・ベトコン・担担麺 寒い日に寄れる店",
+      "lead_draft": "寒くなると、温かいラーメンが恋しくなります。名古屋駅から歩いて行けるラーメンの店を5つ集めました。名古屋で生まれた台湾ラーメンやベトコンラーメン、ピリ辛の担担麺、駅ビルの上の階のあっさりした一杯まで、味の違いと席の数、休みの日をまとめます。",
+      "angle": "名古屋駅エリア×寒い日のラーメンの比較◯選。名古屋めしの台湾ラーメン・ベトコン発祥の店・からみそ・担担麺・駅ビルのあっさり系と味の違いで使い分けを示し、席数・定休日・支払い方法・ひとりや家族で入りやすいかの雰囲気と予約の可否を店ごとに書く",
+      "main_store": {
+        "name": "江南 JRセントラルタワーズ店",
+        "id": "J000430284",
+        "area": "名古屋駅",
+        "genre": "ラーメン"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 寒い冬に食べたいなごやめし 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "名古屋コンシェルジュ 名駅エリア",
+          "url": "https://www.nagoya-info.jp/area/nagoya/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ベストカレンダー らぁ麵 じん兵平 11月16日開店",
+          "url": "https://bestcalendar.jp/press/165396",
+          "date": "2026-11-11"
+        },
+        {
+          "label": "ホットペッパー ベトコンラーメン新京 菊井店",
+          "url": "https://www.hotpepper.jp/strJ004613167/",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "ホットペッパー 想吃担担面 名駅南店",
+          "url": "https://www.hotpepper.jp/strJ000028918/",
+          "date": "2026-08-19"
+        },
+        {
+          "label": "ホットペッパー 台湾ラーメン 江楽 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001280704/",
+          "date": "2021-10-04"
+        },
+        {
+          "label": "ホットペッパー からみそラーメンふくろう 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001283454/",
+          "date": "2021-11-16"
+        },
+        {
+          "label": "ホットペッパー 江南 JRセントラルタワーズ店",
+          "url": "https://www.hotpepper.jp/strJ000430284/",
+          "date": "2020-01-07"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "亀島・名駅西で台湾ラーメンとからみそ、ひとりで寄れる2店",
+      "lead_draft": "名古屋駅の北西、亀島駅のそばには、名古屋らしい辛いラーメンの店がいくつかあります。台湾ラーメンの江楽と、からみそラーメンのふくろう。どちらも席は10席ほどの小さな店です。休みの日と支払い方法の違いをまとめました。",
+      "angle": "亀島駅周辺の辛いラーメン2店の比較。台湾ラーメンとからみその違い、席数・定休日・支払い",
+      "main_store": {
+        "name": "台湾ラーメン 江楽 名駅店",
+        "id": "J001280704",
+        "area": "名古屋駅",
+        "genre": "ラーメン"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 寒い冬に食べたいなごやめし 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー 台湾ラーメン 江楽 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001280704/",
+          "date": "2021-10-04"
+        },
+        {
+          "label": "ホットペッパー からみそラーメンふくろう 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001283454/",
+          "date": "2021-11-16"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "栄に開いた「らぁ麵 じん兵平」、鶏と鴨のスープの醤油らぁ麺",
+      "lead_draft": "11月16日、栄駅から歩いて2分の場所にラーメンの店「らぁ麵 じん兵平」が開きました。大山鶏と鴨でとった澄んだスープの醤油らぁ麺が看板です。値段の目安と、夜10時以降に上乗せされるお金など、行く前に知っておきたいことをまとめます。",
+      "angle": "栄の新店1軒の紹介。看板の醤油らぁ麺と昆布水つけ麺、値段の目安、深夜の上乗せ料金",
+      "main_store": {
+        "name": "らぁ麵 じん兵平",
+        "id": "",
+        "area": "栄",
+        "genre": "ラーメン"
+      },
+      "sources": [
+        {
+          "label": "ベストカレンダー らぁ麵 じん兵平 11月16日開店",
+          "url": "https://bestcalendar.jp/press/165396",
+          "date": "2026-11-11"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅で寒い日のなごやめし麺、きしめん・味噌煮込み・台湾ラーメン",
+      "lead_draft": "寒い日に温まる名古屋の麺料理を、名古屋駅のまわりで食べられる店から集めました。平たいきしめん、土鍋で煮込む味噌煮込みうどん、辛い台湾ラーメン。それぞれどんな料理か、どんな時に合うかを紹介します。",
+      "angle": "名古屋駅周辺でなごやめしの麺を食べ比べる店選び。料理の違いと店ごとの注意",
+      "main_store": {
+        "name": "台湾ラーメン 江楽 名駅店",
+        "id": "J001280704",
+        "area": "名古屋駅",
+        "genre": "ラーメン"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 寒い冬に食べたいなごやめし 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー 台湾ラーメン 江楽 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001280704/",
+          "date": "2021-10-04"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅で家族と入りやすいラーメン店、子ども連れ歓迎の店と席の数",
+      "lead_draft": "子ども連れでラーメンを食べに行くと、席の狭さや待ち時間が気になります。名古屋駅のまわりで、ホットペッパーに子ども連れ歓迎と書かれている店を集めました。席の数と、テーブル席があるかをまとめます。",
+      "angle": "名古屋駅周辺の子ども連れ歓迎のラーメン店の比較。席数・テーブル席・子ども用の食器",
+      "main_store": {
+        "name": "ベトコンラーメン新京 菊井店",
+        "id": "J004613167",
+        "area": "名古屋駅",
+        "genre": "ラーメン"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー ベトコンラーメン新京 菊井店",
+          "url": "https://www.hotpepper.jp/strJ004613167/",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "ホットペッパー 江南 JRセントラルタワーズ店",
+          "url": "https://www.hotpepper.jp/strJ000430284/",
+          "date": "2020-01-07"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}
