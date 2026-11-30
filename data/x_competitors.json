@@ -1,19 +1,186 @@
 {
   "schema": "x-competitor/1",
   "project": "nagoya_bites",
-  "updated_at": "2026-11-23T02:14:29.750Z",
+  "updated_at": "2026-11-30T03:08:17.197Z",
   "cost": {
     "month": "2026-11",
-    "usd": 1.205,
+    "usd": 1.38,
     "cap_usd": 1.5
   },
   "accounts": [
     {
       "handle": "gourmet_nagoya",
       "user_id": "784939726209810432",
-      "followers": 151966,
-      "fetched_at": "2026-11-23T02:14:29.750Z",
+      "followers": 152109,
+      "fetched_at": "2026-11-30T03:08:17.197Z",
       "posts": [
+        {
+          "id": "2127238034265665735",
+          "created_at": "2026-11-30T03:07:24.000Z",
+          "metrics": {
+            "impressions": 347,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0
+          },
+          "features": {
+            "media": "image",
+            "has_url": true,
+            "chars": 106,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "寿司・海鮮",
+              "新店・限定"
+            ]
+          }
+        },
+        {
+          "id": "2127013778927882286",
+          "created_at": "2026-11-29T12:16:17.000Z",
+          "metrics": {
+            "impressions": 11247,
+            "likes": 29,
+            "reposts": 5,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 3
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 138,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2127012421558747150",
+          "created_at": "2026-11-29T12:10:53.000Z",
+          "metrics": {
+            "impressions": 41292,
+            "likes": 398,
+            "reposts": 64,
+            "replies": 3,
+            "quotes": 11,
+            "bookmarks": 64
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 111,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "ランチ",
+            "topic_tags": [
+              "ランチ",
+              "新店・限定"
+            ]
+          }
+        },
+        {
+          "id": "2126949015652856279",
+          "created_at": "2026-11-29T07:58:56.000Z",
+          "metrics": {
+            "impressions": 86627,
+            "likes": 1085,
+            "reposts": 221,
+            "replies": 0,
+            "quotes": 45,
+            "bookmarks": 228
+          },
+          "features": {
+            "media": "image",
+            "has_url": true,
+            "chars": 125,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "スイーツ・手土産",
+              "デート・記念日"
+            ]
+          }
+        },
+        {
+          "id": "2126918101333844284",
+          "created_at": "2026-11-29T05:56:06.000Z",
+          "metrics": {
+            "impressions": 37439,
+            "likes": 619,
+            "reposts": 75,
+            "replies": 1,
+            "quotes": 36,
+            "bookmarks": 122
+          },
+          "features": {
+            "media": "image",
+            "has_url": true,
+            "chars": 110,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "新店・限定"
+            ]
+          }
+        },
+        {
+          "id": "2126659884318097600",
+          "created_at": "2026-11-28T12:50:02.000Z",
+          "metrics": {
+            "impressions": 13511,
+            "likes": 21,
+            "reposts": 4,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 6
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 146,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "麺（ラーメン・うどん等）",
+              "値段・お得",
+              "営業時間・混雑"
+            ]
+          }
+        },
+        {
+          "id": "2126658702321303871",
+          "created_at": "2026-11-28T12:45:20.000Z",
+          "metrics": {
+            "impressions": 41912,
+            "likes": 439,
+            "reposts": 50,
+            "replies": 1,
+            "quotes": 6,
+            "bookmarks": 124
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 98,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "麺（ラーメン・うどん等）",
+              "新店・限定"
+            ]
+          }
+        },
         {
           "id": "2124478992862654886",
           "created_at": "2026-11-22T12:23:57.000Z",
@@ -734,9 +901,74 @@
     {
       "handle": "nagoya_foods",
       "user_id": "1352796331828334592",
-      "followers": 55771,
-      "fetched_at": "2026-11-23T02:14:29.750Z",
+      "followers": 55752,
+      "fetched_at": "2026-11-30T03:08:17.197Z",
       "posts": [
+        {
+          "id": "2126616284750307747",
+          "created_at": "2026-11-28T09:56:47.000Z",
+          "metrics": {
+            "impressions": 160800,
+            "likes": 735,
+            "reposts": 86,
+            "replies": 12,
+            "quotes": 21,
+            "bookmarks": 104
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 61,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2126596479607574709",
+          "created_at": "2026-11-28T08:38:05.000Z",
+          "metrics": {
+            "impressions": 69910,
+            "likes": 883,
+            "reposts": 67,
+            "replies": 4,
+            "quotes": 26,
+            "bookmarks": 142
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 61,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": []
+          }
+        },
+        {
+          "id": "2125784384695570502",
+          "created_at": "2026-11-26T02:51:07.000Z",
+          "metrics": {
+            "impressions": 6335,
+            "likes": 140,
+            "reposts": 12,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 4
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 48,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": []
+          }
+        },
         {
           "id": "2124138313955303486",
           "created_at": "2026-11-21T13:50:13.000Z",
@@ -1194,9 +1426,165 @@
     {
       "handle": "gourmetemperor",
       "user_id": "3102638640",
-      "followers": 35441,
-      "fetched_at": "2026-11-23T02:14:29.750Z",
+      "followers": 35458,
+      "fetched_at": "2026-11-30T03:08:17.197Z",
       "posts": [
+        {
+          "id": "2126966499793641808",
+          "created_at": "2026-11-29T09:08:25.000Z",
+          "metrics": {
+            "impressions": 1907,
+            "likes": 6,
+            "reposts": 2,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 3
+          },
+          "features": {
+            "media": "none",
+            "has_url": true,
+            "chars": 33,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "新店・限定"
+            ]
+          }
+        },
+        {
+          "id": "2126966280389554547",
+          "created_at": "2026-11-29T09:07:33.000Z",
+          "metrics": {
+            "impressions": 26489,
+            "likes": 448,
+            "reposts": 57,
+            "replies": 4,
+            "quotes": 2,
+            "bookmarks": 64
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 42,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": []
+          }
+        },
+        {
+          "id": "2126604821524599021",
+          "created_at": "2026-11-28T09:11:14.000Z",
+          "metrics": {
+            "impressions": 1053,
+            "likes": 1,
+            "reposts": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0
+          },
+          "features": {
+            "media": "none",
+            "has_url": true,
+            "chars": 32,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "新店・限定"
+            ]
+          }
+        },
+        {
+          "id": "2126601141219934421",
+          "created_at": "2026-11-28T08:56:37.000Z",
+          "metrics": {
+            "impressions": 6247,
+            "likes": 79,
+            "reposts": 11,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 6
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 78,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "麺（ラーメン・うどん等）",
+              "肉・焼肉"
+            ]
+          }
+        },
+        {
+          "id": "2126258616466624782",
+          "created_at": "2026-11-27T10:15:32.000Z",
+          "metrics": {
+            "impressions": 3159,
+            "likes": 5,
+            "reposts": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 4
+          },
+          "features": {
+            "media": "none",
+            "has_url": true,
+            "chars": 32,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "新店・限定"
+            ]
+          }
+        },
+        {
+          "id": "2126258314296410370",
+          "created_at": "2026-11-27T10:14:20.000Z",
+          "metrics": {
+            "impressions": 77023,
+            "likes": 1224,
+            "reposts": 136,
+            "replies": 3,
+            "quotes": 8,
+            "bookmarks": 215
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 69,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": []
+          }
+        },
+        {
+          "id": "2125783357955178634",
+          "created_at": "2026-11-26T02:47:02.000Z",
+          "metrics": {
+            "impressions": 7726,
+            "likes": 107,
+            "reposts": 12,
+            "replies": 7,
+            "quotes": 6,
+            "bookmarks": 0
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 49,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": []
+          }
+        },
         {
           "id": "2124631229463232571",
           "created_at": "2026-11-22T22:28:53.000Z",
@@ -1776,9 +2164,180 @@
     {
       "handle": "nagoya1016",
       "user_id": "1348552077216137217",
-      "followers": 34672,
-      "fetched_at": "2026-11-23T02:14:29.750Z",
+      "followers": 34719,
+      "fetched_at": "2026-11-30T03:08:17.197Z",
       "posts": [
+        {
+          "id": "2126932910494421290",
+          "created_at": "2026-11-29T06:54:57.000Z",
+          "metrics": {
+            "impressions": 72389,
+            "likes": 1076,
+            "reposts": 105,
+            "replies": 3,
+            "quotes": 61,
+            "bookmarks": 459
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 160,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "ランチ",
+            "topic_tags": [
+              "肉・焼肉",
+              "名古屋めし",
+              "ランチ",
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2126511245063020773",
+          "created_at": "2026-11-28T02:59:24.000Z",
+          "metrics": {
+            "impressions": 19580,
+            "likes": 164,
+            "reposts": 13,
+            "replies": 0,
+            "quotes": 8,
+            "bookmarks": 42
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 162,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2126181809000198422",
+          "created_at": "2026-11-27T05:10:20.000Z",
+          "metrics": {
+            "impressions": 19637,
+            "likes": 187,
+            "reposts": 11,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 45
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 128,
+            "first_line": "assertion",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "肉・焼肉",
+              "新店・限定",
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2125783021358051363",
+          "created_at": "2026-11-26T02:45:42.000Z",
+          "metrics": {
+            "impressions": 32283,
+            "likes": 334,
+            "reposts": 24,
+            "replies": 1,
+            "quotes": 13,
+            "bookmarks": 125
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 135,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2125209509576777985",
+          "created_at": "2026-11-24T12:46:46.000Z",
+          "metrics": {
+            "impressions": 24544,
+            "likes": 202,
+            "reposts": 19,
+            "replies": 0,
+            "quotes": 11,
+            "bookmarks": 59
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 152,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "スイーツ・手土産",
+              "新店・限定",
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2125208702747877709",
+          "created_at": "2026-11-24T12:43:33.000Z",
+          "metrics": {
+            "impressions": 30989,
+            "likes": 381,
+            "reposts": 42,
+            "replies": 0,
+            "quotes": 25,
+            "bookmarks": 148
+          },
+          "features": {
+            "media": "video",
+            "has_url": false,
+            "chars": 153,
+            "first_line": "number",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "スイーツ・手土産",
+              "新店・限定",
+              "値段・お得"
+            ]
+          }
+        },
+        {
+          "id": "2124735994008416496",
+          "created_at": "2026-11-23T05:25:11.000Z",
+          "metrics": {
+            "impressions": 11438,
+            "likes": 80,
+            "reposts": 12,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 19
+          },
+          "features": {
+            "media": "image",
+            "has_url": false,
+            "chars": 91,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "宴会・忘年会",
+            "topic_tags": [
+              "宴会・忘年会",
+              "値段・お得"
+            ]
+          }
+        },
         {
           "id": "2124380953044975727",
           "created_at": "2026-11-22T05:54:22.000Z",
@@ -2444,9 +3003,34 @@
     {
       "handle": "nagoyafood",
       "user_id": "711104856350527488",
-      "followers": 29257,
-      "fetched_at": "2026-11-23T02:14:29.750Z",
+      "followers": 29238,
+      "fetched_at": "2026-11-30T03:08:17.197Z",
       "posts": [
+        {
+          "id": "2125109659912859843",
+          "created_at": "2026-11-24T06:10:00.000Z",
+          "metrics": {
+            "impressions": 4060,
+            "likes": 14,
+            "reposts": 3,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 3
+          },
+          "features": {
+            "media": "image",
+            "has_url": true,
+            "chars": 181,
+            "first_line": "other",
+            "hashtags": [],
+            "topic": "その他",
+            "topic_tags": [
+              "スイーツ・手土産",
+              "新店・限定",
+              "値段・お得"
+            ]
+          }
+        },
         {
           "id": "2118178059056472483",
           "created_at": "2026-11-05T03:06:17.000Z",
@@ -2674,7 +3258,7 @@
     }
   ],
   "last_run": {
-    "at": "2026-11-23T02:14:29.750Z",
+    "at": "2026-11-30T03:08:17.197Z",
     "result": "ok",
     "reason": null
   }
