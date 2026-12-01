@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-01",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "金山で忘年会、全席禁煙の居酒屋おすすめ5選 もつ鍋・手羽先・マグロ・名古屋コーチン",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 91,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 7件 (時期,予約,シーン,雰囲気,看板,名物,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 121字 +4",
+          "title 41字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "91点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "金山の吟醸マグロ、12月の寒ブリしゃぶしゃぶと日本酒40種の忘年会",
+      "verdict": "HOLD",
+      "total": 73,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "すき焼き",
+          "feature": "features/nagoya-sukiyaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 88字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「しゃぶしゃぶ」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "金山で名古屋めしの忘年会、手羽先と名古屋コーチンの2店",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "手羽先",
+          "feature": "features/nagoya-tebasaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 86字 +4",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「手羽先」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "金山で忘年会、個室で落ち着いて飲める居酒屋2選",
+      "verdict": "HOLD",
+      "total": 66,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 5日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 94字 +4",
+          "title 23字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「個室」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "忘年会の店選び、金山駅の北口と南口でどう違う",
+      "verdict": "HOLD",
+      "total": 61,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 65字 +2",
+          "title 22字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W49",
+    "slot": 1,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "91点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / writability -2",
+  "saturated_sources": [],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "金山で忘年会、全席禁煙の居酒屋おすすめ5選 もつ鍋・手羽先・マグロ・名古屋コーチン",
+      "lead_draft": "12月に入り、忘年会の予約が本番の時期です。金山駅から歩いて7分以内で、全席禁煙、飲み放題つきの宴会コースがある居酒屋を5つ集めました。全席個室のもつ鍋の店、梅酒が多い隠れ家、日本酒40種のマグロの店、元祖手羽先の店、名古屋コーチンの店です。",
+      "angle": "忘年会の予約が本番の時期に、金山エリアの全席禁煙の居酒屋5店を比べる◯選。店ごとの看板・名物の料理（もつ鍋・梅酒・マグロと日本酒・手羽先・名古屋コーチン）と店内の雰囲気、席の数・何人まで入れるか・個室の有無・予約できるコースの目安を書き、人数やシーンに合わせた使い分けを示す",
+      "main_store": {
+        "name": "囲い屋 金山店",
+        "id": "J004612496",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会に関するアンケート",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "名古屋コンシェルジュ 大須・金山エリア",
+          "url": "https://www.nagoya-info.jp/area/kanayama/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "ホットペッパー 囲い屋 金山店",
+          "url": "https://www.hotpepper.jp/strJ004612496/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー 吟醸マグロ 金山店",
+          "url": "https://www.hotpepper.jp/strJ001211010/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー 名古屋コーチン 一丁目いっちょう 金山店",
+          "url": "https://www.hotpepper.jp/strJ003323405/",
+          "date": "2026-11-14"
+        },
+        {
+          "label": "ホットペッパー 風来坊 金山店",
+          "url": "https://www.hotpepper.jp/strJ000390922/",
+          "date": "2025-11-05"
+        },
+        {
+          "label": "ホットペッパー かえるの九八郎",
+          "url": "https://www.hotpepper.jp/strJ000065107/",
+          "date": "2025-06-22"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "金山で忘年会、個室で落ち着いて飲める居酒屋2選",
+      "lead_draft": "金山駅の北口から歩いて1〜2分のところに、個室や座敷で落ち着いて飲める居酒屋があります。全席個室のもつ鍋の店と、16人まで入れる個室風の座敷がある梅酒の店。人数と予算の目安をまとめました。",
+      "angle": "金山北口の個室・座敷のある居酒屋2店の比較。人数・予算・休みの日",
+      "main_store": {
+        "name": "囲い屋 金山店",
+        "id": "J004612496",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 囲い屋 金山店",
+          "url": "https://www.hotpepper.jp/strJ004612496/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー かえるの九八郎",
+          "url": "https://www.hotpepper.jp/strJ000065107/",
+          "date": "2025-06-22"
+        },
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会に関するアンケート",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "金山で名古屋めしの忘年会、手羽先と名古屋コーチンの2店",
+      "lead_draft": "県外から来た人と忘年会をするなら、名古屋らしい料理の店が喜ばれます。金山駅のそばの、元祖手羽先唐揚の店と名古屋コーチンの焼き鳥の店。宴会コースの目安と席の数をまとめました。",
+      "angle": "金山×名古屋めしの宴会2店。手羽先と名古屋コーチン、コースの目安と席数",
+      "main_store": {
+        "name": "風来坊 金山店",
+        "id": "J000390922",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 風来坊 金山店",
+          "url": "https://www.hotpepper.jp/strJ000390922/",
+          "date": "2025-11-05"
+        },
+        {
+          "label": "ホットペッパー 名古屋コーチン 一丁目いっちょう 金山店",
+          "url": "https://www.hotpepper.jp/strJ003323405/",
+          "date": "2026-11-14"
+        },
+        {
+          "label": "名古屋コンシェルジュ 大須・金山エリア",
+          "url": "https://www.nagoya-info.jp/area/kanayama/",
+          "date": "2026-12-01"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "金山の吟醸マグロ、12月の寒ブリしゃぶしゃぶと日本酒40種の忘年会",
+      "lead_draft": "金山駅から歩いて3分の吟醸マグロ 金山店は、マグロ料理と日本酒の店です。12月だけの寒ブリのしゃぶしゃぶのコースが出ています。席の数や、コースとは別にかかるお金をまとめました。",
+      "angle": "金山の1軒。12月限定コースと日本酒の飲み放題、席料",
+      "main_store": {
+        "name": "吟醸マグロ 金山店",
+        "id": "J001211010",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 吟醸マグロ 金山店",
+          "url": "https://www.hotpepper.jp/strJ001211010/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会に関するアンケート",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "名古屋コンシェルジュ 大須・金山エリア",
+          "url": "https://www.nagoya-info.jp/area/kanayama/",
+          "date": "2026-12-01"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "忘年会の店選び、金山駅の北口と南口でどう違う",
+      "lead_draft": "金山駅は北口と南口で街の雰囲気が違います。忘年会の店を探すとき、どちら側で探すと選びやすいのか。掲載の居酒屋の傾向をまとめました。",
+      "angle": "金山駅の北口・南口の比較ガイド",
+      "main_store": {
+        "name": "名古屋コーチン 一丁目いっちょう 金山店",
+        "id": "J003323405",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 大須・金山エリア",
+          "url": "https://www.nagoya-info.jp/area/kanayama/",
+          "date": "2026-12-01"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}

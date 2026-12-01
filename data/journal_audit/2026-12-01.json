@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-01",
+  "slug": "2026-12-01-kanayama-bonenkai-nonsmoking-izakaya-5",
+  "recorded_at": "2026-12-01T00:29:24.697Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "金山駅の北口から歩いて1分の居酒屋です。 ／ 記事は徒歩1分だが、出典の掲載ページには金山駅から徒歩3分とある"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "金山駅北口から歩いて1分。 ／ 記事は徒歩1分だが、出典の掲載ページには金山駅から徒歩3分とある"
+    },
+    {
+      "type": "review:other",
+      "detail": "12月31日と1月1日はお休み です。 ／ 出典の12月の空席カレンダーでは31日が◎（予約可）で、休みとする記述と合わない"
+    },
+    {
+      "type": "review:other",
+      "detail": "42席・12月31日と1月1日休み・全席禁煙。 ／ 出典の12月の空席カレンダーでは31日が◎（予約可）で、休みとする記述と合わない"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 45,
+        "verified": 45,
+        "unverifiable": 0,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 7,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 7,
+        "ok": 7,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 4,
+      "verified_findings": 4
+    }
+  },
+  "score": "91点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / writability -2",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ004612496/",
+      "label": "ホットペッパー 囲い屋 金山店（コース）",
+      "type": "掲載サイト",
+      "date": "2026-11-26",
+      "fetched_at": "2026-12-01T00:28:44.563Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 9595,
+        "sha256": "edfef193cc03f5b1ebfa36592fbab8055d2cf9f0ec7dc8baa4600a41941d9517"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000065107/",
+      "label": "ホットペッパー かえるの九八郎",
+      "type": "掲載サイト",
+      "date": "2025-06-22",
+      "fetched_at": "2026-12-01T00:28:44.882Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6366,
+        "sha256": "7aaf960116516ce2744fbcbb57c0029e80562f04187ad44d5d71288adc7c9aa4"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001211010/",
+      "label": "ホットペッパー 吟醸マグロ 金山店（コース）",
+      "type": "掲載サイト",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-01T00:28:45.839Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8865,
+        "sha256": "3c2ecd6c387009a78d1cbbf62069f82903467b11e1d25455f53e7af82e86e270"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000390922/",
+      "label": "ホットペッパー 風来坊 金山店（コース）",
+      "type": "掲載サイト",
+      "date": "2025-11-05",
+      "fetched_at": "2026-12-01T00:28:46.160Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6695,
+        "sha256": "5a8ba351cba4e10a55007ec999ce46e04a4186e2957685f6a5b23f31210ff0b1"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003323405/",
+      "label": "ホットペッパー 名古屋コーチン 一丁目いっちょう 金山店（コース）",
+      "type": "掲載サイト",
+      "date": "2026-11-14",
+      "fetched_at": "2026-12-01T00:28:46.485Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8371,
+        "sha256": "3ca349931a7e25d7b640b8fe86ab46f2cfa443bf21421494d97743e0545ef557"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/area/kanayama/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）大須・金山エリア",
+      "type": "公式・その他",
+      "date": "12月1日確認",
+      "fetched_at": "2026-12-01T00:28:46.743Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5805,
+        "sha256": "1b121402face93a35efbf7a13782479722e0b21f227c52330aa253b1d0f9b97b"
+      }
+    },
+    {
+      "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+      "label": "東京商工リサーチ 「忘・新年会」開催は56.5％、大企業より中小企業が敬遠",
+      "type": "報道",
+      "date": "2026-11-05",
+      "fetched_at": "2026-12-01T00:28:46.880Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5621,
+        "sha256": "1ee0ff2c1c93a15a82a02b24750805048e1547f54c7e0d51c7972f0e76cdc82a"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "金山駅の北口から歩いて1分の居酒屋です。",
+      "kind": "number_mismatch",
+      "quote": "テーブル 12名様 金山駅から徒歩3分の好立地!各種宴会、パーティーに最適な空間をご用意しております。",
+      "reason": "記事は徒歩1分だが、出典の掲載ページには金山駅から徒歩3分とある",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "金山駅北口から歩いて1分。",
+      "kind": "number_mismatch",
+      "quote": "テーブル 12名様 金山駅から徒歩3分の好立地!各種宴会、パーティーに最適な空間をご用意しております。",
+      "reason": "記事は徒歩1分だが、出典の掲載ページには金山駅から徒歩3分とある",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "12月31日と1月1日はお休み です。",
+      "kind": "other",
+      "quote": "28 ◎ 29 ◎ 30 ◎ 31 ◎ 2027",
+      "reason": "出典の12月の空席カレンダーでは31日が◎（予約可）で、休みとする記述と合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "42席・12月31日と1月1日休み・全席禁煙。",
+      "kind": "other",
+      "quote": "28 ◎ 29 ◎ 30 ◎ 31 ◎ 2027",
+      "reason": "出典の12月の空席カレンダーでは31日が◎（予約可）で、休みとする記述と合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

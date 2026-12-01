@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "slug": "2026-12-01-kanayama-bonenkai-nonsmoking-izakaya-5",
+  "recorded_at": "2026-12-01T00:28:54.322Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "aca38458a55220b4",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ004612496/",
+      "lines": 18
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ000065107/",
+      "lines": 15
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ001211010/",
+      "lines": 12
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ000390922/",
+      "lines": 11
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ003323405/",
+      "lines": 16
+    },
+    {
+      "id": "E6",
+      "url": "https://www.nagoya-info.jp/area/kanayama/",
+      "lines": 2
+    },
+    {
+      "id": "E7",
+      "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+      "lines": 23
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 30,
+  "findings": [
+    {
+      "sentence": "金山駅の北口から歩いて1分の居酒屋です。",
+      "kind": "number_mismatch",
+      "quote": "テーブル 12名様 金山駅から徒歩3分の好立地!各種宴会、パーティーに最適な空間をご用意しております。",
+      "reason": "記事は徒歩1分だが、出典の掲載ページには金山駅から徒歩3分とある",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "金山駅北口から歩いて1分。",
+      "kind": "number_mismatch",
+      "quote": "テーブル 12名様 金山駅から徒歩3分の好立地!各種宴会、パーティーに最適な空間をご用意しております。",
+      "reason": "記事は徒歩1分だが、出典の掲載ページには金山駅から徒歩3分とある",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "12月31日と1月1日はお休み です。",
+      "kind": "other",
+      "quote": "28 ◎ 29 ◎ 30 ◎ 31 ◎ 2027",
+      "reason": "出典の12月の空席カレンダーでは31日が◎（予約可）で、休みとする記述と合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "42席・12月31日と1月1日休み・全席禁煙。",
+      "kind": "other",
+      "quote": "28 ◎ 29 ◎ 30 ◎ 31 ◎ 2027",
+      "reason": "出典の12月の空席カレンダーでは31日が◎（予約可）で、休みとする記述と合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
