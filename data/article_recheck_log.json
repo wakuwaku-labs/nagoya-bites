@@ -887,6 +887,80 @@
    },
    "findings": [],
    "next_due": "2027-02-27"
+  },
+  "journal/2026-10-03-fushimi-jardin-pierre-herme-afternoon-tea.html": {
+   "last_checked": "2026-12-01",
+   "last_checked_at": "2026-12-01T09:52:26.027Z",
+   "outcome": "findings",
+   "reason": "limited",
+   "basis": "machine",
+   "facts": 22,
+   "verified": 19,
+   "unverifiable": 3,
+   "mismatch": 0,
+   "sources": {
+    "ok": 3,
+    "total": 4
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-30）を過ぎた記述: 2026年9月11日に運営会社が発表した内容によると、第二幕の提供は2026年10月1日から11月30日まで。",
+     "claim": "2026年9月11日に運営会社が発表した内容によると、第二幕の提供は2026年10月1日から11月30日まで。",
+     "reported_at": "2026-12-01"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-30）を過ぎた記述: ピエール・エルメ・パリとのコラボアフタヌーンティー第二幕を2026年11月30日まで提供。",
+     "claim": "ピエール・エルメ・パリとのコラボアフタヌーンティー第二幕を2026年11月30日まで提供。",
+     "reported_at": "2026-12-01"
+    }
+   ],
+   "next_due": "2026-12-15"
+  },
+  "journal/2026-11-03-kakuozan-amelie-french-date-course.html": {
+   "last_checked": "2026-12-01",
+   "last_checked_at": "2026-12-01T09:52:26.027Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 31,
+   "verified": 27,
+   "unverifiable": 4,
+   "mismatch": 0,
+   "sources": {
+    "ok": 5,
+    "total": 8
+   },
+   "findings": [],
+   "next_due": "2027-02-28"
+  },
+  "journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html": {
+   "last_checked": "2026-12-01",
+   "last_checked_at": "2026-12-01T09:52:26.027Z",
+   "outcome": "findings",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 25,
+   "verified": 23,
+   "unverifiable": 2,
+   "mismatch": 0,
+   "sources": {
+    "ok": 5,
+    "total": 6
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-11）を過ぎた記述: 開業資金のクラウドファンディング（CAMPFIRE）は11月11日まで。",
+     "claim": "開業資金のクラウドファンディング（CAMPFIRE）は11月11日まで。",
+     "reported_at": "2026-12-01"
+    }
+   ],
+   "next_due": "2026-12-15"
   }
  },
  "summary": {
@@ -894,18 +968,18 @@
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
   "overdue_legacy": 174,
-  "oldest_overdue_legacy_days": 207,
+  "oldest_overdue_legacy_days": 208,
   "due_total": 177,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-11-30",
-  "at": "2026-11-30T02:39:05.151Z",
+  "date": "2026-12-01",
+  "at": "2026-12-01T09:52:26.027Z",
   "mode": "record",
   "due": 177,
   "processed": 3,
-  "alerts": 0,
+  "alerts": 2,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
