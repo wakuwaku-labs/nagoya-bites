@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T06:44:17.205Z",
+  "generatedAt": "2026-12-02T08:01:32.991Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3546,
-    "pageViews": 5143,
-    "sessions": 3972,
-    "avgSessionDuration": 133.7,
+    "activeUsers": 3555,
+    "pageViews": 5157,
+    "sessions": 3987,
+    "avgSessionDuration": 133.4,
     "bounceRate": 0.281,
     "pagesPerSession": 1.29
   },
@@ -18,16 +18,16 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3437,
-      "direct": 281,
+      "organic": 3445,
+      "direct": 284,
       "social": 51,
       "ai_assistant": 195,
       "referral": 57,
       "paid": 0,
-      "other": 0
+      "other": 1
     },
     "pct": {
-      "organic": 85.5,
+      "organic": 85.4,
       "direct": 7,
       "social": 1.3,
       "ai_assistant": 4.8,
@@ -40,22 +40,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1625
+      "sessions": 1628
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1021
+      "sessions": 1024
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 752
+      "sessions": 754
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 256
+      "sessions": 259
     },
     {
       "source": "chatgpt.com",
@@ -203,6 +203,11 @@
       "sessions": 1
     },
     {
+      "source": "trend_today",
+      "medium": "",
+      "sessions": 1
+    },
+    {
       "source": "tw.search.yahoo.com",
       "medium": "referral",
       "sessions": 1
@@ -231,8 +236,8 @@
     },
     {
       "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
-      "pageViews": 177,
-      "sessions": 168
+      "pageViews": 178,
+      "sessions": 169
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -241,8 +246,8 @@
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 105,
-      "sessions": 108
+      "pageViews": 106,
+      "sessions": 109
     }
   ],
   "cta": {
@@ -321,7 +326,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.2,
-    "ctaClickRate_direct": 16.4,
+    "ctaClickRate_direct": 16.2,
     "ctaClickRate_social": 19.6,
     "byPage": [
       {
@@ -1199,7 +1204,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3546,
+    "value": 3555,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
