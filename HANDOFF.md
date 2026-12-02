@@ -33,8 +33,17 @@ status: in_progress
 ## 関連ファイル
 scripts/build_journal_index.js・scripts/measure_hotpepper_photo_sizes.js・data/top_hero_approved.json・data/top_hero_excluded.json・tests/top_articles_first.test.js・docs/decisions/0086-top-hero-approved-photos-only.md
 
-## 追記 2026-12-02 15:35（再開後の現状。上の「次にやること」1〜4は済み）
-- 本番のビルドは 12/1 から止まっていた（月次の店の入れ替えで特集19本の顔の店が外れた）。生成・試験・見張り・写真の選び直しで直した（コミット済み・ADR 0086 の5）。npm test の残り1件はこの Mac だけの照合
-- draft PR を作成済み。design-qa を実行中（証拠 /tmp/design-evidence/nb-3014-qa）
-- 次: design-qa の結果（不合格は1回だけ直す）→ PR を ready にして squash マージ → build.yml の成功を待つ → 本番を撮る → 証拠を ~/orca の下へ写す → #3014 に report・done・release（fence 1）
-- PC で大きな写真が消えて見えたのは撮影時の通信切れ（撮り直しでは出た）
+## 追記 2026-12-02 15:05（最新。上の「次にやること」1〜4は済み・5以降はこちらを正とする）
+### 済んだこと
+- draft PR https://github.com/wakuwaku-labs/nagoya-bites/pull/850 （ブランチは push 済み・main に未合流・本番は未反映）
+- 本番のビルドは 12/1 から npm test で停止中（月次の店の入れ替えで特集19本の顔の店が外れた）。生成（feature_face.js の resolveAll）・試験・見張り・写真の選び直しで直した（ADR 0086 の5）。npm test は 2397件中 1件だけ失敗（brand_policy の写しの照合。この Mac だけで CI では走らない・触らない）
+- design-qa 1回目は不合格（重大2は特集一覧の「編集規約」「口コミ信頼度の読み方」の図）。図を外し、12月の特集の白飛び2枚（date・private-room）も替えた。2回目（直した所だけの再検査）を依頼済みで、結果は未確認
+### 次にやること（順番どおり）
+1. heartbeat 3014 --fence 1（切れていたら claim し直す）。再検査の結果を読む: ~/orca/projects/AI組織設計/design/qa-log/ の 2026-12-02 の nb-3014 の記録（証拠 /tmp/design-evidence/nb-3014-qa2）。記録が無ければ design-qa を直した所だけで呼び直す（前の版 /tmp/design-evidence/nb-3014-qa/）。2回目も不合格なら、もう直さず所見を付けて本人へ回す（合格なしで本番に出さない）
+2. 合格なら git fetch → origin/main を取り込む（進んでいれば build_featured.js → apply_feature_faces.js → build_journal_index.js → npm test）→ build.yml が走行中でないことを確かめ、gh pr ready 850 → gh pr merge 850 --squash
+3. build.yml の成功まで見張る（約15分）。失敗したら原因を直す。12/1・12/2 のジャーナルも本番に出ることを確かめる
+4. 本番 https://nagoya-bites.com/ を shoot-web でスマホ・PC 撮影し、自分で見る（大きな写真は日替わり5枚のどれか）
+5. 証拠（前・後・本番）を ~/orca の下へ写し、qa-log をコミット（AI組織設計 側）。report 3014 --result ok（1行目「結果: 完了」）→ update --state done → release --fence 1。HANDOFF を done に
+### 報告に書くこと
+- 味噌煮込みの特集は掲載4店の写真が外観だけで替えられない／12/01 の金山の記事は使える写真がロゴ入りだけで文字のみ
+- 写真の差し替えと別の軽い所見（今日の話題店の写真・斜めの明朝・札の読みにくさ など）は qa-log にあり未対応。合流後に1件の課題に起票する（ondine-ops を読んでから・重複を確かめる）
