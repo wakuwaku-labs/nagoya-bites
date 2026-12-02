@@ -4,9 +4,33 @@ const os = require('os');
 const fs = require('fs');
 const path = require('path');
 
+// 専用の Google ログインが残っている場所（普段の Chrome の実行ファイルで開く）。ログインの入り直しだけに使う
 const PROFILE_DIR = process.env.NOTE_PROFILE_DIR || path.join(os.homedir(), '.config/nagoya-bites/note-profile-own');
 const COOKIES = process.env.NOTE_COOKIES || path.join(os.homedir(), '.config/nagoya-bites/note-cookies.json');
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+// ふだんの投稿は Chrome for Testing（Playwright が入れた物）で動かす（docs/decisions/0086）。普段の Chrome を裏で動かすと、
+// macOS が「もう起動中」と見なし、本人がアイコンを押しても窓が出なくなる（Ondine #3018）。
+const TEST_PROFILE_DIR = process.env.NOTE_TEST_PROFILE_DIR || path.join(os.homedir(), '.config/nagoya-bites/note-profile-cft');
+
+/** いちばん新しい Chrome for Testing の実行ファイル。無ければ null */
+function findTestChrome(root = path.join(os.homedir(), 'Library/Caches/ms-playwright')) {
+  let dirs = [];
+  try { dirs = fs.readdirSync(root); } catch { return null; }
+  const revs = dirs.map((d) => /^chromium-(\d+)$/.exec(d)).filter(Boolean).sort((a, b) => Number(b[1]) - Number(a[1]));
+  for (const [dir] of revs) {
+    for (const arch of ['chrome-mac-arm64', 'chrome-mac-x64']) {
+      const bin = path.join(root, dir, arch, 'Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing');
+      if (fs.existsSync(bin)) return bin;
+    }
+  }
+  return null;
+}
+
+/** どちらで開くか。'chrome' = 普段の Chrome の実行ファイルと元の専用プロファイル / 'test' = Chrome for Testing と専用の置き場所 */
+function pickEngine(env = process.env, testChrome = findTestChrome()) {
+  return env.NOTE_BROWSER === 'chrome' || env.CHROME_PATH || env.NOTE_PROFILE_DIR || !testChrome ? 'chrome' : 'test';
+}
+const testBrowsers = new WeakSet();
 
 /**
  * note のログイン Cookie は「ブラウザを閉じると消える種類」のものがあり、プロファイルだけでは次回に残らなかった
@@ -33,8 +57,19 @@ async function restoreCookies(page) {
   return list.length;
 }
 
-async function launch({ headless }) {
+async function launch({ headless, engine = pickEngine() }) {
   const puppeteer = require('puppeteer');
+  if (engine === 'test') {
+    // 偽のキーチェーン（puppeteer の既定）のまま使う。実物だと許可の窓が出て、朝の自動実行が止まりうる
+    fs.mkdirSync(TEST_PROFILE_DIR, { recursive: true, mode: 0o700 });
+    const b = await puppeteer.launch({
+      executablePath: findTestChrome(), headless, userDataDir: TEST_PROFILE_DIR,
+      defaultViewport: headless ? { width: 1280, height: 900 } : null,
+      args: ['--no-first-run', '--no-default-browser-check'],
+    });
+    testBrowsers.add(b);
+    return b;
+  }
   return puppeteer.launch({
     executablePath: CHROME, headless, userDataDir: PROFILE_DIR,
     defaultViewport: headless ? { width: 1280, height: 900 } : null,
@@ -113,6 +148,35 @@ async function loginWithGoogle(page) {
   return { ok: false, at: pages.map(where).join(' | ') };
 }
 
+const isNoteCookie = (c) => /(^|\.)note\.com$/.test(c.domain.replace(/^\./, ''));
+
+/**
+ * 元の専用プロファイルから note.com の Cookie だけを受け取り、page（Chrome for Testing）へ入れる。Google の Cookie は渡さない
+ * （本人の了承は note だけ・ADR 0057）。元のほうも want でなければ、そこで Google から入り直してから受け取る。
+ * 値はメモリの中だけで渡し、ファイルや画面に出さない。返り値: { ok, at }
+ */
+async function takeNoteLogin(page, want, { open = () => launch({ headless: false, engine: 'chrome' }), login = loginWithGoogle, user = currentUser } = {}) {
+  const b = await open();
+  let cookies;
+  try {
+    const p = await b.newPage();
+    let who = await user(p);
+    let r = { at: '' };
+    if (!who || who.nickname !== want) { r = await login(p); who = await user(p); }
+    if (!who || who.nickname !== want) return { ok: false, at: r.at || '元の専用プロファイルが別のアカウント' };
+    cookies = (await (await p.createCDPSession()).send('Network.getAllCookies')).cookies.filter(isNoteCookie);
+  } finally { await b.close(); }
+  const cdp = await page.createCDPSession();
+  for (const c of (await cdp.send('Network.getAllCookies')).cookies.filter(isNoteCookie)) {
+    await cdp.send('Network.deleteCookies', { name: c.name, domain: c.domain, path: c.path });
+  }
+  const exp = Math.floor(Date.now() / 1000) + 30 * 86400; // 閉じると消える種類は30日に延ばす（restoreCookies と同じ）
+  await cdp.send('Network.setCookies', { cookies: cookies.map((c) => ({
+    name: c.name, value: c.value, domain: c.domain, path: c.path, secure: c.secure, httpOnly: c.httpOnly,
+    sameSite: c.sameSite, expires: c.session || !c.expires || c.expires < 0 ? exp : c.expires })) });
+  return { ok: true, at: `note の Cookie ${cookies.length}件` };
+}
+
 /**
  * 投稿する前に、note のアカウントが want（policy の account.nickname）か確かめる。未ログイン・別アカウントなら
  * loginWithGoogle で入り直してもう一度確かめる。だめなら投稿せずに止める（2026-10-22 に vide太郎 で公開した）。
@@ -121,10 +185,10 @@ async function ensureAccount(page, want) {
   const before = await currentUser(page);
   if (before && before.nickname === want) return before;
   console.log(`note: いまのログインは ${before ? before.nickname : '未ログイン'} です。専用の窓の Google ログインで ${want} に入り直します`);
-  const r = await loginWithGoogle(page).catch((e) => ({ ok: false, at: e.message }));
+  const r = await (testBrowsers.has(page.browser()) ? takeNoteLogin(page, want) : loginWithGoogle(page)).catch((e) => ({ ok: false, at: e.message }));
   const who = await currentUser(page).catch(() => null);
   if (who && who.nickname === want) { console.log(`note: ${want} に入り直しました`); return who; }
   throw new Error(`投稿先のアカウントが違います（今: ${who ? who.nickname : '未ログイン'} / 必要: ${want}）。Google での入り直しも通りませんでした（${r.ok ? '別のアカウントに入った' : r.at}）。node scripts/note_login.js --google を試し、だめなら node scripts/note_login.js --own で本人が ${want} にログイン`);
 }
 
-module.exports = { CHROME, saveCookies, restoreCookies, PROFILE_DIR, COOKIES, launch, clickByText, isLoggedIn, currentUser, loginWithGoogle, ensureAccount };
+module.exports = { CHROME, TEST_PROFILE_DIR, findTestChrome, pickEngine, takeNoteLogin, saveCookies, restoreCookies, PROFILE_DIR, COOKIES, launch, clickByText, isLoggedIn, currentUser, loginWithGoogle, ensureAccount };
