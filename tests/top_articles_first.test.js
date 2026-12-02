@@ -150,7 +150,7 @@ test('並びは日付の新しい順（その日の記事が必ず先頭）。�
 
 const NO_EXCLUDE = { photos: new Set(), slugs: new Set() };
 
-test('写真つきの行: ホットペッパーの顔の写真だけを小さく添え、出所は文字（入れ子のリンクを作らない）。大きな顔にした記事の行は文字だけ', () => {
+test('写真つきの行: ホットペッパーの顔の写真だけを小さく添え、出所は文字（入れ子のリンクを作らない）', () => {
   const entries = [E('2026-11-17', 'seasonal', 'new'), E('2026-11-11', 'industry_insider', 'older')];
   withJournal({
     '2026-11-17-x-seasonal': FIGURE('hotpepper', 'https://imgfp.hotp.jp/IMGH/33/69/P037623369/P037623369.jpg', '蜀漢 金山駅店', HP_CREDIT),
@@ -159,10 +159,11 @@ test('写真つきの行: ホットペッパーの顔の写真だけを小さく
     // 17日の写真を目で外したなら、17日の行は文字・11日の行に小さな写真
     const ex = { photos: new Set(['P037623369']), slugs: new Set() };
     const html = BJI.renderTopArticles(entries, dir, ex);
-    assert.strictEqual((html.match(/class="ta-item ta-has-photo"/g) || []).length, 0, '11日の記事が大きな顔になったので、行は文字だけ');
-    // 除外が無ければ、新しい17日が大きな顔・11日の行に小さな写真
+    assert.strictEqual((html.match(/class="ta-item ta-has-photo"/g) || []).length, 1, '17日は文字・11日は写真');
+    assert.ok(!html.includes('P037623369'));
+    // 除外が無ければ、どちらの行にも小さな写真
     const html2 = BJI.renderTopArticles(entries, dir, NO_EXCLUDE);
-    assert.strictEqual((html2.match(/class="ta-item ta-has-photo"/g) || []).length, 1);
+    assert.strictEqual((html2.match(/class="ta-item ta-has-photo"/g) || []).length, 2);
     assert.ok(html2.includes('src="https://imgfp.hotp.jp/IMGH/30/43/P037723043/P037723043.jpg" alt="鉄板屋大吉" width="160" height="160"'), html2);
     assert.ok(!/fetchpriority/.test(html2), '先頭の画像は大きな顔の1枚（行の写真は急がない）');
     assert.ok(!/loading="lazy"/.test(html2));
@@ -174,57 +175,79 @@ test('写真つきの行: ホットペッパーの顔の写真だけを小さく
   });
 });
 
-test('大きな顔の選び方: 日付の新しい順で、写真が確かで除外リストに無い最初の記事（記事が更新されれば自動で入れ替わる）', () => {
-  const entries = [E('2026-11-17', 'seasonal', 'a'), E('2026-11-11', 'industry_insider', 'b'), E('2026-11-09', 'weekly_digest', 'c')];
-  withJournal({
-    '2026-11-17-x-seasonal': FIGURE('hotpepper', 'https://imgfp.hotp.jp/IMGH/33/69/P037623369/P037623369.jpg', '蜀漢', HP_CREDIT),
-    '2026-11-11-x-industry_insider': FIGURE('hotpepper', 'https://imgfp.hotp.jp/IMGH/30/43/P037723043/P037723043.jpg', '鉄板屋大吉', HP_CREDIT),
-    '2026-11-09-x-weekly_digest': FIGURE('press', 'https://prcdn.freetls.fastly.net/release_image/1/2/3-2523x2700.jpg', 'X店', PR_CREDIT),
-  }, (dir) => {
-    assert.strictEqual(BJI.pickTopHero(entries, dir, NO_EXCLUDE).entry.title, 'a');
-    // 写真の番号で外す
-    assert.strictEqual(BJI.pickTopHero(entries, dir, { photos: new Set(['P037623369']), slugs: new Set() }).entry.title, 'b');
-    // 記事の slug で外す
-    assert.strictEqual(BJI.pickTopHero(entries, dir, { photos: new Set(), slugs: new Set([entries[0].slug]) }).entry.title, 'b');
-    // 全部外れ（プレスリリース写真は載せない）なら置かない
-    assert.strictEqual(BJI.pickTopHero(entries, dir, { photos: new Set(['P037623369', 'P037723043']), slugs: new Set() }), null);
-    assert.strictEqual(BJI.renderTopHero(null), '');
-    // 新しい記事が入れば、その記事に替わる
-    const more = [E('2026-11-18', 'seasonal', 'newer')].concat(entries);
-    const pickedMore = BJI.pickTopHero(more, dir, NO_EXCLUDE);
-    assert.strictEqual(pickedMore.entry.title, 'a', '3分類の最新に640px 以上の写真が無ければ、最新10本まで広げて640px 以上の写真を先に選ぶ（a の蜀漢の写真は1236px・行に出ない記事なので題は写真の下に出す）');
-    assert.strictEqual(pickedMore.showTitle, true);
-    assert.ok(BJI.renderTopHero(pickedMore).includes('<span class="top-hero-title">a</span>'));
-  });
-});
+// 大きな写真は、目で見て合格した写真だけ（判断の記録 0086・Ondine #3014）
+const BODY = (src, store) => `<figure class="art-body-img" data-photo-source="hotpepper" data-photo-store="${store}"><img src="${src}" alt="x"><figcaption class="art-img-credit">${HP_CREDIT}</figcaption></figure>`;
+const U = (p) => `https://imgfp.hotp.jp/IMGH/30/43/${p}/${p}.jpg`;
+const WIDE = { P000000001: { s: 480, l: 1280 }, P000000002: { s: 480, l: 1280 }, P000000003: { s: 480, l: 1280 } };
+const HERO_ENTRIES = [E('2026-11-17', 'seasonal', 'a<b>'), E('2026-11-11', 'industry_insider', 'b'), E('2026-11-01', 'industry_insider', 'old')];
+const HERO_FILES = {
+  '2026-11-17-x-seasonal': FIGURE('hotpepper', U('P000000009'), '未確認の店', HP_CREDIT) + BODY(U('P000000001'), '店1'),
+  '2026-11-11-x-industry_insider': FIGURE('hotpepper', U('P000000002'), '店2', HP_CREDIT),
+  '2026-11-01-x-industry_insider': FIGURE('hotpepper', U('P000000003'), '店3', HP_CREDIT),
+};
+const AP = (photo, i, extra) => Object.assign({ photo, slug: HERO_ENTRIES[i].slug }, extra || {});
 
-test('大きな顔の選び方: 元の幅が 640px 以上の写真を先に（3分類の最新の記事の中だけ）。無ければ最新の記事の顔', () => {
-  const entries = [E('2026-11-17', 'seasonal', 'a'), E('2026-11-11', 'industry_insider', 'b')];
-  withJournal({
-    '2026-11-17-x-seasonal': FIGURE('hotpepper', 'https://imgfp.hotp.jp/IMGH/33/69/P037623369/P037623369.jpg', '蜀漢', HP_CREDIT),
-    '2026-11-11-x-industry_insider': FIGURE('hotpepper', 'https://imgfp.hotp.jp/IMGH/30/43/P037723043/P037723043.jpg', '鉄板屋大吉', HP_CREDIT),
-  }, (dir) => {
-    const small = { P037623369: { s: 480, l: 300 }, P037723043: { s: 480, l: 1280 } };
-    assert.strictEqual(BJI.pickTopHero(entries, dir, NO_EXCLUDE, small).entry.title, 'b', '最新の a は 480px までなので、大きく出せる b を先に');
-    const none = { P037623369: { s: 480, l: 300 }, P037723043: { s: 480, l: 400 } };
-    assert.strictEqual(BJI.pickTopHero(entries, dir, NO_EXCLUDE, none).entry.title, 'a', '両方小さければ最新の記事の顔');
+test('大きな顔の選び方: 合格した写真だけを日替わりで出す。見ていない新着の写真・使えない写真は出さない', () => {
+  withJournal(HERO_FILES, (dir) => {
+    const pick = (approved, today, o) => BJI.pickTopHero((o && o.entries) || HERO_ENTRIES, dir, (o && o.excluded) || NO_EXCLUDE, (o && o.sizes) || WIDE, { approved, today });
+    const all = [AP('P000000001', 0), AP('P000000002', 1), AP('P000000003', 2)];
+    const days = ['2026-12-31', '2027-01-01', '2027-01-02'].map((d) => pick(all, d).photo.store);
+    assert.deepStrictEqual([...days].sort(), ['店1', '店2', '店3'], '3日で一巡する（年またぎも）');
+    assert.strictEqual(pick(all, '2026-12-31').photo.store, days[0], '同じ日は同じ写真');
+    const none = (approved, o) => assert.strictEqual(pick(approved, '2026-12-02', o), null);
+    none([]); // 合格が無ければ置かない（新着の P000000009 で埋めない）
+    none([AP('P000000001', 1)]); // その記事に載っていない写真
+    none([AP('P000000001', 0)], { excluded: { photos: new Set(['P000000001']), slugs: new Set() } });
+    none([AP('P000000001', 0)], { sizes: {} }); // 測れていない
+    none([AP('P000000001', 0)], { sizes: { P000000001: { s: 0, l: 0 } } }); // 消えた
+    none([AP('P000000001', 0)], { sizes: { P000000001: { s: 480, l: 800 } } }); // 小さい
+    none([AP('P000000001', 0)], { entries: HERO_ENTRIES.slice(1) }); // 取り下げた記事
+    none([AP('P000000001', 0, { until: '2026-12-01' })]); // 期限切れ
+    assert.ok(pick([AP('P000000001', 0, { until: '2026-12-02' })], '2026-12-02'), '期限の日までは出す');
+    // 題: 「新しい記事」の行にある記事なら出さない・無い記事なら写真の下に出す
+    assert.ok(!pick([AP('P000000002', 1)], '2026-12-02').showTitle);
+    const old = pick([AP('P000000003', 2)], '2026-12-02');
+    assert.ok(old.showTitle && BJI.renderTopHero(old).includes('<span class="top-hero-title">old</span>'));
+    assert.strictEqual(BJI.renderTopHero(null), '');
+    assert.deepStrictEqual(BJI.loadTopHeroApproved(path.join(dir, 'none.json')), [], '読めなくても落とさない');
   });
 });
 
 test('大きな顔の描画: 記事へのリンク（題は aria-label）・出所だけを写真の下に・480px の URL・幅と高さ・fetchpriority・遅延しない', () => {
-  const entries = [E('2026-11-11', 'industry_insider', 'タイトル<b>')];
-  withJournal({
-    '2026-11-11-x-industry_insider': FIGURE('hotpepper', 'https://imgfp.hotp.jp/IMGH/30/43/P037723043/P037723043.jpg', '鉄板屋大吉', HP_CREDIT),
-  }, (dir) => {
-    const html = BJI.renderTopHero(BJI.pickTopHero(entries, dir, NO_EXCLUDE));
-    assert.ok(html.startsWith('<figure class="top-hero"><a class="top-hero-link" href="journal/2026-11-11-x-industry_insider.html" aria-label="タイトル&lt;b&gt;">'), html);
-    assert.ok(html.includes('src="https://imgfp.hotp.jp/IMGH/30/43/P037723043/P037723043_480.jpg"'), '小さな画像の URL を大きく伸ばさず _480 にそろえる');
+  withJournal(HERO_FILES, (dir) => {
+    const html = BJI.renderTopHero(BJI.pickTopHero(HERO_ENTRIES, dir, NO_EXCLUDE, WIDE, { approved: [AP('P000000001', 0)], today: '2026-12-02' }));
+    assert.ok(html.startsWith('<figure class="top-hero"><a class="top-hero-link" href="journal/2026-11-17-x-seasonal.html" aria-label="a&lt;b&gt;">'), html);
+    assert.ok(html.includes(`src="${U('P000000001').replace('.jpg', '_480.jpg')}"`));
     assert.ok(/width="480" height="270"/.test(html) && /fetchpriority="high"/.test(html) && !/loading="lazy"/.test(html));
-    assert.ok(html.includes('<span class="top-hero-credit">写真: 鉄板屋大吉（ホットペッパーグルメ）</span>'));
-    assert.ok(!html.includes('top-hero-title'), '題は写真の下に出さない（すぐ下の新しい記事の行と同じ題が2回並ばない）');
+    assert.ok(html.includes('<span class="top-hero-credit">写真: 店1（ホットペッパーグルメ）</span>'));
+    assert.ok(!html.includes('top-hero-title'));
     assert.strictEqual((html.match(/<a\b/g) || []).length, 1, 'リンクは1つ（入れ子にしない）');
     assert.strictEqual(BJI.bigPhotoSrc('https://imgfp.hotp.jp/IMGH/1/2/P000000001/P000000001_168.jpg'), 'https://imgfp.hotp.jp/IMGH/1/2/P000000001/P000000001_480.jpg');
   });
+});
+
+test('小さな行とカード: 顔の写真を目で外した記事は、同じ記事の本文の写真にする。それも外れなら文字', () => {
+  withJournal(HERO_FILES, (dir) => {
+    const e = HERO_ENTRIES[0];
+    const ex = (...p) => ({ photos: new Set(p), slugs: new Set([e.slug]) });
+    assert.strictEqual(BJI.latestCardPhotoOf(e, dir, NO_EXCLUDE).store, '未確認の店');
+    assert.strictEqual(BJI.latestCardPhotoOf(e, dir, ex('P000000009')).store, '店1');
+    assert.strictEqual(BJI.latestCardPhotoOf(e, dir, ex('P000000009', 'P000000001')), null);
+    assert.ok(BJI.renderTopArticles([e], dir, ex('P000000009')).includes('alt="店1"'));
+    assert.ok(!BJI.renderTopArticles([e], dir, ex('P000000009', 'P000000001')).includes('<img'));
+  });
+});
+
+test('data/top_hero_approved.json: 写真・記事・店名・理由があり、除外リストや特集の顔と重ならない', () => {
+  const list = BJI.loadTopHeroApproved();
+  const ex = BJI.loadTopHeroExcluded();
+  assert.ok(list.length >= 1);
+  assert.strictEqual(new Set(list.map((x) => x.photo)).size, list.length);
+  for (const x of list) {
+    assert.ok(/^P\d{6,}$/.test(x.photo) && x.slug && x.store && x.reason, JSON.stringify(x));
+    assert.ok(!x.until || /^\d{4}-\d{2}-\d{2}$/.test(x.until));
+    assert.ok(!ex.photos.has(x.photo), `${x.photo} は除外か特集の顔`);
+  }
 });
 
 test('大きな顔: 特集の顔に使っている写真は、トップの顔にしない（同じ写真を別の記事の顔にしない）', () => {
@@ -239,7 +262,7 @@ test('大きな顔: 特集の顔に使っている写真は、トップの顔に
   for (const x of j.excluded) assert.ok(ex.photos.has(x.photo));
 });
 
-test('実際の index.html: 見出しの直後に大きな顔の写真が1枚あり、最新の記事のうち除外に無い記事に張られ、ロゴが主役の写真ではない', () => {
+test('実際の index.html: 見出しの直後に大きな顔の写真が1枚あり、目で見て合格した写真で、その記事に張られている', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const block = (html.match(/<!-- TOP_HERO_START -->([\s\S]*?)<!-- TOP_HERO_END -->/) || [])[1] || '';
   assert.ok(block.length > 100, '大きな顔の区画がある');
@@ -256,8 +279,7 @@ test('実際の index.html: 見出しの直後に大きな顔の写真が1枚あ
   const ex = BJI.loadTopHeroExcluded();
   const n = (img.match(/(P\d{6,})/) || [])[1];
   assert.ok(n && !ex.photos.has(n), '除外した写真・特集の顔の写真は使わない');
-  const slug = (block.match(/href="journal\/([^"]+)\.html"/) || [])[1];
-  assert.ok(slug && !ex.slugs.has(slug));
+  assert.ok(BJI.loadTopHeroApproved().some((x) => x.photo === n && x.slug === heroSlug), `${n} は合格した写真（data/top_hero_approved.json）`);
   // CSS: 13px のトークン・全幅（16:9）の枠
   assert.ok(/\.top-hero-img\{[^}]*aspect-ratio:16\/9/.test(html));
   assert.ok(/\.top-hero-credit\{font-size:var\(--fs-xs\)/.test(html) && true);

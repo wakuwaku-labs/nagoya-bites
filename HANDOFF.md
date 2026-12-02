@@ -1,26 +1,34 @@
-status: done
+status: in_progress
 
-# 11/24 の X を長いポストで出し直す（Ondine #2668）
+# トップの写真をきれいな写真に差し替える（Ondine #3014・relay で受けた作業）
 
 ## 目的
-11/23 に決めた X の長いポスト（ADR 0082）が 11/24 の投稿に反映されなかったので、今日分を長いポストで出し直し、明日以降も反映されるようにする。
+本人の依頼「名古屋バイツのトップの写真を、もっときれいな写真にしてほしい」。トップの1画面目の大きな写真が「全席完全個室」の文字だらけの販促画像（囲い屋 金山店・幅660px）だった。
 
 ## 完了条件
-11/24 の長いポストが X に出て台帳に long_post.ok=true、定型の短い投稿は削除済み、翌日から時間切れで定型に戻らない。
+本番 https://nagoya-bites.com/ のトップの大きな写真がきれいな料理写真に替わり、スマホ・PC で確かめ、結果を #3014 に report する。報告の1行目は「結果: 完了／一部／失敗／確認待ち」。
 
-## できていること
-- 原因: 11/23 夜に返信5件を見出しつきで書く形にしてから、文面づくりの Claude の応答が約3分（実測 176〜196秒）になり、150秒の打ち切りで定型に戻った
-- 今日分: data/x_post_drafts/2026-11-24-long.json（#815）→ 長いポスト https://x.com/i/web/status/2125143037743333428（1435字・5店）→ 朝の短い投稿 2125058108787429775 を削除
-- 恒久策: data/x_post_policy.json の draft.timeoutSec 150→300、run_journal_local.sh の打ち切り 360→660 秒
+## できていること（ブランチ wakuwaku-labs/work-relay30141 にコミット・未合流・本番は未反映）
+- 原因: 最新記事の顔写真を、誰も見ないまま自動で大きく出していた。
+- 対策（ADR 0086）: `data/top_hero_approved.json` の目で見て合格した料理写真5枚だけを日替わりで出す。幅960px以上・消えた写真は出ない。
+- 小さな行と「ジャーナル」のカードは、除外写真（11/18〜12/2 の15枚を追加）を同じ記事の別の写真に替える。
+- 変更後の画面を撮影済み（まだ目で見ていない）: /tmp/design-evidence/nb-3014-after/（前: /tmp/design-evidence/nb-3014-before/）
 
 ## 次にやること
-- 11/25 朝の台帳で text_mode=draft・long_post.ok=true を確かめる（予約済み）
+1. `node "/Users/katagirijakutou/orca/projects/各種案件＆媒体　管理ツール/tools/ondine-agent.mjs" heartbeat 3014 --fence 1`（切れていたら claim 3014 で fence を取り直す。20分ごと）
+2. /tmp/design-evidence/nb-3014-after/top-sp.png と top-pc.png を自分で見る
+3. design-qa を Skill design-standards の5節のひな形で呼ぶ（確認表 web・ブランド表 nagoya-bites）。不合格は1回だけ直す
+4. npm test は 2396件中 5件失敗。下の「試験」を見て、変更前からの失敗かを確かめた結果に従う
+5. origin/main を取り込み、`node scripts/build_journal_index.js` → npm test → PR → 合流（build.yml の走行中はマージしない）。本番を shoot-web で撮って確かめる
+6. 証拠の画像（前・後・本番）を ~/orca の下へ写し、`report 3014 --result ok --body … --ref 絶対パス` → `update 3014 --state done --reason …` → `release 3014 --fence N`
 
 ## 試したが駄目だったこと
-- 54377cf222（時間切れで1回やり直す）だけでは、毎回3分かかるので2回とも切れる
+- 横長だけ・幅900px以上に絞ると候補が11枚しか無い（正方形の写真を 16:9 に切って見た）
 
 ## 守るルール・判断メモ
-- 出し直しは 11/23 と同じ手順（--extra-long → x-delete.yml）
+- 写真はホットペッパー公式の URL 参照だけ（加工・自ホスト・生成・ストックは不可・ADR 0078）
+- 終わった催しの記事の写真は選ばない。鍋は until 2027-03-15
+- 今日の話題店の写真（Google）は選ぶ仕組みが別なので触っていない
 
 ## 関連ファイル
-- docs/decisions/0082-x-long-post.md・scripts/write_x_draft.js・data/x_post_policy.json・scripts/run_journal_local.sh
+scripts/build_journal_index.js・scripts/measure_hotpepper_photo_sizes.js・data/top_hero_approved.json・data/top_hero_excluded.json・tests/top_articles_first.test.js・docs/decisions/0086-top-hero-approved-photos-only.md
