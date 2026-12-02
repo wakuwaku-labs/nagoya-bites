@@ -41,6 +41,13 @@ test('note に記事が出ていれば OK（題名は記事の h1 で照合し�
   assert.strictEqual(r.ok, true, JSON.stringify(r.problems));
 });
 
+test('題を短くして出した日（title_style=short）も、出ていると数える。別の記事の題では数えない', () => {
+  const root = fixture();
+  fs.writeFileSync(path.join(root, 'journal', `${SLUG}.html`), '<h1 class="art-title">伏見・丸の内で和食ランチ、<em>味噌煮込み</em>おすすめ5選</h1>');
+  assert.strictEqual(check({ root, now: NOW, rss: rssWith('伏見・丸の内で和食ランチ') }).ok, true);
+  assert.strictEqual(check({ root, now: NOW, rss: rssWith('伏見・丸の内で和食') }).ok, false);
+});
+
 test('mode が live でなければ鳴らさない', () => {
   const r = check({ root: fixture({ mode: 'draft' }), now: NOW, rss: rssWith() });
   assert.strictEqual(r.ok, true);
