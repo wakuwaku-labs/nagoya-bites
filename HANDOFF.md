@@ -18,7 +18,7 @@ status: in_progress
 1. `node "/Users/katagirijakutou/orca/projects/各種案件＆媒体　管理ツール/tools/ondine-agent.mjs" heartbeat 3014 --fence 1`（切れていたら claim 3014 で fence を取り直す。20分ごと）
 2. /tmp/design-evidence/nb-3014-after/top-sp.png と top-pc.png を自分で見る
 3. design-qa を Skill design-standards の5節のひな形で呼ぶ（確認表 web・ブランド表 nagoya-bites）。不合格は1回だけ直す
-4. npm test は 2396件中 5件失敗。下の「試験」を見て、変更前からの失敗かを確かめた結果に従う
+4. 試験: npm test は 2396件中 2391 pass・5 fail。同じ5件が変更前のコミット（59abe21914）でも失敗（2395件中 5 fail）で、この変更が原因ではない（特集の顔3件・特集の冒頭1件・SNS分析ツールの写し1件）。合流の前に `gh run list --workflow build.yml` で、この失敗が本番のビルドを止めていないか確かめる（止めていれば、トップの反映もできないので先に直す）
 5. origin/main を取り込み、`node scripts/build_journal_index.js` → npm test → PR → 合流（build.yml の走行中はマージしない）。本番を shoot-web で撮って確かめる
 6. 証拠の画像（前・後・本番）を ~/orca の下へ写し、`report 3014 --result ok --body … --ref 絶対パス` → `update 3014 --state done --reason …` → `release 3014 --fence N`
 
