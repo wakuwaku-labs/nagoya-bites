@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:15:19.977Z",
+  "generatedAt": "2026-12-02T06:03:42.124Z",
   "lookbackDays": 30,
   "definitions": {
     "exits": "予約送客: その店の予約導線（HotPepper・食べログの店舗ページ、電話）を押した回数。GA4 で検算できる事実",
@@ -8,11 +8,11 @@
   },
   "totals": {
     "exits": {
-      "hotpepper": 184,
-      "tabelog": 25,
+      "hotpepper": 183,
+      "tabelog": 29,
       "tel": 9,
       "other": 0,
-      "total": 218
+      "total": 221
     },
     "reports": {
       "yes": 1,
@@ -24,11 +24,11 @@
     "start": "2026-12-01",
     "totals": {
       "exits": {
-        "hotpepper": 0,
-        "tabelog": 0,
+        "hotpepper": 5,
+        "tabelog": 4,
         "tel": 0,
         "other": 0,
-        "total": 0
+        "total": 9
       },
       "reports": {
         "yes": 0,
@@ -74,31 +74,13 @@
       }
     },
     {
-      "store_name": "Cellarr（セラー）",
-      "exits": {
-        "hotpepper": 5,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 5
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "National Bakery &canteen ナショナル ベーカリー アンド カンティーン",
       "exits": {
-        "hotpepper": 5,
+        "hotpepper": 4,
         "tabelog": 0,
         "tel": 0,
         "other": 0,
-        "total": 5
+        "total": 4
       },
       "reports": {
         "yes": 0,
@@ -189,6 +171,24 @@
         "tel": 0,
         "other": 0,
         "total": 4
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "Cellarr（セラー）",
+      "exits": {
+        "hotpepper": 3,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 3
       },
       "reports": {
         "yes": 0,
@@ -348,24 +348,6 @@
       "exits": {
         "hotpepper": 1,
         "tabelog": 2,
-        "tel": 0,
-        "other": 0,
-        "total": 3
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "餃子のかっちゃん 名古屋駅南口2号店",
-      "exits": {
-        "hotpepper": 3,
-        "tabelog": 0,
         "tel": 0,
         "other": 0,
         "total": 3
@@ -758,6 +740,24 @@
       }
     },
     {
+      "store_name": "餃子のかっちゃん 名古屋駅南口2号店",
+      "exits": {
+        "hotpepper": 2,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 2
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "［個室空間］肉と魚と名古屋めし 和古屋 名古屋駅前店",
       "exits": {
         "hotpepper": 1,
@@ -848,6 +848,24 @@
       }
     },
     {
+      "store_name": "COVO17 コーブォジュウナナ 金山店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "EMグランデ",
       "exits": {
         "hotpepper": 1,
@@ -902,6 +920,24 @@
       }
     },
     {
+      "store_name": "Rob dining Vearth ロブダイニング バース 栄店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "THE ROOM ザルーム 名古屋 栄 伏見",
       "exits": {
         "hotpepper": 1,
@@ -934,6 +970,24 @@
       },
       "thisMonth": {
         "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "イタリアンバル ニクレモ 名駅店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
         "reportsYes": 0
       }
     },
@@ -1496,6 +1550,24 @@
       }
     },
     {
+      "store_name": "喫茶ユキ",
+      "exits": {
+        "hotpepper": 0,
+        "tabelog": 1,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "牛もつ鍋と野菜巻串 奥だや 名駅店",
       "exits": {
         "hotpepper": 1,
@@ -1515,24 +1587,6 @@
     },
     {
       "store_name": "居酒屋 ヒノカミ 名古屋駅前店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "居酒屋 串焼き ちゃんぷ 金山 熱田店",
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
@@ -1600,6 +1654,24 @@
       },
       "thisMonth": {
         "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "才色兼牛 柳橋 名駅",
+      "exits": {
+        "hotpepper": 0,
+        "tabelog": 1,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
         "reportsYes": 0
       }
     },
@@ -1730,24 +1802,6 @@
       }
     },
     {
-      "store_name": "寿司処 昴 栄店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "純系名古屋コーチン 鳥力",
       "exits": {
         "hotpepper": 1,
@@ -1852,6 +1906,24 @@
       },
       "thisMonth": {
         "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "焼肉 瑞 ShiruShi",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
         "reportsYes": 0
       }
     },
@@ -2288,6 +2360,24 @@
       }
     },
     {
+      "store_name": "鉄板肉焼まつもと本店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "伝蔵",
       "exits": {
         "hotpepper": 0,
@@ -2504,6 +2594,24 @@
       }
     },
     {
+      "store_name": "和牛ホルモン焼 三國 本店",
+      "exits": {
+        "hotpepper": 0,
+        "tabelog": 1,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "和牛やきにく 満開",
       "exits": {
         "hotpepper": 0,
@@ -2628,6 +2736,24 @@
         "exits": 0,
         "reportsYes": 0
       }
+    },
+    {
+      "store_name": "鮨うおのたな",
+      "exits": {
+        "hotpepper": 0,
+        "tabelog": 1,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
     }
   ],
   "actionDefinitions": {
@@ -2637,19 +2763,19 @@
     "geoSearch": "現在地: トップの「現在地」ボタンを押した回数と結果（granted・denied・unsupported・error）。位置・エリア名は送っていない"
   },
   "actions": {
-    "reserve": 209,
+    "reserve": 212,
     "reserveBySite": {
-      "hotpepper": 184,
-      "tabelog": 25,
+      "hotpepper": 183,
+      "tabelog": 29,
       "other": 0
     },
     "tel": 9,
-    "map": 142
+    "map": 143
   },
   "map": {
-    "total": 142,
+    "total": 143,
     "unattributed": 1,
-    "stores": 66,
+    "stores": 67,
     "top": [
       {
         "store_name": "圧釜うどん もちり 栄店",
@@ -2657,7 +2783,7 @@
       },
       {
         "store_name": "うな祥",
-        "count": 21
+        "count": 22
       },
       {
         "store_name": "完全個室居酒屋 海鮮と炉端焼き 三河屋 名古屋駅前店",
@@ -2684,24 +2810,24 @@
         "count": 3
       },
       {
-        "store_name": "BISTRO DIA",
+        "store_name": "イタリアンバル ニクレモ 名駅店",
         "count": 2
       },
       {
-        "store_name": "イタリアンバル ニクレモ 名駅店",
+        "store_name": "くろ凪 名古屋駅前店",
         "count": 2
       }
     ],
     "byLocation": {
-      "store_page": 76,
-      "journal_store_card": 46,
+      "store_page": 78,
+      "journal_store_card": 45,
       "store_page_bar": 17,
       "modal_sticky": 2,
       "(not set)": 1
     },
     "byLinkKind": {
       "search": 69,
-      "place_id": 63,
+      "place_id": 64,
       "(not set)": 10
     }
   },
