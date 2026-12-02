@@ -39,7 +39,7 @@ scripts/build_journal_index.js・scripts/measure_hotpepper_photo_sizes.js・data
 - 本番のビルドは 12/1 から npm test で停止中（月次の店の入れ替えで特集19本の顔の店が外れた）。生成（feature_face.js の resolveAll）・試験・見張り・写真の選び直しで直した（ADR 0086 の5）。npm test は 2397件中 1件だけ失敗（brand_policy の写しの照合。この Mac だけで CI では走らない・触らない）
 - design-qa 1回目は不合格（重大2は特集一覧の「編集規約」「口コミ信頼度の読み方」の図）。図を外し、12月の特集の白飛び2枚（date・private-room）も替えた。2回目（直した所だけの再検査）を依頼済みで、結果は未確認
 ### 次にやること（順番どおり）
-1. heartbeat 3014 --fence 1（切れていたら claim し直す）。再検査の結果を読む: ~/orca/projects/AI組織設計/design/qa-log/ の 2026-12-02 の nb-3014 の記録（証拠 /tmp/design-evidence/nb-3014-qa2）。記録が無ければ design-qa を直した所だけで呼び直す（前の版 /tmp/design-evidence/nb-3014-qa/）。2回目も不合格なら、もう直さず所見を付けて本人へ回す（合格なしで本番に出さない）
+1. （済み）再検査は合格: qa-log/2026-12-02-1500-nb-3014-top-features-recheck.md。heartbeat は 20分ごと
 2. 合格なら git fetch → origin/main を取り込む（進んでいれば build_featured.js → apply_feature_faces.js → build_journal_index.js → npm test）→ build.yml が走行中でないことを確かめ、gh pr ready 850 → gh pr merge 850 --squash
 3. build.yml の成功まで見張る（約15分）。失敗したら原因を直す。12/1・12/2 のジャーナルも本番に出ることを確かめる
 4. 本番 https://nagoya-bites.com/ を shoot-web でスマホ・PC 撮影し、自分で見る（大きな写真は日替わり5枚のどれか）
