@@ -8,6 +8,7 @@
  *   node scripts/note_login.js --check  # ログイン済みか・どのアカウントかを確かめるだけ（窓は出さない）
  *   node scripts/note_login.js --google # 専用プロファイルの Google ログインで NAGOYA BITES に入り直す（30秒ほど窓が出る）。
  *                                       # 普段の Chrome と別のログインになるので、本人が普段の Chrome で切り替えても切れない（ADR 0057）
+ *   node scripts/note_login.js --sync   # 元の専用プロファイルの note のログインを、投稿に使う Chrome for Testing へ渡す（ADR 0086）
  */
 const N = require('./lib/note_browser');
 
@@ -32,6 +33,20 @@ function copyFromChrome() {
   return n === '1' ? 'ok' : 'note のログイン Cookie が普段の Chrome に見つかりません（先に Chrome で note にログインしてください）';
 }
 
+/** 元の専用プロファイルの note のログインを、投稿に使う Chrome for Testing へ渡す（使わない設定なら何もしない） */
+async function sync(want) {
+  if (N.pickEngine() !== 'test') return;
+  const b = await N.launch({ headless: true, engine: 'test' });
+  try {
+    const page = await b.newPage();
+    const r = await N.takeNoteLogin(page, want, { open: () => N.launch({ headless: true, engine: 'chrome' }) });
+    const who = r.ok ? await N.currentUser(page) : null;
+    if (who && who.nickname === want) return console.log(`note: 投稿に使うブラウザ（Chrome for Testing）へ ${want} のログインを渡しました（${r.at}）`);
+    console.error(`note: 投稿に使うブラウザへログインを渡せませんでした（${r.at}）`);
+    process.exitCode = 1;
+  } finally { await b.close(); }
+}
+
 (async () => {
   // --own: 自動操作でない普通の Chrome 窓を専用プロファイルで開く。本人が NAGOYA BITES でログインすると、その状態が
   //        普段の Chrome のアカウント切替・ログアウトから独立して残る（2026-10-22: 普段の Chrome の Cookie 複製は、本人が別アカウントに
@@ -47,16 +62,20 @@ function copyFromChrome() {
     process.argv.push('--check');
   }
   const want = (() => { try { return require('./lib/note_draft').loadPolicy(require('path').join(__dirname, '..')).account.nickname; } catch { return null; } })() || 'NAGOYA BITES';
+  if (process.argv.includes('--sync')) return sync(want);
   if (process.argv.includes('--google')) {
-    const b = await N.launch({ headless: false });
+    const b = await N.launch({ headless: false, engine: 'chrome' });
+    let done = false;
     try {
       const page = await b.newPage();
       const r = await N.loginWithGoogle(page);
       const who = await N.currentUser(page);
-      if (who && who.nickname === want) return console.log(`note: ${want} に入り直しました（専用プロファイルだけのログイン）`);
-      console.error(`note: 入り直せませんでした（今: ${who ? who.nickname : '未ログイン'} / ${r.at}）。node scripts/note_login.js --own で本人が ${want} にログインしてください`);
-      process.exitCode = 1;
+      done = !!(who && who.nickname === want);
+      if (done) console.log(`note: ${want} に入り直しました（専用プロファイルだけのログイン）`);
+      else console.error(`note: 入り直せませんでした（今: ${who ? who.nickname : '未ログイン'} / ${r.at}）。node scripts/note_login.js --own で本人が ${want} にログインしてください`);
+      if (!done) process.exitCode = 1;
     } finally { await b.close(); }
+    if (done) await sync(want);
     return;
   }
   if (process.argv.includes('--from-chrome')) {
@@ -66,19 +85,22 @@ function copyFromChrome() {
       if (i) await new Promise((r) => setTimeout(r, 20000));
       const r = copyFromChrome();
       if (r !== 'ok') { if (i === 3) { console.error('note: ' + r); process.exit(1); } continue; }
-      const b = await N.launch({ headless: true });
+      const b = await N.launch({ headless: true, engine: 'chrome' });
       try { ok = await N.isLoggedIn(await b.newPage()); } finally { await b.close(); }
     }
     console.log('note: 普段の Chrome から note の Cookie を複製しました。確認します…');
     process.argv.push('--check');
   }
   const check = process.argv.includes('--check');
-  const browser = await N.launch({ headless: check });
+  // --own-close・--from-chrome は元の専用プロファイルを確かめてから、投稿に使うほうへ渡す
+  const viaChrome = process.argv.includes('--own-close') || process.argv.includes('--from-chrome');
+  const browser = await N.launch({ headless: check, engine: check && !viaChrome ? undefined : 'chrome' });
+  let ready = false;
   const page = await browser.newPage();
   try {
     if (await N.isLoggedIn(page)) {
       const who = await N.currentUser(page);
-      if (who && who.nickname === want) { console.log(`note: ログイン済みです（${want}）`); return; }
+      if (who && who.nickname === want) { console.log(`note: ログイン済みです（${want}）`); ready = true; return; }
       console.log(`note: ログインしているのは ${who ? who.nickname : '（確かめられません）'} です。node scripts/note_login.js --google で ${want} に入り直してください`);
       process.exitCode = 1; return;
     }
@@ -109,5 +131,9 @@ function copyFromChrome() {
     if (!(await N.isLoggedIn(page))) throw new Error('ログイン状態が保存されませんでした');
     console.log(`note: Cookie ${n}件を保存しました`);
     console.log('note: ログインを確認しました。保存先: ' + N.PROFILE_DIR);
-  } finally { await browser.close(); }
+    ready = true;
+  } finally {
+    await browser.close();
+    if (ready && (viaChrome || !check)) await sync(want);
+  }
 })().catch((e) => { console.error('note_login 失敗:', e.message); process.exit(1); });
