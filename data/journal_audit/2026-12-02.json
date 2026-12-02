@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-02",
+  "slug": "2026-12-02-fushimi-marunouchi-udon-kishimen-soba-lunch-5",
+  "recorded_at": "2026-12-02T00:33:50.018Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:other",
+      "detail": "メニューには「ざる、かけ」が858円で載っていますが、昼の献立はホットペッパーに載っていません。 ／ 抜粋のメニュー欄に「ランチ」の項目があり、昼の献立が載っていないとは言えない"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "ホットペッパーの掲載は2022年3月の更新で、きしめん（温）500円という値段は、今は変わっているかもしれません。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "行く前のひとこと: カレーうどんは930円です。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "日曜はお休みで、12月31日から1月4日までも休業です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 38,
+        "verified": 33,
+        "unverifiable": 5,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 1,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "96点 PASS_WITH_NOTE（自動公開ライン 100点）。主な不足: topicality -10（X・note の言及URLなし）/ brand_fit -4（一次報道なし）。水曜の◯選は、忘年会・居酒屋が続いたため伏見・丸の内の麺の昼に替えた（伏見の◯選は初）。data/stores.json の営業中・全席禁煙（桔梗は昼のみ禁煙）の5店で、12月2日にホットペッパーの店ページ5件・山本屋本店の公式（店舗情報・会社概要・2026年12月版メニューPDF）・名古屋コンシェルジュ2件（麺特集は11月26日更新）で確認。浅井屋はホットペッパーの更新が2022年のため、値段が変わっているかもしれないと添えた。あづみは昼の献立がホットペッパーに無いため、昼にそばがあるかを店に確かめるよう添えた。山本屋本店は総本家と別（総本家の公式店舗一覧に載っていない）と書いた。ヒーロー（桔梗）と本文写真2枚（あづみ・山本屋本店）は自動で入ったホットペッパー写真で、目視の確認はしていない",
+  "sources": [
+    {
+      "url": "https://www.nagoya-info.jp/feature/detail/26/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）寒い冬に食べたいなごやめし 麺特集",
+      "type": "公式・その他",
+      "date": "2026-11-26",
+      "fetched_at": "2026-12-02T00:32:49.770Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 9838,
+        "sha256": "a1995863ca118f90e2d875832fe0d2532ebabd1527cd05f2fbedf120b3768405"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/area/sakae/",
+      "label": "名古屋コンシェルジュ（名古屋市観光情報）栄・伏見エリア",
+      "type": "公式・その他",
+      "date": "12月2日確認",
+      "fetched_at": "2026-12-02T00:32:49.908Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5676,
+        "sha256": "bc1ec59d0cbde494989401ae232760a5f56ee52d1e9338e1ac19af3a4ab2a43e"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003341443/",
+      "label": "ホットペッパー そば処 桔梗",
+      "type": "掲載サイト",
+      "date": "2026-05-28",
+      "fetched_at": "2026-12-02T00:32:50.378Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6289,
+        "sha256": "f0ec5e2ca950e403eb197f94ad0b8055a1493b74c1051c7a42ea0839bbdddb72"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003624387/",
+      "label": "ホットペッパー おばんざい おでん 蕎麦 あづみ 名古屋伏見店",
+      "type": "掲載サイト",
+      "date": "2026-09-12",
+      "fetched_at": "2026-12-02T00:32:50.746Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6799,
+        "sha256": "7a2a03e37347bbe0b76839d815a04d5b8a17a4146686f987d9d5a92ccc414635"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/shop/",
+      "label": "山本屋本店 公式サイト 店舗情報",
+      "type": "公式・その他",
+      "date": "12月2日確認",
+      "fetched_at": "2026-12-02T00:33:01.864Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4414,
+        "sha256": "b3bc2431bbc8e44c1915a5760f5fc40a652d6c475d41a813acd4ec926d115ec1"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_12202612.pdf",
+      "label": "山本屋本店 公式サイト 味噌煮込うどんメニュー（2026年12月版）",
+      "type": "公式・その他",
+      "date": "12月2日確認",
+      "fetched_at": "2026-12-02T00:33:02.502Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 322758,
+        "sha256": "a95605016f65ee6eb87c5588cfbf73cc8c4d010a79b81bebddbd4ba5935bbb16"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/company/",
+      "label": "山本屋本店 公式サイト 会社概要",
+      "type": "公式・その他",
+      "date": "12月2日確認",
+      "fetched_at": "2026-12-02T00:33:08.342Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 870,
+        "sha256": "cfdd7f1d4cd0e4c932c4265e8cd29862d80c31d971a145b09bb845f5a6ec5b11"
+      }
+    },
+    {
+      "url": "https://yamamotoya.co.jp/shoplist/",
+      "label": "山本屋総本家 公式サイト 店舗一覧",
+      "type": "公式・その他",
+      "date": "12月2日確認",
+      "fetched_at": "2026-12-02T00:33:08.703Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1359,
+        "sha256": "2f858fefea5326430eddbc33f6596a249b4ffbb042f5243d46822c6fde6e54d7"
+      }
+    },
+    {
+      "url": "https://www.mec-h.com/town/mh-nagoya/85",
+      "label": "すてきな街を、見に行こう。山本屋本店 広小路伏見店",
+      "type": "公式・その他",
+      "date": "12月2日確認",
+      "fetched_at": "2026-12-02T00:33:09.533Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2352,
+        "sha256": "a4904f05dfe535a005dbea42f035ff3273ce3c4574af22fce13076c5aed1e5b3"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000796477/",
+      "label": "ホットペッパー 山本屋本店 広小路伏見店",
+      "type": "掲載サイト",
+      "date": "2026-01-01",
+      "fetched_at": "2026-12-02T00:33:09.894Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4667,
+        "sha256": "7e51efe979d67d5e9e75b5dc318594371fb38b8709316d3311ee3b1933bc6878"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "メニューには「ざる、かけ」が858円で載っていますが、昼の献立はホットペッパーに載っていません。",
+      "kind": "other",
+      "quote": "12種類のコースがあります コース 料理 ドリンク ランチ このお店のクーポンと地図を見る",
+      "reason": "抜粋のメニュー欄に「ランチ」の項目があり、昼の献立が載っていないとは言えない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

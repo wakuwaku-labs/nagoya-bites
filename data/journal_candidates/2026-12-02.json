@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-02",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "伏見・丸の内で和食ランチ、味噌煮込み・きしめん・そばおすすめ5選",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 96,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "接待ランチ",
+          "feature": "features/nagoya-settai-lunch.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 5件 (比較,看板,名物,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 135字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「丸の内」+4",
+          "タイトルにシーン語「和食ランチ」+4",
+          "タイトルにジャンル語「味噌煮込み」+2"
+        ]
+      },
+      "gate_note": "96点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "丸の内・伏見でそばランチ、会食にも使える2店",
+      "verdict": "HOLD",
+      "total": 70,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "接待",
+          "feature": "features/nagoya-settai-secret.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 1件 (比較) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 76字 +2",
+          "title 22字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「丸の内」+4",
+          "タイトルにシーン語「会食」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "伏見で味噌煮込みうどんとカレーうどん、ひとりランチの2店",
+      "verdict": "HOLD",
+      "total": 63,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 1件 (比較) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 114字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "伏見のきしめん『浅井屋』500円の町の店",
+      "verdict": "HOLD",
+      "total": 57,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 48字 +2",
+          "title 20字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "名古屋で冬のなごやめし麺、味噌煮込みとカレーうどん",
+      "verdict": "HOLD",
+      "total": 54,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 26字（短すぎ）→ +0",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込み」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W49",
+    "slot": 2,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "96点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4",
+  "saturated_sources": [],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "伏見・丸の内で和食ランチ、味噌煮込み・きしめん・そばおすすめ5選",
+      "lead_draft": "伏見駅と丸の内駅から歩いて5分以内で、昼にうどん・きしめん・そばが食べられる5店を集めました。きしめんの小さな町の店、味噌煮込うどんの専門店、カレーうどんが名物の店、そばと会席の店まで。土日に昼をやっているか、現金だけの店かなど、行く前に知っておきたい違いも書きました。",
+      "angle": "伏見・丸の内のランチを、各店の看板・名物の麺（きしめん・味噌煮込み・カレーうどん・そば）で比較し、土日の昼の営業と支払い方法の違いから使い分けを書く",
+      "main_store": {
+        "name": "名代きしめん 浅井屋",
+        "id": "J001287254",
+        "area": "伏見",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 寒い冬に食べたいなごやめし 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "名古屋コンシェルジュ 栄・伏見エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "ホットペッパー うどん料理 千",
+          "url": "https://www.hotpepper.jp/strJ000430207/",
+          "date": "2026-11-28"
+        },
+        {
+          "label": "山本屋本店 公式 店舗情報",
+          "url": "https://yamamotoyahonten.co.jp/shop/",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "山本屋本店 公式 味噌煮込うどんメニュー（2026年12月版）",
+          "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_12202612.pdf",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "すてきな街を、見に行こう。山本屋本店 広小路伏見店",
+          "url": "https://www.mec-h.com/town/mh-nagoya/85",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "ホットペッパー 山本屋本店 広小路伏見店",
+          "url": "https://www.hotpepper.jp/strJ000796477/",
+          "date": "2026-01-01"
+        },
+        {
+          "label": "ホットペッパー 名代きしめん 浅井屋",
+          "url": "https://www.hotpepper.jp/strJ001287254/",
+          "date": "2022-03-29"
+        },
+        {
+          "label": "ホットペッパー あづみ 名古屋伏見店",
+          "url": "https://www.hotpepper.jp/strJ003624387/",
+          "date": "2026-09-12"
+        },
+        {
+          "label": "ホットペッパー そば処 桔梗",
+          "url": "https://www.hotpepper.jp/strJ003341443/",
+          "date": "2026-05-28"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "伏見で味噌煮込みうどんとカレーうどん、ひとりランチの2店",
+      "lead_draft": "伏見駅から歩いて5分の、味噌煮込みうどんの山本屋本店 広小路伏見店と、カレーうどんが名物のうどん料理 千。どちらも全席禁煙で、ひとりでも入りやすい昼の店です。値段の目安と休みの日の違いをまとめました。寒い日の昼の店選びの参考に。",
+      "angle": "伏見の煮込み系うどん2店の比較",
+      "main_store": {
+        "name": "山本屋本店 広小路伏見店",
+        "id": "J000796477",
+        "area": "伏見",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー うどん料理 千",
+          "url": "https://www.hotpepper.jp/strJ000430207/",
+          "date": "2026-11-28"
+        },
+        {
+          "label": "ホットペッパー 山本屋本店 広小路伏見店",
+          "url": "https://www.hotpepper.jp/strJ000796477/",
+          "date": "2026-01-01"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "丸の内・伏見でそばランチ、会食にも使える2店",
+      "lead_draft": "丸の内駅すぐのそば処 桔梗と、伏見駅すぐのあづみ。昼はそば、夜は個室で会食にも使える2店です。平日だけ昼をやっている点など、行く前の注意をまとめました。",
+      "angle": "そば2店の会食向け比較",
+      "main_store": {
+        "name": "そば処 桔梗",
+        "id": "J003341443",
+        "area": "丸の内",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー あづみ 名古屋伏見店",
+          "url": "https://www.hotpepper.jp/strJ003624387/",
+          "date": "2026-09-12"
+        },
+        {
+          "label": "ホットペッパー そば処 桔梗",
+          "url": "https://www.hotpepper.jp/strJ003341443/",
+          "date": "2026-05-28"
+        },
+        {
+          "label": "名古屋コンシェルジュ 栄・伏見エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/",
+          "date": "2026-12-02"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "伏見のきしめん『浅井屋』500円の町の店",
+      "lead_draft": "伏見駅から歩いて2分、御園座の裏手にあるきしめんの店。20席の小さな店で、支払いは現金のみです。",
+      "angle": "単店紹介",
+      "main_store": {
+        "name": "名代きしめん 浅井屋",
+        "id": "J001287254",
+        "area": "伏見",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 名代きしめん 浅井屋",
+          "url": "https://www.hotpepper.jp/strJ001287254/",
+          "date": "2022-03-29"
+        },
+        {
+          "label": "名古屋コンシェルジュ 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "名古屋コンシェルジュ 栄・伏見エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/",
+          "date": "2026-12-02"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋で冬のなごやめし麺、味噌煮込みとカレーうどん",
+      "lead_draft": "寒い日に食べたい名古屋の麺を、伏見の店で紹介します。",
+      "angle": "なごやめし麺の総論",
+      "main_store": {
+        "name": "うどん料理 千",
+        "id": "J000430207",
+        "area": "伏見",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ 麺特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/26/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー うどん料理 千",
+          "url": "https://www.hotpepper.jp/strJ000430207/",
+          "date": "2026-11-28"
+        },
+        {
+          "label": "ホットペッパー 山本屋本店 広小路伏見店",
+          "url": "https://www.hotpepper.jp/strJ000796477/",
+          "date": "2026-01-01"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}

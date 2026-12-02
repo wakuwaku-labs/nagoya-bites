@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "slug": "2026-12-02-fushimi-marunouchi-udon-kishimen-soba-lunch-5",
+  "recorded_at": "2026-12-02T00:33:19.787Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "d156f5418e99989c",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.nagoya-info.jp/feature/detail/26/",
+      "lines": 22
+    },
+    {
+      "id": "E2",
+      "url": "https://www.nagoya-info.jp/area/sakae/",
+      "lines": 1
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ003341443/",
+      "lines": 14
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ003624387/",
+      "lines": 7
+    },
+    {
+      "id": "E5",
+      "url": "https://yamamotoyahonten.co.jp/shop/",
+      "lines": 13
+    },
+    {
+      "id": "E6",
+      "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_12202612.pdf",
+      "lines": 1
+    },
+    {
+      "id": "E7",
+      "url": "https://yamamotoyahonten.co.jp/company/",
+      "lines": 1
+    },
+    {
+      "id": "E8",
+      "url": "https://yamamotoya.co.jp/shoplist/",
+      "lines": 4
+    },
+    {
+      "id": "E9",
+      "url": "https://www.mec-h.com/town/mh-nagoya/85",
+      "lines": 3
+    },
+    {
+      "id": "E10",
+      "url": "https://www.hotpepper.jp/strJ000796477/",
+      "lines": 14
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 20,
+  "findings": [
+    {
+      "sentence": "メニューには「ざる、かけ」が858円で載っていますが、昼の献立はホットペッパーに載っていません。",
+      "kind": "other",
+      "quote": "12種類のコースがあります コース 料理 ドリンク ランチ このお店のクーポンと地図を見る",
+      "reason": "抜粋のメニュー欄に「ランチ」の項目があり、昼の献立が載っていないとは言えない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
