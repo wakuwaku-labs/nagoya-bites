@@ -22,6 +22,7 @@
 const fs = require('fs');
 const path = require('path');
 const N = require('./lib/note_draft');
+const { shortTitle } = require('./build_note_draft');
 
 const ROOT = path.resolve(__dirname, '..');
 const HEALTH_REL = 'data/note_post_health.json';
@@ -80,7 +81,7 @@ function check({ root = ROOT, now = new Date(), rss = null } = {}) {
     const title = expectedTitle(root, e);
     const h = health && health.slug === e.slug ? health : null;
     const onNote = items
-      ? items.some((i) => norm(i.title) === norm(title))
+      ? items.some((i) => [title, shortTitle(title)].some((t) => norm(i.title) === norm(t))) // 題を短くして出す試し（title_style=short）の日も同じ記事と数える
       : Boolean(h && h.result === 'live');
     if (onNote) continue;
     const base = { date: e.date, slug: e.slug, title, error_class: h ? h.error_class || null : null, reason: h ? h.reason || null : null };
