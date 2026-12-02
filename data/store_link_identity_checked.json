@@ -9867,7 +9867,10 @@
     "title": "うな祥のご予約 - 太閤通/うなぎ | 食べログ",
     "kind": "tabelog",
     "area": "名古屋（名古屋駅/西区/中村区）",
-    "checkedAt": "2026-09-20T13:41:31.561Z"
+    "checkedAt": "2026-09-20T13:41:31.561Z",
+    "lastAttemptAt": "2026-12-02T19:36:03.655Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "76576e21e28be9ca7f4959c843297043": {
     "ok": true,
@@ -9882,7 +9885,10 @@
     "title": "Public House Calm （パブリックハウスカーム） - 庄内通/ハンバーガー | 食べログ",
     "kind": "tabelog",
     "area": "名古屋（名古屋駅/西区/中村区）",
-    "checkedAt": "2026-09-20T13:41:33.636Z"
+    "checkedAt": "2026-09-20T13:41:33.636Z",
+    "lastAttemptAt": "2026-12-02T19:36:08.374Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "12bc8eb349593967f97ce8980c7094c4": {
     "ok": true,
@@ -9897,7 +9903,10 @@
     "title": "焼鳥 あらいのご予約 - 浅間町/焼き鳥 | 食べログ",
     "kind": "tabelog",
     "area": "名古屋（名古屋駅/西区/中村区）",
-    "checkedAt": "2026-09-20T13:41:35.676Z"
+    "checkedAt": "2026-09-20T13:41:35.676Z",
+    "lastAttemptAt": "2026-12-02T19:36:13.878Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "538fd461c5c526f1acc3c679765947bf": {
     "ok": false,
@@ -9927,7 +9936,10 @@
     "title": "ガンダーラ （GANDHAARA） - 本陣/インド料理 | 食べログ",
     "kind": "tabelog",
     "area": "名古屋（名古屋駅/西区/中村区）",
-    "checkedAt": "2026-09-20T13:41:39.503Z"
+    "checkedAt": "2026-09-20T13:41:39.503Z",
+    "lastAttemptAt": "2026-12-02T19:36:19.313Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "030e1d63bc298001b20f7d86dee265b2": {
     "ok": true,
@@ -9942,7 +9954,10 @@
     "title": "鶏と肴 だいえんのご予約 - 久屋大通/焼き鳥 | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:41:41.484Z"
+    "checkedAt": "2026-09-20T13:41:41.484Z",
+    "lastAttemptAt": "2026-12-02T19:36:23.974Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "e177c4e8afe8fb17a9ec1406ac9cf420": {
     "ok": true,
@@ -57263,37 +57278,43 @@
     "ok": true,
     "reason": null,
     "sim": 1,
-    "matchedName": "ワッフルカーン 名古屋大須店(大須/カフェ・スイーツ)＜ネット予約可＞",
-    "url": "https://www.hotpepper.jp/strJ003917308/",
+    "matchedName": "ワッフルカーン 名古屋大須店",
+    "shopState": null,
+    "closed": false,
     "storeName": "ワッフルカーン 名古屋大須店",
     "title": "ワッフルカーン 名古屋大須店(大須/カフェ・スイーツ)＜ネット予約可＞ | ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ003917308/",
     "kind": "hotpepper",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-10-03T16:17:42.301Z"
+    "checkedAt": "2026-12-02T19:36:30.704Z"
   },
   "a8c30a8c74d883b98470512b6590d7ff": {
     "ok": true,
     "reason": null,
     "sim": 1,
-    "matchedName": "名古屋めし食堂 丸八 伏見別邸(伏見駅/居酒屋)＜ネット予約可＞",
-    "url": "https://www.hotpepper.jp/strJ004678792/",
+    "matchedName": "名古屋めし食堂 丸八 伏見別邸",
+    "shopState": "【9/17 OPEN】",
+    "closed": false,
     "storeName": "名古屋めし食堂 丸八 伏見別邸",
     "title": "名古屋めし食堂 丸八 伏見別邸(伏見駅/居酒屋)＜ネット予約可＞ | ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ004678792/",
     "kind": "hotpepper",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-10-03T16:17:47.436Z"
+    "checkedAt": "2026-12-02T19:36:35.776Z"
   },
   "1616b2d0f4cee5d4a5e88adc5fdbac01": {
     "ok": true,
     "reason": null,
     "sim": 1,
     "matchedName": "矢場味仙 松坂屋名古屋店",
-    "url": "https://www.hotpepper.jp/strJ004698396/",
+    "shopState": null,
+    "closed": false,
     "storeName": "矢場味仙 松坂屋名古屋店",
-    "title": "矢場味仙 松坂屋名古屋店(矢場町/居酒屋) | ホットペッパーグルメ",
+    "title": "矢場味仙 松坂屋名古屋店(矢場町/居酒屋)＜ネット予約可＞ | ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ004698396/",
     "kind": "hotpepper",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-10-03T19:27:58.398Z"
+    "checkedAt": "2026-12-02T19:36:40.923Z"
   },
   "9509b58afffe0ad85512bffc6bc70c9c": {
     "ok": false,
