@@ -95,6 +95,7 @@ test('applyIndexCard: 図の札・写真の無い札・手で入れた写真の�
 
 test('実際のファイル: 顔を決めた特集は、掲載店の実写（URL の参照）と出所の文字を持ち、図が顔に残らない', () => {
   const real = F.loadConfig();
+  const faces = F.resolveAll(real);
   const slugs = Object.keys(real.faces);
   assert.ok(slugs.length >= 20, `顔を決めた特集の数: ${slugs.length}`);
   for (const slug of slugs) {
@@ -105,9 +106,11 @@ test('実際のファイル: 顔を決めた特集は、掲載店の実写（URL
     assert.ok(/src="https:\/\/imgfp\.hotp\.jp\/IMGH\/[^"]+"/.test(img), `${slug}: ホットペッパー写真の参照`);
     assert.ok(/width="\d+" height="\d+"/.test(img) && /alt="[^"]+"/.test(img), `${slug}: 幅・高さ・alt`);
     assert.ok(/<p class="art-hero-credit">写真: [^<]+（ホットペッパーグルメ）<\/p>/.test(m[1]), `${slug}: 出所の文字`);
-    // 顔の写真は、その特集の掲載店の写真（決めた店が外れていれば警告が出ている）
-    const face = F.resolveFace(slug, html, real);
-    assert.ok(face && face.pinned, `${slug}: 決めた店が今も掲載店（外れたら data/feature_faces.json を目で選び直す）`);
+    // 顔の写真は、その特集の掲載店の写真。決めた店が月次の入れ替えで外れたときは、代わりの掲載店の写真（設定の fallbackWhenUnlisted）。
+    // 「決めた店が今も掲載店」を必須にすると、毎月1日の入れ替えで本番のビルドが止まる（2026-12-01〜02 に発生・Ondine #3014）。
+    // 選び直しが要ることは scripts/check_feature_roster_health.js が GitHub Issue で届ける
+    const face = faces.get(slug);
+    if (face) assert.strictEqual(F.photoId((img.match(/src="([^"]+)"/) || [])[1]), F.photoId(face.src), `${slug}: 顔が今の答え（掲載店の写真）と同じ`);
     // 図が顔に残っていない（顔の div は区画の1つだけ）
     const body = html.slice(html.indexOf('<body'));
     assert.strictEqual((body.match(/<div class="art-hero-image/g) || []).length, 1, `${slug}: 顔の div は1つ`);
@@ -157,10 +160,24 @@ test('実際のトップの特集ストリップ: 顔を決めた特集の図が
 });
 
 // CLAUDE.md「同じ画像を複数の記事の顔に使い回さない」: 特集ページの顔（先頭の画像）の写真が、特集どうしで重ならない
-function heroPhotoOf(html) {
-  const m = html.match(/<div class="art-hero-image[^"]*"[^>]*>\s*(?:<!--[^>]*-->\s*)*<img[^>]*?src="([^"]+)"/);
-  return m ? m[1] : null;
-}
+const { heroPhotoOf } = F;
+
+test('resolveAll: 決めた店が外れた特集が複数あっても、代わりの写真はほかの特集の顔と重ならない（2026-12-01 の再発防止）', () => {
+  const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'faces-'));
+  const img = (id, alt) => `<img src="https://imgfp.hotp.jp/IMGH/1/1/${id}/${id}_480.jpg" alt="${alt}">`;
+  const page = (...imgs) => `<html><body><div class="store">${imgs.join('')}</div></body></html>`;
+  const shared = [img('P000000001', '共通1'), img('P000000002', '共通2'), img('P000000003', '共通3')];
+  fs.writeFileSync(path.join(dir, 'a.html'), page(...shared));
+  fs.writeFileSync(path.join(dir, 'b.html'), page(...shared));
+  fs.writeFileSync(path.join(dir, 'c.html'), page(...shared));
+  fs.writeFileSync(path.join(dir, 'hand.html'), `<html><body><div class="art-hero-image">${img('P000000002', '手')}</div></body></html>`);
+  const u = (id) => `https://imgfp.hotp.jp/IMGH/1/1/${id}/${id}_480.jpg`;
+  const r = F.resolveAll({ faces: { a: { store: 'x', photo: u('P000000091') }, b: { store: 'y', photo: u('P000000092') }, c: { store: 'z', photo: u('P000000093') } } }, dir);
+  fs.rmSync(dir, { recursive: true, force: true });
+  assert.strictEqual(F.photoId(r.get('a').src), 'P000000001');
+  assert.strictEqual(F.photoId(r.get('b').src), 'P000000003', '手で入れた顔（P2）と a の代わり（P1）を避ける');
+  assert.strictEqual(r.get('c'), null, '重ならない写真が無ければ null（今の顔のまま）');
+});
 
 test('特集ページの顔: どの2本の特集も同じ写真を顔にしない（図・転送ページ・顔の無い型は数えない）', () => {
   const dir = path.join(ROOT, 'features');
@@ -220,6 +237,7 @@ test('実際の特集ページの顔: 画面に出す幅（--face-w）は元の�
 test('実際の特集一覧: 写真のある札はすべて、特集ページの顔と同じ写真で、写真の枠の直後に同じ形の出所がある（ロゴの札・出所の無い札を残さない）', () => {
   const real = F.loadConfig();
   const html = fs.readFileSync(path.join(ROOT, 'features', 'index.html'), 'utf8');
+  const faces = F.resolveAll(real);
   let photoCards = 0;
   for (const m of html.matchAll(/<a class="article-card[^"]*" href="([^"]+)\.html"[^>]*>([\s\S]*?)<\/a>/g)) {
     const [, slug, inner] = m;
@@ -228,7 +246,7 @@ test('実際の特集一覧: 写真のある札はすべて、特集ページの
       photoCards++;
       assert.ok(real.faces[slug], `${slug}: 顔を決めていない特集の写真が札に出ている`);
       const src = (img.match(/src="([^"]+)"/) || [])[1];
-      assert.strictEqual(F.photoId(src), F.photoId(real.faces[slug].photo), `${slug}: 札の写真が特集の顔と同じ`);
+      if (faces.get(slug)) assert.strictEqual(F.photoId(src), F.photoId(faces.get(slug).src), `${slug}: 札の写真が特集の顔と同じ`);
       assert.ok(/<\/div>\s*<p class="card-photo-credit">写真: [^<]+（ホットペッパーグルメ）<\/p>\s*<div class="card-body">/.test(inner), `${slug}: 出所が写真の枠のすぐ下`);
     }
     // 季節の札も、顔があれば写真を出す

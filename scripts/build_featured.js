@@ -71,12 +71,12 @@ function isoWeek(today) {
 // ───────── 特集の顔（図 → 掲載店の実写）─────────
 // 顔（data/feature_faces.json）を持つ特集のカードは、図でも手で入れた写真でも、顔の写真にして出所を添える。
 // 顔を持たない特集（keepFigure・掲載店の写真が無い特集）は図のまま。
+const resolvedFaces = new WeakMap(); // 設定ごとに1回だけ決める（特集ページと同じ答え）
 function applyFaceToItem(item, faceCfg) {
   const slug = featureSlugOf(item.href, '');
   if (!slug || !(faceCfg.faces && faceCfg.faces[slug])) return item;
-  const file = path.join(ROOT, 'features', `${slug}.html`);
-  if (!fs.existsSync(file)) return item;
-  const face = FACE.resolveFace(slug, fs.readFileSync(file, 'utf8'), faceCfg);
+  if (!resolvedFaces.has(faceCfg)) resolvedFaces.set(faceCfg, FACE.resolveAll(faceCfg));
+  const face = resolvedFaces.get(faceCfg).get(slug);
   if (!face) return item;
   // 顔を持つ特集は、トップの札も特集ページの顔にそろえる（手で入れた写真・ロゴが主役の写真もここで置き換える）
   const credit = FACE.creditText(face, faceCfg).replace(/&/g, '&amp;');

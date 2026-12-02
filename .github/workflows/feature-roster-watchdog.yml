@@ -90,7 +90,11 @@ jobs:
 
             // ---- 異常あり: 起票 or 更新 ----
             const kinds = r.problems.map(p => p.kind).join(', ');
-            const title = `🔴 特集ロスターが1ヶ月以上反映されていません（${kinds}）`;
+            // 顔の写真だけの問題なら、月次の反映は動いている（Ondine #3014）。題の先頭は existing の照合に使うので変えない
+            const facesOnly = r.problems.every(p => p.kind.startsWith('faces_'));
+            const title = facesOnly
+              ? `🔴 特集ロスターの入れ替えで、特集の顔の写真の選び直しが要ります（${kinds}）`
+              : `🔴 特集ロスターが1ヶ月以上反映されていません（${kinds}）`;
 
             const lines = [];
             lines.push('特集の月次店舗ローテーションの **生存確認に失敗**しました（JST ' + r.today_jst + ' 時点）。');

@@ -58,8 +58,9 @@ function listedPhotos(html) {
 /**
  * その特集の顔を返す。{ src, store, pinned } か null（顔を持たない特集は null＝今の図のまま）。
  * pinned=false は、決めた店が掲載から外れたので先頭の店で代えた状態（人の目の再確認が要る）。
+ * taken（写真の番号の Set）は、ほかの特集の顔に使っている写真。代わりの写真には使わない。
  */
-function resolveFace(slug, html, cfg) {
+function resolveFace(slug, html, cfg, taken) {
   const face = cfg.faces && cfg.faces[slug];
   if (!face) return null;
   const listed = listedPhotos(html);
@@ -68,8 +69,38 @@ function resolveFace(slug, html, cfg) {
     return Object.assign({ store: face.store, pinned: true }, HP.pick(face.photo));
   }
   const rejected = new Set((cfg.rejectedPhotos || []).map(photoId));
-  const alt = listed.find((p) => !rejected.has(photoId(p.src)) && p.alt);
+  const alt = listed.find((p) => !rejected.has(photoId(p.src)) && !(taken && taken.has(photoId(p.src))) && p.alt);
   return alt ? Object.assign({ store: alt.alt, pinned: false }, HP.pick(alt.src)) : null;
+}
+
+// 特集ページの先頭の画像（顔）の URL。無ければ null
+function heroPhotoOf(html) {
+  const m = html.match(/<div class="art-hero-image[^"]*"[^>]*>\s*(?:<!--[^>]*-->\s*)*<img[^>]*?src="([^"]+)"/);
+  return m ? m[1] : null;
+}
+
+/**
+ * 顔を決めた特集すべての顔を、写真が重ならないように決める（slug → 顔か null の Map）。
+ * 使い手（特集ページ・特集一覧・トップの帯・見張り・試験）は必ずこれを使い、同じ答えになるようにする。
+ * 2026-12-01 の月次の入れ替えで 19 本の店が外れ、代わりの写真が 3 本で同じになってビルドが 2 日止まったため足した（Ondine #3014）。
+ */
+function resolveAll(cfg, dir) {
+  const base = dir || path.join(ROOT, 'features');
+  const faces = cfg.faces || {};
+  const taken = new Set(Object.values(faces).map((f) => photoId(f.photo)));
+  for (const f of fs.readdirSync(base).filter((n) => n.endsWith('.html') && !faces[n.slice(0, -5)])) {
+    const src = heroPhotoOf(fs.readFileSync(path.join(base, f), 'utf8'));
+    if (src) taken.add(photoId(src));
+  }
+  const out = new Map();
+  for (const slug of Object.keys(faces)) {
+    const file = path.join(base, `${slug}.html`);
+    if (!fs.existsSync(file)) continue;
+    const face = resolveFace(slug, fs.readFileSync(file, 'utf8'), cfg, taken);
+    if (face) taken.add(photoId(face.src));
+    out.set(slug, face);
+  }
+  return out;
 }
 
 function creditText(face, cfg) {
@@ -139,5 +170,5 @@ function applyIndexCard(html, slug, face, cfg) {
 
 module.exports = {
   CONFIG, FACE_START, FACE_END,
-  loadConfig, photoId, listedPhotos, resolveFace, creditText, heroBlock, applyHero, applyIndexCard,
+  loadConfig, photoId, listedPhotos, resolveFace, resolveAll, heroPhotoOf, creditText, heroBlock, applyHero, applyIndexCard,
 };

@@ -32,3 +32,9 @@ status: in_progress
 
 ## 関連ファイル
 scripts/build_journal_index.js・scripts/measure_hotpepper_photo_sizes.js・data/top_hero_approved.json・data/top_hero_excluded.json・tests/top_articles_first.test.js・docs/decisions/0086-top-hero-approved-photos-only.md
+
+## 追記 2026-12-02 15:10（再開後）
+- 本番のビルドは 12/1 から npm test の4件で失敗（12/1 の月次の店の入れ替えで、特集19本の顔の店が掲載から外れた／デート特集の冒頭の自動欄）。トップの反映の前に直す。
+- やること: ①feature_face.js の代わりの写真を重ならないようにする ②試験を「代わりの写真も可」に ③19本の写真を目で選び直し data/feature_faces.json に書く（候補は scratch の cands.json） ④見張り check_feature_roster_health.js に「代わりの写真のまま」を足す ⑤frozen の試験から自動欄（季節・結論の店）を除く
+- PC で大きな写真が消えて見えたのは撮影時の通信切れ（撮り直し /tmp/design-evidence/nb-3014-re/ では出た）
+- 金山の記事の小さい写真2枚（P042452932・P036974788）はロゴ入りなので除外に足す
