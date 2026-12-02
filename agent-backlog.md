@@ -8,9 +8,10 @@
 
 ### [SEO-155] 味噌煮込み特集の「山本屋 本店と総本家の違い」の節を出典つきの事実で書き直し、1ページ目に上げる
 
-- **priority**: P2 → **status**: in_progress
+- **priority**: P2 → **status**: done
 - **detected**: 2026-11-30
 - **due**: 2026-12-14
+- **resolved**: 2026-11-30
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
@@ -9168,6 +9169,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-01 | Orchestrator(routine) | 安全タスク調査 — ready 全11件を精査した結果、実装可能な安全タスクはゼロ。全件がAPI鍵不可/オーナー操作必須/サブタスク待ちのためブロック。内訳: オーナー操作待ち(SEO-154・SEO-151・ISSUE-194・SNS-006〜008・SEO-098・SEO-142・ISSUE-165・SEO-128) / 制約8/オーナー判断(ISSUE-151)。SEO-155（PR #839）マージ確認 → done化。SEO-116は12-15期日待ち継続。正常終了（0件処理は許容）。 | ⏸ 実装なし |
 | 2026-11-28 | Marketer(routine) | SEO-116 in_progress化・11-28 プレスナップショット — 全サブタスク完了確認。北極星現状: 発見型表示 2518/クリック 226/ハブ 112本/生成AI 227（✅）/Bing 994。12-15 目標達成見通し: クリック△/表示✗/ハブ△/生成AI✅。docs/kpi-weekly.md に記録。12-15 KPI記録＋2027-Q1計画で done 化予定。 | ✅ 本コミット |
 | 2026-11-27 | Editor(routine) | SEO-087 done化 — meieki-hitori-nomi.html 展開の効果測定（acceptance #5）完了。GSC前後比: 「名古屋 一人飲み」クリック24→50(+108%)/順位6.8→3.7・meieki-hitori-nomi: 34表示/6クリック/CTR 17.6%。docs/kpi-weekly.md に記録。acceptance①〜⑤全達成確認。 | ✅ 本コミット |
 | 2026-11-27 | Orchestrator(routine) | SEO-128 エスカレーション — 子課題SEO-129（editorReason承認・オーナー目視必須）が `ready` のため SEO-128 は実装不可。owner を 片桐 ← Editor/DataKeeper に変更。SEO-116は12-15期日待ち（agent待機）。 | ⚠️ SEO-128 owner変更・SEO-116スキップ |
