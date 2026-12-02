@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T08:01:32.991Z",
+  "generatedAt": "2026-12-02T14:54:55.922Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3555,
-    "pageViews": 5157,
-    "sessions": 3987,
-    "avgSessionDuration": 133.4,
-    "bounceRate": 0.281,
+    "activeUsers": 3615,
+    "pageViews": 5249,
+    "sessions": 4070,
+    "avgSessionDuration": 131.9,
+    "bounceRate": 0.28,
     "pagesPerSession": 1.29
   },
   "dailyReference": {
@@ -18,49 +18,49 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3445,
-      "direct": 284,
+      "organic": 3504,
+      "direct": 289,
       "social": 51,
-      "ai_assistant": 195,
+      "ai_assistant": 199,
       "referral": 57,
       "paid": 0,
-      "other": 1
+      "other": 7
     },
     "pct": {
-      "organic": 85.4,
+      "organic": 85.3,
       "direct": 7,
-      "social": 1.3,
+      "social": 1.2,
       "ai_assistant": 4.8,
       "referral": 1.4,
       "paid": 0,
-      "other": 0
+      "other": 0.2
     }
   },
   "sourceBreakdown": [
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1628
+      "sessions": 1656
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1024
+      "sessions": 1045
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 754
+      "sessions": 763
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 259
+      "sessions": 261
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 112
+      "sessions": 113
     },
     {
       "source": "openai",
@@ -93,6 +93,21 @@
       "sessions": 11
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 8
+    },
+    {
+      "source": "ecosia.org",
+      "medium": "organic",
+      "sessions": 8
+    },
+    {
+      "source": "gemini.google.com",
+      "medium": "ai-assistant",
+      "sessions": 8
+    },
+    {
       "source": "websearch.rakuten.co.jp",
       "medium": "referral",
       "sessions": 8
@@ -103,19 +118,9 @@
       "sessions": 7
     },
     {
-      "source": "ecosia.org",
-      "medium": "organic",
+      "source": "trend_today",
+      "medium": "",
       "sessions": 7
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 5
-    },
-    {
-      "source": "gemini.google.com",
-      "medium": "ai-assistant",
-      "sessions": 5
     },
     {
       "source": "l.instagram.com",
@@ -203,11 +208,6 @@
       "sessions": 1
     },
     {
-      "source": "trend_today",
-      "medium": "",
-      "sessions": 1
-    },
-    {
       "source": "tw.search.yahoo.com",
       "medium": "referral",
       "sessions": 1
@@ -226,13 +226,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 442,
-      "sessions": 413
+      "pageViews": 446,
+      "sessions": 416
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 186,
-      "sessions": 191
+      "pageViews": 187,
+      "sessions": 192
     },
     {
       "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
@@ -241,22 +241,22 @@
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 128,
-      "sessions": 124
+      "pageViews": 129,
+      "sessions": 125
     },
     {
-      "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 106,
-      "sessions": 109
+      "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
+      "pageViews": 111,
+      "sessions": 107
     }
   ],
   "cta": {
-    "outboundClicks": 429,
-    "ctaClickRate": 10.8,
+    "outboundClicks": 435,
+    "ctaClickRate": 10.7,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 177
+        "clicks": 181
       },
       {
         "domain": "www.google.com",
@@ -264,7 +264,7 @@
       },
       {
         "domain": "tabelog.com",
-        "clicks": 43
+        "clicks": 45
       },
       {
         "domain": "prtimes.jp",
@@ -317,8 +317,8 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 317,
-      "direct": 46,
+      "organic": 322,
+      "direct": 47,
       "social": 10,
       "ai_assistant": 46,
       "referral": 10,
@@ -326,7 +326,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.2,
-    "ctaClickRate_direct": 16.2,
+    "ctaClickRate_direct": 16.3,
     "ctaClickRate_social": 19.6,
     "byPage": [
       {
@@ -386,6 +386,10 @@
         "clicks": 5
       },
       {
+        "path": "/stores/J004698880.html",
+        "clicks": 5
+      },
+      {
         "path": "/",
         "clicks": 4
       },
@@ -399,10 +403,6 @@
       },
       {
         "path": "/stores/J004612794.html",
-        "clicks": 4
-      },
-      {
-        "path": "/stores/J004698880.html",
         "clicks": 4
       },
       {
@@ -582,6 +582,11 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J004698880.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J004698938.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
@@ -722,6 +727,11 @@
         "clicks": 2
       },
       {
+        "path": "/stores/J004090514.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 2
+      },
+      {
         "path": "/stores/J004492409.html",
         "domain": "www.google.com",
         "clicks": 2
@@ -754,11 +764,6 @@
       {
         "path": "/stores/J004698880.html",
         "domain": "tabelog.com",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J004698880.html",
-        "domain": "www.hotpepper.jp",
         "clicks": 2
       },
       {
@@ -844,6 +849,11 @@
       {
         "path": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
         "domain": "maps.google.com",
+        "clicks": 1
+      },
+      {
+        "path": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
+        "domain": "tabelog.com",
         "clicks": 1
       },
       {
@@ -940,16 +950,6 @@
         "path": "/stores/J000759628.html",
         "domain": "www.google.com",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000767707.html",
-        "domain": "tabelog.com",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000767835.html",
-        "domain": "tabelog.com",
-        "clicks": 1
       }
     ],
     "reservationClicksByPage": [
@@ -966,6 +966,10 @@
         "clicks": 6
       },
       {
+        "path": "/stores/J004698880.html",
+        "clicks": 5
+      },
+      {
         "path": "/stores/J004026266.html",
         "clicks": 4
       },
@@ -975,10 +979,6 @@
       },
       {
         "path": "/stores/J000107620.html",
-        "clicks": 4
-      },
-      {
-        "path": "/stores/J004698880.html",
         "clicks": 4
       },
       {
@@ -1074,6 +1074,10 @@
         "clicks": 2
       },
       {
+        "path": "/stores/J004090514.html",
+        "clicks": 2
+      },
+      {
         "path": "/stores/J004510147.html",
         "clicks": 2
       },
@@ -1115,6 +1119,10 @@
       },
       {
         "path": "/features/nagoya-yakiniku.html",
+        "clicks": 1
+      },
+      {
+        "path": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
         "clicks": 1
       },
       {
@@ -1168,17 +1176,9 @@
       {
         "path": "/stores/J000748924.html",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000767707.html",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000767835.html",
-        "clicks": 1
       }
     ],
-    "reservationClicks": 130,
+    "reservationClicks": 132,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 48,
@@ -1204,7 +1204,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3555,
+    "value": 3615,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
