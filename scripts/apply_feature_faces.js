@@ -38,12 +38,13 @@ function run(opts) {
   let indexHtml = fs.readFileSync(path.join(FEATURES, 'index.html'), 'utf8');
   const indexBefore = indexHtml;
 
+  const faces = F.resolveAll(cfg, FEATURES);
   for (const slug of Object.keys(cfg.faces || {})) {
     const file = path.join(FEATURES, `${slug}.html`);
     if (!fs.existsSync(file)) { warnings.push(`${slug}: 特集ページが無い`); continue; }
     const html = fs.readFileSync(file, 'utf8');
-    const face = F.resolveFace(slug, html, cfg);
-    if (!face) { warnings.push(`${slug}: 掲載店のホットペッパー写真が無いので図のまま`); continue; }
+    const face = faces.get(slug);
+    if (!face) { warnings.push(`${slug}: 使える掲載店のホットペッパー写真が無いので今の顔のまま`); continue; }
     if (!face.pinned) warnings.push(`${slug}: 決めた店が掲載から外れたので「${face.store}」で代えた（目で再確認して data/feature_faces.json を直す）`);
     write(file, html, F.applyHero(html, face, cfg, slug));
     indexHtml = F.applyIndexCard(indexHtml, slug, face, cfg);

@@ -1,26 +1,49 @@
-status: done
+status: in_progress
 
-# 11/24 の X を長いポストで出し直す（Ondine #2668）
+# トップの写真をきれいな写真に差し替える（Ondine #3014・relay で受けた作業）
 
 ## 目的
-11/23 に決めた X の長いポスト（ADR 0082）が 11/24 の投稿に反映されなかったので、今日分を長いポストで出し直し、明日以降も反映されるようにする。
+本人の依頼「名古屋バイツのトップの写真を、もっときれいな写真にしてほしい」。トップの1画面目の大きな写真が「全席完全個室」の文字だらけの販促画像（囲い屋 金山店・幅660px）だった。
 
 ## 完了条件
-11/24 の長いポストが X に出て台帳に long_post.ok=true、定型の短い投稿は削除済み、翌日から時間切れで定型に戻らない。
+本番 https://nagoya-bites.com/ のトップの大きな写真がきれいな料理写真に替わり、スマホ・PC で確かめ、結果を #3014 に report する。報告の1行目は「結果: 完了／一部／失敗／確認待ち」。
 
-## できていること
-- 原因: 11/23 夜に返信5件を見出しつきで書く形にしてから、文面づくりの Claude の応答が約3分（実測 176〜196秒）になり、150秒の打ち切りで定型に戻った
-- 今日分: data/x_post_drafts/2026-11-24-long.json（#815）→ 長いポスト https://x.com/i/web/status/2125143037743333428（1435字・5店）→ 朝の短い投稿 2125058108787429775 を削除
-- 恒久策: data/x_post_policy.json の draft.timeoutSec 150→300、run_journal_local.sh の打ち切り 360→660 秒
+## できていること（ブランチ wakuwaku-labs/work-relay30141 にコミット・未合流・本番は未反映）
+- 原因: 最新記事の顔写真を、誰も見ないまま自動で大きく出していた。
+- 対策（ADR 0086）: `data/top_hero_approved.json` の目で見て合格した料理写真5枚だけを日替わりで出す。幅960px以上・消えた写真は出ない。
+- 小さな行と「ジャーナル」のカードは、除外写真（11/18〜12/2 の15枚を追加）を同じ記事の別の写真に替える。
+- 変更後の画面を撮影済み（まだ目で見ていない）: /tmp/design-evidence/nb-3014-after/（前: /tmp/design-evidence/nb-3014-before/）
 
 ## 次にやること
-- 11/25 朝の台帳で text_mode=draft・long_post.ok=true を確かめる（予約済み）
+1. `node "/Users/katagirijakutou/orca/projects/各種案件＆媒体　管理ツール/tools/ondine-agent.mjs" heartbeat 3014 --fence 1`（切れていたら claim 3014 で fence を取り直す。20分ごと）
+2. /tmp/design-evidence/nb-3014-after/top-sp.png と top-pc.png を自分で見る
+3. design-qa を Skill design-standards の5節のひな形で呼ぶ（確認表 web・ブランド表 nagoya-bites）。不合格は1回だけ直す
+4. 試験: npm test は 2396件中 2391 pass・5 fail。同じ5件が変更前のコミット（59abe21914）でも失敗（2395件中 5 fail）で、この変更が原因ではない（特集の顔3件・特集の冒頭1件・SNS分析ツールの写し1件）。合流の前に `gh run list --workflow build.yml` で、この失敗が本番のビルドを止めていないか確かめる（止めていれば、トップの反映もできないので先に直す）
+5. origin/main を取り込み、`node scripts/build_journal_index.js` → npm test → PR → 合流（build.yml の走行中はマージしない）。本番を shoot-web で撮って確かめる
+6. 証拠の画像（前・後・本番）を ~/orca の下へ写し、`report 3014 --result ok --body … --ref 絶対パス` → `update 3014 --state done --reason …` → `release 3014 --fence N`
 
 ## 試したが駄目だったこと
-- 54377cf222（時間切れで1回やり直す）だけでは、毎回3分かかるので2回とも切れる
+- 横長だけ・幅900px以上に絞ると候補が11枚しか無い（正方形の写真を 16:9 に切って見た）
 
 ## 守るルール・判断メモ
-- 出し直しは 11/23 と同じ手順（--extra-long → x-delete.yml）
+- 写真はホットペッパー公式の URL 参照だけ（加工・自ホスト・生成・ストックは不可・ADR 0078）
+- 終わった催しの記事の写真は選ばない。鍋は until 2027-03-15
+- 今日の話題店の写真（Google）は選ぶ仕組みが別なので触っていない
 
 ## 関連ファイル
-- docs/decisions/0082-x-long-post.md・scripts/write_x_draft.js・data/x_post_policy.json・scripts/run_journal_local.sh
+scripts/build_journal_index.js・scripts/measure_hotpepper_photo_sizes.js・data/top_hero_approved.json・data/top_hero_excluded.json・tests/top_articles_first.test.js・docs/decisions/0086-top-hero-approved-photos-only.md
+
+## 追記 2026-12-02 15:05（最新。上の「次にやること」1〜4は済み・5以降はこちらを正とする）
+### 済んだこと
+- draft PR https://github.com/wakuwaku-labs/nagoya-bites/pull/850 （ブランチは push 済み・main に未合流・本番は未反映）
+- 本番のビルドは 12/1 から npm test で停止中（月次の店の入れ替えで特集19本の顔の店が外れた）。生成（feature_face.js の resolveAll）・試験・見張り・写真の選び直しで直した（ADR 0086 の5）。npm test は 2397件中 1件だけ失敗（brand_policy の写しの照合。この Mac だけで CI では走らない・触らない）
+- design-qa 1回目は不合格（重大2は特集一覧の「編集規約」「口コミ信頼度の読み方」の図）。図を外し、12月の特集の白飛び2枚（date・private-room）も替えた。2回目（直した所だけの再検査）を依頼済みで、結果は未確認
+### 次にやること（順番どおり）
+1. （済み）再検査は合格: qa-log/2026-12-02-1500-nb-3014-top-features-recheck.md。heartbeat は 20分ごと
+2. 合格なら git fetch → origin/main を取り込む（進んでいれば build_featured.js → apply_feature_faces.js → build_journal_index.js → npm test）→ build.yml が走行中でないことを確かめ、gh pr ready 850 → gh pr merge 850 --squash
+3. build.yml の成功まで見張る（約15分）。失敗したら原因を直す。12/1・12/2 のジャーナルも本番に出ることを確かめる
+4. 本番 https://nagoya-bites.com/ を shoot-web でスマホ・PC 撮影し、自分で見る（大きな写真は日替わり5枚のどれか）
+5. 証拠（前・後・本番）を ~/orca の下へ写し、qa-log をコミット（AI組織設計 側）。report 3014 --result ok（1行目「結果: 完了」）→ update --state done → release --fence 1。HANDOFF を done に
+### 報告に書くこと
+- 味噌煮込みの特集は掲載4店の写真が外観だけで替えられない／12/01 の金山の記事は使える写真がロゴ入りだけで文字のみ
+- 写真の差し替えと別の軽い所見（今日の話題店の写真・斜めの明朝・札の読みにくさ など）は qa-log にあり未対応。合流後に1件の課題に起票する（ondine-ops を読んでから・重複を確かめる）

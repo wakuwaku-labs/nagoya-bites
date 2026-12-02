@@ -3,9 +3,9 @@
 /**
  * scripts/measure_hotpepper_photo_sizes.js — ホットペッパー写真の幅を測って data/hotpepper_photo_sizes.json に残す（Ondine #2097）
  *
- * 対象: data/feature_faces.json の顔の写真と、トップの大きな写真の候補（journal/ の最新の記事の顔）。
+ * 対象: data/feature_faces.json の顔の写真と、トップの大きな写真の候補（data/top_hero_approved.json・毎回測り直す）。
  * 同じ写真の `_480.jpg` とサフィックス無しの2つの URL の幅を、JPEG の頭だけ取って測る（curl の範囲指定・画像は保存しない）。
- * 測った結果が無い写真は、画面では 480px のまま（引き伸ばさない）。404 は 0 として残す（再び測らない）。
+ * 測った結果が無い写真は、画面では 480px のまま（引き伸ばさない）。404 は 0 として残す（トップの候補のほかは再び測らない）。
  *
  * 使い方: node scripts/measure_hotpepper_photo_sizes.js [--all]   （--all は測り済みも測り直す）
  * 通信に失敗した写真は残さず（次回また測る）、ビルドは止めない（exit 0）。
@@ -44,6 +44,11 @@ function measure(url) {
   } catch (_) { return null; }
 }
 
+// トップの大きな写真（目で見て合格した写真）は毎回測り直す。店が写真を替えて消えたら幅が 0 になり、トップに出なくなる
+function topHeroIds() {
+  try { return new Set(require('./build_journal_index').topHeroCandidateSources().map(H.idOf)); } catch (_) { return new Set(); }
+}
+
 function candidateUrls() {
   const urls = new Set();
   try {
@@ -64,10 +69,11 @@ function main() {
   doc.sizes = doc.sizes || {};
   let measured = 0;
   let failed = 0;
+  const again = topHeroIds();
   for (const url of candidateUrls()) {
     const id = H.idOf(url);
     const v = H.variants(url);
-    if (!id || !v || (!all && doc.sizes[id])) continue;
+    if (!id || !v || (!all && doc.sizes[id] && !again.has(id))) continue;
     const s = measure(v.small);
     const l = measure(v.large);
     if (s === null || l === null) { failed++; continue; }

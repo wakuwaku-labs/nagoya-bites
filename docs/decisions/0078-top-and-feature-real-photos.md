@@ -1,7 +1,7 @@
 # 0078 トップと特集の顔は、記事・掲載店の実写（ホットペッパー公式写真の URL 参照）にする
 
 - 日付: 2026-11-17
-- 状態: 採用（本人の依頼 2026-11-17・Ondine #2097）
+- 状態: 一部置き換え（決めたこと5の大きな写真の選び方は 0086）・採用（本人の依頼 2026-11-17・Ondine #2097）
 - 関連: 0072（トップの最初の画面は記事を先に）／CLAUDE.md 写真ソースの優先順・ヒーロー写真の絶対条件／`data/feature_faces.json`・`scripts/lib/feature_face.js`・`scripts/apply_feature_faces.js`・`scripts/build_journal_index.js`・`scripts/build_featured.js`・`tests/feature_faces.test.js`・`tests/top_articles_first.test.js`
 
 ## 背景

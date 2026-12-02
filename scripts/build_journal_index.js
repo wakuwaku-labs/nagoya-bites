@@ -286,7 +286,7 @@ function renderLatestCard(e, photo) {
 //     最初の画面を重くするので載せない（その行は文字だけ）。Places の写真は URL が失効しうるので載せない（CLAUDE.md の優先4の注意）
 //   ・出所は文字で添える（行全体が1つのリンクなので、入れ子のリンクにしない）
 const TOP_PHOTO_SOURCES = ['hotpepper'];
-const TOP_HERO_MIN_W = 640;
+const TOP_HERO_MIN_W = 960; // スマホは全幅（390px の2〜3倍密度）・PC は 480px の2倍密度でもぼやけない幅
 
 function latestPerCategory(entries) {
   const sorted = (entries || []).slice().sort((a, b) => b.date.localeCompare(a.date));
@@ -329,15 +329,18 @@ function loadTopHeroExcluded(file, facesFile) {
   return { photos, slugs };
 }
 
-function isExcluded(entry, photo, excluded) {
-  if (!excluded) return false;
-  return excluded.slugs.has(entry.slug) || excluded.photos.has(photoNumber(photo.src));
+// 小さな行の写真。顔の写真が除外（文字・ロゴが主役など）なら、同じ記事の本文の写真から除外に無い1枚。無ければ文字の行
+// （記事の slug での除外は顔の写真だけに効く）
+function topPhotoOf(entry, journalDir, excluded) {
+  return articleHotpepperPhotos(entry.slug, journalDir)
+    .find((p) => !(excluded && (excluded.photos.has(photoNumber(p.src)) || (p.isHero && excluded.slugs.has(entry.slug))))) || null;
 }
 
-function topPhotoOf(entry, journalDir, excluded) {
-  const p = readHeroPhoto(entry.slug, journalDir);
-  if (!p || !TOP_PHOTO_SOURCES.includes(p.source)) return null;
-  return isExcluded(entry, p, excluded) ? null : p;
+// 下の「ジャーナル」のカードの写真。記事の顔をそのまま使い、目で見て外した写真のときだけ同じ記事の別の写真にする。無ければ文字のカード
+function latestCardPhotoOf(entry, journalDir, excluded) {
+  const hero = readHeroPhoto(entry.slug, journalDir);
+  if (hero && !excluded.photos.has(photoNumber(hero.src))) return hero;
+  return articleHotpepperPhotos(entry.slug, journalDir).find((p) => !excluded.photos.has(photoNumber(p.src))) || null;
 }
 
 // 大きな顔に使う写真の URL。ホットペッパーの写真は大きさ違いの URL があり、サフィックス無しが小さな画像（180px 前後）の店もあるので、
@@ -346,32 +349,63 @@ function bigPhotoSrc(src) {
   return String(src).replace(/(\/P\d{6,})(?:_\d+)?\.jpg$/, '$1_480.jpg');
 }
 
-// 1画面目に置く大きな写真1枚。「3分類の新しい記事」の行（日付の新しい順）のうち、写真が確かで、除外リストに無い最新の記事。
-// 規則は生成側で決める（記事が更新されれば自動で入れ替わる）。該当が無ければ置かない（取り繕わない）
-function pickTopHero(entries, journalDir, excluded, sizes) {
-  const rows = latestPerCategory(entries)
-    .map((r, i) => Object.assign({ order: i }, r))
-    .sort((a, b) => b.entry.date.localeCompare(a.entry.date) || a.order - b.order);
-  // 写真が画面いっぱいに伸びてぼやけないよう、元の幅が 640px 以上の写真（data/hotpepper_photo_sizes.json に測った幅がある）を先に選ぶ。
-  // 3分類の最新の記事の中だけで比べる（無ければ、幅の分からない・小さい写真でも最新の記事の顔を出す。取り繕わない）
-  let fallback = null;
-  for (const { entry } of rows) {
-    const photo = topPhotoOf(entry, journalDir, excluded);
-    if (!photo) continue;
-    if (HP.pick(bigPhotoSrc(photo.src), sizes).maxW >= TOP_HERO_MIN_W) return { entry, photo };
-    if (!fallback) fallback = { entry, photo };
+// 大きな写真は「目で見て合格した写真」だけから選ぶ（判断の記録 0086・Ondine #3014）。data/top_hero_approved.json が正本。
+// 以前は「除外リストに無い最新の記事の顔」を自動で出していたので、誰も見ていない新着の写真（文字だらけの販促画像など）が
+// 最初の画面いっぱいに出ていた。合格した写真が1枚も使えないときは置かない（見ていない写真で埋めない）
+const TOP_HERO_APPROVED = path.join(ROOT, 'data', 'top_hero_approved.json');
+
+function loadTopHeroApproved(file) {
+  try {
+    const j = JSON.parse(fs.readFileSync(file || TOP_HERO_APPROVED, 'utf8'));
+    return (Array.isArray(j.approved) ? j.approved : []).filter((x) => x && x.photo && x.slug);
+  } catch (e) {
+    console.warn(`⚠️ data/top_hero_approved.json が読めません（トップの大きな写真は置きません）: ${e.message}`);
+    return [];
   }
-  // 3分類の最新の記事に640px 以上の写真が無いときは、少し前の記事（最新10本）まで広げて、640px 以上の写真を先に選ぶ。
-  // 行に出ない記事なので、題は写真の下に自分で出す（showTitle）。それも無ければ、上の最新の記事の写真に戻す
-  const rowSlugs = new Set(rows.map((r) => r.entry.slug));
-  const recent = (entries || []).slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10);
-  for (const entry of recent) {
-    if (rowSlugs.has(entry.slug)) continue;
-    const photo = topPhotoOf(entry, journalDir, excluded);
-    if (!photo) continue;
-    if (HP.pick(bigPhotoSrc(photo.src), sizes).maxW >= TOP_HERO_MIN_W) return { entry, photo, showTitle: true };
+}
+
+// 記事が自分のページに載せているホットペッパー公式写真（顔 → 本文の順）。出所の記録（店名・クレジット）があるものだけ
+function articleHotpepperPhotos(slug, journalDir) {
+  const out = [];
+  const hero = readHeroPhoto(slug, journalDir);
+  if (hero && TOP_PHOTO_SOURCES.includes(hero.source)) out.push(Object.assign({ isHero: true }, hero));
+  let html;
+  try { html = fs.readFileSync(path.join(journalDir || path.join(ROOT, 'journal'), `${slug}.html`), 'utf8'); } catch (_) { return out; }
+  for (const f of html.matchAll(/<figure class="art-body-img"([^>]*)>([\s\S]*?)<\/figure>/g)) {
+    const source = (f[1].match(/data-photo-source="([^"]*)"/) || [])[1] || '';
+    const store = decodeEntities((f[1].match(/data-photo-store="([^"]*)"/) || [])[1] || '').trim();
+    if (!TOP_PHOTO_SOURCES.includes(source) || !store) continue;
+    const src = (f[2].match(/<img\b[^>]*?\bsrc="(https:\/\/[^"\s<>']+)"/) || [])[1];
+    const cap = f[2].match(/<figcaption class="art-img-credit">([\s\S]*?)<\/figcaption>/);
+    const credit = cap && readCredit(cap[1]);
+    if (src && credit) out.push({ src: decodeEntities(src), store, source, credit });
   }
-  return fallback;
+  return out;
+}
+
+// 1画面目に置く大きな写真1枚。合格した写真のうち、いま使えるものを日替わりで順に出す（同じ日は何度作っても同じ）。
+// 使える条件（どれも機械で確かめられる事実）: 記事が公開中・その記事のページに今もその写真が出所つきで載っている・
+// 除外リストと特集の顔に無い・期限（until）内・元の幅が TOP_HERO_MIN_W 以上（測れていない・消えた写真は出さない）
+// opts: { approved, today }（テスト用）
+function pickTopHero(entries, journalDir, excluded, sizes, opts) {
+  const o = opts || {};
+  const today = o.today || todayJST();
+  const bySlug = new Map((entries || []).map((e) => [e.slug, e]));
+  const usable = [];
+  for (const a of o.approved || loadTopHeroApproved()) {
+    const entry = bySlug.get(a.slug);
+    if (!entry || (a.until && a.until < today)) continue;
+    if (excluded && excluded.photos.has(a.photo)) continue;
+    const photo = articleHotpepperPhotos(a.slug, journalDir).find((p) => photoNumber(p.src) === a.photo);
+    if (!photo) continue;
+    if (HP.pick(bigPhotoSrc(photo.src), sizes).maxW < TOP_HERO_MIN_W) continue;
+    usable.push({ entry, photo });
+  }
+  if (usable.length === 0) return null;
+  const hit = usable[Math.floor(Date.parse(`${today}T00:00:00Z`) / 86400000) % usable.length];
+  // 題は「新しい記事」の行に同じ記事があるときは出さない（同じ題を2回並べない）。無ければ写真の下に出す
+  const inRows = latestPerCategory(entries).some((r) => r.entry.slug === hit.entry.slug);
+  return inRows ? hit : Object.assign({ showTitle: true }, hit);
 }
 
 function renderTopHero(pick) {
@@ -384,13 +418,11 @@ function renderTopHero(pick) {
   return `<figure class="top-hero"><a class="top-hero-link" href="${href}" aria-label="${esc(e.title)}"><img class="top-hero-img" src="${esc(big.src)}"${srcset} alt="${esc(photo.store)}の料理・店内" width="480" height="270" decoding="async" fetchpriority="high" onerror="this.parentNode.parentNode.style.display='none'"><span class="top-hero-cap">${pick.showTitle ? `<span class="top-hero-title">${esc(e.title)}</span>` : ''}<span class="top-hero-credit">写真: ${esc(photo.store)}（ホットペッパーグルメ）</span></span></a></figure>`;
 }
 
-// トップの大きな写真の候補（最新の記事の顔）の写真 URL。scripts/measure_hotpepper_photo_sizes.js が幅を測る対象
-function topHeroCandidateSources(limit) {
-  try {
-    const published = JSON.parse(fs.readFileSync(PUBLISHED, 'utf8'));
-    const entries = (published.entries || []).filter(isPublic).sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit || 12);
-    return entries.map((e) => readHeroPhoto(e.slug)).filter((p) => p && TOP_PHOTO_SOURCES.includes(p.source)).map((p) => p.src);
-  } catch (_) { return []; }
+// トップの大きな写真の候補（目で見て合格した写真）の URL。scripts/measure_hotpepper_photo_sizes.js が毎日測り直す対象（消えた写真を出さない）
+function topHeroCandidateSources() {
+  return loadTopHeroApproved()
+    .map((a) => articleHotpepperPhotos(a.slug).find((p) => photoNumber(p.src) === a.photo))
+    .filter(Boolean).map((p) => p.src);
 }
 
 function renderTopArticles(entries, journalDir, excluded) {
@@ -426,7 +458,7 @@ function updateRootLatestSection(entries, journalDir, rootIndexPath, excludedOve
   // 「ジャーナル」の欄は、上の「新しい記事」と重なっても日付の新しい順の3本をそのまま出す（判断の記録 0079）。
   // 上に出した記事を除くと、欄の先頭が2日前の記事になり「ジャーナルが更新されていない」と読まれた（本人 2026-11-17・11-19）
   const latest3 = (entries || []).slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
-  const inner = latest3.length === 0 ? '' : latest3.map(e => renderLatestCard(e, readHeroPhoto(e.slug, journalDir))).join('\n');
+  const inner = latest3.length === 0 ? '' : latest3.map(e => renderLatestCard(e, latestCardPhotoOf(e, journalDir, excludedOverride || loadListExcluded()))).join('\n');
   let out = src.replace(
     /<!-- LATEST_JOURNAL_START -->[\s\S]*?<!-- LATEST_JOURNAL_END -->/,
     `<!-- LATEST_JOURNAL_START -->${inner}\n      <!-- LATEST_JOURNAL_END -->`
@@ -478,4 +510,4 @@ if (require.main === module) main();
 
 // build.js から呼ぶための export — トップ Daily Journal セクションの
 // 同期忘れを防ぐため、build.js 末尾でも自動実行される。
-module.exports = { buildFilterBar, buildList, listThumbOf, buildFeed, main, readHeroPhoto, readCredit, renderLatestCard, updateRootLatestSection, latestPerCategory, renderTopArticles, pickTopHero, renderTopHero, loadTopHeroExcluded, bigPhotoSrc, topHeroCandidateSources };
+module.exports = { buildFilterBar, buildList, listThumbOf, buildFeed, main, readHeroPhoto, readCredit, renderLatestCard, updateRootLatestSection, latestPerCategory, renderTopArticles, pickTopHero, renderTopHero, loadTopHeroExcluded, loadTopHeroApproved, articleHotpepperPhotos, latestCardPhotoOf, bigPhotoSrc, topHeroCandidateSources };

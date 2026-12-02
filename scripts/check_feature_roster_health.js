@@ -111,6 +111,24 @@ if (!health || !health.last_run || !health.last_run.date || !health.last_run.mon
   }
 }
 
+// 特集の顔（data/feature_faces.json）に決めた店が、月次の入れ替えで掲載から外れていないか（Ondine #3014）。
+// 外れると、人が見ていない代わりの写真が特集・特集一覧・トップの帯に出る。ビルドは止めないので、ここで人へ届ける。
+try {
+  const F = require('./lib/feature_face');
+  const unseen = [...F.resolveAll(F.loadConfig())].filter(([, f]) => !f || !f.pinned).map(([slug]) => slug);
+  if (unseen.length) {
+    problems.push({
+      kind: 'faces_unlisted',
+      detail:
+        `特集 ${unseen.length}本の顔の写真に決めた店が掲載から外れ、目で見ていない写真か古い写真が出ている: ${unseen.join(', ')}。` +
+        '掲載店の写真を目で見て data/feature_faces.json の faces を選び直し、scripts/measure_hotpepper_photo_sizes.js → ' +
+        'update_feature_face_hashes.js → apply_feature_faces.js → build_featured.js を実行する（文字やロゴが主役の写真は rejectedPhotos に足す）。',
+    });
+  }
+} catch (e) {
+  problems.push({ kind: 'faces_check_failed', detail: `特集の顔を確かめられなかった: ${e.message}` });
+}
+
 const result = {
   ok: problems.length === 0,
   today_jst: today,

@@ -1,9 +1,9 @@
 {
   "_comment": "特集の「顔」の写真の正本（Ondine #2097）。scripts/apply_feature_faces.js が特集ページの先頭・特集一覧のカードに、scripts/build_featured.js がトップの特集ストリップに使う。閾値・選定の変更はこのファイルで行いスクリプトは触らない（CLAUDE.md 制約10）。",
   "rule": "顔の写真は、その特集の掲載店（特集ページの店カード）のホットペッパー公式写真を URL で参照するだけ（加工・切り抜き・自ホストをしない。object-fit は加工にあたらない）。人が候補を目で見て選んだ（reviewedAt）。機械で良し悪しを判定しない。文字が主役の販促バナー・ロゴの看板は選ばない",
-  "reviewedAt": "2026-11-18",
+  "reviewedAt": "2026-12-02",
   "credit": "ホットペッパーグルメ",
-  "fallbackWhenUnlisted": "pinned の店が月次の入れ替えなどで掲載から外れたら、特集ページの店カードの先頭から、rejectedPhotos に無い写真を使う（人の目の再確認が要るので、apply_feature_faces.js が警告を出す）",
+  "fallbackWhenUnlisted": "決めた店が月次の入れ替えなどで掲載から外れたら、特集ページの店カードの先頭から、rejectedPhotos に無く、ほかの特集の顔と重ならない写真を使う（ビルドは止めない）。人の目の再確認が要るので、apply_feature_faces.js が警告を出し、check_feature_roster_health.js が GitHub Issue で届ける",
   "faces": {
     "banquet": {
       "store": "炉端焼き燻銀 伏見店にかい",
@@ -14,20 +14,20 @@
       "photo": "https://imgfp.hotp.jp/IMGH/41/34/P044174134/P044174134_480.jpg"
     },
     "sakae": {
-      "store": "栄ホルモン 名古屋名物味噌とんちゃん屋",
-      "photo": "https://imgfp.hotp.jp/IMGH/31/50/P044673150/P044673150_480.jpg"
+      "store": "完全個室　千賀牛園　栄本館",
+      "photo": "https://imgfp.hotp.jp/IMGH/89/88/P047618988/P047618988_480.jpg"
     },
     "private-room": {
-      "store": "焼肉くまちゃん",
-      "photo": "https://imgfp.hotp.jp/IMGH/77/81/P012197781/P012197781_480.jpg"
+      "store": "狐小屋 八事店",
+      "photo": "https://imgfp.hotp.jp/IMGH/25/27/P047182527/P047182527_480.jpg"
     },
     "gw-2026": {
-      "store": "炭火和牛焼肉　もうもう亭　栄　広小路店",
-      "photo": "https://imgfp.hotp.jp/IMGH/59/27/P043365927/P043365927_480.jpg"
+      "store": "Shisha Cafe Lounge Neom シーシャカフェラウンジネオン",
+      "photo": "https://imgfp.hotp.jp/IMGH/54/19/P049405419/P049405419_480.jpg"
     },
     "spring-terrace": {
-      "store": "BBQ＆ビアガーデン 空にわテラス金山",
-      "photo": "https://imgfp.hotp.jp/IMGH/72/92/P044307292/P044307292_480.jpg"
+      "store": "KAMINOKURA 436TERRACE カミノクラ ヨンサンロクテラス",
+      "photo": "https://imgfp.hotp.jp/IMGH/89/55/P032118955/P032118955_480.jpg"
     },
     "mothers-day": {
       "store": "四間道レストランMATSUURA",
@@ -78,12 +78,12 @@
       "photo": "https://imgfp.hotp.jp/IMGH/36/79/P041533679/P041533679_480.jpg"
     },
     "nagoya-summer-2026": {
-      "store": "炉端とおでん 呼炉凪来 名古屋駅前店",
-      "photo": "https://imgfp.hotp.jp/IMGH/07/22/P042510722/P042510722_480.jpg"
+      "store": "居酒屋いくなら俺んち来い。　金山店",
+      "photo": "https://imgfp.hotp.jp/IMGH/19/50/P046751950/P046751950_480.jpg"
     },
     "nagoya-teppanyaki": {
-      "store": "鉄板 お好み焼き 電光石火 名古屋駅店",
-      "photo": "https://imgfp.hotp.jp/IMGH/64/34/P039766434/P039766434_480.jpg"
+      "store": "鉄板ビストロSAM S サムズ",
+      "photo": "https://imgfp.hotp.jp/IMGH/55/01/P045315501/P045315501_480.jpg"
     },
     "nagoya-yakitori": {
       "store": "やきとり屋 燦",
@@ -94,8 +94,8 @@
       "photo": "https://imgfp.hotp.jp/IMGH/33/05/P047553305/P047553305_480.jpg"
     },
     "date": {
-      "store": "ガス燈",
-      "photo": "https://imgfp.hotp.jp/IMGH/11/94/P038401194/P038401194_480.jpg"
+      "store": "パティロティ",
+      "photo": "https://imgfp.hotp.jp/IMGH/27/39/P051872739/P051872739_480.jpg"
     },
     "girls-party": {
       "store": "覚王山カフェ Ji.Coo. ジクー",
@@ -114,12 +114,12 @@
       "photo": "https://imgfp.hotp.jp/IMGH/90/63/P046769063/P046769063_480.jpg"
     },
     "nagoya-dining-bar": {
-      "store": "カリオカ CARIOCA 名古屋駅",
-      "photo": "https://imgfp.hotp.jp/IMGH/05/52/P045370552/P045370552_480.jpg"
+      "store": "ベロベロBAR",
+      "photo": "https://imgfp.hotp.jp/IMGH/26/31/P048252631/P048252631_480.jpg"
     },
     "nagoya-italian-guide": {
-      "store": "POPINO ポピーノ",
-      "photo": "https://imgfp.hotp.jp/IMGH/84/59/P046688459/P046688459_480.jpg"
+      "store": "egao cafe",
+      "photo": "https://imgfp.hotp.jp/IMGH/35/40/P039413540/P039413540_480.jpg"
     },
     "nagoya-autumn-2026": {
       "store": "勝手口河内屋",
@@ -130,20 +130,20 @@
       "photo": "https://imgfp.hotp.jp/IMGH/89/65/P013918965/P013918965_480.jpg"
     },
     "nagoya-settai-lunch": {
-      "store": "しら河 名駅店",
-      "photo": "https://imgfp.hotp.jp/IMGH/83/05/P051238305/P051238305_480.jpg"
+      "store": "しら河 浄心本店",
+      "photo": "https://imgfp.hotp.jp/IMGH/60/53/P012716053/P012716053_480.jpg"
     },
     "nagoya-tebasaki": {
       "store": "テバサカバ 栄店",
       "photo": "https://imgfp.hotp.jp/IMGH/15/89/P039131589/P039131589_480.jpg"
     },
     "birthday-surprise": {
-      "store": "Cellarr（セラー）",
-      "photo": "https://imgfp.hotp.jp/IMGH/12/75/P047841275/P047841275_480.jpg"
-    },
-    "large-group": {
       "store": "前沢牛舎 伏見屋",
       "photo": "https://imgfp.hotp.jp/IMGH/15/72/P044811572/P044811572_480.jpg"
+    },
+    "large-group": {
+      "store": "炉端焼き 燻銀 栄店",
+      "photo": "https://imgfp.hotp.jp/IMGH/77/84/P045697784/P045697784_480.jpg"
     },
     "nagoya-hitsumabushi": {
       "store": "ひつまぶし 名古屋 備長 大名古屋ビルヂング店",
@@ -162,8 +162,8 @@
       "photo": "https://imgfp.hotp.jp/IMGH/88/84/P045598884/P045598884_480.jpg"
     },
     "nagoya-yakiniku-guide": {
-      "store": "完全個室　千賀牛園　栄本館",
-      "photo": "https://imgfp.hotp.jp/IMGH/89/88/P047618988/P047618988_480.jpg"
+      "store": "焼肉ぽんが 名古屋伏見店",
+      "photo": "https://imgfp.hotp.jp/IMGH/25/73/P050212573/P050212573_480.jpg"
     },
     "nagoya-reservation-difficult": {
       "store": "京都焼肉なおき",
@@ -174,20 +174,20 @@
       "photo": "https://imgfp.hotp.jp/IMGH/16/78/P051131678/P051131678.jpg"
     },
     "osu-food-walk": {
-      "store": "餃子のネオ大衆酒場ニューカムラ 栄プリンセス大通り店",
-      "photo": "https://imgfp.hotp.jp/IMGH/14/64/P050751464/P050751464_480.jpg"
+      "store": "焼肉はなび 栄",
+      "photo": "https://imgfp.hotp.jp/IMGH/78/62/P051887862/P051887862_480.jpg"
     },
     "settai-guide": {
-      "store": "Vineria Cassini ヴィネリア カッシーニ",
-      "photo": "https://imgfp.hotp.jp/IMGH/16/78/P017921678/P017921678_480.jpg"
+      "store": "中国料理 吉珍樓 ルーセントタワー店",
+      "photo": "https://imgfp.hotp.jp/IMGH/92/93/P047959293/P047959293_480.jpg"
     },
     "kospa-insider": {
-      "store": "焼肉 矢場町ホルモン 味噌とんちゃん屋",
-      "photo": "https://imgfp.hotp.jp/IMGH/31/93/P044673193/P044673193_480.jpg"
+      "store": "栄ホルモン 名古屋名物味噌とんちゃん屋",
+      "photo": "https://imgfp.hotp.jp/IMGH/31/50/P044673150/P044673150_480.jpg"
     },
     "enmkai-kanji": {
-      "store": "inari いなり 栄店",
-      "photo": "https://imgfp.hotp.jp/IMGH/77/51/P044587751/P044587751_480.jpg"
+      "store": "サカナのハチベエ 栄3丁目店",
+      "photo": "https://imgfp.hotp.jp/IMGH/12/79/P040351279/P040351279_480.jpg"
     },
     "nagoya-yakiniku": {
       "store": "焼肉ホルモン じょうじ",
@@ -210,20 +210,20 @@
       "photo": "https://imgfp.hotp.jp/IMGH/41/45/P046094145/P046094145_480.jpg"
     },
     "nagoya-sushi-guide": {
-      "store": "鮨食人 五と二 栄店",
-      "photo": "https://imgfp.hotp.jp/IMGH/93/41/P039939341/P039939341_480.jpg"
+      "store": "寿司と串とわたくし 名古屋駅柳橋店",
+      "photo": "https://imgfp.hotp.jp/IMGH/82/47/P044328247/P044328247_480.jpg"
     },
     "nagoya-seafood": {
-      "store": "サカナのハチベエ 栄3丁目店",
-      "photo": "https://imgfp.hotp.jp/IMGH/12/79/P040351279/P040351279_480.jpg"
+      "store": "海鮮と豚骨おでん 食べ飲み放題 おすすめ屋 名駅4丁目店",
+      "photo": "https://imgfp.hotp.jp/IMGH/49/10/P049034910/P049034910_480.jpg"
     },
     "nagoya-french-guide": {
       "store": "BOU THE ROOF ボウザルーフ 金山店",
       "photo": "https://imgfp.hotp.jp/IMGH/71/68/P046307168/P046307168_480.jpg"
     },
     "nagoya-chinese-guide": {
-      "store": "來杏 Chinese Restaurant",
-      "photo": "https://imgfp.hotp.jp/IMGH/45/76/P051354576/P051354576_480.jpg"
+      "store": "中国料理 王朝 ヒルトン名古屋",
+      "photo": "https://imgfp.hotp.jp/IMGH/15/90/P048871590/P048871590_480.jpg"
     },
     "nagoya-ramen": {
       "store": "豚骨麺屋 一番軒 則武新町店",
@@ -234,12 +234,12 @@
       "photo": "https://imgfp.hotp.jp/IMGH/82/91/P017688291/P017688291_480.jpg"
     },
     "nagoya-unaju": {
-      "store": "鰻のノリスケ",
-      "photo": "https://imgfp.hotp.jp/IMGH/52/30/P046355230/P046355230_480.jpg"
+      "store": "うなぎ料理 うな和 鶴舞",
+      "photo": "https://imgfp.hotp.jp/IMGH/52/86/P046305286/P046305286_480.jpg"
     },
     "nagoya-yoshoku": {
-      "store": "ラケル RAKERU 名古屋スパイラルタワーズ店",
-      "photo": "https://imgfp.hotp.jp/IMGH/60/66/P049126066/P049126066_480.jpg"
+      "store": "KITEYA キテヤ",
+      "photo": "https://imgfp.hotp.jp/IMGH/58/70/P040565870/P040565870_480.jpg"
     },
     "nagoya-kakuozan": {
       "store": "ハロキ 山手通店",
@@ -258,7 +258,70 @@
       "photo": "https://imgfp.hotp.jp/IMGH/82/67/P040958267/P040958267_480.jpg"
     }
   },
-  "rejectedPhotos": [],
+  "rejectedPhotos": [
+    "P045697703",
+    "P044467172",
+    "P048759135",
+    "P045631259",
+    "P050354918",
+    "P051529473",
+    "P050741111",
+    "P047033860",
+    "P044587751",
+    "P050828028",
+    "P045898306",
+    "P041604545",
+    "P048319013",
+    "P038311485",
+    "P037524816",
+    "P038044649",
+    "P041604482",
+    "P040132235",
+    "P037665196",
+    "P049720659",
+    "P046564770",
+    "P034277225",
+    "P051240549",
+    "P034997077",
+    "P023033993",
+    "P050751703",
+    "P029864158",
+    "P037941186",
+    "P051463510",
+    "P041392702",
+    "P042254996",
+    "P042136997",
+    "P045729431",
+    "P045784419",
+    "P042961585",
+    "P040140161",
+    "P038149755",
+    "P044342581",
+    "P049015699",
+    "P045647750",
+    "P045643626",
+    "P039731708",
+    "P048918095",
+    "P038479773",
+    "P044092246",
+    "P051196090",
+    "P041948762",
+    "P026728307",
+    "P047090609",
+    "P049608805",
+    "P044022293",
+    "P046662298",
+    "P045798387",
+    "P027220943",
+    "P051456827",
+    "P049165272",
+    "P049551572",
+    "P038401194",
+    "P012197781",
+    "P047104378",
+    "P045025101",
+    "P049450539"
+  ],
   "replaceHero": [
     "nagoya-meieki-business-dinner",
     "nagoya-kaiseki-guide",

@@ -20,7 +20,7 @@ const FROZEN = {
     title: '名古屋 デートディナーおすすめ10選｜予算・エリア別【2026年版】｜NAGOYA BITES',
     canonical: 'https://nagoya-bites.com/features/date.html',
     h1: '名古屋 デートディナーおすすめ10選',
-    lead: '81b1b18a99d2b2513c72094ff0b2db7356cb34a3', // 2026-11-23 冒頭の見出しを「先に結論」→「ここがポイント」（本人の依頼・Ondine #2576）
+    lead: 'd13ea81e03648d1a491b22760ba4afd23299f16a', // 2026-11-23 冒頭の見出しを「先に結論」→「ここがポイント」（本人の依頼・Ondine #2576）
   },
   'nagoya-tebasaki': {
     title: '名古屋の手羽先、風来坊と山ちゃんの違い｜8店【2026】｜NAGOYA BITES',
@@ -32,7 +32,7 @@ const FROZEN = {
     title: '名古屋の秋グルメおすすめ10選【2026年版】｜NAGOYA BITES',
     canonical: 'https://nagoya-bites.com/features/nagoya-autumn-2026.html',
     h1: '名古屋の秋おすすめ10選【2026年版】',
-    lead: 'a259f8d9b2dcee38655adc50339f75a350211240',
+    lead: '65dc70fc17b3ba185a8aece644fc90dcbd40b1ce',
   },
   'nagoya-miso-nikomi-udon': {
     title: '名古屋 味噌煮込みうどん完全ガイド｜山本屋本店・総本家の違いと厳選4店【2026年最新】｜NAGOYA BITES',
@@ -58,6 +58,10 @@ function parts(html) {
   const h2 = html.indexOf('<h2', h1s);
   const lead = html.slice(h1s, h2)
     .replace(/<!-- NB_BYLINE_START -->[\s\S]*?<!-- NB_BYLINE_END -->/, '')
+    // 月が替わると自動で変わる欄（季節の一言・「ここがポイント」の店の行）は冒頭の固定に数えない。
+    // 数えると月次の店の入れ替えで本番のビルドが止まる（2026-12-01〜02 に発生・Ondine #3014）。見出しと地の文は数える
+    .replace(/<!-- SEASONAL_NOTE_START -->[\s\S]*?<!-- SEASONAL_NOTE_END -->/g, '')
+    .replace(/<!-- NB_CONCLUSION:START -->[\s\S]*?<!-- NB_CONCLUSION:END -->/g, (b) => b.replace(/<li>[\s\S]*?<\/li>/g, ''))
     .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   return { title, canonical, h1, lead: crypto.createHash('sha1').update(lead).digest('hex') };
 }

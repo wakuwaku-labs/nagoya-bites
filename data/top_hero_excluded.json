@@ -1,6 +1,6 @@
 {
-  "_comment": "トップの1画面目の大きな写真・小さな行の写真、ジャーナル一覧（journal/index.html）の各行の写真にしない写真（目で見て外したもの）。写真の番号（P000000000）か記事の slug で照合する。scripts/build_journal_index.js が読む。新しい記事の写真を目で見て、店のロゴ・文字・看板・販促が主役ならここに足す（取り繕わない・機械では判定しない）。",
-  "reviewedAt": "2026-11-19",
+  "_comment": "トップの小さな行・カードの写真、ジャーナル一覧（journal/index.html）の各行の写真にしない写真（目で見て外したもの）。写真の番号（P000000000）か記事の slug で照合する（slug は顔の写真だけに効く。本文の写真を外すときは slug を書かず article に記事名を書く）。トップの大きな写真は data/top_hero_approved.json で選ぶ。scripts/build_journal_index.js が読む。新しい記事の写真を目で見て、店のロゴ・文字・看板・販促が主役ならここに足す（取り繕わない・機械では判定しない）。",
+  "reviewedAt": "2026-12-02",
   "excluded": [
     {
       "photo": "P037623369",
@@ -91,6 +91,91 @@
       "photo": "P051456248",
       "slug": "2026-10-20-otoshi-refuse-sakae-cowcow",
       "reason": "店のロゴの文字が大きい（2026-10-19 の記事と同じ写真）（ジャーナル一覧の検査 2026-11-19）"
+    },
+    {
+      "photo": "P047303544",
+      "article": "2026-12-02-fushimi-marunouchi-udon-kishimen-soba-lunch-5",
+      "reason": "店名のロゴを重ねた寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P050279772",
+      "slug": "2026-12-01-kanayama-bonenkai-nonsmoking-izakaya-5",
+      "reason": "「全席完全個室」の文字が全面の寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P036974788",
+      "article": "2026-12-01-kanayama-bonenkai-nonsmoking-izakaya-5",
+      "reason": "店のロゴが写真の中心（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P013756869",
+      "article": "2026-11-28-kakuozan-weekend-cafe-sweets-5",
+      "reason": "文字が主役のポスター（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P047380209",
+      "slug": "2026-11-27-ozone-bonenkai-izakaya-5",
+      "reason": "店名のロゴを重ねた寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P035339739",
+      "article": "2026-11-27-ozone-bonenkai-izakaya-5",
+      "reason": "文字が主役の販促画像（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P046546962",
+      "article": "2026-11-26-hisaya-odori-bonenkai-nonsmoking-izakaya-5",
+      "reason": "店名のロゴを重ねた寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P047689603",
+      "article": "2026-11-25-osu-world-food-lunch-5",
+      "reason": "店のロゴが写真の中心（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P049354833",
+      "article": "2026-11-24-kanayama-bonenkai-izakaya-5",
+      "reason": "店のロゴを重ねた写真（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P022667062",
+      "article": "2026-11-22-sakae-date-seat-counter-sofa-private-4",
+      "reason": "店名の文字が主役の寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P028827506",
+      "article": "2026-11-21-meieki-nabe-motsunabe-hinabe-5",
+      "reason": "店のロゴが写真の中心（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P034839552",
+      "slug": "2026-11-20-fushimi-aoi-saba-bonenkai-private-room",
+      "reason": "店のロゴを重ねた寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P047359887",
+      "slug": "2026-11-19-nagoya-izakaya-bonenkai-year-end-surcharge",
+      "reason": "店名のロゴが写真の中心（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P049386254",
+      "article": "2026-11-19-nagoya-izakaya-bonenkai-year-end-surcharge",
+      "reason": "店のロゴを重ねた寄せ集め（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P050739950",
+      "article": "2026-11-18-nagoya-bonenkai-cancel-fee-izakaya-4",
+      "reason": "店のロゴが写真の中心（2026-12-02 の目視）"
+    },
+    {
+      "photo": "P042452932",
+      "article": "2026-12-01-kanayama-bonenkai-nonsmoking-izakaya-5",
+      "reason": "店名の文字を重ねた合成写真（吟醸マグロ）"
+    },
+    {
+      "photo": "P036974788",
+      "article": "2026-12-01-kanayama-bonenkai-nonsmoking-izakaya-5",
+      "reason": "店のロゴが中央にある寄せ集め（かえる九八郎）"
     }
   ]
 }

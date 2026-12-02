@@ -1,0 +1,37 @@
+{
+  "_comment": "トップの1画面目の大きな写真の正本（判断の記録 0086・Ondine #3014）。ここにある「目で見て合格した写真」だけを、scripts/build_journal_index.js が日替わりで出す。足すとき: 記事のページに載っているホットペッパー公式写真で、料理が主役・明るい・文字やロゴが無い・横長（16:9 とスマホの 2:1）に切れても料理が分かる・元の幅 960px 以上のものを目で選び、写真の番号・記事の slug・店名・理由を書いて node scripts/measure_hotpepper_photo_sizes.js → node scripts/build_journal_index.js。季節の写真は until（YYYY-MM-DD・その日まで）を書く。終わった催しの記事は載せない。",
+  "reviewedAt": "2026-12-02",
+  "approved": [
+    {
+      "photo": "P051132032",
+      "slug": "2026-11-21-meieki-nabe-motsunabe-hinabe-5",
+      "store": "和牛鍋牛スタイル",
+      "reason": "鍋の具と肉の皿が並ぶ卓。明るく文字が無い",
+      "until": "2027-03-15"
+    },
+    {
+      "photo": "P051513384",
+      "slug": "2026-11-23-imaike-solo-izakaya-5",
+      "store": "天ぷらスタンド KITSUNE キツネ 今池店",
+      "reason": "揚げたての天ぷらの寄り。文字が無い"
+    },
+    {
+      "photo": "P038716468",
+      "slug": "2026-11-28-kakuozan-weekend-cafe-sweets-5",
+      "store": "手づくりおはぎ ぐらんま",
+      "reason": "白地におはぎ5つ。明るく文字が無い"
+    },
+    {
+      "photo": "P010597595",
+      "slug": "2026-11-30-meieki-ramen-taiwan-vietcong-tantan-5",
+      "store": "想吃担担面 シャンツーダンダンミェン 名駅南店",
+      "reason": "担担麺の寄り。文字が無い"
+    },
+    {
+      "photo": "P047939608",
+      "slug": "2026-09-23-meieki-izakaya-morning-minimum-wage",
+      "store": "おむすび処 糀太郎",
+      "reason": "おむすびと小鉢の膳。文字が無い"
+    }
+  ]
+}
