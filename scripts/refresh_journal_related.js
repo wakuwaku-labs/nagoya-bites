@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * journal/2026-*.html の <div class="related"> を「直近3本の他journal + ナビリンク」に書き換える。
+ * journal/2026-*.html の <div class="related"> を「関連する他journal 3本 + ナビリンク」に書き換える。
  * 各記事の <h1 class="art-title"> から <em> を剥いだ表示用タイトルを抽出して使う。
  * _template.html / index.html / feed.* は対象外。
  *
@@ -79,25 +79,35 @@ function hubSlugFor(topic) {
   return hasOwnHubs(topic.slug) ? topic.slug : (topic.group || topic.slug);
 }
 
+// 関連記事3本の選び方（docs/decisions/0087-journal-related-links-by-relevance）。
+//   1. 関連の強い順: 同じ話題（2点）＋同じエリア（1点）
+//   2. 同点は、その記事の次に古い記事から順（一番古い記事の次は最新に戻る）
+// 同点を「新しい順」にすると最新の数本にリンクが集中し、大半の記事がどこからもリンクされなくなる。
+// posts は新しい順。postsMeta に無い記事（題名が取れない・転送・noindex）は候補にしない。
+function pickRelated(currentFile, posts, postsMeta, count = 3) {
+  const current = postsMeta[currentFile] || {};
+  const at = posts.indexOf(currentFile);
+  const n = posts.length;
+  return posts
+    .map((f, i) => ({ f, meta: postsMeta[f], distance: (i - at + n) % n }))
+    .filter(c => c.f !== currentFile && c.meta && !c.meta.hidden)
+    .map(c => {
+      const sameTopic = [...(current.topics || [])].some(t => c.meta.topics && c.meta.topics.has(t));
+      const sameArea = !!current.area && current.area === c.meta.area;
+      return { ...c, score: (sameTopic ? 2 : 0) + (sameArea ? 1 : 0) };
+    })
+    .sort((a, b) => b.score - a.score || a.distance - b.distance)
+    .slice(0, count)
+    .map(c => c.f);
+}
+
+// 転送ページ・noindex の記事は、リンク先の候補にしない
+function isHidden(html) {
+  return /<meta\s+http-equiv=["']refresh["']/i.test(html) || /<meta\s+name=["']robots["'][^>]*noindex/i.test(html);
+}
+
 function buildRelatedHtml(currentFile, posts, postsMeta) {
-  // 同トピック優先: 現記事の TOPIC slugs と1つでも重なる他記事を前に並べる
-  // （重なりがゼロなら直近順のまま・退行なし）
-  const currentTopics = (postsMeta[currentFile] && postsMeta[currentFile].topics) || new Set();
-  const candidates = posts.filter(f => f !== currentFile);
-  let topicFirst, rest;
-  if (currentTopics.size > 0) {
-    topicFirst = candidates.filter(f => {
-      const t = postsMeta[f] && postsMeta[f].topics;
-      if (!t || t.size === 0) return false;
-      for (const s of currentTopics) { if (t.has(s)) return true; }
-      return false;
-    });
-    rest = candidates.filter(f => !topicFirst.includes(f));
-  } else {
-    topicFirst = [];
-    rest = candidates;
-  }
-  const others = [...topicFirst, ...rest].slice(0, 3);
+  const others = pickRelated(currentFile, posts, postsMeta);
   const lines = [];
   lines.push('<div class="related">');
   lines.push('  <p class="related-title">関連記事</p>');
@@ -189,7 +199,9 @@ function main() {
   for (const f of posts) {
     const html = fs.readFileSync(path.join(JOURNAL_DIR, f), 'utf8');
     const title = extractTitle(html);
-    if (title) postsMeta[f] = { title, topics: matchAllTopicSlugs(title) };
+    if (title) {
+      postsMeta[f] = { title, topics: matchAllTopicSlugs(title), area: detectArticleArea(f, title, POLICY), hidden: isHidden(html) };
+    }
   }
   console.log(`Found ${posts.length} posts`);
   let changed = 0;
@@ -235,4 +247,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = { TOPIC_FEATURES, matchTopicFeature, matchAllTopicSlugs, hasOwnHubs, hubSlugFor, buildRelatedHtml };
+module.exports = { TOPIC_FEATURES, matchTopicFeature, matchAllTopicSlugs, hasOwnHubs, hubSlugFor, pickRelated, isHidden, buildRelatedHtml };
