@@ -10053,7 +10053,10 @@
     "title": "OYSTER BAR 酒肆石花 （しゅしせっか）のご予約 - 久屋大通/オイスターバー | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:41:54.828Z"
+    "checkedAt": "2026-09-20T13:41:54.828Z",
+    "lastAttemptAt": "2026-12-03T23:49:45.095Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "1414ab6f37e19769a44fdf75f56a3700": {
     "ok": true,
@@ -10068,7 +10071,10 @@
     "title": "幸せの天才 - 伏見/居酒屋 | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:41:56.807Z"
+    "checkedAt": "2026-09-20T13:41:56.807Z",
+    "lastAttemptAt": "2026-12-03T23:49:50.956Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "069bbdd298c28c64249b59a09c8f78ba": {
     "ok": true,
@@ -130523,5 +130529,35 @@
     "kind": "tabelog",
     "area": "名古屋（名古屋駅/西区/中村区）",
     "checkedAt": "2026-12-03T23:35:16.892Z"
+  },
+  "eaf62f3e56bc994bb650fa3e5f92ed92": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230105/23072223/",
+    "storeName": "le Lotus（ロテュス）",
+    "kind": "tabelog",
+    "area": "愛知県名古屋市東区",
+    "checkedAt": "2026-12-03T23:49:29.025Z"
+  },
+  "5f7fb82c166a9bb07374d99cabf60971": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230103/23088718/",
+    "storeName": "瓦町久屋 浮世ばなれ",
+    "kind": "tabelog",
+    "area": "愛知県名古屋市中区",
+    "checkedAt": "2026-12-03T23:49:34.532Z"
+  },
+  "f68dbbea5b2833d64c374f27f3e21303": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230101/23000411/",
+    "storeName": "大甚 本店",
+    "kind": "tabelog",
+    "area": "愛知県名古屋市中区",
+    "checkedAt": "2026-12-03T23:49:40.242Z"
   }
 }
