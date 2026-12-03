@@ -9987,7 +9987,10 @@
     "title": "熊谷とあかぼしのご予約 - 伏見/創作料理 | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:41:45.711Z"
+    "checkedAt": "2026-09-20T13:41:45.711Z",
+    "lastAttemptAt": "2026-12-03T23:35:21.038Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "89a1d6cf0faa3db70d50afa7f9aee692": {
     "ok": true,
@@ -10017,7 +10020,10 @@
     "title": "ピッツェリア クアラントゥーノ （PIZZERIA QUARANTUNO 41）のご予約 - 新栄町/ピザ | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:41:49.999Z"
+    "checkedAt": "2026-09-20T13:41:49.999Z",
+    "lastAttemptAt": "2026-12-03T23:35:26.413Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "9adba628b4e4fdf335305a73bdf08483": {
     "ok": false,
@@ -130487,5 +130493,35 @@
     "kind": "hotpepper",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
     "checkedAt": "2026-12-03T19:35:27.572Z"
+  },
+  "f4f00bcdafbacd05c39bbf233bff6f47": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230103/23076818/",
+    "storeName": "欧州料理 VIVI ビビ 栄",
+    "kind": "tabelog",
+    "area": "栄(ミナミ)/矢場町/大須/上前津",
+    "checkedAt": "2026-12-03T23:35:06.098Z"
+  },
+  "c04fb48025aa2abf868ad3153ad97c1f": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230101/23093248/",
+    "storeName": "COLORS 366 カラーズサンロクロク 納屋橋",
+    "kind": "tabelog",
+    "area": "名古屋（名古屋駅/西区/中村区）",
+    "checkedAt": "2026-12-03T23:35:11.117Z"
+  },
+  "0f6a1fc2aef5d2c8031a4885353d072e": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230101/23064950/",
+    "storeName": "メラキキッチン 名駅店",
+    "kind": "tabelog",
+    "area": "名古屋（名古屋駅/西区/中村区）",
+    "checkedAt": "2026-12-03T23:35:16.892Z"
   }
 }
