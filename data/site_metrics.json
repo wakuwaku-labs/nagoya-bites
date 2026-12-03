@@ -1,76 +1,76 @@
 {
-  "generatedAt": "2026-12-02T19:26:08.616Z",
+  "generatedAt": "2026-12-03T19:20:30.531Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3538,
-    "pageViews": 5148,
-    "sessions": 3991,
-    "avgSessionDuration": 131.4,
-    "bounceRate": 0.279,
-    "pagesPerSession": 1.29
+    "activeUsers": 3569,
+    "pageViews": 5189,
+    "sessions": 3996,
+    "avgSessionDuration": 131.9,
+    "bounceRate": 0.282,
+    "pagesPerSession": 1.3
   },
   "dailyReference": {
-    "date": "2026-12-01",
-    "sessions": 158,
-    "bounceRate": 0.31,
-    "pageViews": 178
+    "date": "2026-12-02",
+    "sessions": 162,
+    "bounceRate": 0.272,
+    "pageViews": 207
   },
   "channels": {
     "sessions": {
-      "organic": 3434,
-      "direct": 282,
-      "social": 46,
-      "ai_assistant": 192,
-      "referral": 56,
+      "organic": 3492,
+      "direct": 293,
+      "social": 41,
+      "ai_assistant": 180,
+      "referral": 53,
       "paid": 0,
-      "other": 8
+      "other": 4
     },
     "pct": {
-      "organic": 85.5,
-      "direct": 7,
-      "social": 1.1,
-      "ai_assistant": 4.8,
-      "referral": 1.4,
+      "organic": 85.9,
+      "direct": 7.2,
+      "social": 1,
+      "ai_assistant": 4.4,
+      "referral": 1.3,
       "paid": 0,
-      "other": 0.2
+      "other": 0.1
     }
   },
   "sourceBreakdown": [
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1629
+      "sessions": 1653
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1009
+      "sessions": 1035
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 757
+      "sessions": 767
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 255
+      "sessions": 256
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 109
+      "sessions": 102
     },
     {
       "source": "openai",
       "medium": "organic",
-      "sessions": 70
+      "sessions": 65
     },
     {
       "source": "duckduckgo",
       "medium": "organic",
-      "sessions": 32
+      "sessions": 29
     },
     {
       "source": "service.smt.docomo.ne.jp",
@@ -78,24 +78,29 @@
       "sessions": 27
     },
     {
+      "source": "trend_today",
+      "medium": "(not set)",
+      "sessions": 20
+    },
+    {
       "source": "note",
       "medium": "social",
-      "sessions": 19
+      "sessions": 15
     },
     {
       "source": "x",
       "medium": "social",
-      "sessions": 13
-    },
-    {
-      "source": "trend_today",
-      "medium": "(not set)",
       "sessions": 11
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 9
+      "sessions": 10
+    },
+    {
+      "source": "ecosia.org",
+      "medium": "organic",
+      "sessions": 8
     },
     {
       "source": "gemini.google.com",
@@ -108,24 +113,14 @@
       "sessions": 8
     },
     {
-      "source": "trend_today",
-      "medium": "",
-      "sessions": 8
+      "source": "l.instagram.com",
+      "medium": "referral",
+      "sessions": 5
     },
     {
       "source": "cn.bing.com",
       "medium": "referral",
-      "sessions": 7
-    },
-    {
-      "source": "ecosia.org",
-      "medium": "organic",
-      "sessions": 7
-    },
-    {
-      "source": "l.instagram.com",
-      "medium": "referral",
-      "sessions": 5
+      "sessions": 4
     },
     {
       "source": "openai",
@@ -138,7 +133,17 @@
       "sessions": 4
     },
     {
+      "source": "trend_today",
+      "medium": "",
+      "sessions": 4
+    },
+    {
       "source": "aocr.org",
+      "medium": "referral",
+      "sessions": 3
+    },
+    {
+      "source": "facebook.com",
       "medium": "referral",
       "sessions": 3
     },
@@ -146,11 +151,6 @@
       "source": "history",
       "medium": "(not set)",
       "sessions": 3
-    },
-    {
-      "source": "facebook.com",
-      "medium": "referral",
-      "sessions": 2
     },
     {
       "source": "hk.search.yahoo.com",
@@ -226,53 +226,53 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 435,
-      "sessions": 406
+      "pageViews": 433,
+      "sessions": 401
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 186,
-      "sessions": 191
+      "pageViews": 199,
+      "sessions": 203
     },
     {
       "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
-      "pageViews": 178,
-      "sessions": 169
+      "pageViews": 180,
+      "sessions": 171
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 124,
-      "sessions": 120
+      "pageViews": 122,
+      "sessions": 118
     },
     {
-      "path": "/features/nagoya-tebasaki.html",
+      "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
       "pageViews": 106,
-      "sessions": 109
+      "sessions": 102
     }
   ],
   "cta": {
-    "outboundClicks": 422,
-    "ctaClickRate": 10.6,
+    "outboundClicks": 417,
+    "ctaClickRate": 10.4,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 174
+        "clicks": 165
       },
       {
         "domain": "www.google.com",
-        "clicks": 137
+        "clicks": 141
       },
       {
         "domain": "tabelog.com",
         "clicks": 43
       },
       {
-        "domain": "prtimes.jp",
-        "clicks": 22
+        "domain": "www.instagram.com",
+        "clicks": 23
       },
       {
-        "domain": "www.instagram.com",
-        "clicks": 22
+        "domain": "prtimes.jp",
+        "clicks": 21
       },
       {
         "domain": "maps.google.com",
@@ -317,17 +317,17 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 313,
-      "direct": 44,
-      "social": 9,
-      "ai_assistant": 46,
+      "organic": 312,
+      "direct": 46,
+      "social": 8,
+      "ai_assistant": 41,
       "referral": 10,
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 9.1,
-    "ctaClickRate_direct": 15.6,
-    "ctaClickRate_social": 19.6,
+    "ctaClickRate_organic": 8.9,
+    "ctaClickRate_direct": 15.7,
+    "ctaClickRate_social": 19.5,
     "byPage": [
       {
         "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
@@ -335,14 +335,14 @@
       },
       {
         "path": "/stores/J004090251.html",
-        "clicks": 22
+        "clicks": 23
       },
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-        "clicks": 20
+        "clicks": 18
       },
       {
-        "path": "/features/nagoya-hitsumabushi.html",
+        "path": "/features/nagoya-miso-nikomi-udon.html",
         "clicks": 11
       },
       {
@@ -350,7 +350,7 @@
         "clicks": 10
       },
       {
-        "path": "/features/nagoya-miso-nikomi-udon.html",
+        "path": "/features/nagoya-hitsumabushi.html",
         "clicks": 8
       },
       {
@@ -359,6 +359,10 @@
       },
       {
         "path": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
+        "clicks": 8
+      },
+      {
+        "path": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
         "clicks": 7
       },
       {
@@ -366,24 +370,12 @@
         "clicks": 7
       },
       {
+        "path": "/stores/J004026266.html",
+        "clicks": 7
+      },
+      {
         "path": "/journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html",
         "clicks": 6
-      },
-      {
-        "path": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
-        "clicks": 6
-      },
-      {
-        "path": "/stores/J004026266.html",
-        "clicks": 6
-      },
-      {
-        "path": "/features/nagoya-solo-dining.html",
-        "clicks": 5
-      },
-      {
-        "path": "/stores/J004698880.html",
-        "clicks": 5
       },
       {
         "path": "/",
@@ -391,6 +383,10 @@
       },
       {
         "path": "/features/nagoya-kaoawase-washoku.html",
+        "clicks": 4
+      },
+      {
+        "path": "/features/nagoya-solo-dining.html",
         "clicks": 4
       },
       {
@@ -430,10 +426,6 @@
         "clicks": 3
       },
       {
-        "path": "/stores/J003624222.html",
-        "clicks": 3
-      },
-      {
         "path": "/stores/J003648049.html",
         "clicks": 3
       },
@@ -448,6 +440,14 @@
       {
         "path": "/stores/J003985252.html",
         "clicks": 3
+      },
+      {
+        "path": "/stores/J004090514.html",
+        "clicks": 3
+      },
+      {
+        "path": "/stores/J004510147.html",
+        "clicks": 3
       }
     ],
     "byPageDomain": [
@@ -459,17 +459,12 @@
       {
         "path": "/stores/J004090251.html",
         "domain": "www.google.com",
-        "clicks": 22
+        "clicks": 23
       },
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
         "domain": "prtimes.jp",
-        "clicks": 18
-      },
-      {
-        "path": "/features/nagoya-hitsumabushi.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 11
+        "clicks": 17
       },
       {
         "path": "/stores/J004661287.html",
@@ -477,13 +472,23 @@
         "clicks": 9
       },
       {
+        "path": "/features/nagoya-hitsumabushi.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 8
+      },
+      {
+        "path": "/features/nagoya-miso-nikomi-udon.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 6
+      },
+      {
         "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
         "domain": "www.instagram.com",
         "clicks": 6
       },
       {
-        "path": "/features/nagoya-solo-dining.html",
-        "domain": "www.hotpepper.jp",
+        "path": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
+        "domain": "www.google.com",
         "clicks": 5
       },
       {
@@ -497,13 +502,13 @@
         "clicks": 4
       },
       {
-        "path": "/journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html",
-        "domain": "prtimes.jp",
+        "path": "/features/nagoya-solo-dining.html",
+        "domain": "www.hotpepper.jp",
         "clicks": 4
       },
       {
-        "path": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
-        "domain": "www.google.com",
+        "path": "/journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html",
+        "domain": "prtimes.jp",
         "clicks": 4
       },
       {
@@ -515,11 +520,6 @@
         "path": "/stores/J004612794.html",
         "domain": "www.hotpepper.jp",
         "clicks": 4
-      },
-      {
-        "path": "/features/nagoya-miso-nikomi-udon.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 3
       },
       {
         "path": "/features/nagoya-miso-nikomi-udon.html",
@@ -547,6 +547,11 @@
         "clicks": 3
       },
       {
+        "path": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
+        "domain": "www.instagram.com",
+        "clicks": 3
+      },
+      {
         "path": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
         "domain": "www.instagram.com",
         "clicks": 3
@@ -562,17 +567,7 @@
         "clicks": 3
       },
       {
-        "path": "/stores/J003624222.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 3
-      },
-      {
         "path": "/stores/J003984968.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004698880.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
       },
@@ -583,11 +578,6 @@
       },
       {
         "path": "/stores/J004723894.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/area/sakae/izakaya-nomihodai.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
       },
@@ -647,11 +637,6 @@
         "clicks": 2
       },
       {
-        "path": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
-        "domain": "www.instagram.com",
-        "clicks": 2
-      },
-      {
         "path": "/journal/2026-11-05-sakae-teiban-tune-aozakana-izakaya.html",
         "domain": "www.google.com",
         "clicks": 2
@@ -702,6 +687,11 @@
         "clicks": 2
       },
       {
+        "path": "/stores/J003624222.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 2
+      },
+      {
         "path": "/stores/J003671888.html",
         "domain": "www.hotpepper.jp",
         "clicks": 2
@@ -714,6 +704,11 @@
       {
         "path": "/stores/J003985252.html",
         "domain": "www.hotpepper.jp",
+        "clicks": 2
+      },
+      {
+        "path": "/stores/J004026266.html",
+        "domain": "www.google.com",
         "clicks": 2
       },
       {
@@ -758,7 +753,7 @@
       },
       {
         "path": "/stores/J004698880.html",
-        "domain": "tabelog.com",
+        "domain": "www.hotpepper.jp",
         "clicks": 2
       },
       {
@@ -783,11 +778,6 @@
       },
       {
         "path": "/features/nagoya-meieki-business-dinner.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 1
-      },
-      {
-        "path": "/features/nagoya-tebasaki.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
       },
@@ -862,11 +852,6 @@
         "clicks": 1
       },
       {
-        "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-        "domain": "www.google.com",
-        "clicks": 1
-      },
-      {
         "path": "/journal/2026-11-05-sakae-teiban-tune-aozakana-izakaya.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
@@ -892,11 +877,6 @@
         "clicks": 1
       },
       {
-        "path": "/stores/J000027413.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 1
-      },
-      {
         "path": "/stores/J000107620.html",
         "domain": "tabelog.com",
         "clicks": 1
@@ -919,6 +899,11 @@
       {
         "path": "/stores/J000402235.html",
         "domain": "www.hotpepper.jp",
+        "clicks": 1
+      },
+      {
+        "path": "/stores/J000635593.html",
+        "domain": "www.google.com",
         "clicks": 1
       },
       {
@@ -950,23 +935,38 @@
         "path": "/stores/J000767835.html",
         "domain": "tabelog.com",
         "clicks": 1
+      },
+      {
+        "path": "/stores/J000767835.html",
+        "domain": "www.google.com",
+        "clicks": 1
+      },
+      {
+        "path": "/stores/J000796477.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 1
+      },
+      {
+        "path": "/stores/J000980343.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 1
       }
     ],
     "reservationClicksByPage": [
       {
         "path": "/features/nagoya-hitsumabushi.html",
-        "clicks": 11
+        "clicks": 8
       },
       {
-        "path": "/features/nagoya-solo-dining.html",
-        "clicks": 5
-      },
-      {
-        "path": "/stores/J004698880.html",
-        "clicks": 5
+        "path": "/features/nagoya-miso-nikomi-udon.html",
+        "clicks": 6
       },
       {
         "path": "/features/nagoya-kaoawase-washoku.html",
+        "clicks": 4
+      },
+      {
+        "path": "/features/nagoya-solo-dining.html",
         "clicks": 4
       },
       {
@@ -982,19 +982,11 @@
         "clicks": 4
       },
       {
-        "path": "/features/nagoya-miso-nikomi-udon.html",
-        "clicks": 3
-      },
-      {
         "path": "/features/nagoya-winter-2026.html",
         "clicks": 3
       },
       {
         "path": "/journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J003624222.html",
         "clicks": 3
       },
       {
@@ -1007,10 +999,6 @@
       },
       {
         "path": "/stores/J004723894.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/area/sakae/izakaya-nomihodai.html",
         "clicks": 3
       },
       {
@@ -1054,6 +1042,10 @@
         "clicks": 2
       },
       {
+        "path": "/stores/J003624222.html",
+        "clicks": 2
+      },
+      {
         "path": "/stores/J003671888.html",
         "clicks": 2
       },
@@ -1090,6 +1082,10 @@
         "clicks": 2
       },
       {
+        "path": "/stores/J004698880.html",
+        "clicks": 2
+      },
+      {
         "path": "/stores/J004698973.html",
         "clicks": 2
       },
@@ -1103,10 +1099,6 @@
       },
       {
         "path": "/features/nagoya-meieki-business-dinner.html",
-        "clicks": 1
-      },
-      {
-        "path": "/features/nagoya-tebasaki.html",
         "clicks": 1
       },
       {
@@ -1135,10 +1127,6 @@
       },
       {
         "path": "/stores/J000024933.html",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000027413.html",
         "clicks": 1
       },
       {
@@ -1176,16 +1164,24 @@
       {
         "path": "/stores/J000767835.html",
         "clicks": 1
+      },
+      {
+        "path": "/stores/J000796477.html",
+        "clicks": 1
+      },
+      {
+        "path": "/stores/J000980343.html",
+        "clicks": 1
       }
     ],
-    "reservationClicks": 124,
+    "reservationClicks": 116,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 46,
-      "reservationOutbound": 49,
-      "naiveSum": 95,
-      "deduped": 49,
-      "overlap": 46,
+      "ctaEvents": 47,
+      "reservationOutbound": 50,
+      "naiveSum": 97,
+      "deduped": 50,
+      "overlap": 47,
       "bySite": [
         {
           "site": "hotpepper.jp",
@@ -1195,16 +1191,16 @@
         },
         {
           "site": "tabelog.com",
-          "cta": 10,
-          "outbound": 12,
-          "deduped": 12
+          "cta": 11,
+          "outbound": 13,
+          "deduped": 13
         }
       ]
     }
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3538,
+    "value": 3569,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
