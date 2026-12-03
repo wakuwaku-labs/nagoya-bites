@@ -974,25 +974,76 @@
     }
    ],
    "next_due": "2026-12-15"
+  },
+  "journal/2026-06-14-yoroniku-nagoya-haera.html": {
+   "last_checked": "2026-12-04",
+   "last_checked_at": "2026-12-03T21:01:31.431Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 22,
+   "verified": 21,
+   "unverifiable": 1,
+   "mismatch": 0,
+   "sources": {
+    "ok": 3,
+    "total": 4
+   },
+   "findings": [],
+   "next_due": "2027-03-03"
+  },
+  "journal/2026-07-27-owarisanso-kurogi.html": {
+   "last_checked": "2026-12-04",
+   "last_checked_at": "2026-12-03T21:01:31.431Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 16,
+   "verified": 12,
+   "unverifiable": 4,
+   "mismatch": 0,
+   "sources": {
+    "ok": 3,
+    "total": 4
+   },
+   "findings": [],
+   "next_due": "2027-03-03"
+  },
+  "features/nagoya-morning.html": {
+   "last_checked": "2026-12-04",
+   "last_checked_at": "2026-12-03T21:01:31.431Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 21,
+   "verified": 0,
+   "unverifiable": 21,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-18"
   }
  },
  "summary": {
-  "overdue": 174,
+  "overdue": 171,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 174,
-  "oldest_overdue_legacy_days": 210,
-  "due_total": 177,
+  "overdue_legacy": 171,
+  "oldest_overdue_legacy_days": 211,
+  "due_total": 174,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-03",
-  "at": "2026-12-02T16:43:52.563Z",
+  "date": "2026-12-04",
+  "at": "2026-12-03T21:01:31.431Z",
   "mode": "record",
-  "due": 177,
+  "due": 174,
   "processed": 3,
-  "alerts": 1,
+  "alerts": 0,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
