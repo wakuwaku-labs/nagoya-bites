@@ -1,4 +1,4 @@
-status: in_progress
+status: done
 
 # 伸びている検索語の記事を3本足す（Ondine #3112）
 
@@ -12,7 +12,7 @@ status: in_progress
 記事3本の作成・検査・試験（2402件 pass）。
 
 ## 次にやること
-合流 → build.yml の成功と本番の確認 → report / done。
+なし（2026-12-04 合流 511d6b46ca・本番で3本の表示を確認・#3112 に report）。効果の判定は 2027-01-01 に事業責任者。
 
 ## 試したが駄目だったこと
 なし
