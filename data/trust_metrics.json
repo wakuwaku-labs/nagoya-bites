@@ -1,18 +1,18 @@
 {
  "_README": "S7-1 信頼の指標（scripts/trust_metrics.js が毎日作る。週のレポート GAS が読む）。設定は data/trust_metrics_policy.json。history は7日ごとの記録（悪化の見張りが前の週と比べるのに使う）。",
- "date": "2026-12-03",
- "generated_at": "2026-12-02T17:02:27.582Z",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-03T21:11:14.169Z",
  "policy_version": 1,
  "indicators": {
   "evidence_rate": {
-   "value": 0.8352,
-   "numerator": 1272,
-   "denominator": 1523,
-   "measured_articles": 53,
+   "value": 0.8249,
+   "numerator": 1305,
+   "denominator": 1582,
+   "measured_articles": 56,
    "public_articles": 281,
-   "article_mean": 0.7696,
+   "article_mean": 0.7588,
    "mismatch_facts": 6,
-   "facts_per_article": 28.7,
+   "facts_per_article": 28.3,
    "note": "台帳のある記事だけ。台帳の無い記事は数えていない（measured_articles が数えた本数）"
   },
   "unconfirmed_disclosure_rate": {
@@ -24,7 +24,7 @@
    "recent": {
     "days": 30,
     "numerator": 0,
-    "denominator": 30,
+    "denominator": 29,
     "value": 0
    },
    "note": "「確認できなかったこと」の札または見出しがある記事。全項目を確認できた記事も「なし」になる（計画 1-7 の数え方のまま）"
@@ -32,18 +32,18 @@
   "misinformation_rate": {
    "value": 0,
    "numerator": 0,
-   "denominator": 90,
-   "measured_articles": 90,
+   "denominator": 89,
+   "measured_articles": 89,
    "public_articles": 201,
    "window_days": 90,
    "events_in_window": 0,
    "note": "公開から90日以内のジャーナル記事のうち、訂正・取り下げの記録がある記事。events_in_window は直近90日に訂正・取り下げの記録がついた記事の本数（古い記事の見直しで見つけたものも入る）。特集は訂正の台帳が無く対象外"
   },
   "freshness_rate": {
-   "value": 0.1558,
-   "numerator": 12,
-   "denominator": 77,
-   "measured_articles": 77,
+   "value": 0.1772,
+   "numerator": 14,
+   "denominator": 79,
+   "measured_articles": 79,
    "public_articles": 279,
    "window_days": 90,
    "no_confirm_date": 65,
@@ -67,8 +67,8 @@
   "articles": 281,
   "total": 9010,
   "per_article_avg": 32.1,
-  "ledger_facts": 1523,
-  "ledger_articles": 53,
+  "ledger_facts": 1582,
+  "ledger_articles": 56,
   "note": "数字・日付・価格を含む文の数（記事の本文から機械で取り出す。台帳の事実の文とは別の数え方で、記事ごとの増減を見る）"
  },
  "reader_voice": {
@@ -80,21 +80,21 @@
  },
  "recheck": {
   "last_run": {
-   "date": "2026-12-03",
-   "at": "2026-12-02T16:43:52.563Z",
+   "date": "2026-12-04",
+   "at": "2026-12-03T21:01:31.431Z",
    "mode": "record",
-   "due": 177,
+   "due": 174,
    "processed": 3,
-   "alerts": 1,
+   "alerts": 0,
    "applied": 0
   },
   "summary": {
-   "overdue": 174,
+   "overdue": 171,
    "overdue_ledger": 0,
    "oldest_overdue_ledger_days": 0,
-   "overdue_legacy": 174,
-   "oldest_overdue_legacy_days": 210,
-   "due_total": 177,
+   "overdue_legacy": 171,
+   "oldest_overdue_legacy_days": 211,
+   "due_total": 174,
    "no_base_date": 3,
    "pending_findings": 0
   }
