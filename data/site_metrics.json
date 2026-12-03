@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T19:20:30.531Z",
+  "generatedAt": "2026-12-03T23:25:53.587Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3569,
-    "pageViews": 5189,
-    "sessions": 3996,
-    "avgSessionDuration": 131.9,
-    "bounceRate": 0.282,
+    "activeUsers": 3579,
+    "pageViews": 5208,
+    "sessions": 4008,
+    "avgSessionDuration": 131.8,
+    "bounceRate": 0.281,
     "pagesPerSession": 1.3
   },
   "dailyReference": {
@@ -18,16 +18,16 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3492,
+      "organic": 3506,
       "direct": 293,
-      "social": 41,
+      "social": 42,
       "ai_assistant": 180,
       "referral": 53,
       "paid": 0,
       "other": 4
     },
     "pct": {
-      "organic": 85.9,
+      "organic": 86,
       "direct": 7.2,
       "social": 1,
       "ai_assistant": 4.4,
@@ -40,17 +40,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1653
+      "sessions": 1659
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1035
+      "sessions": 1038
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 767
+      "sessions": 772
     },
     {
       "source": "(direct)",
@@ -90,7 +90,7 @@
     {
       "source": "x",
       "medium": "social",
-      "sessions": 11
+      "sessions": 12
     },
     {
       "source": "(not set)",
@@ -246,33 +246,33 @@
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-      "pageViews": 106,
-      "sessions": 102
+      "pageViews": 108,
+      "sessions": 104
     }
   ],
   "cta": {
-    "outboundClicks": 417,
-    "ctaClickRate": 10.4,
+    "outboundClicks": 422,
+    "ctaClickRate": 10.5,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 165
+        "clicks": 166
       },
       {
         "domain": "www.google.com",
-        "clicks": 141
+        "clicks": 142
       },
       {
         "domain": "tabelog.com",
         "clicks": 43
       },
       {
-        "domain": "www.instagram.com",
+        "domain": "prtimes.jp",
         "clicks": 23
       },
       {
-        "domain": "prtimes.jp",
-        "clicks": 21
+        "domain": "www.instagram.com",
+        "clicks": 23
       },
       {
         "domain": "maps.google.com",
@@ -313,21 +313,25 @@
       {
         "domain": "www.pref.aichi.jp",
         "clicks": 1
+      },
+      {
+        "domain": "(unattributed)",
+        "clicks": 1
       }
     ],
     "note": null,
     "byChannel": {
-      "organic": 312,
+      "organic": 316,
       "direct": 46,
-      "social": 8,
+      "social": 9,
       "ai_assistant": 41,
       "referral": 10,
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 8.9,
+    "ctaClickRate_organic": 9,
     "ctaClickRate_direct": 15.7,
-    "ctaClickRate_social": 19.5,
+    "ctaClickRate_social": 21.4,
     "byPage": [
       {
         "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
@@ -339,7 +343,7 @@
       },
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-        "clicks": 18
+        "clicks": 21
       },
       {
         "path": "/features/nagoya-miso-nikomi-udon.html",
@@ -390,6 +394,10 @@
         "clicks": 4
       },
       {
+        "path": "/index.html",
+        "clicks": 4
+      },
+      {
         "path": "/journal/2026-06-17-shinya-eigyo-jorei-to-genba.html",
         "clicks": 4
       },
@@ -403,10 +411,6 @@
       },
       {
         "path": "/features/nagoya-winter-2026.html",
-        "clicks": 3
-      },
-      {
-        "path": "/index.html",
         "clicks": 3
       },
       {
@@ -464,7 +468,7 @@
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
         "domain": "prtimes.jp",
-        "clicks": 17
+        "clicks": 19
       },
       {
         "path": "/stores/J004661287.html",
@@ -802,6 +806,11 @@
         "clicks": 1
       },
       {
+        "path": "/index.html",
+        "domain": "www.tiktok.com",
+        "clicks": 1
+      },
+      {
         "path": "/journal/2026-06-08-uonotana-sushi-marunouchi.html",
         "domain": "maps.google.com",
         "clicks": 1
@@ -849,6 +858,11 @@
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
         "domain": "tabelog.com",
+        "clicks": 1
+      },
+      {
+        "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
+        "domain": "www.google.com",
         "clicks": 1
       },
       {
@@ -912,6 +926,11 @@
         "clicks": 1
       },
       {
+        "path": "/stores/J000657396.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000723407.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
@@ -934,21 +953,6 @@
       {
         "path": "/stores/J000767835.html",
         "domain": "tabelog.com",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000767835.html",
-        "domain": "www.google.com",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000796477.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000980343.html",
-        "domain": "www.hotpepper.jp",
         "clicks": 1
       }
     ],
@@ -1150,6 +1154,10 @@
         "clicks": 1
       },
       {
+        "path": "/stores/J000657396.html",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000723407.html",
         "clicks": 1
       },
@@ -1164,30 +1172,22 @@
       {
         "path": "/stores/J000767835.html",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000796477.html",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000980343.html",
-        "clicks": 1
       }
     ],
-    "reservationClicks": 116,
+    "reservationClicks": 115,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 47,
-      "reservationOutbound": 50,
-      "naiveSum": 97,
-      "deduped": 50,
-      "overlap": 47,
+      "ctaEvents": 48,
+      "reservationOutbound": 51,
+      "naiveSum": 99,
+      "deduped": 51,
+      "overlap": 48,
       "bySite": [
         {
           "site": "hotpepper.jp",
-          "cta": 36,
-          "outbound": 37,
-          "deduped": 37
+          "cta": 37,
+          "outbound": 38,
+          "deduped": 38
         },
         {
           "site": "tabelog.com",
@@ -1200,7 +1200,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3569,
+    "value": 3579,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
