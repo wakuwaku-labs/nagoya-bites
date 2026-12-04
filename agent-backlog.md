@@ -644,7 +644,7 @@
 - **priority**: P3 → **status**: ready
 - **detected**: 2026-10-09
 - **category**: 計測 / 事業
-- **owner**: オーナー（判断）→ Strategist
+- **owner**: 片桐 ← Strategist（制約8: マネタイズ関連・予約導線の収益化に当たり得るため承認まで着手しない）
 - **source**: [[ISSUE-149]] の設計時のオーナー回答「計測専用なら検討する」
 - **brand-filter**: ⚠️ 要承認 — 予約導線の収益化に当たり得るため制約8でオーナーの承認が要る。承認まで着手しない
 - **背景**: 予約の成立を自分たち側で検証できる経路は、アフィリエイトの成果通知だけ。報酬を辞退・寄付し、編集規約に明記する形なら「収益化しない」方針と両立する可能性がある。HotPepper・食べログの ASP が報酬辞退や計測だけの利用を認めているかは未確認
@@ -9168,6 +9168,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-04 | Orchestrator(routine) | 安全タスク調査 — ready 全11件を精査した結果、実装可能な安全タスクはゼロ。全件がオーナー操作必須/API鍵不可/制約8該当/サブタスク待ちのためブロック。ISSUE-151 owner を 片桐←Strategist に更新（唯一 片桐← prefix 未設定だったもの）。 | ⚠️ ISSUE-151 owner変更のみ |
 | 2026-11-28 | Marketer(routine) | SEO-116 in_progress化・11-28 プレスナップショット — 全サブタスク完了確認。北極星現状: 発見型表示 2518/クリック 226/ハブ 112本/生成AI 227（✅）/Bing 994。12-15 目標達成見通し: クリック△/表示✗/ハブ△/生成AI✅。docs/kpi-weekly.md に記録。12-15 KPI記録＋2027-Q1計画で done 化予定。 | ✅ 本コミット |
 | 2026-11-27 | Editor(routine) | SEO-087 done化 — meieki-hitori-nomi.html 展開の効果測定（acceptance #5）完了。GSC前後比: 「名古屋 一人飲み」クリック24→50(+108%)/順位6.8→3.7・meieki-hitori-nomi: 34表示/6クリック/CTR 17.6%。docs/kpi-weekly.md に記録。acceptance①〜⑤全達成確認。 | ✅ 本コミット |
 | 2026-11-27 | Orchestrator(routine) | SEO-128 エスカレーション — 子課題SEO-129（editorReason承認・オーナー目視必須）が `ready` のため SEO-128 は実装不可。owner を 片桐 ← Editor/DataKeeper に変更。SEO-116は12-15期日待ち（agent待機）。 | ⚠️ SEO-128 owner変更・SEO-116スキップ |
