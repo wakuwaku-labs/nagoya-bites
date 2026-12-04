@@ -359,6 +359,27 @@ fi
 if [ -d ".git/rebase-merge" ] || [ -d ".git/rebase-apply" ]; then
   die "前回の rebase が未完了。.git/rebase-merge|rebase-apply を解消してから再実行してください。"
 fi
+# 写真の幅の台帳はビルドとジャーナルの両方が書くので、隣の行どうしの追記で git が衝突と見なす
+# （2026-12-03 の autostash の戻しで衝突 → 12-03・12-04 の2日、ここで止まった）。
+# 写真ごとに合わせる専用のマージドライバを登録し、取り込み・stash の戻し・push 前の rebase で自動で解く。
+HP_SIZES_FILE="data/hotpepper_photo_sizes.json"
+git config merge.hpsizes.name "hotpepper_photo_sizes を写真ごとに合わせる" >/dev/null 2>&1 || true
+git config merge.hpsizes.driver "node scripts/merge_hotpepper_photo_sizes.js %O %A %B" >/dev/null 2>&1 || true
+# 前回までに残った衝突がこの台帳だけなら、同じ規則でその場で解く（解けなければ従来どおり止める）
+UNMERGED_PATHS=$(git diff --name-only --diff-filter=U)
+if [ "$UNMERGED_PATHS" = "$HP_SIZES_FILE" ] && [ -f scripts/merge_hotpepper_photo_sizes.js ]; then
+  _hp_tmp=$(mktemp -d)
+  git show ":1:${HP_SIZES_FILE}" >"$_hp_tmp/base" 2>/dev/null || : >"$_hp_tmp/base"
+  if git show ":2:${HP_SIZES_FILE}" >"$_hp_tmp/ours" 2>/dev/null \
+    && git show ":3:${HP_SIZES_FILE}" >"$_hp_tmp/theirs" 2>/dev/null \
+    && node scripts/merge_hotpepper_photo_sizes.js "$_hp_tmp/base" "$_hp_tmp/ours" "$_hp_tmp/theirs" >>"$LOG" 2>&1; then
+    cp "$_hp_tmp/ours" "$HP_SIZES_FILE" \
+      && git add -- "$HP_SIZES_FILE" >>"$LOG" 2>&1 \
+      && git reset -q -- "$HP_SIZES_FILE" >>"$LOG" 2>&1 \
+      && log "残っていた ${HP_SIZES_FILE} の衝突を写真ごとに合わせて解きました（両方の測定を残す）。"
+  fi
+  rm -rf "$_hp_tmp"
+fi
 UNMERGED=$(git ls-files --unmerged | wc -l | tr -d ' ')
 if [ "$UNMERGED" != "0" ]; then
   log "未解決のマージ衝突ファイル:"
@@ -942,6 +963,8 @@ TRACKED_UPDATES=(
   data/editorial_column_backlog.json
   data/journal_stash_alert.json
   data/article_review_ledger.json
+  # リンク画像選び（generate_daily_draft.js）が測った写真の幅。残すと翌朝の取り込みで衝突の元になるので記事に同乗させる
+  data/hotpepper_photo_sizes.json
   "$PLACES_LOCAL_USAGE_FILE"
   index.html
   journal/feed.xml

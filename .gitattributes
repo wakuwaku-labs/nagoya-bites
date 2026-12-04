@@ -9,3 +9,9 @@ data/.notion_sync_state.json merge=ours
 # union は両側の行を残すので、この「双方追記」を自動で解決できる。
 # 重複IDの混入は node scripts/audit_backlog_ids.js が別途検出するため安全側に倒せる。
 agent-backlog.md merge=union
+
+# 写真の幅の台帳はビルド（build.yml）とジャーナルの生成の両方が足す。隣の行に別々の写真を足すだけで
+# 衝突になり、2026-12-03・12-04 の日次ジャーナルを止めた。写真ごとに3方向で合わせるドライバで解く。
+# 登録は各クローンで `git config merge.hpsizes.driver "node scripts/merge_hotpepper_photo_sizes.js %O %A %B"`
+# （scripts/run_journal_local.sh が毎回登録する。未登録のクローンでは従来の行の比較になるだけ）。
+data/hotpepper_photo_sizes.json merge=hpsizes
