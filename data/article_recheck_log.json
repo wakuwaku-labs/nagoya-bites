@@ -1025,25 +1025,98 @@
    },
    "findings": [],
    "next_due": "2026-12-18"
+  },
+  "features/private-room.html": {
+   "last_checked": "2026-12-04",
+   "last_checked_at": "2026-12-04T10:39:52.981Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 22,
+   "verified": 0,
+   "unverifiable": 22,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-18"
+  },
+  "features/girls-party.html": {
+   "last_checked": "2026-12-04",
+   "last_checked_at": "2026-12-04T10:39:52.981Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 17,
+   "verified": 0,
+   "unverifiable": 17,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-18"
+  },
+  "journal/2026-10-29-sakae-chitaka-tonkatsu-donabe-solo.html": {
+   "last_checked": "2026-12-04",
+   "last_checked_at": "2026-12-04T10:39:52.981Z",
+   "outcome": "findings",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 29,
+   "verified": 29,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 3,
+    "total": 4
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-08）を過ぎた記述: 10月29日〜11月8日の毎日15時〜19時 は、ビールやハイボール、レモンサワー、ノンアルコールビールを含むドリンク全",
+     "claim": "10月29日〜11月8日の毎日15時〜19時 は、ビールやハイボール、レモンサワー、ノンアルコールビールを含むドリンク全品が半額。",
+     "reported_at": "2026-12-04"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-08）を過ぎた記述: 一人飲みは15時〜19時が狙い目で、11月8日までならドリンクが半額になる。",
+     "claim": "一人飲みは15時〜19時が狙い目で、11月8日までならドリンクが半額になる。",
+     "reported_at": "2026-12-04"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-08）を過ぎた記述: 10月29日〜11月8日の15〜19時はドリンク全品半額。",
+     "claim": "10月29日〜11月8日の15〜19時はドリンク全品半額。",
+     "reported_at": "2026-12-04"
+    }
+   ],
+   "next_due": "2026-12-18"
   }
  },
  "summary": {
-  "overdue": 171,
+  "overdue": 168,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 171,
+  "overdue_legacy": 168,
   "oldest_overdue_legacy_days": 211,
-  "due_total": 174,
+  "due_total": 171,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
   "date": "2026-12-04",
-  "at": "2026-12-03T21:01:31.431Z",
+  "at": "2026-12-04T10:39:52.981Z",
   "mode": "record",
-  "due": 174,
+  "due": 171,
   "processed": 3,
-  "alerts": 0,
+  "alerts": 1,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
