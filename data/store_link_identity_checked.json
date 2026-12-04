@@ -10389,7 +10389,10 @@
     "title": "バー エンフィールド （BAR ENFIELD） - 久屋大通/バー | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:42:34.128Z"
+    "checkedAt": "2026-09-20T13:42:34.128Z",
+    "lastAttemptAt": "2026-12-04T19:22:16.342Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "2308930d0550dbc742edd617c20d9ea2": {
     "ok": true,
@@ -10404,7 +10407,10 @@
     "title": "知多mucca （チタムッカ）のご予約 - 久屋大通/ダイニングバー | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:42:36.256Z"
+    "checkedAt": "2026-09-20T13:42:36.256Z",
+    "lastAttemptAt": "2026-12-04T19:22:21.669Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "c3b4e2c5fbc48e091ee4145142861989": {
     "ok": false,
@@ -10434,7 +10440,10 @@
     "title": "猫バル喜翔 kishoのご予約 - 高岳/居酒屋 | 食べログ",
     "kind": "tabelog",
     "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-    "checkedAt": "2026-09-20T13:42:41.035Z"
+    "checkedAt": "2026-09-20T13:42:41.035Z",
+    "lastAttemptAt": "2026-12-04T19:22:25.844Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "dae279a65af2523cd506b77467846dc3": {
     "ok": true,
@@ -130618,5 +130627,25 @@
     "kind": "hotpepper",
     "area": "大曽根･千種･今池･池下･守山区",
     "checkedAt": "2026-12-04T05:06:37.092Z"
+  },
+  "2403ad01aaef94476fd8e12b3eabe85f": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230104/23079213/",
+    "storeName": "le Lotus",
+    "kind": "tabelog",
+    "area": "名古屋市東区",
+    "checkedAt": "2026-12-04T19:22:04.484Z"
+  },
+  "8f3eda5a6a8e3ebd9c66fe31b256375d": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230101/23073123/",
+    "storeName": "喫茶モーニング",
+    "kind": "tabelog",
+    "area": "名古屋市西区",
+    "checkedAt": "2026-12-04T19:22:10.320Z"
   }
 }
