@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T19:12:05.640Z",
+  "generatedAt": "2026-12-05T00:31:38.159Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3610,
-    "pageViews": 5254,
-    "sessions": 4075,
-    "avgSessionDuration": 131.9,
+    "activeUsers": 3616,
+    "pageViews": 5260,
+    "sessions": 4082,
+    "avgSessionDuration": 131.7,
     "bounceRate": 0.284,
     "pagesPerSession": 1.29
   },
@@ -18,10 +18,10 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3548,
-      "direct": 301,
+      "organic": 3552,
+      "direct": 302,
       "social": 40,
-      "ai_assistant": 168,
+      "ai_assistant": 169,
       "referral": 55,
       "paid": 0,
       "other": 0
@@ -40,7 +40,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1655
+      "sessions": 1658
     },
     {
       "source": "bing",
@@ -50,17 +50,17 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 783
+      "sessions": 784
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 260
+      "sessions": 261
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 98
+      "sessions": 99
     },
     {
       "source": "openai",
@@ -256,7 +256,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 435,
+    "outboundClicks": 436,
     "ctaClickRate": 10.7,
     "byDomain": [
       {
@@ -265,7 +265,7 @@
       },
       {
         "domain": "www.google.com",
-        "clicks": 143
+        "clicks": 144
       },
       {
         "domain": "tabelog.com",
@@ -326,7 +326,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 331,
+      "organic": 332,
       "direct": 47,
       "social": 9,
       "ai_assistant": 38,
@@ -348,7 +348,7 @@
       },
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-        "clicks": 20
+        "clicks": 21
       },
       {
         "path": "/features/nagoya-miso-nikomi-udon.html",
@@ -646,6 +646,11 @@
         "clicks": 2
       },
       {
+        "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
+        "domain": "www.google.com",
+        "clicks": 2
+      },
+      {
         "path": "/journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html",
         "domain": "beniya-ajisai.co.jp",
         "clicks": 2
@@ -857,11 +862,6 @@
       },
       {
         "path": "/journal/2026-10-18-kurokawa-sakutako-nagoya-shoyu-takoyaki.html",
-        "domain": "www.google.com",
-        "clicks": 1
-      },
-      {
-        "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
         "domain": "www.google.com",
         "clicks": 1
       },
@@ -1201,7 +1201,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3610,
+    "value": 3616,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
