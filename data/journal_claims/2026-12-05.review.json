@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "slug": "2026-12-05-sakae-nishiki-oyster-bar-5",
+  "recorded_at": "2026-12-05T00:26:57.339Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "09152ecd271f4499",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ001217020/",
+      "lines": 11
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ001219084/",
+      "lines": 17
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ000705358/",
+      "lines": 12
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ003969000/",
+      "lines": 14
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ003969000/food/",
+      "lines": 10
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ000031751/",
+      "lines": 13
+    },
+    {
+      "id": "E7",
+      "url": "https://www.lachic.jp/content/lachic2/nagoya/shops/floor_08/f08_03r.html",
+      "lines": 5
+    },
+    {
+      "id": "E8",
+      "url": "https://prtimes.jp/main/html/rd/p/000000291.000009278.html",
+      "lines": 13
+    },
+    {
+      "id": "E9",
+      "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+      "lines": 9
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 16,
+  "findings": [
+    {
+      "sentence": "席は 81席 で全席禁煙です。",
+      "kind": "number_mismatch",
+      "quote": "座席 80席 予約 可 平均予算 (ランチ)2200円 (ディナー)4000円",
+      "reason": "ラシックの案内では座席80席だが、記事は81席としている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "ラシック8階の81席。",
+      "kind": "number_mismatch",
+      "quote": "座席 80席 予約 可 平均予算 (ランチ)2200円 (ディナー)4000円",
+      "reason": "ラシックの案内では座席80席だが、記事は81席としている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

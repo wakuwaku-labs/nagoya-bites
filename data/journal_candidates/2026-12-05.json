@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-05",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄・錦の牡蠣おすすめ5選、オイスターバーで仕事帰りや2軒目に",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 90,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 7
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "バー",
+          "feature": "features/nagoya-bar-guide.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 9日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 9件 (エリア,予約,シーン,雰囲気,看板,ランチ,初めて,気軽,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 106字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「一人飲み」+1",
+          "タイトルにジャンル語「バー」+2"
+        ]
+      },
+      "gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -10 / recency -7 / search_intent -3",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "栄のもつ鍋おすすめ5選、忘年会の少人数に",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 18字（短すぎ）→ +0",
+          "title 20字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名駅で牡蠣を食べるならおすすめ4選、駅ビルと駅西の店",
+      "verdict": "HOLD",
+      "total": 57,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 77字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「イベント」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c3",
+      "title_draft": "名駅の味噌煮込みうどん、山本屋本店と山本屋総本家の2店",
+      "verdict": "HOLD",
+      "total": 57,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 27字（短すぎ）→ +0",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "栄・錦でおでんの店おすすめ5選、寒い日の仕事帰りに",
+      "verdict": "HOLD",
+      "total": 55,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 26字（短すぎ）→ +0",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W49",
+    "slot": 5,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -10 / recency -7 / search_intent -3",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "栄・錦の牡蠣おすすめ5選、オイスターバーで仕事帰りや2軒目に",
+      "lead_draft": "寒くなると牡蠣が食べたくなります。栄・錦には、生牡蠣をカウンターで味わうバーから、昼も開いていて家族で入れる店まであります。栄駅から歩いて5分ほどの5店を、どんな店か・席・たばこ・席料の違いと一緒にまとめました。",
+      "angle": "栄・錦エリア（栄駅から徒歩5分ほど）で牡蠣を出す5店を、看板の牡蠣料理・店の雰囲気・ランチの有無・予約の取り方の違いで紹介し、仕事帰り・2軒目・家族の昼などシーンごとの使い分けを示す。初めてでも気軽に選べるよう、席料・たばこ・営業時間の違いを来店前の注意として添える",
+      "main_store": {
+        "name": "オイスタールーム 名古屋ラシック店",
+        "id": "J000031751",
+        "area": "栄",
+        "genre": "オイスターバー"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー オイスタールーム 名古屋ラシック店",
+          "url": "https://www.hotpepper.jp/strJ000031751/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパー ダリグアダルーペ テラスハウス",
+          "url": "https://www.hotpepper.jp/strJ001217020/",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "ホットペッパー オイスターバー 酒肆石花",
+          "url": "https://www.hotpepper.jp/strJ000705358/",
+          "date": "2026-08-17"
+        },
+        {
+          "label": "ホットペッパー 牡蠣Barおいすた錦",
+          "url": "https://www.hotpepper.jp/strJ003969000/",
+          "date": "2026-07-24"
+        },
+        {
+          "label": "ホットペッパー オイスターバー ゆいっとる 名古屋店",
+          "url": "https://www.hotpepper.jp/strJ001219084/",
+          "date": "2024-12-13"
+        },
+        {
+          "label": "名古屋市公式ウェブサイト まちなみデザイン20選 錦三丁目の夕景",
+          "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+          "date": "2025-10-17"
+        },
+        {
+          "label": "ラシック公式 フロアガイド 8F オイスタールーム バイ ガンボ＆オイスターバー",
+          "url": "https://www.lachic.jp/content/lachic2/nagoya/shops/floor_08/f08_03r.html"
+        },
+        {
+          "label": "PR TIMES 株式会社ゼネラル・オイスター「公式通販『e-oyster』の販売を強化」",
+          "url": "https://prtimes.jp/main/html/rd/p/000000291.000009278.html",
+          "date": "2026-09-02"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名駅で牡蠣を食べるならおすすめ4選、駅ビルと駅西の店",
+      "lead_draft": "名古屋駅の近くで牡蠣を出す店を4つ集めました。駅直結のオイスターバーから、貝料理の居酒屋、ホルモンと一緒に生牡蠣を出す店まで、使い方の違いをまとめました。",
+      "angle": "名駅の牡蠣（エイス シー オイスターバー・貝しぐれ・鑠鑠・赤から名古屋本店の牡蠣フェア）",
+      "main_store": {
+        "name": "エイス シー オイスターバー 名古屋JRゲートタワー店",
+        "id": "J004591790",
+        "area": "名古屋駅",
+        "genre": "オイスターバー"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー エイス シー オイスターバー",
+          "url": "https://www.hotpepper.jp/strJ004591790/",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "ホットペッパー 貝しぐれ 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001194347/",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "ホットペッパー 鑠鑠 名駅店",
+          "url": "https://www.hotpepper.jp/strJ000635884/",
+          "date": "2026-12-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "名駅の味噌煮込みうどん、山本屋本店と山本屋総本家の2店",
+      "lead_draft": "名古屋駅で味噌煮込みうどんを食べられる店を比べました。",
+      "angle": "名駅の味噌煮込み（店が2つしか確かめられず、特集『名古屋 味噌煮込みうどん完全ガイド』と内容が重なる）",
+      "main_store": {
+        "name": "山本屋本店 名古屋駅前店",
+        "id": "J000394242",
+        "area": "名古屋駅",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 山本屋本店 名古屋駅前店",
+          "url": "https://www.hotpepper.jp/strJ000394242/",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "ホットペッパー 山本屋総本家 JRセントラルタワーズ店",
+          "url": "https://www.hotpepper.jp/strJ000394409/",
+          "date": "2026-12-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "栄・錦でおでんの店おすすめ5選、寒い日の仕事帰りに",
+      "lead_draft": "寒い日に寄りたいおでんの店を栄・錦で5つ集めました。",
+      "angle": "栄・錦のおでん（12月11日に味噌おでん・どて煮の季節短信が予定されていて題材が重なる）",
+      "main_store": {
+        "name": "おでん 拍子木",
+        "id": "",
+        "area": "錦",
+        "genre": "おでん"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 栄 おでん",
+          "url": "https://www.hotpepper.jp/",
+          "date": "2026-12-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "栄のもつ鍋おすすめ5選、忘年会の少人数に",
+      "lead_draft": "栄でもつ鍋を出す店を5つ集めました。",
+      "angle": "栄のもつ鍋（12月14日に鍋の◯選が予定されていて題材が重なる）",
+      "main_store": {
+        "name": "もつ鍋 田しゅう 名古屋店",
+        "id": "",
+        "area": "栄",
+        "genre": "もつ鍋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 栄 もつ鍋",
+          "url": "https://www.hotpepper.jp/",
+          "date": "2026-12-05"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}

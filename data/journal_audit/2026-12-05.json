@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-05",
+  "slug": "2026-12-05-sakae-nishiki-oyster-bar-5",
+  "recorded_at": "2026-12-05T00:27:17.643Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "席は 81席 で全席禁煙です。 ／ ラシックの案内では座席80席だが、記事は81席としている"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "ラシック8階の81席。 ／ ラシックの案内では座席80席だが、記事は81席としている"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 44,
+        "verified": 42,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 4,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 9,
+        "ok": 9,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 2,
+      "verified_findings": 2
+    }
+  },
+  "score": "90点 PASS_WITH_NOTE（自動公開ライン 100点）。主な不足: topicality -10（X・Instagram の言及URLなし）/ recency -7（最新の出典は11月26日更新のホットペッパー）/ search_intent -3。予定の題材「名駅の味噌煮込みうどん」は data/stores.json で名駅の店が2店しか確かめられず、特集 nagoya-miso-nikomi-udon と内容が重なるため、キューの注記どおり冬の牡蠣（栄・錦）に替えた。5店は data/stores.json の営業中の店で、12月5日にホットペッパーの店ページ5件（おいすた錦は料理ページも）・ラシック公式の店舗ページ・PR TIMES（ゼネラル・オイスター 2026-09-02）・名古屋市公式（錦三丁目）で確認。ゆいっとるはホットペッパーの料理の更新が2024年12月のため、値段や中身が変わっているかもしれないと添えた。オイスタールームは全国33店の会社の店であることを本文に書いた。写真は3枚とも目で確かめた牡蠣の料理写真（ヒーロー＝ゆいっとるの盛り合わせ、本文＝酒肆石花・おいすた錦）。最初に自動で入ったダリグアダルーペの写真は文字入りの店内イメージで料理が写っていないため、顔から外した",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ001217020/",
+      "label": "ホットペッパー ダリグアダルーペ テラスハウス",
+      "type": "掲載サイト",
+      "date": "2026-11-16",
+      "fetched_at": "2026-12-05T00:26:47.683Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7961,
+        "sha256": "f333eeea5bc720dfb17735744938d887cdcb7b2a578dba20f9f4b4adac48df93"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001219084/",
+      "label": "ホットペッパー オイスターバー ゆいっとる 名古屋店",
+      "type": "掲載サイト",
+      "date": "2024-12-13",
+      "fetched_at": "2026-12-05T00:26:47.865Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7920,
+        "sha256": "594ebdaa3053d740be6aef26f6df4dc99be8b0726e4fa4c6d2f9e75486d1823c"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000705358/",
+      "label": "ホットペッパー オイスターバー 酒肆石花",
+      "type": "掲載サイト",
+      "date": "2026-08-17",
+      "fetched_at": "2026-12-05T00:26:48.140Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7032,
+        "sha256": "25b8a14a413ed5cd1a70e120ff20774f924d11f57905e65e28b4b18179e48163"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003969000/",
+      "label": "ホットペッパー 牡蠣Barおいすた錦",
+      "type": "掲載サイト",
+      "date": "2026-07-24",
+      "fetched_at": "2026-12-05T00:26:48.319Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4197,
+        "sha256": "478309c4da8848d989572eaefacbb955282d24be9d5234b7bc753370035b9dff"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003969000/food/",
+      "label": "ホットペッパー 牡蠣Barおいすた錦 料理メニュー",
+      "type": "掲載サイト",
+      "date": "2026-07-24",
+      "fetched_at": "2026-12-05T00:26:48.444Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3152,
+        "sha256": "760b10d9c30f433b397046c7c9e4619e6168f4ef8d9cbae9de4f9f61001a05a3"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000031751/",
+      "label": "ホットペッパー オイスタールーム 名古屋ラシック店",
+      "type": "掲載サイト",
+      "date": "2026-11-26",
+      "fetched_at": "2026-12-05T00:26:48.675Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8273,
+        "sha256": "5745da51b35cfc1ebdd4539216b3f3dc5a1faf21142b3d10181ec2bd349dc16f"
+      }
+    },
+    {
+      "url": "https://www.lachic.jp/content/lachic2/nagoya/shops/floor_08/f08_03r.html",
+      "label": "ラシック公式 フロアガイド 8F オイスタールーム バイ ガンボ＆オイスターバー",
+      "type": "公式・その他",
+      "date": "12月5日確認",
+      "fetched_at": "2026-12-05T00:26:48.911Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2701,
+        "sha256": "823ce23ac06650bd36aa87a605210bf52063384eb2e8c7983fe6de76602d4590"
+      }
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000291.000009278.html",
+      "label": "PR TIMES 株式会社ゼネラル・オイスター「公式通販『e-oyster』の販売を強化」",
+      "type": "報道用の発表",
+      "date": "2026-09-02",
+      "fetched_at": "2026-12-05T00:26:49.172Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3852,
+        "sha256": "32e7e7171c8ff6e4c2cbfaafe3435e76214c31be788b0b8f8cfe44176716ef57"
+      }
+    },
+    {
+      "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+      "label": "名古屋市公式ウェブサイト まちなみデザイン20選 錦三丁目の夕景",
+      "type": "公式・その他",
+      "date": "2025-10-17",
+      "fetched_at": "2026-12-05T00:26:49.431Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4373,
+        "sha256": "11086bc06a4610d0440eb6b9a7f238b0ba40786dc38f28e397e9b64561ea98d0"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "席は 81席 で全席禁煙です。",
+      "kind": "number_mismatch",
+      "quote": "座席 80席 予約 可 平均予算 (ランチ)2200円 (ディナー)4000円",
+      "reason": "ラシックの案内では座席80席だが、記事は81席としている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "ラシック8階の81席。",
+      "kind": "number_mismatch",
+      "quote": "座席 80席 予約 可 平均予算 (ランチ)2200円 (ディナー)4000円",
+      "reason": "ラシックの案内では座席80席だが、記事は81席としている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
