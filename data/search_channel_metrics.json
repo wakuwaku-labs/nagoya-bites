@@ -1,7 +1,7 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-05T00:36:15.471Z",
+  "generatedAt": "2026-12-05T00:50:52.700Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
   "total_sessions": 4118,
@@ -297,16 +297,16 @@
     ]
   },
   "trend": {
-    "from": "2026-12-03",
-    "to": "2026-12-04",
+    "from": "2026-12-04",
+    "to": "2026-12-05",
     "delta": {
-      "google": -3,
-      "bing": 34,
-      "yahoo": 11,
-      "direct": 5,
-      "ai_assistant": -12,
+      "google": 3,
+      "bing": 0,
+      "yahoo": 1,
+      "direct": 1,
+      "ai_assistant": 1,
       "other": 0,
-      "social": -2,
+      "social": 0,
       "duckduckgo": 0
     }
   },
