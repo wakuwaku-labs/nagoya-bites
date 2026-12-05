@@ -10728,7 +10728,10 @@
     "title": "創作中華 肇のご予約 - 矢場町/中華料理 | 食べログ",
     "kind": "tabelog",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-09-20T13:43:17.942Z"
+    "checkedAt": "2026-09-20T13:43:17.942Z",
+    "lastAttemptAt": "2026-12-05T19:21:26.977Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "edd6e874895ca036f2958d38a3a7e710": {
     "ok": true,
@@ -10743,7 +10746,10 @@
     "title": "FLOW lounge （フロウラウンジ） - 矢場町/カフェ | 食べログ",
     "kind": "tabelog",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-09-20T13:43:20.169Z"
+    "checkedAt": "2026-09-20T13:43:20.169Z",
+    "lastAttemptAt": "2026-12-05T19:21:31.462Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "022db2c2de29b2f6a106278268e32a69": {
     "ok": true,
@@ -10758,7 +10764,10 @@
     "title": "焼肉 御華 （おはな）のご予約 - 東別院/焼肉 | 食べログ",
     "kind": "tabelog",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-09-20T13:43:22.616Z"
+    "checkedAt": "2026-09-20T13:43:22.616Z",
+    "lastAttemptAt": "2026-12-05T19:21:36.693Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "c032c687531950d5d504015202f8179a": {
     "ok": true,
@@ -57656,13 +57665,15 @@
     "ok": true,
     "reason": null,
     "sim": 1,
-    "matchedName": "Reconnaissance ルコネッサンス(東別院/イタリアン・フレンチ)＜ネット予約可＞",
-    "url": "https://www.hotpepper.jp/strJ004402690/",
+    "matchedName": "Reconnaissance ルコネッサンス",
+    "shopState": null,
+    "closed": false,
     "storeName": "Reconnaissance ルコネッサンス",
     "title": "Reconnaissance ルコネッサンス(東別院/イタリアン・フレンチ)＜ネット予約可＞ | ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ004402690/",
     "kind": "hotpepper",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-10-06T07:40:56.674Z"
+    "checkedAt": "2026-12-05T19:21:47.656Z"
   },
   "de27ba614367f0540d92d10b1bb6e4da": {
     "ok": false,
@@ -130695,5 +130706,39 @@
     "kind": "tabelog",
     "area": "名古屋市西区",
     "checkedAt": "2026-12-04T19:22:10.320Z"
+  },
+  "84b7f1e5c84a3b586bc4bbbe9190e06f": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230110/23000570/",
+    "storeName": "ガーデンレストラン徳川園",
+    "kind": "tabelog",
+    "area": "名古屋市東区",
+    "checkedAt": "2026-12-05T19:21:18.182Z"
+  },
+  "f7b734fb4c8ad522a1d441191e27732d": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230110/23000109/",
+    "storeName": "芳光",
+    "kind": "tabelog",
+    "area": "名古屋市東区",
+    "checkedAt": "2026-12-05T19:21:22.312Z"
+  },
+  "889ee2fdc6eecb59eee0825b046f419d": {
+    "ok": true,
+    "reason": null,
+    "sim": 1,
+    "matchedName": "鳥ぶら 名古屋伏見店",
+    "shopState": "【11/28 OPEN】",
+    "closed": false,
+    "storeName": "鳥ぶら 名古屋伏見店",
+    "title": "鳥ぶら 名古屋伏見店(栄/居酒屋)＜ネット予約可＞ | ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ004698876/",
+    "kind": "hotpepper",
+    "area": "栄(ミナミ)/矢場町/大須/上前津",
+    "checkedAt": "2026-12-05T19:21:41.991Z"
   }
 }

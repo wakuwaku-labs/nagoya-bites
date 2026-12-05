@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:50:41.916Z",
+  "generatedAt": "2026-12-05T19:11:59.414Z",
   "lookbackDays": 30,
   "definitions": {
     "exits": "予約送客: その店の予約導線（HotPepper・食べログの店舗ページ、電話）を押した回数。GA4 で検算できる事実",
@@ -8,11 +8,11 @@
   },
   "totals": {
     "exits": {
-      "hotpepper": 178,
-      "tabelog": 36,
+      "hotpepper": 177,
+      "tabelog": 35,
       "tel": 9,
       "other": 0,
-      "total": 223
+      "total": 221
     },
     "reports": {
       "yes": 1,
@@ -24,11 +24,11 @@
     "start": "2026-12-01",
     "totals": {
       "exits": {
-        "hotpepper": 27,
+        "hotpepper": 31,
         "tabelog": 12,
         "tel": 0,
         "other": 0,
-        "total": 39
+        "total": 43
       },
       "reports": {
         "yes": 0,
@@ -74,6 +74,24 @@
       }
     },
     {
+      "store_name": "ひつまぶし 名古屋 備長 エスカ店",
+      "exits": {
+        "hotpepper": 5,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 5
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 2,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "鰻のノリスケ",
       "exits": {
         "hotpepper": 4,
@@ -106,24 +124,6 @@
       },
       "thisMonth": {
         "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "ひつまぶし 名古屋 備長 エスカ店",
-      "exits": {
-        "hotpepper": 4,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 4
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 1,
         "reportsYes": 0
       }
     },
@@ -178,6 +178,24 @@
       },
       "thisMonth": {
         "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "ひつまぶし 名古屋 備長 大名古屋ビルヂング店",
+      "exits": {
+        "hotpepper": 3,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 3
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
         "reportsYes": 0
       }
     },
@@ -276,42 +294,6 @@
       "exits": {
         "hotpepper": 3,
         "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 3
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "那古野 しば福や 名駅店",
-      "exits": {
-        "hotpepper": 2,
-        "tabelog": 1,
-        "tel": 0,
-        "other": 0,
-        "total": 3
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "和ダイニング みつ橋",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 2,
         "tel": 0,
         "other": 0,
         "total": 3
@@ -488,7 +470,7 @@
       }
     },
     {
-      "store_name": "ひつまぶし 一葉",
+      "store_name": "トロ壱 名古屋駅前店",
       "exits": {
         "hotpepper": 2,
         "tabelog": 0,
@@ -501,12 +483,12 @@
         "no": 0
       },
       "thisMonth": {
-        "exits": 0,
+        "exits": 1,
         "reportsYes": 0
       }
     },
     {
-      "store_name": "ひつまぶし 名古屋 備長 大名古屋ビルヂング店",
+      "store_name": "ひつまぶし 一葉",
       "exits": {
         "hotpepper": 2,
         "tabelog": 0,
@@ -690,6 +672,24 @@
       "exits": {
         "hotpepper": 2,
         "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 2
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "那古野 しば福や 名駅店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 1,
         "tel": 0,
         "other": 0,
         "total": 2
@@ -1244,24 +1244,6 @@
       }
     },
     {
-      "store_name": "お台所 六六堂",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "お肉膳 スギモト",
       "exits": {
         "hotpepper": 1,
@@ -1410,24 +1392,6 @@
       "exits": {
         "hotpepper": 0,
         "tabelog": 1,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "トロ壱 名古屋駅前店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
         "tel": 0,
         "other": 0,
         "total": 1
@@ -2252,7 +2216,7 @@
       }
     },
     {
-      "store_name": "鯛めし楼",
+      "store_name": "大衆割烹 八べゑ",
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
@@ -2270,7 +2234,7 @@
       }
     },
     {
-      "store_name": "大衆割烹 八べゑ",
+      "store_name": "大衆居酒屋 やまと 名古屋駅前店",
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
@@ -2283,7 +2247,7 @@
         "no": 0
       },
       "thisMonth": {
-        "exits": 0,
+        "exits": 1,
         "reportsYes": 0
       }
     },
@@ -2612,24 +2576,6 @@
       }
     },
     {
-      "store_name": "名駅de 焼肉DOURAKU どうらく 名駅店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "名古屋 かに銀 名駅店",
       "exits": {
         "hotpepper": 1,
@@ -2706,6 +2652,24 @@
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "和ダイニング みつ橋",
+      "exits": {
+        "hotpepper": 0,
+        "tabelog": 1,
         "tel": 0,
         "other": 0,
         "total": 1
@@ -2871,19 +2835,19 @@
     "geoSearch": "現在地: トップの「現在地」ボタンを押した回数と結果（granted・denied・unsupported・error）。位置・エリア名は送っていない"
   },
   "actions": {
-    "reserve": 214,
+    "reserve": 212,
     "reserveBySite": {
-      "hotpepper": 178,
-      "tabelog": 36,
+      "hotpepper": 177,
+      "tabelog": 35,
       "other": 0
     },
     "tel": 9,
-    "map": 152
+    "map": 154
   },
   "map": {
-    "total": 152,
+    "total": 154,
     "unattributed": 1,
-    "stores": 71,
+    "stores": 74,
     "top": [
       {
         "store_name": "うな祥",
@@ -2914,28 +2878,28 @@
         "count": 3
       },
       {
-        "store_name": "焼き鳥屋 鳥蔵",
-        "count": 3
-      },
-      {
         "store_name": "豚骨麺屋 一番軒 則武新町店",
         "count": 3
       },
       {
         "store_name": "BISTRO DIA",
         "count": 2
+      },
+      {
+        "store_name": "イタリアンバル ニクレモ 名駅店",
+        "count": 2
       }
     ],
     "byLocation": {
-      "store_page": 86,
+      "store_page": 89,
       "journal_store_card": 47,
-      "store_page_bar": 16,
+      "store_page_bar": 15,
       "modal_sticky": 2,
       "(not set)": 1
     },
     "byLinkKind": {
+      "place_id": 72,
       "search": 72,
-      "place_id": 70,
       "(not set)": 10
     }
   },

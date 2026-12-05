@@ -1,25 +1,106 @@
 {
   "version": 1,
-  "lastRun": "2026-12-05",
-  "lastRunAt": "2026-12-05T00:59:25.962Z",
-  "checked": 4928,
+  "lastRun": "2026-12-06",
+  "lastRunAt": "2026-12-05T19:21:16.643Z",
+  "checked": 4929,
   "summary": {
-    "ok": 4928,
-    "dead": 0,
+    "ok": 4921,
+    "dead": 8,
     "unknown": 0,
     "byHost": {
       "hotpepper": {
-        "ok": 4725,
-        "dead": 0,
+        "ok": 4716,
+        "dead": 8,
         "unknown": 0
       },
       "places": {
-        "ok": 203,
+        "ok": 205,
         "dead": 0,
         "unknown": 0
       }
     }
   },
-  "dead": [],
+  "dead": [
+    {
+      "店名": "伏見ホルモン 名古屋名物味噌とんちゃん屋",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/31/72/P044673172/P044673172_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J001140284",
+      "写真アセットID": "P044673172",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "テバサカバ 栄店",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/15/89/P039131589/P039131589_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J001292438",
+      "写真アセットID": "P039131589",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "炭火やき鳥 さとり 栄 伏見",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/87/06/P033908706/P033908706_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J001226533",
+      "写真アセットID": "P033908706",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "金山バード",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/03/53/P040180353/P040180353_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J000638233",
+      "写真アセットID": "P040180353",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "銀しゃり 名古屋駅西口店",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/10/19/P049481019/P049481019_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J003829667",
+      "写真アセットID": "P049481019",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "金鯱酒場 キンシャチサカバ 名古屋駅西口店",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/71/75/P047627175/P047627175_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J003582309",
+      "写真アセットID": "P047627175",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "ニクタラシ 栄伏見店",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/84/42/P045898442/P045898442_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J003851860",
+      "写真アセットID": "P045898442",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "店名": "中華料理 緑亭",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/54/66/P047385466/P047385466_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J004026308",
+      "写真アセットID": "P047385466",
+      "firstDetected": "2026-12-06",
+      "lastChecked": "2026-12-06"
+    }
+  ],
   "unknownSample": []
 }
