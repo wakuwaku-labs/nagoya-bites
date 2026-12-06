@@ -326,14 +326,14 @@
    "next_due": "2026-12-22"
   },
   "features/gw-2026.html": {
-   "last_checked": "2026-11-22",
-   "last_checked_at": "2026-11-22T01:10:22.663Z",
+   "last_checked": "2026-12-06",
+   "last_checked_at": "2026-12-06T02:17:35.491Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
-   "facts": 19,
+   "facts": 23,
    "verified": 0,
-   "unverifiable": 19,
+   "unverifiable": 23,
    "mismatch": 0,
    "sources": {
     "ok": 0,
@@ -353,9 +353,30 @@
      "detail": "期間の終わり（2026-05-06）を過ぎた記述: 2026年版 条件で選んだ掲載店 5月3日〜6日対応 。",
      "claim": "2026年版 条件で選んだ掲載店 5月3日〜6日対応 。",
      "reported_at": "2026-11-22"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-05-06）を過ぎた記述: 愛知県の観光サイトによると、2026年のゴールデンウィークに名古屋城春まつり（3月20日〜5月6日）や東山動植物園春まつ",
+     "claim": "愛知県の観光サイトによると、2026年のゴールデンウィークに名古屋城春まつり（3月20日〜5月6日）や東山動植物園春まつり（3月14日〜5月6日）が開かれ、名古屋港水族館では5月2日〜6日に20時まで開館を延ばす「ナイトアクアリウム」があり",
+     "reported_at": "2026-12-06"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-05-10）を過ぎた記述: 名古屋市の観光情報サイトは、4月24日〜5月10日に久屋大通公園でベルギービールウィークエンド名古屋2026が開かれたこ",
+     "claim": "名古屋市の観光情報サイトは、4月24日〜5月10日に久屋大通公園でベルギービールウィークエンド名古屋2026が開かれたことも紹介しています。",
+     "reported_at": "2026-12-06"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-05-06）を過ぎた記述: この特集は、5月3日〜6日の連休向けに、Google評価3.9以上（編集部推薦の店を除く）の名古屋の店を、名古屋めしの老",
+     "claim": "この特集は、5月3日〜6日の連休向けに、Google評価3.9以上（編集部推薦の店を除く）の名古屋の店を、名古屋めしの老舗から駅近の店まで11軒選びました。",
+     "reported_at": "2026-12-06"
     }
    ],
-   "next_due": "2026-12-06"
+   "next_due": "2026-12-20"
   },
   "journal/2026-07-17-nagoya-kakigori-shime.html": {
    "last_checked": "2026-11-23",
@@ -1136,23 +1157,57 @@
    },
    "findings": [],
    "next_due": "2026-12-19"
+  },
+  "features/nagoya-cafe.html": {
+   "last_checked": "2026-12-06",
+   "last_checked_at": "2026-12-06T02:17:35.491Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 10,
+   "verified": 0,
+   "unverifiable": 10,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-20"
+  },
+  "features/nagoya-industry-pick-izakaya.html": {
+   "last_checked": "2026-12-06",
+   "last_checked_at": "2026-12-06T02:17:35.491Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 12,
+   "verified": 0,
+   "unverifiable": 12,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-20"
   }
  },
  "summary": {
-  "overdue": 168,
+  "overdue": 167,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 168,
-  "oldest_overdue_legacy_days": 212,
-  "due_total": 171,
+  "overdue_legacy": 167,
+  "oldest_overdue_legacy_days": 213,
+  "due_total": 170,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-05",
-  "at": "2026-12-05T02:55:02.958Z",
+  "date": "2026-12-06",
+  "at": "2026-12-06T02:17:35.491Z",
   "mode": "record",
-  "due": 171,
+  "due": 170,
   "processed": 3,
   "alerts": 1,
   "applied": 0
