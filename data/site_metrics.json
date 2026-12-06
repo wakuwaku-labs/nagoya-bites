@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T19:12:05.691Z",
+  "generatedAt": "2026-12-05T23:52:18.000Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3632,
-    "pageViews": 5242,
-    "sessions": 4089,
-    "avgSessionDuration": 131.2,
+    "activeUsers": 3642,
+    "pageViews": 5254,
+    "sessions": 4102,
+    "avgSessionDuration": 130.9,
     "bounceRate": 0.287,
     "pagesPerSession": 1.28
   },
@@ -18,10 +18,10 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3568,
-      "direct": 301,
+      "organic": 3577,
+      "direct": 303,
       "social": 40,
-      "ai_assistant": 159,
+      "ai_assistant": 160,
       "referral": 57,
       "paid": 0,
       "other": 0
@@ -40,27 +40,27 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1686
+      "sessions": 1691
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1045
+      "sessions": 1046
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 803
+      "sessions": 806
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 263
+      "sessions": 265
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 90
+      "sessions": 91
     },
     {
       "source": "openai",
@@ -236,8 +236,8 @@
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 222,
-      "sessions": 223
+      "pageViews": 224,
+      "sessions": 225
     },
     {
       "path": "/journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
@@ -256,7 +256,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 433,
+    "outboundClicks": 434,
     "ctaClickRate": 10.6,
     "byDomain": [
       {
@@ -288,6 +288,10 @@
         "clicks": 4
       },
       {
+        "domain": "www.yamamotoya.co.jp",
+        "clicks": 3
+      },
+      {
         "domain": "beniya-ajisai.co.jp",
         "clicks": 2
       },
@@ -297,10 +301,6 @@
       },
       {
         "domain": "huueikyoka.com",
-        "clicks": 2
-      },
-      {
-        "domain": "www.yamamotoya.co.jp",
         "clicks": 2
       },
       {
@@ -326,7 +326,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 329,
+      "organic": 330,
       "direct": 47,
       "social": 9,
       "ai_assistant": 38,
@@ -335,7 +335,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.2,
-    "ctaClickRate_direct": 15.6,
+    "ctaClickRate_direct": 15.5,
     "ctaClickRate_social": 22.5,
     "byPage": [
       {
@@ -352,7 +352,7 @@
       },
       {
         "path": "/features/nagoya-miso-nikomi-udon.html",
-        "clicks": 12
+        "clicks": 13
       },
       {
         "path": "/features/nagoya-hitsumabushi.html",
@@ -541,6 +541,11 @@
         "clicks": 4
       },
       {
+        "path": "/features/nagoya-miso-nikomi-udon.html",
+        "domain": "www.yamamotoya.co.jp",
+        "clicks": 3
+      },
+      {
         "path": "/features/nagoya-winter-2026.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
@@ -603,11 +608,6 @@
       {
         "path": "/",
         "domain": "www.hotpepper.jp",
-        "clicks": 2
-      },
-      {
-        "path": "/features/nagoya-miso-nikomi-udon.html",
-        "domain": "www.yamamotoya.co.jp",
         "clicks": 2
       },
       {
@@ -1201,7 +1201,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3632,
+    "value": 3642,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
