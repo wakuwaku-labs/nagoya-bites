@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-06",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅で忘年会を直前に予約するなら、飲み放題コースは前日まで 5店の締め切りを比べました",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 85,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 5件 (仕込み,業界,構造,慣習,相場) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 136字 +4",
+          "title 45字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -17 / brand_fit -4 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅の忘年会、12月だけキャンセル料が早くかかる店がある 予約前に見る3つのこと",
+      "verdict": "HOLD",
+      "total": 72,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 5日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 2件 (業界,慣習) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 107字 +4",
+          "title 42字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋駅の忘年会で席料500円の店、コースなら要らない店 会計の前に見るところ",
+      "verdict": "HOLD",
+      "total": 67,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 1件 (慣習) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 95字 +4",
+          "title 39字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "忘年会をやらない会社が4割、少人数の忘年会は名古屋駅のどんな店が合うか",
+      "verdict": "HOLD",
+      "total": 64,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 95字 +4",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "名古屋駅で忘年会の二次会、当日でも席だけ予約できる居酒屋の見つけ方",
+      "verdict": "HOLD",
+      "total": 62,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 91字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W49",
+    "slot": 6,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -17 / brand_fit -4 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅で忘年会を直前に予約するなら、飲み放題コースは前日まで 5店の締め切りを比べました",
+      "lead_draft": "忘年会の日取りが急に決まると、気になるのは「今日・明日でも予約できるか」です。名古屋駅の居酒屋5店のネット予約を見比べると、飲み放題つきのコースはどの店も前日まで、席だけの予約は当日の夜まで受け付けていました。直前の予約で確かめたいことを、店ごとの違いと一緒にまとめます。",
+      "angle": "業界の慣習として仕込みの都合でコースは前日締め・席のみは当日まで、という構造を名古屋駅の5店のホットペッパー掲載で確かめ、直前予約の相場と確かめ方を示す",
+      "main_store": {
+        "name": "純系名古屋コーチン 樞 名駅店",
+        "id": "J000107827",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 純系名古屋コーチン 樞 名駅店 コース",
+          "url": "https://www.hotpepper.jp/strJ000107827/course/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "ホットペッパー 鶏や なか山 名古屋駅店 コース",
+          "url": "https://www.hotpepper.jp/strJ003737293/course/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー 日本酒 マグロ 光蔵 名駅",
+          "url": "https://www.hotpepper.jp/strJ001203603/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー 大衆割烹 八べゑ コース",
+          "url": "https://www.hotpepper.jp/strJ001284039/course/",
+          "date": "2026-10-28"
+        },
+        {
+          "label": "ホットペッパー たきび炉端 ふく炉 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001202864/",
+          "date": "2026-10-20"
+        },
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会 調査",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅の忘年会、12月だけキャンセル料が早くかかる店がある 予約前に見る3つのこと",
+      "lead_draft": "忘年会の予約で見落としやすいのがキャンセルの決まりです。名古屋駅の居酒屋では、12月だけ1週間前からキャンセル料がかかる店もあります。人数が決まりきらない直前の予約で確かめたいことを、店ごとの掲載から整理しました。",
+      "angle": "12月限定のキャンセル規定という業界の慣習を名古屋駅の店の掲載で確かめる",
+      "main_store": {
+        "name": "鶏や なか山 名古屋駅店",
+        "id": "J003737293",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 鶏や なか山 名古屋駅店",
+          "url": "https://www.hotpepper.jp/strJ003737293/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "ホットペッパー 純系名古屋コーチン 樞 名駅店",
+          "url": "https://www.hotpepper.jp/strJ000107827/",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会 調査",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅の忘年会で席料500円の店、コースなら要らない店 会計の前に見るところ",
+      "lead_draft": "席に座るだけでかかるお金は、店によってあったりなかったりします。名古屋駅の居酒屋の掲載を見ると、コースを予約すればかからない店もありました。忘年会の会計で驚かないための確かめ方をまとめます。",
+      "angle": "席料・テーブルチャージの慣習をコース予約との関係で整理する",
+      "main_store": {
+        "name": "日本酒 マグロ 光蔵 名駅",
+        "id": "J001203603",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 日本酒 マグロ 光蔵 名駅",
+          "url": "https://www.hotpepper.jp/strJ001203603/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー 純系名古屋コーチン 樞 名駅店",
+          "url": "https://www.hotpepper.jp/strJ000107827/",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会 調査",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "industry_insider",
+      "title_draft": "忘年会をやらない会社が4割、少人数の忘年会は名古屋駅のどんな店が合うか",
+      "lead_draft": "2026年の調査では、忘年会を実施しない会社が43.4%でした。会社の大きな宴会が減るぶん、友人や同僚の少人数で集まる人もいるはずです。名古屋駅で2名から頼めるコースのある店を見比べました。",
+      "angle": "調査の数字から少人数忘年会の需要を読み、2名からのコースの有無を店ごとに確かめる",
+      "main_store": {
+        "name": "大衆割烹 八べゑ",
+        "id": "J001284039",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "東京商工リサーチ 2026年 忘・新年会 調査",
+          "url": "https://www.tsr-net.co.jp/data/detail/1203400_1527.html",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "ホットペッパー 大衆割烹 八べゑ コース",
+          "url": "https://www.hotpepper.jp/strJ001284039/course/",
+          "date": "2026-10-28"
+        },
+        {
+          "label": "ホットペッパー 鶏や なか山 名古屋駅店 コース",
+          "url": "https://www.hotpepper.jp/strJ003737293/course/",
+          "date": "2026-11-30"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅で忘年会の二次会、当日でも席だけ予約できる居酒屋の見つけ方",
+      "lead_draft": "一次会のあとに二次会の店を探すとき、ネットで席だけ予約できると助かります。名古屋駅の居酒屋の掲載では、席だけの予約を当日の夜まで受け付ける店がありました。探し方と注意点をまとめます。",
+      "angle": "席のみ予約の当日締切という仕組みを二次会探しに当てはめる",
+      "main_store": {
+        "name": "たきび炉端 ふく炉 名駅店",
+        "id": "J001202864",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー たきび炉端 ふく炉 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001202864/",
+          "date": "2026-10-20"
+        },
+        {
+          "label": "ホットペッパー 日本酒 マグロ 光蔵 名駅",
+          "url": "https://www.hotpepper.jp/strJ001203603/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー 大衆割烹 八べゑ",
+          "url": "https://www.hotpepper.jp/strJ001284039/",
+          "date": "2026-02-28"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}

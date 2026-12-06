@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "slug": "2026-12-06-meieki-bonenkai-last-minute-reservation-5",
+  "recorded_at": "2026-12-06T00:33:18.138Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "8acb7390469d073c",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ000107827/",
+      "lines": 19
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ000107827/course/",
+      "lines": 8
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ003737293/",
+      "lines": 13
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ003737293/course/",
+      "lines": 13
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ001203603/",
+      "lines": 17
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ001203603/course/",
+      "lines": 8
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ001284039/",
+      "lines": 13
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ001284039/course/",
+      "lines": 12
+    },
+    {
+      "id": "E9",
+      "url": "https://www.hotpepper.jp/strJ001202864/",
+      "lines": 13
+    },
+    {
+      "id": "E10",
+      "url": "https://www.hotpepper.jp/strJ001202864/course/",
+      "lines": 13
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 24,
+  "findings": [
+    {
+      "sentence": "行く前のひとこと: コースの締め切りは前日の18時です。",
+      "kind": "number_mismatch",
+      "quote": "国産鰻ひつまぶし付/純系名古屋コーチン会席「琥珀-こはく-」(飲放付)9000円 … 予約締切:来店日の2日前22時まで",
+      "reason": "樞の一部コースは締切が2日前22時で、前日18時に統一されていない",
+      "sentence_in_article": true,
+      "quote_in_source": false,
+      "verified": false
+    },
+    {
+      "sentence": "5店とも、 飲み放題つきのコースのネット予約は前日まで でした。",
+      "kind": "number_mismatch",
+      "quote": "飛騨牛御飯付/純系名古屋コーチン会席「松葉-まつば-」(飲放付)10000円 … 予約締切:来店日の2日前22時まで",
+      "reason": "樞には締切が2日前の飲み放題付コースがあり、5店とも前日までとは言えない",
+      "sentence_in_article": true,
+      "quote_in_source": false,
+      "verified": false
+    },
+    {
+      "sentence": "明日の会なら、5店ともコースをネットで予約できる時間がまだあります。",
+      "kind": "other",
+      "quote": "ネット予約の空席状況 2026年12月 月 火 水 木 金 土 日 1 2 3 4 5 6 ◎ 7 休 8 ◎",
+      "reason": "ふく炉は12月7日(翌日)が休みで、明日の会のコース予約はできない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

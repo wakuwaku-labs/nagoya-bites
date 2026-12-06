@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-06",
+  "slug": "2026-12-06-meieki-bonenkai-last-minute-reservation-5",
+  "recorded_at": "2026-12-06T00:33:48.397Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 23 ／ 記事 —）: 席だけなら当日の22時まで予約できます。"
+    },
+    {
+      "type": "review:other",
+      "detail": "明日の会なら、5店ともコースをネットで予約できる時間がまだあります。 ／ ふく炉は12月7日(翌日)が休みで、明日の会のコース予約はできない"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 49,
+        "verified": 45,
+        "unverifiable": 2,
+        "mismatch": 1,
+        "stale": 0,
+        "not_applicable": 1,
+        "paired": 10,
+        "hedge_dropped": 0,
+        "issues": 1,
+        "core_issues": 1
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 3,
+      "verified_findings": 1
+    }
+  },
+  "score": "85点（自動公開ライン 100点）。主な不足: topicality -17 / brand_fit -4 / writability -2",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ000107827/",
+      "label": "ホットペッパー 純系名古屋コーチン 樞 名駅店",
+      "type": "掲載サイト",
+      "date": "2026-11-05",
+      "fetched_at": "2026-12-06T00:33:08.396Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 10708,
+        "sha256": "8f56d790da4693d67f48ab0210f4be8b00f9ec6f85617522c77f451b3a0da6ff"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000107827/course/",
+      "label": "ホットペッパー 純系名古屋コーチン 樞 名駅店 コース",
+      "type": "掲載サイト",
+      "date": "2026-12-04",
+      "fetched_at": "2026-12-06T00:33:08.591Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5605,
+        "sha256": "493a6519fc7d498e15de3e660996deae927d7ddb6d3073e50062918f89ce57ea"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003737293/",
+      "label": "ホットペッパー 鶏や なか山 名古屋駅店",
+      "type": "掲載サイト",
+      "date": "2026-12-01",
+      "fetched_at": "2026-12-06T00:33:09.076Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7818,
+        "sha256": "23435fd337d7e8b31709b8dcba8145ea8cdd13fd2030ffbdc04d536eca76ea50"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003737293/course/",
+      "label": "ホットペッパー 鶏や なか山 名古屋駅店 コース",
+      "type": "掲載サイト",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-06T00:33:09.492Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7380,
+        "sha256": "fa69ca2520d5904fc49b582f0bf0765ca6fb7f58610702eaf631b12c873a0da7"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001203603/",
+      "label": "ホットペッパー 日本酒 マグロ 光蔵 名駅",
+      "type": "掲載サイト",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-06T00:33:09.799Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8792,
+        "sha256": "f7bd8a3aaa30c929766c15a630cfba44790445e9244d865f382d743edabcf424"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001203603/course/",
+      "label": "ホットペッパー 日本酒 マグロ 光蔵 名駅 コース",
+      "type": "掲載サイト",
+      "date": "12月6日確認",
+      "fetched_at": "2026-12-06T00:33:10.107Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4770,
+        "sha256": "5d31180bb2c2720a409c33209bf30d1fe2e64b81f0bc61acf94ffeaf6b23a4f6"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001284039/",
+      "label": "ホットペッパー 大衆割烹 八べゑ",
+      "type": "掲載サイト",
+      "date": "2026-02-28",
+      "fetched_at": "2026-12-06T00:33:10.316Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6265,
+        "sha256": "b5f2306c0d6c7c384f3ec58c5bf78aa9f6b2a8764f4c8442634f1c5f2239becb"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001284039/course/",
+      "label": "ホットペッパー 大衆割烹 八べゑ コース",
+      "type": "掲載サイト",
+      "date": "2026-10-28",
+      "fetched_at": "2026-12-06T00:33:10.491Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2830,
+        "sha256": "a23356ff19130d3a4cbe9796a668c494c0caf8969de6da5519b054ec03092cd0"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001202864/",
+      "label": "ホットペッパー たきび炉端 ふく炉 名駅店",
+      "type": "掲載サイト",
+      "date": "2026-10-20",
+      "fetched_at": "2026-12-06T00:33:11.000Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8688,
+        "sha256": "d06eec27e1feda3306ba5882fc28fe3be2faab33da4a15ad6e0be5416177a5d7"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001202864/course/",
+      "label": "ホットペッパー たきび炉端 ふく炉 名駅店 コース",
+      "type": "掲載サイト",
+      "date": "12月6日確認",
+      "fetched_at": "2026-12-06T00:33:11.431Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3267,
+        "sha256": "d97b34a205628f567eb7d224643bb06a51d5aec60a8c944b664ed405e5c17704"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "行く前のひとこと: コースの締め切りは前日の18時です。",
+      "kind": "number_mismatch",
+      "quote": "国産鰻ひつまぶし付/純系名古屋コーチン会席「琥珀-こはく-」(飲放付)9000円 … 予約締切:来店日の2日前22時まで",
+      "reason": "樞の一部コースは締切が2日前22時で、前日18時に統一されていない",
+      "sentence_in_article": true,
+      "quote_in_source": false,
+      "verified": false
+    },
+    {
+      "sentence": "5店とも、 飲み放題つきのコースのネット予約は前日まで でした。",
+      "kind": "number_mismatch",
+      "quote": "飛騨牛御飯付/純系名古屋コーチン会席「松葉-まつば-」(飲放付)10000円 … 予約締切:来店日の2日前22時まで",
+      "reason": "樞には締切が2日前の飲み放題付コースがあり、5店とも前日までとは言えない",
+      "sentence_in_article": true,
+      "quote_in_source": false,
+      "verified": false
+    },
+    {
+      "sentence": "明日の会なら、5店ともコースをネットで予約できる時間がまだあります。",
+      "kind": "other",
+      "quote": "ネット予約の空席状況 2026年12月 月 火 水 木 金 土 日 1 2 3 4 5 6 ◎ 7 休 8 ◎",
+      "reason": "ふく炉は12月7日(翌日)が休みで、明日の会のコース予約はできない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
