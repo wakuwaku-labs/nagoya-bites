@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-07",
+  "slug": "2026-12-07-meieki-tebasaki-bonenkai-5",
+  "recorded_at": "2026-12-07T00:28:46.661Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "0838aeedd8293f74",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://aichinow.pref.aichi.jp/events/detail/2191/",
+      "lines": 5
+    },
+    {
+      "id": "E2",
+      "url": "https://furaibo.jp/tebasaki/",
+      "lines": 1
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ001195146/",
+      "lines": 10
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ001200664/",
+      "lines": 13
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ000644078/",
+      "lines": 19
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ000745970/",
+      "lines": 18
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 30,
+  "findings": [
+    {
+      "sentence": "日曜は休み なので、週末の集まりは土曜にすると選べます（月曜が祝日なら日曜も開きます）。",
+      "kind": "other",
+      "quote": "13 休 14 ◎ 15 ◎ 16 □ 17 □ 18 □ 19 □ 20 □ 21 ◎ 22 □ 23 ◎ 24 ◎ 25 ◎ 26 ◎ 27 □",
+      "reason": "予約表で日曜の13日は休だが、日曜の20日と27日は休ではなく□で、毎週日曜休みとは合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "向かない人 : たばこの煙が苦手な人の集まりで一鶴乃鳥を選ぶとき → 禁煙の席がありません／日曜の集まりで風来坊を選ぶとき → 日曜は休みです（月曜が祝日なら日曜も開きます）。",
+      "kind": "other",
+      "quote": "13 休 14 ◎ 15 ◎ 16 □ 17 □ 18 □ 19 □ 20 □ 21 ◎ 22 □ 23 ◎ 24 ◎ 25 ◎ 26 ◎ 27 □",
+      "reason": "風来坊の予約表では日曜の20日と27日が休ではなく、日曜休みと言い切れない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "席は56席で、20名からの団体の予約も受けています。",
+      "kind": "number_mismatch",
+      "quote": "歓送迎会など宴会利用に※12月のみ25名様以上から貸切可能です。",
+      "reason": "12月は貸切が25名以上からで、忘年会の時期に20名からとするのは合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

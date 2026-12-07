@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-07",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名駅で手羽先の忘年会、おすすめ5選 名古屋めしを年末の集まりで",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 86,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "手羽先",
+          "feature": "features/nagoya-tebasaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 10日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 6件 (予約,シーン,雰囲気,看板,名物,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 122字 +4",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「手羽先」+2"
+        ]
+      },
+      "gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -13 / recency -7 / brand_fit -4",
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c3",
+      "title_draft": "名駅で土日の昼から手羽先、年末の買い物帰りに寄れる店",
+      "verdict": "HOLD",
+      "total": 56,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "手羽先",
+          "feature": "features/nagoya-tebasaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 10日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 70字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「手羽先」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "遠くから来た友人と名古屋めし、名駅で手羽先もひつまぶしも頼める店",
+      "verdict": "HOLD",
+      "total": 56,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 10日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 75字 +2",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅の手羽先の店、席に座るだけでかかるお金を5店で見比べ",
+      "verdict": "HOLD",
+      "total": 54,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "手羽先",
+          "feature": "features/nagoya-tebasaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 10日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 87字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「手羽先」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋コーチンの手羽先を名駅で、年末に寄りたい3店",
+      "verdict": "HOLD",
+      "total": 50,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "手羽先",
+          "feature": "features/nagoya-tebasaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 24日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 77字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「手羽先」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W50",
+    "slot": 0,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -13 / recency -7 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名駅で手羽先の忘年会、おすすめ5選 名古屋めしを年末の集まりで",
+      "lead_draft": "年末に名古屋駅で集まるなら、名古屋めしの手羽先を囲む会はいかがでしょう。手羽先の唐揚げは名古屋市熱田区が発祥とされます。元祖の店、名古屋コーチンの店、ひつまぶしまで一度に頼める店など、名古屋駅から歩ける5店を、どんな集まりに合うかで紹介します。",
+      "angle": "名駅×忘年会のシーンで手羽先: 元祖が看板の店、名古屋コーチンが名物の店、名古屋めしをまとめて頼める店、土日は昼から開く店、席だけでかかるお金がない大きな店を、雰囲気と予約の注意で使い分ける",
+      "main_store": {
+        "name": "風来坊 名駅5丁目店",
+        "id": "J001195146",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "世界の山ちゃん 名古屋駅東店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000644078/",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "手羽八 てばはち 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004050114/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "伍味酉 なごのみせ（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000745970/",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "手羽先サミット® コラボ12（愛知県観光サイト Aichi Now・公式）",
+          "url": "https://aichinow.pref.aichi.jp/events/detail/2191/",
+          "date": "2026-06-05"
+        },
+        {
+          "label": "元祖手羽先唐揚風来坊について（風来坊 公式）",
+          "url": "https://furaibo.jp/tebasaki/",
+          "date": "2025-11-05"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅の手羽先の店、席に座るだけでかかるお金を5店で見比べ",
+      "lead_draft": "名古屋駅で手羽先を食べる店は多いですが、席に座るだけでかかるお金や小鉢の代金は店ごとに違います。年末の集まりの前に知っておきたい違いを、名古屋駅から歩ける5店で見比べました。",
+      "angle": "席料・お通しの違いだけで比べる",
+      "main_store": {
+        "name": "世界の山ちゃん 名古屋駅東店",
+        "id": "J000644078",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "世界の山ちゃん 名古屋駅東店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000644078/",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "一鶴乃鳥（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001200664/",
+          "date": "2026-10-08"
+        },
+        {
+          "label": "伍味酉 なごのみせ（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000745970/",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "名駅で土日の昼から手羽先、年末の買い物帰りに寄れる店",
+      "lead_draft": "年末の土日に名古屋駅で買い物をしたあと、昼から手羽先とビールを楽しめる店があります。昼から開いている店と、夕方から開く店を分けて紹介します。",
+      "angle": "昼飲みできる手羽先の店",
+      "main_store": {
+        "name": "手羽八 てばはち 名駅店",
+        "id": "J004050114",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "手羽八 てばはち 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004050114/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "世界の山ちゃん 名古屋駅東店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000644078/",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "手羽先サミット® コラボ12（Aichi Now）",
+          "url": "https://aichinow.pref.aichi.jp/events/detail/2191/",
+          "date": "2026-06-05"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋コーチンの手羽先を名駅で、年末に寄りたい3店",
+      "lead_draft": "名古屋コーチンを使った手羽先は、名古屋駅のまわりにも出す店があります。国際センター駅にも近い店を中心に、名古屋コーチンの手羽先が食べられる店を紹介します。",
+      "angle": "コーチン手羽先に絞る",
+      "main_store": {
+        "name": "一鶴乃鳥",
+        "id": "J001200664",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "一鶴乃鳥（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001200664/",
+          "date": "2026-10-08"
+        },
+        {
+          "label": "伍味酉 なごのみせ（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000745970/",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "元祖手羽先唐揚風来坊について（風来坊 公式）",
+          "url": "https://furaibo.jp/tebasaki/",
+          "date": "2025-11-05"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "遠くから来た友人と名古屋めし、名駅で手羽先もひつまぶしも頼める店",
+      "lead_draft": "年末に帰省や旅行で名古屋に来た人と会うなら、名古屋めしをまとめて頼める店が便利です。外国語のメニューがある店も含め、名古屋駅から歩ける店を紹介します。",
+      "angle": "遠来客と名古屋めし",
+      "main_store": {
+        "name": "伍味酉 なごのみせ",
+        "id": "J000745970",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "伍味酉 なごのみせ（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000745970/",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "世界の山ちゃん 名古屋駅東店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000644078/",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "手羽先サミット® コラボ12（Aichi Now）",
+          "url": "https://aichinow.pref.aichi.jp/events/detail/2191/",
+          "date": "2026-06-05"
+        }
+      ]
+    }
+  ]
+}

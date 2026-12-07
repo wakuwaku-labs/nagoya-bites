@@ -1,19 +1,19 @@
 {
  "_README": "既存記事の棚卸し台帳（段階5・S5-1・ADR 0069）。scripts/build_article_review_ledger.js が作る。並べ替えの材料で、公開の条件には使わない。gsc は data/gsc_metrics.json の直近28日。確認日は本文に書かれた「◯月◯日確認」の最新（特集の「更新日」は機械の一括更新で進むので使わない）。",
  "generatedFrom": {
-  "gscGeneratedAt": "2026-12-05T19:12:10.880Z",
+  "gscGeneratedAt": "2026-12-05T23:52:22.851Z",
   "gscRange": {
    "startDate": "2026-11-07",
    "endDate": "2026-12-04"
   }
  },
  "totals": {
-  "articles": 284,
+  "articles": 285,
   "features": 70,
-  "journal": 214,
+  "journal": 215,
   "byProblem": {
    "wording_selection": 65,
-   "rating_no_count": 72,
+   "rating_no_count": 70,
    "rank_numbering": 8,
    "no_confirm_date": 254,
    "no_store_links": 61,
@@ -71,7 +71,7 @@
     "rank_numbering"
    ],
    "lastFactCheckedDate": "2026-11-23",
-   "inboundArticleLinks": 13,
+   "inboundArticleLinks": 14,
    "inboundHubLinks": 15,
    "storeLinks": 8,
    "priority": 1675.3
@@ -148,25 +148,6 @@
    "priority": 365
   },
   {
-   "path": "features/nagoya-morning.html",
-   "kind": "feature",
-   "title": "名古屋のモーニング・喫茶おすすめ10選【2026年版】｜NAGOYA BITES",
-   "date": null,
-   "searchClicks28d": 11,
-   "searchImpressions28d": 252,
-   "searchPosition": 10.7,
-   "problems": [
-    "wording_selection",
-    "rating_no_count",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 7,
-   "inboundHubLinks": 10,
-   "storeLinks": 10,
-   "priority": 246
-  },
-  {
    "path": "features/nagoya-winter-2026.html",
    "kind": "feature",
    "title": "名古屋の冬グルメ10選【2026-27年版】ふぐ・牡蠣・かに・鍋を食材で選ぶ｜NAGOYA BITES",
@@ -183,6 +164,24 @@
    "inboundHubLinks": 10,
    "storeLinks": 10,
    "priority": 188.7
+  },
+  {
+   "path": "features/nagoya-morning.html",
+   "kind": "feature",
+   "title": "名古屋のモーニング・喫茶おすすめ10選【2026年版】｜NAGOYA BITES",
+   "date": null,
+   "searchClicks28d": 11,
+   "searchImpressions28d": 252,
+   "searchPosition": 10.7,
+   "problems": [
+    "wording_selection",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 7,
+   "inboundHubLinks": 10,
+   "storeLinks": 10,
+   "priority": 172.2
   },
   {
    "path": "journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
@@ -484,7 +483,7 @@
   {
    "path": "features/nagoya-cafe.html",
    "kind": "feature",
-   "title": "名古屋カフェ おすすめ10選【2026年版】スペシャルティ・モーニング・隠れ家カフェ｜NAGOYA BITES",
+   "title": "名古屋カフェ おすすめ9選【2026年版】スペシャルティ・モーニング・隠れ家カフェ｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 1,
    "searchImpressions28d": 198,
@@ -496,7 +495,7 @@
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 10,
    "inboundHubLinks": 509,
-   "storeLinks": 10,
+   "storeLinks": 9,
    "priority": 83.3
   },
   {
@@ -906,7 +905,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 283,
+   "inboundArticleLinks": 284,
    "inboundHubLinks": 5993,
    "storeLinks": 0,
    "priority": 27.9
@@ -959,7 +958,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 283,
+   "inboundArticleLinks": 284,
    "inboundHubLinks": 6025,
    "storeLinks": 0,
    "priority": 25.6
@@ -1198,7 +1197,7 @@
   {
    "path": "features/nagoya-kakuozan.html",
    "kind": "feature",
-   "title": "名古屋・覚王山グルメ おすすめ10選【2026年版】ビストロ・喫茶・バー・イタリアン 10軒｜NAGOYA BITES",
+   "title": "名古屋・覚王山グルメ おすすめ9選【2026年版】ビストロ・喫茶・バー・イタリアン 9軒｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 0,
    "searchImpressions28d": 134,
@@ -1209,7 +1208,7 @@
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 6,
    "inboundHubLinks": 149,
-   "storeLinks": 10,
+   "storeLinks": 9,
    "priority": 15.4
   },
   {
@@ -1535,25 +1534,6 @@
    "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 10.2
-  },
-  {
-   "path": "features/nagoya-settai-lunch.html",
-   "kind": "feature",
-   "title": "名古屋の接待ランチおすすめ9選【2026年版】｜NAGOYA BITES",
-   "date": null,
-   "searchClicks28d": 0,
-   "searchImpressions28d": 0,
-   "searchPosition": null,
-   "problems": [
-    "wording_selection",
-    "rating_no_count",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 3,
-   "inboundHubLinks": 79,
-   "storeLinks": 9,
-   "priority": 10
   },
   {
    "path": "journal/2026-09-10-marunouchi-italian-sunday-closed-settai.html",
@@ -2024,7 +2004,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 37,
+   "inboundArticleLinks": 38,
    "inboundHubLinks": 2240,
    "storeLinks": 15,
    "priority": 7
@@ -2207,6 +2187,24 @@
    "inboundArticleLinks": 5,
    "inboundHubLinks": 101,
    "storeLinks": 15,
+   "priority": 7
+  },
+  {
+   "path": "features/nagoya-settai-lunch.html",
+   "kind": "feature",
+   "title": "名古屋の接待ランチおすすめ9選【2026年版】｜NAGOYA BITES",
+   "date": null,
+   "searchClicks28d": 0,
+   "searchImpressions28d": 0,
+   "searchPosition": null,
+   "problems": [
+    "wording_selection",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 3,
+   "inboundHubLinks": 79,
+   "storeLinks": 9,
    "priority": 7
   },
   {
@@ -2508,7 +2506,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 283,
+   "inboundArticleLinks": 284,
    "inboundHubLinks": 6031,
    "storeLinks": 0,
    "priority": 6
@@ -3299,7 +3297,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 283,
+   "inboundArticleLinks": 284,
    "inboundHubLinks": 5993,
    "storeLinks": 0,
    "priority": 4.4
@@ -4423,7 +4421,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 56,
+   "inboundArticleLinks": 57,
    "inboundHubLinks": 1102,
    "storeLinks": 15,
    "priority": 2
@@ -4980,7 +4978,7 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-04",
-   "inboundArticleLinks": 7,
+   "inboundArticleLinks": 6,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -4995,7 +4993,7 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-05",
-   "inboundArticleLinks": 9,
+   "inboundArticleLinks": 8,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -5011,6 +5009,21 @@
    "problems": [],
    "lastFactCheckedDate": "2026-12-06",
    "inboundArticleLinks": 6,
+   "inboundHubLinks": 0,
+   "storeLinks": 5,
+   "priority": 0
+  },
+  {
+   "path": "journal/2026-12-07-meieki-tebasaki-bonenkai-5.html",
+   "kind": "journal",
+   "title": "名駅で手羽先の忘年会、おすすめ5選 名古屋めしを年末の集まりで｜NAGOYA BITES Journal",
+   "date": "2026-12-07",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 0,
+   "searchPosition": null,
+   "problems": [],
+   "lastFactCheckedDate": "2026-12-07",
+   "inboundArticleLinks": 5,
    "inboundHubLinks": 0,
    "storeLinks": 5,
    "priority": 0
