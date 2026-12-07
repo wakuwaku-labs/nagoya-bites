@@ -379,8 +379,8 @@
    "next_due": "2026-12-20"
   },
   "journal/2026-07-17-nagoya-kakigori-shime.html": {
-   "last_checked": "2026-11-23",
-   "last_checked_at": "2026-11-23T01:34:21.372Z",
+   "last_checked": "2026-12-07",
+   "last_checked_at": "2026-12-07T02:28:50.735Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -401,11 +401,11 @@
      "reported_at": "2026-11-23"
     }
    ],
-   "next_due": "2026-12-07"
+   "next_due": "2026-12-21"
   },
   "journal/2026-04-24-gw-nagoya-reservation-now.html": {
-   "last_checked": "2026-11-23",
-   "last_checked_at": "2026-11-23T01:34:21.372Z",
+   "last_checked": "2026-12-07",
+   "last_checked_at": "2026-12-07T02:28:50.735Z",
    "outcome": "no_sources",
    "reason": "limited",
    "basis": "machine",
@@ -418,11 +418,11 @@
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-07"
+   "next_due": "2026-12-21"
   },
   "journal/2026-06-25-kisoji-kawaramachi-hokkaido-matsuri.html": {
-   "last_checked": "2026-11-23",
-   "last_checked_at": "2026-11-23T01:34:21.372Z",
+   "last_checked": "2026-12-07",
+   "last_checked_at": "2026-12-07T02:28:50.735Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -443,7 +443,7 @@
      "reported_at": "2026-11-23"
     }
    ],
-   "next_due": "2026-12-07"
+   "next_due": "2026-12-21"
   },
   "journal/2026-08-14-obon-latter-half-marunouchi.html": {
    "last_checked": "2026-11-24",
@@ -1194,22 +1194,22 @@
   }
  },
  "summary": {
-  "overdue": 167,
+  "overdue": 168,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 167,
-  "oldest_overdue_legacy_days": 213,
-  "due_total": 170,
+  "overdue_legacy": 168,
+  "oldest_overdue_legacy_days": 214,
+  "due_total": 171,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-06",
-  "at": "2026-12-06T02:17:35.491Z",
+  "date": "2026-12-07",
+  "at": "2026-12-07T02:28:50.735Z",
   "mode": "record",
-  "due": 170,
+  "due": 171,
   "processed": 3,
-  "alerts": 1,
+  "alerts": 0,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
