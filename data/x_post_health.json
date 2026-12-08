@@ -1,11 +1,11 @@
 {
   "_comment": "X 自動投稿の最後の実行結果（scripts/post_journal_to_x.js が live のときに書く）。見張り役は .github/workflows/x-post-watchdog.yml",
   "last_run": {
-    "date": "2026-12-07",
-    "slug": "2026-12-07-meieki-tebasaki-bonenkai-5",
-    "result": "posted",
-    "reason": null,
-    "tweet_id": "2129765355580969387",
-    "recorded_at": "2026-12-07T02:30:04.801Z"
+    "date": "2026-12-08",
+    "slug": "2026-12-08-sakae-nishiki-nagoya-cochin-nabe-4",
+    "result": "failed",
+    "reason": "http_402: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+    "error_class": "payment",
+    "recorded_at": "2026-12-08T02:30:10.002Z"
   }
 }
