@@ -1,0 +1,60 @@
+{
+  "status": "OK",
+  "editorReason": "創業から継ぎ足す秘伝のタレと、朝挽き鶏を備長炭で手作業により丁寧に焼き上げるこだわりが光る、地元でも人気の老舗居酒屋です。",
+  "insiderNote": "昭和52年創業の歴史を持ち、朝引き鶏の串打ちや秘伝のタレなど、仕込みから焼きの工程まで職人技が光る名店。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAWRlymcAjBKtzPrg1r5jbyLiNAFnMfC4b3o23B3-BOz5Ul_Pyqtqqh6kdGf7M_RQYYZHlJ3p_NFGLVCKs6NXZtVCWn3FfmQ==",
+      "snippet_quote": "創業（1977年／昭和52年）から毎日継ぎ足し続けている、コクのある秘伝のタレを使用",
+      "supports": "創業からの秘伝のタレを使用している点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMub4fxpbFpz1fAn252PePY23lsS6HN_1Kb0z3rrOoCVhzwME1WSUEaACuWFSybh_SXNdFv9hzI1cviMKDb35IJjNfxcOKdWcHAOPzEfv_RTQr_WojEg==",
+      "snippet_quote": "生でも食べられるほど新鮮な朝引き鶏（朝挽き鶏）を使用",
+      "supports": "新鮮な朝引き鶏を使用している点"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で得られた「串たつ 名古屋駅本店」に関する業界視点の情報は以下の通りです。\n\n* **店主のこだわり**\n  * 本店店主として松田晋祐氏の名前が挙げられている。\n  * 生でも食べられるほど新鮮な朝引き鶏（朝挽き鶏）を使用している。\n* **提供スタイルの特徴**\n  * 創業（1977年／昭和52年）から毎日継ぎ足し続けている、コクのある秘伝のタレを使用している。\n  * 焼き鳥の美味しさを左右する仕込みとして、朝早くから一本一本手作業（手差し）で丁寧に串打ちを行っている。\n  * 備長炭を使用し、熟練の職人が絶妙な火加減・焼き加減でふっくらジューシーに焼き上げている。\n  * 炭火焼き鳥のほか、博多もつ鍋、手羽先唐揚げ、テレビで紹介された月見つくね、味噌串かつなどを提供している。\n* **地元グルメメディア等での紹介**\n  * 名古屋最大級のWebメディア「ナゴレコ」などで、創業からの歴史やこだわりのタレ・モツ鍋・串焼きが楽しめる居酒屋として紹介されている。\n  * 昭和の雰囲気を残す木造の店内にはカウンター席や掘りごたつ席があり、カウンター席では焼き鳥を焼く姿や匂いを間近で感じられるスタイルとなっている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAWRlymcAjBKtzPrg1r5jbyLiNAFnMfC4b3o23B3-BOz5Ul_Pyqtqqh6kdGf7M_RQYYZHlJ3p_NFGLVCKs6NXZtVCWn3FfmQ==",
+        "title": "t-t.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFggghxKnep1JLePRSTNJ6R9wfpUC2en1r1qN2NnvWy6CTvm2rDkusaKP79FurAtN_miSY8Bvo1vSwF_ridu9zi1CH8vFY8z7bdLXlEwW8V7f-CZ2kfEp4onGLk0yofpeNJ",
+        "title": "xn--f9jk200u.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMub4fxpbFpz1fAn252PePY23lsS6HN_1Kb0z3rrOoCVhzwME1WSUEaACuWFSybh_SXNdFv9hzI1cviMKDb35IJjNfxcOKdWcHAOPzEfv_RTQr_WojEg==",
+        "title": "hitosara.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJn83dsSITf3EN040jGAHnY1g-02_FVfcNg17GvBUJYm3YwSZXYFjcOhXA88bwpMo_CQ-z1iLfwtFsAIvKct1CpA5uMgIGqbU1xYRtbH2wcXahIddKiKkhfzHUHp53wt3RYoBvWgbOngpqg==",
+        "title": "nagoya-meshi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOMxJTrCzcxG2JezT62FKKLslumKYy_3gXSO9epHxcJnVUF72jJaUvV5-q-BXwUAqkWCZcMuDni3wmonpBILxoy_4YZ7VRYerPh2Iw6OdtYYmKv67oWaGjEtf-Kklcau8jwKfqcZCxdJi3QGMZiKdDq4lcwgGLxoTQpAXEA9GeXiMZdNewlc489TyjL-ZEFBSv19UOiUtFHCNZhKeZKeJcTUnCxCVzkSJtiuZSU8wzciumginq1IXqt6gzqLlv-mmVg-vQhXggFSsV-ibdjoL7wihVvqpoEGWlq1NWn2t2P2ZuBB_mPJsY8P9RWeqgrR6c48bEfy_9Ij-yLrIXM1dWwPkOjsYNGS5-k4ndltmu88BumLz8uHlH7aa71Jwv0F5_a950PP0Un7-fn8yPr_KMUceYoNM-SCU_bH4oAj0HbMLnhMGQ9guAAgn7dYVlzTPi1zMUqmiP8s--Z5fB3yPKTuPk5bG_W5RXgZhTWc6ieQ==",
+        "title": "openrice.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEizo2OHcCNuCWcURYrr2LFMV_mGkqGE4wWQFOGwVsdk6NcxSRq0iKhnf5WEYh9Ioy0745rheGHh16AgHqXY3KoVlDt6chI16N9Ox-3IegSXMOF8hgMxE6u4ZoKfXg=",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMz8tIOX7-2aBpY1um-Oer9BtnrPJdDqMQoLRl0-pPxdNelzf17uI4m8nvxbyjTLtTC8bo6WjN0b5dBpZnbXWJwk38DuufbWcQ5aYZv1UETQnwiZQ77T6KoQk=",
+        "title": "gnavi.co.jp"
+      }
+    ]
+  },
+  "store_id": "J003763596",
+  "store_name": "串たつ 名古屋駅本店",
+  "area": "名古屋駅",
+  "genre": "居酒屋",
+  "rating": "3.9",
+  "generated_at": "2026-12-08T05:59:43.911Z"
+}

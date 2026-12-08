@@ -1,0 +1,60 @@
+{
+  "status": "OK",
+  "editorReason": "駅西銀座通商店街の古民家を改装し、一日中モーニングが楽しめる革新的なスタイルを展開。次世代の聖地として注目を集める店づくりが光る。",
+  "insiderNote": "名駅の人気ホステルが手掛け、120軒以上の食べ歩き経験を生かした多様性感じる空間やセルフ焙煎機の導入などこだわりが満載。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5QzcxX6k_iRY9NvZl2bXyiyj1H5L3Xox9DdTm0MuVk3x8CSOelNF4ClOZqvU6kJSBDzD9OBtwOiS9pxKdUfFiCRJhRWODzDEycn7-MJwRsnQxeuk0qtkyxUw=",
+      "snippet_quote": "一日中モーニングが楽しめる（モーニングの領域を飛び越えた多彩なメニューが終日注文できる）",
+      "supports": "一日中モーニングが楽しめるというコンセプトについての裏付け"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcvJw36L5GjdsWK9uwJijc7opFKn-ORGWY0u4N6TA5vWjXLAcD_5KFfgEgJ0c_WX28j-N2_vQk1ipNPyounzLbjaLEMf0COTcZP3rWb14zZKYziPNW2CafsmXW2WA=",
+      "snippet_quote": "「次世代の名古屋モーニングの聖地」として幾度も特集・推薦されている。",
+      "supports": "次世代の名古屋モーニングの聖地として特集されていることの裏付け"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で得られた「喫茶モーニング」（名古屋市西区／中村区・駅西エリアに所在）に関する業界視点の情報は以下の通りです。\n\n* **店主のこだわり・背景**\n  * 名古屋駅の人気ホステル『グローカルカフェ（glocal cafe）』が、名古屋市が開催した商店街活性化のワークショップをきっかけにオープンさせた店舗。\n  * 120軒以上のモーニングを食べ歩いたオーナー（世界中を旅してきた経験を持つ）が、モーニング初心者のために作った喫茶店であるとされる。\n  * 世界各国を巡る中で重要だと感じた「多様性」を一息つきながら感じられる店づくりが行われており、遊び心やゆるい雰囲気、コミュニケーションを大切にしている。\n\n* **提供スタイルの特徴**\n  * 名古屋駅西エリア（駅西銀座通商店街）にある、古い木造2階建ての古民家（空き店舗）を天井や柱をそのまま残してリノベーションしたレトロモダンな空間。\n  * 店内の家具には地元・愛知に本社を置く人気メーカー「カリモク」のものがセレクトされている。\n  * 注文カウンターでオーダーと支払いを済ませて料理を受け取る、セルフサービス形式。\n  * 最大の特徴として**「一日中モーニングが楽しめる（モーニングの領域を飛び越えた多彩なメニューが終日注文できる）」**というコンセプトを掲げている。\n  * 1階には全自動のコーヒー焙煎機が設置されており、10種類以上の生豆から好みのものを選んで10分ほどで焙煎してもらうことができる。\n\n* **地元グルメメディア等での紹介・評価**\n  * 『ナゴレコ』をはじめとする地元ローカルメディアやテレビ番組などで、「次世代の名古屋モーニングの聖地」として幾度も特集・推薦されている。\n  * 東海テレビのグルメ情報（yum-yumグルメ）や各グルメサービス等において、王道のバタートーストセット（ドリンク代のみの無料サービス）のほか、小倉トーストセット、サンドイッチセット、バターチキンカレーセット、タコライスなどの多彩なセットメニューが提供されていることが紹介されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKHnVOYhqAhw7oenk7EsAZB5EVPjYgmaZoh6vUYoxptzE3wO2nXquRrFP7dOgK3WSWeiy8caBly7GwOVeout7xRb81F89ydI6F3w34JkXBPamKKH-7d-plV7axASgMyFWxxsay2aZe3U0Cbvo=",
+        "title": "fc2.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjOtsUcbdua1IHHXQEYNrpdnMvaAYgarxZbI_Az5tEe2q279oA4chAdT6fRuCa1_0g7dftbGpCCKHHRkXXqiPBULIrb6tPZ7LcfOHyriweP1HsLuxo_XFv5cICreR8fD-dLceNj_VvLcnvy8UDp6kzkA==",
+        "title": "nagoya-bites.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk2nV1F99eXrfd2Xm__Hg-nI7156vuZ2PcikgJhwm6QNqZwKfcRsoIyZ0trD0h-H0VWgC83eQGGcnrs14KcA8sU9dttTywselHDi1AZOZEpoMaHN-pfcBV71uuiwjHWy8lGiTWOCE=",
+        "title": "tokai-tv.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyAgbYFpGwW047r8xL_pmfSt04qPjTTK7URZrVo6tr4-tzT5bty-MwPMRU6wvRgqXs4i3-yNNgnQE9ms_Ws45rrjVqRd4lv4wdtkPCNGcH12aPghIaTeaO0I7pZfzrgV6Z4mf7DmuW-HmNAa58MiFqGtRVvAg=",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5QzcxX6k_iRY9NvZl2bXyiyj1H5L3Xox9DdTm0MuVk3x8CSOelNF4ClOZqvU6kJSBDzD9OBtwOiS9pxKdUfFiCRJhRWODzDEycn7-MJwRsnQxeuk0qtkyxUw=",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcvJw36L5GjdsWK9uwJijc7opFKn-ORGWY0u4N6TA5vWjXLAcD_5KFfgEgJ0c_WX28j-N2_vQk1ipNPyounzLbjaLEMf0COTcZP3rWb14zZKYziPNW2CafsmXW2WA=",
+        "title": "kinsyachi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxi1XjVrIj1B0cFGqJuvr3m9Tyu1-iwGu1rQpmUmFw2Dg8DWD8UepvwQnqCfIPonMv3FwUFxvFdX2qhZo4GmxziO61lIscPLxnHXULmAaTQPAxnx3lfOGS-veHyZAnSkFmH6Rd",
+        "title": "note.com"
+      }
+    ]
+  },
+  "store_id": "manual_喫茶モーニング",
+  "store_name": "喫茶モーニング",
+  "area": "名古屋市西区",
+  "genre": "カフェ・喫茶店・モーニング",
+  "rating": "4.5",
+  "generated_at": "2026-12-08T06:00:43.699Z"
+}

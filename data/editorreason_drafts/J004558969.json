@@ -1,0 +1,56 @@
+{
+  "status": "OK",
+  "editorReason": "人気きしめん店と大手うどんチェーンのタッグが生んだ新業態。ランチの食事需要から夜のきしめん居酒屋まで二面性を持つ営業スタイルが光る。",
+  "insiderNote": "星が丘製麺所とハナマルうどんがタッグを組んだ新業態。昼はきしめん、15時以降はおつまみと締めのきしめんを楽しめる二面性を持つ営業スタイル。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURIHZOa5kI3a2Uch1zwO1i86_qshBTgZroKqi6XPGiG-N-BOTcmL4Cj13GImSXrvEiDF19p8DRmwCCRFAru6qQoI364ESPzYC5O3c_-GPxwMd8ldLxYS9OGouxg==",
+      "snippet_quote": "名古屋の人気きしめん店「星が丘製麺所」と「はなまるうどん」がタッグを組んで展開する、新しいきしめん専門店",
+      "supports": "星が丘製麺所とはなまるうどんがタッグを組んで展開する新しいきしめん専門店である点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1G8UsEbI6NRxZ-ZRZdCDvgpkptz-4LpU1LLoe7z2mjDRdoKapGL9QCvinAf7O7pkxq3CctlMYOeTsG7pPvlBCUA8HvG_hOcAUQv19zh5IZVCTuA5yHb68wJI7XQbqvGtUPtPA",
+      "snippet_quote": "昼は「星が丘製麺所」の幅広きしめんを中心とした食事・ランチ需要に対応し、15時以降は味噌おでんや味噌串かつ、どて煮、天ぷらといった豊富な名古屋めしの一品料理をつまみにお酒を楽しみ、締めにきしめんを食べる「きしめん居酒屋」としての二面性を持つ営業スタイル",
+      "supports": "昼は食事・ランチ需要、15時以降はお酒と名古屋めしを楽しみ締めにきしめんを食べるきしめん居酒屋としての二面性を持つ点"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で確認できた「名古屋メシとお酒 きしめんズズズ 栄三丁目店」に関する業界視点の情報は以下の通りです。\n\n* **ブランド誕生の経緯・提供スタイルの特徴**\n  * 名古屋の人気きしめん店「星が丘製麺所」と「はなまるうどん」がタッグを組んで展開する、新しいきしめん専門店（コラボ/業務提携による新業態）として、2026年3月11日にオープンした店舗です。\n  * 昼は「星が丘製麺所」の幅広きしめんを中心とした食事・ランチ需要に対応し、15時以降は味噌おでんや味噌串かつ、どて煮、天ぷらといった豊富な名古屋めしの一品料理をつまみにお酒を楽しみ、締めにきしめんを食べる「きしめん居酒屋」としての二面性を持つ営業スタイルをとっています。\n  * 注文は席からのQRコード決済方式を採用しており、スムーズな提供が行われています。\n\n* **料理・麺に対する特徴（評価）**\n  * 「星が丘製麺所」の特長を受け継ぐ、幅広でありながら極限まで薄く引き伸ばされた麺を使用しており、温かい赤つゆ・冷たい白つゆなどにより、つるりとした滑らかな喉越しや、プリッとした食感が楽しめるように仕上げられています。\n  * 出汁の旨味や、別添えのたっぷりとした鰹節、さらに味噌おでんや味染みの良い角煮・味玉などのサイドメニューも含めて、従来のきしめんのイメージをアップデートさせた進化系のソウルフードとして評価されています。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURIHZOa5kI3a2Uch1zwO1i86_qshBTgZroKqi6XPGiG-N-BOTcmL4Cj13GImSXrvEiDF19p8DRmwCCRFAru6qQoI364ESPzYC5O3c_-GPxwMd8ldLxYS9OGouxg==",
+        "title": "onimaga.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1G8UsEbI6NRxZ-ZRZdCDvgpkptz-4LpU1LLoe7z2mjDRdoKapGL9QCvinAf7O7pkxq3CctlMYOeTsG7pPvlBCUA8HvG_hOcAUQv19zh5IZVCTuA5yHb68wJI7XQbqvGtUPtPA",
+        "title": "toyokeizai.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHZf9O8AWbHQ1ktCNmgdnShnHYBqIUbaWcUSlKrmBR49__OA_pwlaF6UnU3uiSrVH7oOQUrkJ3JcskbjG3Zf5DewMK9TIpsmv6aGmMenTGMplxHQ-_BQUPoIkWhF9KFWix02IXmKxis6mdOcWtZaU=",
+        "title": "livedoor.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpVg9jwmlKVQkvGcX27yRgWQYU9xzP4fnZOU2Ec3ZiMjMC2dWtp9276FO65DH5KY35_P9o95_ClOnsQ27bClaJg_lOhOBj21mttqTaSQzgyydcTK0=",
+        "title": "owst.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp-NjbgSw2IJdsO5qPGTtGC6VR1dsY1Zd82nV-6XacjPT6QNxpN-8xbnO0eGIdjRDd85gw852lAP-7O2wFpB1VPBfwqgVYnp4vRQaIBqIUKQ4CdMGy8Qw8zLIVVB62uSXrD5_GiL5Irg3Zz8KT0cPHzZyVRw==",
+        "title": "livedoor.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyOi5zrGQnteXOo9Mz4xL0OzuLD-1OeWq8RawmRdfe2uDS_N_Mfp8Wtl4Tlm2Q-7KyB-2o2iIsvhX4h9zG0KOYeArUb9g79Bom1bIw5UCH9wU-XMPmrJlhoOYKP4A8gWtbxw==",
+        "title": "note.com"
+      }
+    ]
+  },
+  "store_id": "J004558969",
+  "store_name": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
+  "area": "名古屋市中区栄3丁目",
+  "genre": "名古屋めし・居酒屋・きしめん",
+  "rating": "3.6",
+  "generated_at": "2026-12-08T06:00:15.745Z"
+}

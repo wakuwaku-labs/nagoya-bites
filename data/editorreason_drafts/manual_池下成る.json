@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "伝統的な和食の手法をベースに、西洋文化に学ぶ「和魂洋才」の皿を追求。食材管理や火入れにこだわり、食中酒との至福のマリアージュを提供する隠れ家レストラン。",
+  "insiderNote": "産地直送の食材を最高の状態で提供するため徹底的な管理と火入れを行い、ストーリー性のあるおまかせコースを展開している。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhKcwglTnf5ELblbMymQh90nA_UMbctNRhosqZg4Mg_EZ7iMl005TUHU00P7cq28L_Gxm0APtjbvc4fXExvHjPz4htrMsbk_BUbEoZ6pvpf6BBIezXujQn",
+      "snippet_quote": "「日本の伝統を守り、西洋の文化に学ぶ」を掲げるイノベーティブ・和食店。",
+      "supports": "和食ベースのイノベーティブスタイルであることの裏付け"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaKRbnr9f_5Lm2nH9PpYzzxGYUWgWst-Dou6DgztJYIkWKMTNxBm4n2Yhb4hxtFwb_Gw8IN7Q1XZoKLDZvQRV-KyyAnpa09PLMOLyzXbsX6Nj4ZmfHvHMGb_Djczzo",
+      "snippet_quote": "伝統的な和食の手法（〆る、煮る、蒸す、漬ける、漬け込む、寝かせるなど）の旨味を活かしつつ試行錯誤の末に到達した「和魂洋才」を表現した皿",
+      "supports": "和魂洋才の皿や伝統的手法へのこだわりの裏付け"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "検索結果から得られた「池下 成る」（名古屋市千種区）に関する業界視点の情報は以下の通りです。\n\n* **コンセプト・提供スタイルの特徴**\n  * 「日本の伝統を守り、西洋の文化に学ぶ」を掲げるイノベーティブ・和食店。\n  * 看板のない隠れ家レストランであり、和食をベースとしたストーリー性のあるおまかせコースを提供している。\n  * 産地直送で仕入れる食材を最高の状態で提供するため、食材管理と火入れに細心の注意を払っており、伝統的な和食の手法（〆る、煮る、蒸す、漬ける、漬け込む、寝かせるなど）の旨味を活かしつつ試行錯誤の末に到達した「和魂洋才」を表現した皿を手がけている。\n  * 料理と食中酒（日本酒やワイン）の相性を探求し、徹底的な温度管理のもとでそれぞれの良さを最大限に引き立てる至福のマリアージュを追求している。\n\n* **空間・店舗の構成**\n  * カウンター席と、金箔の壁や一点の汚れもない整然とした空間が特徴とされる完全個室（テーブル席）を備える。\n  * 1日の予約組数を制限するなど、周りのお客様を気にせず寛げるプライベート空間づくりを行っている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhKcwglTnf5ELblbMymQh90nA_UMbctNRhosqZg4Mg_EZ7iMl005TUHU00P7cq28L_Gxm0APtjbvc4fXExvHjPz4htrMsbk_BUbEoZ6pvpf6BBIezXujQn",
+        "title": "ikyu.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaKRbnr9f_5Lm2nH9PpYzzxGYUWgWst-Dou6DgztJYIkWKMTNxBm4n2Yhb4hxtFwb_Gw8IN7Q1XZoKLDZvQRV-KyyAnpa09PLMOLyzXbsX6Nj4ZmfHvHMGb_Djczzo",
+        "title": "yahoo.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpqILCxOIfXDmdUZ_66RE6Z_X9nThJ-F3Og33xboc6W8Pd8BSwwuqilCqAZc_n8MUGtXOuAypiOm47cEEmPyo2BFMIgiJFbKPYe5-ubHnghmi2kadIFw==",
+        "title": "suocca.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Ml4mcVAG2cjItV9-i9E4w3hE4KXX56tAB2li9Vq-GjQzXfbJya2EFLONn0drWKXBtUhL13nAYgHG_suyaSJgQfkyTzoYuN-pdWYOJyxSg1mE0jSj1wV1-fpv2zMoR_8sD8jozORaUlDTCZCpnegcOw==",
+        "title": "nagoya-bites.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHceNfoKytuXYPLfk9kRKjhckzPwHJusOPvjQx6M7fPrk-U8B6qHM8wmtvZs4idCfLro6n3j7sVK0GXYCA-7mTyiUYdmaJJ2ItPdDpFQuwvHF2LQvCLp4H26xoN3Pkl48HTVAFo0QuDjV18iPM-jt19ehNy",
+        "title": "ameblo.jp"
+      }
+    ]
+  },
+  "store_id": "manual_池下成る",
+  "store_name": "池下 成る",
+  "area": "名古屋市千種区",
+  "genre": "イノベーティブ・和食",
+  "rating": "4.5",
+  "generated_at": "2026-12-08T06:00:38.416Z"
+}

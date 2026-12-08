@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "東京・銀座の名店「鮨 あらい」の大将がプロデュースし、三河湾や伊勢湾などの厳選素材を用いた本格的な江戸前鮨が名古屋で味わえると高く評価されている話題店。",
+  "insiderNote": "素材の良さだけでなく、握り手の技量や細やかな心遣いを感じさせる江戸前の仕事ぶりが光る。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0J2utYMU_wfsMz6FNVcan1O9Sn8bFqhG_FCr6SGX3h7PAHwxflFn2iPrgpbKpaUX0Us1X8nym7VoTIJ3CCtllEIBXnK3H0uvrC3NrGW_KVnyMJq78oi8a",
+      "snippet_quote": "東京・銀座の名店「鮨 あらい」の大将である新井祐一がプロデュースする鮨屋として、名古屋（中村区名駅）に展開している。",
+      "supports": "「鮨 花車」が銀座の名店「鮨 あらい」プロデュースによる名古屋の店舗であることの裏付け"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScciMRDbobTJ2SkaluBA-dcwAmFNNN5eXdjysTnATxpgbPf4LQehKwJ7JOfvEIvY5sC-M8iRZl9yZoQ0FayXIl-eJcUbshmAbBEgaungs-lLZp5L7mVqKw8-cZsJahIRrU8kBfw==",
+      "snippet_quote": "三河湾・伊勢湾、および日本海から厳選した魚介を使用しており、名古屋ならではの地元の素材を最大限に活かした仕込み・一品一品を提供している。",
+      "supports": "厳選された地元素材を活用した仕込みや提供を行っていることの裏付け"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索の結果から得られた、名古屋の飲食店「鮨 花車」に関する業界視点・店舗特徴の情報は以下の通りです。\n\n* **プロデュースおよび背景**\n  * 東京・銀座の名店「鮨 あらい」の大将である新井祐一がプロデュースする鮨屋として、名古屋（中村区名駅）に展開している。\n  * 銀座の名店が届ける本格江戸前鮨として、名古屋の中心地で話題を集めている。\n\n* **店主・料理人のこだわりと提供スタイルの特徴**\n  * 江戸前の技法を取り入れている。\n  * 食材には、三河湾・伊勢湾、および日本海から厳選した魚介を使用しており、名古屋ならではの地元の素材を最大限に活かした仕込み・一品一品を提供している。\n  * 白木のカウンター席（全8席）をしつらえ、地酒やワインとともに鮨の味わいを引き立てる構成となっている。\n\n* **料理人としての評価・グルメメディア等での紹介**\n  * 銀座の高級寿司店と比べても遜色のない、きちんと江戸前の仕事がされた寿司懐石・高級鮨店として評価されている。\n  * 素材の良さだけでなく、素材を活かす握り手の技量、食べる人のことを想った焼き方や、美しさを損なわないツメの工夫など、細やかな心遣いを感じさせる仕事ぶりが評価されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0J2utYMU_wfsMz6FNVcan1O9Sn8bFqhG_FCr6SGX3h7PAHwxflFn2iPrgpbKpaUX0Us1X8nym7VoTIJ3CCtllEIBXnK3H0uvrC3NrGW_KVnyMJq78oi8a",
+        "title": "ikyu.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScciMRDbobTJ2SkaluBA-dcwAmFNNN5eXdjysTnATxpgbPf4LQehKwJ7JOfvEIvY5sC-M8iRZl9yZoQ0FayXIl-eJcUbshmAbBEgaungs-lLZp5L7mVqKw8-cZsJahIRrU8kBfw==",
+        "title": "ikyu.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhj58twQ3HYsz1WH2BX-Jsf6c6mdfTbqxxBmJ9zOWAnCXtB00nga0WIQJBhYrRYvdotK6PsTBtxWGulp0BCZhZpKwn0f0a26f4mqQwNbFI1_J2z-HwYWKdmVc5tkM=",
+        "title": "tableall.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5Se9kIQUJJNKQGzA_2O2Y-rfphrc2JjUDEtmmyoLnwegKYncxbShynyI_PRZs2s2W4x6dTazb_eIIPWsWudjS9VjCH-EAshTuzvVxzWD_dxa_5NRaoENS1DRD66HbxAxwofoT2_g=",
+        "title": "navitime.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnbH9d0cVI5oaVZzUlb68ve32AUTeP2fLBo-T_MvtDB2GqHKgA3EueUTIMujImcKlhp3dwFHnsRYTJILIvnLWl9HJKh78u6jwTnFkBaxkh_UwunS1DG-zA9pXxamR0BYs=",
+        "title": "ikyu.com"
+      }
+    ]
+  },
+  "store_id": "manual_鮨花車",
+  "store_name": "鮨 花車",
+  "area": "名古屋市中村区名駅",
+  "genre": "寿司（江戸前寿司）",
+  "rating": "4.4",
+  "generated_at": "2026-12-08T06:00:49.370Z"
+}

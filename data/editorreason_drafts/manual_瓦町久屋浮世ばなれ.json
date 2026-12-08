@@ -1,0 +1,41 @@
+{
+  "status": "OK",
+  "editorReason": "人気店の新店として注目を集める和食店。樹齢100年超の一枚板カウンターや骨董の器など、細部までこだわり抜いた上質な空間が魅力です。",
+  "insiderNote": "有田焼や九谷焼などの骨董を中心とした器使いや、対馬直送の一本釣り穴子など、素材から空間演出まで洗練された大人の隠れ家として高く評価されています。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.7,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqda9l-SLXgyD8LrzYBp2jK_y9H1jpNp-0aiVQcqzCn2AK2jSYTLSyUSwpzZr2FhYOAjI5sGKNJGWJC2tFnqXL3P8jhnjlVzumObIrbQtpeAgXR2drNELWr4XC3TAGc_Gobf7IXF3Qp1oKoSg=",
+      "snippet_quote": "名古屋のローカル情報・グルメメディア「KELLY」などで、クオリティの高い料理と上質な空間が楽しめる大人の隠れ家として紹介されている。",
+      "supports": "大人の隠れ家として紹介されている点"
+    }
+  ],
+  "warnings": [
+    "sources_used が 2 件未満（人手レビュー必須）"
+  ],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "検索で確認できた「瓦町久屋 浮世ばなれ」に関する業界視点の情報は以下の通りです。\n\n* **背景・評価**\n  * クオリティの高い料理と行き届いたサービスが評判の人気店「めしや浮世ばなれ」の新店として、2024年11月に中区・矢場町にオープンした和食店。\n  * 食材、器、空間において洗練された演出が施され、感度の高い大人たちの間で人気を集めている。\n\n* **提供スタイルの特徴・こだわり**\n  * **空間デザイン**: 自然の力強さを伝える盆栽や、花好きのオーナーがセレクトするドライフラワーで演出されているほか、樹齢100年を超えるマホガニー（またはマホガニー等）の一枚板カウンターが強い存在感を放つ。また、オープンなカウンターから料理人の手さばきを見ることができる。\n  * **器のこだわり**: 有田焼や九谷焼などの骨董を中心とした器使いで、料理を引き立てている。\n  * **料理・メニュー**: \n    * スペシャリテとして、きめ細かい肉質が特徴の雌牛を厳選した「飛騨牛 ミスジしゃぶ」や、職人が手がける肉割烹・「飛騨牛 イチボユッケ（低温調理）」を提供。\n    * 対馬の漁師から直接仕入れる一本釣りの穴子など、素材にこだわった旬の味覚を取り入れている。\n    * 素材本来の彩りを引き立てる上品な盛り付けの「八寸盛り合わせ」や、雲丹・蟹・いくらをあしらった小皿料理など、味だけでなく写真映えも意識されたメニューが揃う。\n  * **ドリンク**: 希少な日本酒をはじめ、クラフトビール、クラフトジン、岐阜県東白川村産の無農薬茶で作る「煎茶 爾今茶割」など、造り手の思いが伝わる酒類を取り揃えている。\n\n* **地元グルメメディア等での紹介**\n  * 名古屋のローカル情報・グルメメディア「KELLY」などで、クオリティの高い料理と上質な空間が楽しめる大人の隠れ家として紹介されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqda9l-SLXgyD8LrzYBp2jK_y9H1jpNp-0aiVQcqzCn2AK2jSYTLSyUSwpzZr2FhYOAjI5sGKNJGWJC2tFnqXL3P8jhnjlVzumObIrbQtpeAgXR2drNELWr4XC3TAGc_Gobf7IXF3Qp1oKoSg=",
+        "title": "kelly-net.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyJixtZzHMbtxzQqrk5RmigTwl0qf_9oInzF9S7UPkNGxxk4vvgapCbMvQkrJQ7yyNy3Fpo40M22zdJzYBe_iQd6acPikZzCMLpNVc3V8XWiemUf3qtQCoeUrG5WIabz1BNa9qCSWZd44AbudTQRMamg==",
+        "title": "nagoya-bites.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSCMaIjjVKOkDSqVLbmdXcG5037U5tCwjeRBVVRYq0R3p2E6AlE8k5FhSyZicpgAwWErHqJhud5IouuFsakRTuUaLXoEwRKQydXkp956uL3gpRcr6G-aPCya5spaIcP8oue3y2Gw==",
+        "title": "ikyu.com"
+      }
+    ]
+  },
+  "store_id": "manual_瓦町久屋浮世ばなれ",
+  "store_name": "瓦町久屋 浮世ばなれ",
+  "area": "愛知県名古屋市中区",
+  "genre": "和食・創作居酒屋・しゃぶしゃぶ",
+  "rating": "4.4",
+  "generated_at": "2026-12-08T06:00:53.825Z"
+}

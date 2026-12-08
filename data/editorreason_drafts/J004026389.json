@@ -1,0 +1,44 @@
+{
+  "status": "OK",
+  "editorReason": "白基調の空間に韓国風の“かわいい”要素を散りばめ、グリークヨーグルトやクロッフル、愛犬同伴OKのスタイルでメディア注目を集めるカフェです。",
+  "insiderNote": "白を基調とした無機質な空間にピンクやリボンをあしらった韓国風カフェ。グリークヨーグルトやクロッフル、愛犬同伴可能な点などがメディアでも紹介されています。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhsWNG-2Q95QJW6yyVL_qRZA38QvIs3wURkcr_kURCLK-4CXUeWL71QvHgxUcJQzRGXlZd3ToXpQeV6GhPtmeVPFV8ObFN_ZFHJ7LPQ2foO9ZGGz-qYAHS2-gOuO94ZEOgwkShS9NOjAUW8RA=",
+      "snippet_quote": "愛犬と楽しめる韓国系“リボン”カフェ",
+      "supports": "KELLY等の地元メディアで愛犬と楽しめる韓国系カフェとして紹介されている点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEArZfHyyY8Nhb-Oc4ack4NPlGu0aqy_Ll2YD7PA5potQJ7ySuYfxrCdMMiMKjgT1S65_AUwIki7ouhluxBwhwI3FO_x31fuAEAkHMAP7PhQQGI69OaJnQwa6iaQmM6J44pE-f1Bp5drkDRs_QKyd0WRTDlAYOukcNFLZ5mv5a5",
+      "snippet_quote": "韓国で話題のギリシャ発祥のヨーグルト「グリークヨーグルト」や、季節ごとに変わる彩り豊かなクロッフル",
+      "supports": "グリークヨーグルトやクロッフルなどのメニュー展開"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索の結果から得られた、「Cantine Rose（カンティーヌロゼ）」に関する業界視点（店主のこだわり・提供スタイルの特徴・地元グルメメディアでの紹介など）の情報は以下の通りです。\n\n* **店主のこだわりと空間づくり**\n  * 白を基調とした無機質なインテリアに、ピンク系の可愛らしい小物やリボンアイテムをちりばめた、韓国風のおしゃれなカフェ空間を演出している。\n  * 店内は「店主がみつけたアイテムによって“かわいい”にあふれる空間」となっており、SNS映えする店づくりにこだわりを持っている。\n* **提供スタイル・メニューの特徴**\n  * 韓国で話題のギリシャ発祥のヨーグルト「グリークヨーグルト」や、季節ごとに変わる彩り豊かなクロッフル、フルーツたっぷりのプレート、瓶で提供されるドリンクなどを展開している。\n  * 平日ランチタイムや土日ブランチタイムには、パンケーキやクロワッサン、グリークヨーグルトなどを主軸としたプレートメニューを提供している。\n  * マナーパンツ着用のわんちゃんであれば全席利用可能（犬同伴OK）なカフェへとリニューアルされており、ペット連れでも利用できるスタイルをとっている。\n  * ディナータイムには照明を落として日中とは異なる落ち着いた空間をつくり、豊富なアルコール類も提供するなど、時間帯によって異なる雰囲気を楽しめる。\n  * 記念日や誕生日向けのデザートプレートや、推し活カラーのメニュー・推し活での利用にも対応している。\n* **地元グルメメディアでの紹介**\n  * 東海のグルメ＆おでかけマガジン「KELLY（ケリー）」などで、愛犬と楽しめる韓国系“リボン”カフェとして紹介されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhsWNG-2Q95QJW6yyVL_qRZA38QvIs3wURkcr_kURCLK-4CXUeWL71QvHgxUcJQzRGXlZd3ToXpQeV6GhPtmeVPFV8ObFN_ZFHJ7LPQ2foO9ZGGz-qYAHS2-gOuO94ZEOgwkShS9NOjAUW8RA=",
+        "title": "kelly-net.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEArZfHyyY8Nhb-Oc4ack4NPlGu0aqy_Ll2YD7PA5potQJ7ySuYfxrCdMMiMKjgT1S65_AUwIki7ouhluxBwhwI3FO_x31fuAEAkHMAP7PhQQGI69OaJnQwa6iaQmM6J44pE-f1Bp5drkDRs_QKyd0WRTDlAYOukcNFLZ5mv5a5",
+        "title": "imakoapp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLNZljT8ZeJUbRR5bPYDv31admT9h0w9Pd-HtibgK3HQTu3eKye8vdFz3fKpW02R-EsFWz1L3Vn-lgT5VMI_xMoaLyOYSP3WT4TY9MvLIOg8rHW_LQwoef5yrOmSc=",
+        "title": "hotpepper.jp"
+      }
+    ]
+  },
+  "store_id": "J004026389",
+  "store_name": "Cantine Rose カンティーヌロゼ",
+  "area": "栄(ミナミ)/矢場町/大須/上前津",
+  "genre": "カフェ・スイーツ",
+  "rating": "2.9",
+  "generated_at": "2026-12-08T06:00:21.877Z"
+}

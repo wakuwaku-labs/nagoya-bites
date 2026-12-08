@@ -1,0 +1,64 @@
+{
+  "status": "OK",
+  "editorReason": "名古屋駅から徒歩圏内に位置し、創業文化5年の七代目太郎兵衛さんのかつお節を用いた出汁を活かした料理を提供。全席完全個室のプライベート空間と、お値打ちな飲み放題付きコースが魅力です。",
+  "insiderNote": "名駅界隈で数多くの居酒屋が並ぶ中、豊富な日本酒メニューや、だししゃぶなどのこだわり料理を個室でゆっくりとお値打ちに楽しめる点が高く評価されています。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMSonvSzF2vLKL1yEyX7sqqOh_vZvu5jMUkH3wqjemli0wYjpOZ1wF9330edMHVLsjrwBWIz8DgjB0wPGInl_ErcNt6t_9srwk4hOzK_QsWlxs2xcAthQYAbMv_-M=",
+      "snippet_quote": "創業文化5年の七代目太郎兵衛さんのかつお節を使用した「究極のお出汁」",
+      "supports": "出汁に対するこだわりについて"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENpu4PiBbVEhvNtkKcWUwIgSbRv_clgO74tZcBVx-LL_nhKm5k3lwD14EqYpH9P_ic-1lqjht1-YQ3VGHLs-1RQWGTkDLP-fZDT9sB96nauBDpn6AbgQoL5Jg=",
+      "snippet_quote": "全席完全個室・掘りごたつ席などを完備し、少人数から団体まで対応可能なプライベート感を重視",
+      "supports": "個室・プライベート感に関するレイアウトの特徴について"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で得られた情報に基づき、「うまみ堂 名古屋駅店」に関する業界視点の情報をまとめます。\n\n* **店主のこだわり・素材への姿勢**\n  * 創業文化5年の七代目太郎兵衛さんのかつお節を使用した「究極のお出汁」を掲げている。\n  * 素材と出汁の「うまみ」を活かした料理（だししゃぶやおでん、旬鮮魚、土鍋飯など）の提供にこだわっている。\n\n* **提供スタイルの特徴**\n  * 名古屋駅から徒歩圏内（徒歩1〜2分）のビル（コスモ名駅east 6階）に位置する。\n  * 全席完全個室・掘りごたつ席などを完備し、少人数から団体まで対応可能なプライベート感を重視したレイアウトを採用している（入店時に靴を脱ぐスタイル）。\n  * 看板メニューとして、かつお出汁を活かした「だししゃぶ（栗豚や牛タンなど）」や「しゃぶすき鍋」、各種土鍋飯などを提供している。\n  * 飲み放題付きのコース料理をお値打ちな価格帯で展開している。\n\n* **地元グルメメディア等での紹介・評価の傾向**\n  * 地元名古屋のグルメブロガー等の紹介において、数多く居酒屋がひしめく名駅界隈において、お値打ち価格で飲み放題付きのコースや料理が楽しめるお店として取り上げられている。\n  * グルメサイトやクチコミ等では、日本酒メニューの豊富さや、個室でゆっくり会話しながら食事ができる点などが言及されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMSonvSzF2vLKL1yEyX7sqqOh_vZvu5jMUkH3wqjemli0wYjpOZ1wF9330edMHVLsjrwBWIz8DgjB0wPGInl_ErcNt6t_9srwk4hOzK_QsWlxs2xcAthQYAbMv_-M=",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENpu4PiBbVEhvNtkKcWUwIgSbRv_clgO74tZcBVx-LL_nhKm5k3lwD14EqYpH9P_ic-1lqjht1-YQ3VGHLs-1RQWGTkDLP-fZDT9sB96nauBDpn6AbgQoL5Jg=",
+        "title": "foodre.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpu7rE9MBZcsOeEc565KBpZNrwBj-zzEio_aku2TAJxtoxpiiH2QvrshQbepOPoHclAHEh-An1CBVdlQIatjLcJ2JHJJOPxaLv3Elc5dBqFi3fxqunVjipoA==",
+        "title": "gnavi.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWnO6h0GoUswXz-Y2ddzIoQtsgTaiLbVovtLeLaJTI7Gh7890RHGI3m7UxryiblEkrUhPe15-qFWxeX7vTlP54mxKiBmSgzBI0UJCB2Uw=",
+        "title": "gorp.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG25wWpFIqEv0hOcgrGCep2ZQiKwow5Ljr32quLINg3kanfnOQ193md8OZa8IpEvuTPoBP3xPrMFHMoIDxifI6SFxx4e0LR0wUPIRAGGst_BB5rFScxZeMrQthIqZqsQLtbauc=",
+        "title": "gnavi.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLMhFTBNFdlKZK-gGe1Q94ld11-uQeet1mftFqIjF_sOkOVRa4WLYdxutSMP1s19sXnqPMJdYEefVSmXNZxUGknM7UKzQA0grcoPwVHtH1aBz2f3x5Tuol-csthQFO85d9Rk1oVzN26iw=",
+        "title": "seesaa.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0t9Joib17DO5hlZmQXUi6AUdAdTjMk04pdGSdoEj2N_HguwKb87X6GdiLcDO9-LG8hJUqwjo_d74GrnWRV0R2qd7uHk5Wy6-0A-HpfuHIUhZGO3jn6IiY2NRqVKspOkk_pfL_2eKEL9xe",
+        "title": "jalan.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrXBOlLCtqctnbOboeDBWANGcbbTLkvbTe4JPWlXZ_qb8-LIFyt9j7bHBq570npFR5wDmLIaAVur6LDpNEayDq4ojzoOg3iCO6B3QHtvewfc-Ir-w7hKWUjCzSyxHjcXWvn8VPYzNd_Z4jCYXQ2VtDNPpEFw==",
+        "title": "jalan.net"
+      }
+    ]
+  },
+  "store_id": "J001119127",
+  "store_name": "うまみ堂 名古屋駅店",
+  "area": "名古屋駅",
+  "genre": "居酒屋",
+  "rating": "3.1",
+  "generated_at": "2026-12-08T05:59:51.203Z"
+}
