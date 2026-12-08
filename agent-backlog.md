@@ -9168,6 +9168,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-08 | Orchestrator(routine) | 安全タスク調査 — ready 全11件を精査した結果、実装可能な安全タスクはゼロ。全件がオーナー操作必須/API鍵不可/制約8該当/サブタスク待ちのためブロック。内訳: オーナー操作待ち(SEO-154 GA4鍵不可・SEO-151 MAPS鍵不可・ISSUE-194 規約確認・SNS-006 X/note表示数取得・SNS-007 note画像変更・SNS-008 プレスリリース写真目視・ISSUE-165 Instagram照合・SEO-098 Instagram bio変更) / 制約8該当(ISSUE-151 予約計測) / サブタスク待ち(SEO-128 SEO-129承認待ち・SEO-142 公式アカウントURL確認)。正常終了（0件処理は許容）。Notion同期: 未接続のためスキップ（次回ローカル /sync-backlog で反映）。 | ⏸ 実装なし |
 | 2026-12-04 | Orchestrator(routine) | 安全タスク調査 — ready 全11件を精査した結果、実装可能な安全タスクはゼロ。全件がオーナー操作必須/API鍵不可/制約8該当/サブタスク待ちのためブロック。ISSUE-151 owner を 片桐←Strategist に更新（唯一 片桐← prefix 未設定だったもの）。 | ⚠️ ISSUE-151 owner変更のみ |
 | 2026-11-28 | Marketer(routine) | SEO-116 in_progress化・11-28 プレスナップショット — 全サブタスク完了確認。北極星現状: 発見型表示 2518/クリック 226/ハブ 112本/生成AI 227（✅）/Bing 994。12-15 目標達成見通し: クリック△/表示✗/ハブ△/生成AI✅。docs/kpi-weekly.md に記録。12-15 KPI記録＋2027-Q1計画で done 化予定。 | ✅ 本コミット |
 | 2026-11-27 | Editor(routine) | SEO-087 done化 — meieki-hitori-nomi.html 展開の効果測定（acceptance #5）完了。GSC前後比: 「名古屋 一人飲み」クリック24→50(+108%)/順位6.8→3.7・meieki-hitori-nomi: 34表示/6クリック/CTR 17.6%。docs/kpi-weekly.md に記録。acceptance①〜⑤全達成確認。 | ✅ 本コミット |
