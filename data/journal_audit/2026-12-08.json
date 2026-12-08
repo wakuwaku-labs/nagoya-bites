@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-08",
+  "slug": "2026-12-08-sakae-nishiki-nagoya-cochin-nabe-4",
+  "recorded_at": "2026-12-08T00:18:48.012Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:other",
+      "detail": "全席禁煙、昼も営業。 ／ 鳥銀本店のまとめ内の文だが、抜粋では同店は分煙で、営業も17時からとあり全席禁煙・昼営業と合わない"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 36,
+        "verified": 34,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 6,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 8,
+        "ok": 8,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "86点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / search_intent -5",
+  "sources": [
+    {
+      "url": "https://aichinow.pref.aichi.jp/features/detail/126/",
+      "label": "冬のあったか鍋（愛知県の観光サイト Aichi Now・公式）",
+      "type": "公式・その他",
+      "date": "2025-11-11",
+      "fetched_at": "2026-12-08T00:17:57.566Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3932,
+        "sha256": "a62867912a24cd20c2e0cdb4fabdd2b39ff5cdaa1203f16948d774ce00898433"
+      }
+    },
+    {
+      "url": "https://www.pref.aichi.jp/soshiki/chikusan-c/0000011264.html",
+      "label": "名古屋コーチンの歴史と特徴（愛知県畜産総合センター・公式）",
+      "type": "公式・その他",
+      "date": "2026-09-18",
+      "fetched_at": "2026-12-08T00:17:57.689Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1652,
+        "sha256": "12d94435d788a507176d51c552194fd2cfa7ab7bcb3bc1278bc23a36e2ec5e5c"
+      }
+    },
+    {
+      "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+      "label": "錦三丁目の夕景（名古屋市・公式）",
+      "type": "公式・その他",
+      "date": "2025-10-17",
+      "fetched_at": "2026-12-08T00:17:57.908Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4393,
+        "sha256": "340e84b9cc7212c11ee42e1bac6d86bd04670ddbf261235c16e81998f7304d43"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000022820/",
+      "label": "鳥銀本店 錦三丁目（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2025-04-01",
+      "fetched_at": "2026-12-08T00:17:58.176Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4228,
+        "sha256": "61782916b5d5b69dd4007009952d578f002ab219c17fd46fd078d4c71401ddaf"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000839653/course/",
+      "label": "旬菜 一鳳 コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-12-02",
+      "fetched_at": "2026-12-08T00:17:58.348Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2494,
+        "sha256": "f842d16e94f40c19b2673568e38db5c71bc2f3c2aa1b00e61ea3abb7621d74ad"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004661286/",
+      "label": "炭ノ音 栄錦店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-12-01",
+      "fetched_at": "2026-12-08T00:17:58.541Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 10665,
+        "sha256": "92fa0a0f47f005cecaa06b511e434f3ef3a7d0b028fabad3a597b6dc6d1eb966"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004661286/course/",
+      "label": "炭ノ音 栄錦店 コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-08T00:17:58.735Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5209,
+        "sha256": "af3a511c2de72c36ee57cacc6ead4a06a066e60d55eef85193cf0df1b9c2126f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000729787/",
+      "label": "純系名古屋コーチン 酔人（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-05-18",
+      "fetched_at": "2026-12-08T00:17:58.926Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7386,
+        "sha256": "aa59c9961be5231891458269d33f04e99e2db9011fc20fd63169066c659c74c5"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "全席禁煙、昼も営業。",
+      "kind": "other",
+      "quote": "たばこ 禁煙・喫煙 分煙(仕切りあり)",
+      "reason": "鳥銀本店のまとめ内の文だが、抜粋では同店は分煙で、営業も17時からとあり全席禁煙・昼営業と合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

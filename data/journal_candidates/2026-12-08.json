@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-08",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄・錦で名古屋コーチンの鍋、おすすめ4選 冬の集まりに水炊きを",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 86,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 3件 (雰囲気,名物,使い分け) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 119字 +4",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「個室」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / search_intent -5",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "深夜まで開く栄の鍋の店、忘年会の二次会に",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 40字 +2",
+          "title 20字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋コーチンの水炊き、栄で個室とたばこの扱いを見比べ",
+      "verdict": "HOLD",
+      "total": 61,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 66字 +2",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「個室」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "栄でお昼に名古屋コーチンの鍋、年末の買い物の合間に",
+      "verdict": "HOLD",
+      "total": 61,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 51字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋コーチンってどんな鶏？栄で鍋にして味わう店",
+      "verdict": "HOLD",
+      "total": 40,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 81日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 51字 +2",
+          "title 24字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W50",
+    "slot": 1,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / search_intent -5",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "栄・錦で名古屋コーチンの鍋、おすすめ4選 冬の集まりに水炊きを",
+      "lead_draft": "寒くなってきたら、名古屋コーチンの鍋はいかがでしょう。名古屋コーチンは明治時代に生まれた愛知の地鶏です。栄・錦のまわりで、水炊きや味噌の鍋を出す4店を、個室の有無やたばこの扱い、休みの日など、行く前に知っておきたいことと一緒に紹介します。",
+      "angle": "栄・錦×冬の集まりで名古屋コーチン鍋: 県の観光サイトに載る老舗の鍋会席、昼も開く全席禁煙の老舗、深夜まで開く完全個室の店、水炊きが名物の店を、雰囲気・個室・たばこ・休みの日で使い分ける",
+      "main_store": {
+        "name": "鳥銀本店 錦三丁目",
+        "id": "J000022820",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "炭ノ音 栄錦店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004661286/course/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "旬菜 一鳳（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000839653/course/",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "冬のあったか鍋（愛知県の観光サイト Aichi Now・公式）",
+          "url": "https://aichinow.pref.aichi.jp/features/detail/126/",
+          "date": "2025-11-11"
+        },
+        {
+          "label": "名古屋コーチンの歴史と特徴（愛知県畜産総合センター・公式）",
+          "url": "https://www.pref.aichi.jp/soshiki/chikusan-c/0000011264.html",
+          "date": "2026-09-18"
+        },
+        {
+          "label": "錦三丁目の夕景（名古屋市・公式）",
+          "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+          "date": "2025-10-17"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "名古屋コーチンの水炊き、栄で個室とたばこの扱いを見比べ",
+      "lead_draft": "名古屋コーチンの水炊きを出す栄の店は、個室の有無やたばこの扱いが店ごとに違います。冬の集まりの前に知っておきたい違いを見比べました。",
+      "angle": "個室・喫煙の違いだけで比べる",
+      "main_store": {
+        "name": "名古屋コーチン 鍋 焼き鳥 完全個室 炭ノ音 栄錦店",
+        "id": "J004661286",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "炭ノ音 栄錦店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004661286/course/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "旬菜 一鳳（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000839653/course/",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "純系名古屋コーチン 酔人（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000729787/course/",
+          "date": "2026-05-18"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "栄でお昼に名古屋コーチンの鍋、年末の買い物の合間に",
+      "lead_draft": "年末の買い物で栄に出たら、お昼に名古屋コーチンの鍋を食べられる店があります。昼から開く店を紹介します。",
+      "angle": "昼に食べられるコーチン鍋",
+      "main_store": {
+        "name": "旬菜 一鳳",
+        "id": "J000839653",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "旬菜 一鳳（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000839653/course/",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "炭ノ音 栄錦店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004661286/course/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "冬のあったか鍋（Aichi Now）",
+          "url": "https://aichinow.pref.aichi.jp/features/detail/126/",
+          "date": "2025-11-11"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "名古屋コーチンってどんな鶏？栄で鍋にして味わう店",
+      "lead_draft": "名古屋コーチンは明治時代に生まれた愛知の地鶏です。その成り立ちと、栄で鍋にして味わえる店を紹介します。",
+      "angle": "名古屋コーチンの成り立ちを解説",
+      "main_store": {
+        "name": "純系名古屋コーチン 酔人",
+        "id": "J000729787",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "名古屋コーチンの歴史と特徴（愛知県畜産総合センター）",
+          "url": "https://www.pref.aichi.jp/soshiki/chikusan-c/0000011264.html",
+          "date": "2026-09-18"
+        },
+        {
+          "label": "純系名古屋コーチン 酔人（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ000729787/course/",
+          "date": "2026-05-18"
+        },
+        {
+          "label": "冬のあったか鍋（Aichi Now）",
+          "url": "https://aichinow.pref.aichi.jp/features/detail/126/",
+          "date": "2025-11-11"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "深夜まで開く栄の鍋の店、忘年会の二次会に",
+      "lead_draft": "忘年会のあとに温かい鍋を囲みたいとき、栄・錦には深夜まで開いている店があります。",
+      "angle": "遅い時間に入れる鍋の店",
+      "main_store": {
+        "name": "名古屋コーチン 鍋 焼き鳥 完全個室 炭ノ音 栄錦店",
+        "id": "J004661286",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "炭ノ音 栄錦店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004661286/course/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "錦三丁目の夕景（名古屋市）",
+          "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+          "date": "2025-10-17"
+        },
+        {
+          "label": "冬のあったか鍋（Aichi Now）",
+          "url": "https://aichinow.pref.aichi.jp/features/detail/126/",
+          "date": "2025-11-11"
+        }
+      ]
+    }
+  ]
+}

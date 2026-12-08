@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "slug": "2026-12-08-sakae-nishiki-nagoya-cochin-nabe-4",
+  "recorded_at": "2026-12-08T00:18:15.321Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "46f4dca7353a082b",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://aichinow.pref.aichi.jp/features/detail/126/",
+      "lines": 8
+    },
+    {
+      "id": "E2",
+      "url": "https://www.pref.aichi.jp/soshiki/chikusan-c/0000011264.html",
+      "lines": 5
+    },
+    {
+      "id": "E3",
+      "url": "https://www.city.nagoya.jp/kankou/kankouinfo/1013766/1013767/1013832/1013837.html",
+      "lines": 9
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ000022820/",
+      "lines": 9
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ000839653/course/",
+      "lines": 9
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ004661286/",
+      "lines": 16
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ004661286/course/",
+      "lines": 10
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ000729787/",
+      "lines": 21
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 28,
+  "findings": [
+    {
+      "sentence": "全席禁煙、昼も営業。",
+      "kind": "other",
+      "quote": "たばこ 禁煙・喫煙 分煙(仕切りあり)",
+      "reason": "鳥銀本店のまとめ内の文だが、抜粋では同店は分煙で、営業も17時からとあり全席禁煙・昼営業と合わない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
