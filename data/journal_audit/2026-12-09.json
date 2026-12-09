@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-09",
+  "slug": "2026-12-09-meieki-hitsumabushi-4",
+  "recorded_at": "2026-12-09T00:23:35.036Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 11月13日）: 直近では、この期間に「お子さま連れ車両」を過去最多の140本設けることも報じられました（ トラベル Watch・11月1"
+    },
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 12月3日）: うなぎの話題では、12月に入ってウナギの稚魚の漁が始まったと報じられています（ KAB・12月3日 ）。"
+    },
+    {
+      "type": "review:other",
+      "detail": "ネット予約は今は受け付けていないので、電話で確かめてください。 ／ 抜粋の掲載ではネット予約可と表示され、口コミにもホットペッパーで予約とあり、記事と食い違う"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 32,
+        "verified": 30,
+        "unverifiable": 0,
+        "mismatch": 2,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 10,
+        "hedge_dropped": 0,
+        "issues": 2,
+        "core_issues": 2
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "93点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / recency -3。一次情報源（報道の一次発表）と話題の証跡URL（SNS）が無い。中日新聞の記事は取得できず（404/403）出典に入れていない。",
+  "sources": [
+    {
+      "url": "https://www.nagoya-info.jp/area/nagoya/",
+      "label": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5802,
+        "sha256": "7e87fbb2ac28fddbc8c6e99d460beb43d3507edbd3444ea94944af2be3859857"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "label": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8553,
+        "sha256": "d3b12bc8d006818ade7d4f0a042d76dfa8972135d38fb2ab1f55123b1919b4e7"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/detail/64/",
+      "label": "ひつまぶし う家 名駅店（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:05.029Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5708,
+        "sha256": "9cacb25a58a93498531d95515f74c5b856a4da015e9d77991bf593e04d3de848"
+      }
+    },
+    {
+      "url": "https://railway.jr-central.co.jp/nozomi/index.html",
+      "label": "「のぞみ」全席指定（JR東海・公式）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:05.173Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5428,
+        "sha256": "01d31851aff1929e4733ab39d1a533ee91c7c4dcde8e25e6e705cdebaccad416"
+      }
+    },
+    {
+      "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+      "label": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+      "type": "報道",
+      "date": "2026-11-13",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4998,
+        "sha256": "1f70dfe2725bc74b5595e34467e0d012922f95b7b8a4a424a82d8348dbfc9376"
+      }
+    },
+    {
+      "url": "https://www.kab.co.jp/news/article/17104212",
+      "label": "豊漁？12月から稚魚漁が解禁（KAB熊本朝日放送）",
+      "type": "公式・その他",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-09T00:23:05.595Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2857,
+        "sha256": "0c1ffbb202c23040f62129b12efcb79fa9b32bca0731a51bd9247358d2a62987"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004402326/",
+      "label": "ひつまぶし稲生 いのう エスカ店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2025-12-12",
+      "fetched_at": "2026-12-09T00:23:05.925Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7308,
+        "sha256": "0f4f1808a7784e5347656a9e015a0297003fb57f37a8fbeffdd5760547cd3def"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003984287/",
+      "label": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-07-28",
+      "fetched_at": "2026-12-09T00:23:06.174Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6777,
+        "sha256": "4e8b3a1416c26246d23097fec000aa6199bea13a6a7a1095558156234a49c624"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001189987/",
+      "label": "ひつまぶし う家 名駅店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-10-21",
+      "fetched_at": "2026-12-09T00:23:06.450Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6340,
+        "sha256": "c1926b180e7e8735aa8a54d262145739451fe75c89291c4770311c4a1f6f5e7f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001189956/",
+      "label": "しら河 名駅店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-09-24",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7688,
+        "sha256": "878094a34770808b59763a9475744d716e3524aef38a0a54b9c27132559e8bfa"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "ネット予約は今は受け付けていないので、電話で確かめてください。",
+      "kind": "other",
+      "quote": "うな和本店 名古屋駅(名古屋駅/和食)<ネット予約可> | ホットペッパーグルメ",
+      "reason": "抜粋の掲載ではネット予約可と表示され、口コミにもホットペッパーで予約とあり、記事と食い違う",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-09",
+  "slug": "2026-12-09-meieki-hitsumabushi-4",
+  "recorded_at": "2026-12-09T00:23:14.809Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "b15e4fee4ce2a99f",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.nagoya-info.jp/area/nagoya/",
+      "lines": 3
+    },
+    {
+      "id": "E2",
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "lines": 7
+    },
+    {
+      "id": "E3",
+      "url": "https://www.nagoya-info.jp/gourmet/detail/64/",
+      "lines": 7
+    },
+    {
+      "id": "E4",
+      "url": "https://railway.jr-central.co.jp/nozomi/index.html",
+      "lines": 19
+    },
+    {
+      "id": "E5",
+      "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+      "lines": 14
+    },
+    {
+      "id": "E6",
+      "url": "https://www.kab.co.jp/news/article/17104212",
+      "lines": 5
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ004402326/",
+      "lines": 12
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ003984287/",
+      "lines": 14
+    },
+    {
+      "id": "E9",
+      "url": "https://www.hotpepper.jp/strJ001189987/",
+      "lines": 9
+    },
+    {
+      "id": "E10",
+      "url": "https://www.hotpepper.jp/strJ001189956/",
+      "lines": 11
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 17,
+  "findings": [
+    {
+      "sentence": "ネット予約は今は受け付けていないので、電話で確かめてください。",
+      "kind": "other",
+      "quote": "うな和本店 名古屋駅(名古屋駅/和食)<ネット予約可> | ホットペッパーグルメ",
+      "reason": "抜粋の掲載ではネット予約可と表示され、口コミにもホットペッパーで予約とあり、記事と食い違う",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

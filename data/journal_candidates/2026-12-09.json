@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-09",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅でひつまぶし、おすすめ4選 帰省や年末の会食に",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 93,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "接待",
+          "feature": "features/nagoya-settai-secret.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 5件 (予約,価格帯,雰囲気,名物,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 117字 +4",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「会食」+4",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "gate_note": "93点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / recency -3",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "ひつまぶしの食べ方と、名駅で子ども連れに合う店",
+      "verdict": "HOLD",
+      "total": 50,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 26日前 → 12"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 61字 +2",
+          "title 23字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名駅の新幹線口でひつまぶし、乗る前に寄れる店",
+      "verdict": "HOLD",
+      "total": 38,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 362日前 → 0"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 57字 +2",
+          "title 22字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋駅で個室のあるひつまぶしの店、家族の集まりに",
+      "verdict": "HOLD",
+      "total": 38,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 76日前 → 0"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 51字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「個室」+4",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "大晦日・元日に名古屋駅でひつまぶしを食べられる店",
+      "verdict": "HOLD",
+      "total": 34,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 76日前 → 0"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 43字 +2",
+          "title 24字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W50",
+    "slot": 2,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "93点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / recency -3",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅でひつまぶし、おすすめ4選 帰省や年末の会食に",
+      "lead_draft": "年末は、帰省した家族や遠くから来た友人と名古屋駅で待ち合わせる機会が増えます。名古屋らしいものを一緒に食べるなら、ひつまぶしはいかがでしょう。名駅から歩いて数分の4店を、休みの日や予約のしかた、子ども連れで行けるかと一緒に紹介します。",
+      "angle": "名駅×帰省・年末の会食で名物のひつまぶし: 新幹線口の地下街で予約なしに入れる店、通しで開く個室の店、大晦日・元日も開く地焼きの店、掘りごたつ座敷のある店を、店の雰囲気・1人あたりの価格帯・年末年始の営業・予約・子ども連れで使い分ける",
+      "main_store": {
+        "name": "ひつまぶし う家 名駅店",
+        "id": "J001189987",
+        "area": "名古屋駅",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "豊漁？12月から稚魚漁が解禁（KAB熊本朝日放送・ANN）",
+          "url": "https://www.kab.co.jp/news/article/17104212",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "「のぞみ」全席指定（JR東海・公式）",
+          "url": "https://railway.jr-central.co.jp/nozomi/index.html"
+        },
+        {
+          "label": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/area/nagoya/"
+        },
+        {
+          "label": "ひつまぶし う家 名駅店（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/detail/64/"
+        },
+        {
+          "label": "しら河 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001189956/",
+          "date": "2026-09-24"
+        },
+        {
+          "label": "ひつまぶし う家 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001189987/",
+          "date": "2026-10-21"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名駅の新幹線口でひつまぶし、乗る前に寄れる店",
+      "lead_draft": "新幹線に乗る前、名古屋駅の新幹線口で短い時間にひつまぶしを食べたい人へ。地下街の店の開く時間と混み方を紹介します。",
+      "angle": "新幹線の乗車前に寄れるひつまぶし",
+      "main_store": {
+        "name": "ひつまぶし稲生 いのう エスカ店",
+        "id": "J004402326",
+        "area": "名古屋駅",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "ひつまぶし稲生 エスカ店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004402326/",
+          "date": "2025-12-12"
+        },
+        {
+          "label": "JR東海「のぞみ」全席指定",
+          "url": "https://railway.jr-central.co.jp/nozomi/index.html"
+        },
+        {
+          "label": "名駅エリア（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/area/nagoya/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "大晦日・元日に名古屋駅でひつまぶしを食べられる店",
+      "lead_draft": "年末年始に開いている名駅のひつまぶしの店を、公式の案内で確かめられた範囲で紹介します。",
+      "angle": "年末年始の営業だけで選ぶ",
+      "main_store": {
+        "name": "ひつまぶし う家 名駅店",
+        "id": "J001189987",
+        "area": "名古屋駅",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "ひつまぶし う家 名駅店（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/detail/64/"
+        },
+        {
+          "label": "しら河 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001189956/",
+          "date": "2026-09-24"
+        },
+        {
+          "label": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ003984287/",
+          "date": "2026-06-15"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅で個室のあるひつまぶしの店、家族の集まりに",
+      "lead_draft": "名駅で家族そろってひつまぶしを食べるとき、個室や座敷のある店と、個室を使うときの追加料金を紹介します。",
+      "angle": "個室・座敷で選ぶ",
+      "main_store": {
+        "name": "うな和本店 名古屋駅",
+        "id": "J003984287",
+        "area": "名古屋駅",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ003984287/",
+          "date": "2026-06-15"
+        },
+        {
+          "label": "しら河 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001189956/",
+          "date": "2026-09-24"
+        },
+        {
+          "label": "名駅エリア（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/area/nagoya/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "ひつまぶしの食べ方と、名駅で子ども連れに合う店",
+      "lead_draft": "ひつまぶしは1杯目はそのまま、2杯目は薬味、3杯目はだしで。子ども連れで名駅のひつまぶしを食べるときの店選びを紹介します。",
+      "angle": "子ども連れで選ぶ",
+      "main_store": {
+        "name": "しら河 名駅店",
+        "id": "J001189956",
+        "area": "名古屋駅",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/"
+        },
+        {
+          "label": "しら河 名駅店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001189956/",
+          "date": "2026-09-24"
+        },
+        {
+          "label": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+          "date": "2026-11-13"
+        }
+      ]
+    }
+  ]
+}

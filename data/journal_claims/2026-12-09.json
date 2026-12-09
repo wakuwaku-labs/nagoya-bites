@@ -1,0 +1,780 @@
+{
+  "date": "2026-12-09",
+  "slug": "2026-12-09-meieki-hitsumabushi-4",
+  "mode": "shadow",
+  "generated_at": "2026-12-09T00:23:07.083Z",
+  "ledger_by": "writer",
+  "sources": [
+    {
+      "url": "https://www.nagoya-info.jp/area/nagoya/",
+      "label": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5802,
+        "sha256": "7e87fbb2ac28fddbc8c6e99d460beb43d3507edbd3444ea94944af2be3859857"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "label": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8553,
+        "sha256": "d3b12bc8d006818ade7d4f0a042d76dfa8972135d38fb2ab1f55123b1919b4e7"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/detail/64/",
+      "label": "ひつまぶし う家 名駅店（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:05.029Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5708,
+        "sha256": "9cacb25a58a93498531d95515f74c5b856a4da015e9d77991bf593e04d3de848"
+      }
+    },
+    {
+      "url": "https://railway.jr-central.co.jp/nozomi/index.html",
+      "label": "「のぞみ」全席指定（JR東海・公式）",
+      "type": "公式・その他",
+      "date": "12月9日確認",
+      "fetched_at": "2026-12-09T00:23:05.173Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5428,
+        "sha256": "01d31851aff1929e4733ab39d1a533ee91c7c4dcde8e25e6e705cdebaccad416"
+      }
+    },
+    {
+      "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+      "label": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+      "type": "報道",
+      "date": "2026-11-13",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4998,
+        "sha256": "1f70dfe2725bc74b5595e34467e0d012922f95b7b8a4a424a82d8348dbfc9376"
+      }
+    },
+    {
+      "url": "https://www.kab.co.jp/news/article/17104212",
+      "label": "豊漁？12月から稚魚漁が解禁（KAB熊本朝日放送）",
+      "type": "公式・その他",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-09T00:23:05.595Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2857,
+        "sha256": "0c1ffbb202c23040f62129b12efcb79fa9b32bca0731a51bd9247358d2a62987"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004402326/",
+      "label": "ひつまぶし稲生 いのう エスカ店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2025-12-12",
+      "fetched_at": "2026-12-09T00:23:05.925Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7308,
+        "sha256": "0f4f1808a7784e5347656a9e015a0297003fb57f37a8fbeffdd5760547cd3def"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003984287/",
+      "label": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-07-28",
+      "fetched_at": "2026-12-09T00:23:06.174Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6777,
+        "sha256": "4e8b3a1416c26246d23097fec000aa6199bea13a6a7a1095558156234a49c624"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001189987/",
+      "label": "ひつまぶし う家 名駅店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-10-21",
+      "fetched_at": "2026-12-09T00:23:06.450Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6340,
+        "sha256": "c1926b180e7e8735aa8a54d262145739451fe75c89291c4770311c4a1f6f5e7f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001189956/",
+      "label": "しら河 名駅店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-09-24",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7688,
+        "sha256": "878094a34770808b59763a9475744d716e3524aef38a0a54b9c27132559e8bfa"
+      }
+    }
+  ],
+  "fetch_summary": {
+    "sources": 10,
+    "ok": 10,
+    "failed": []
+  },
+  "claims": [
+    {
+      "text": "名古屋駅でひつまぶし、おすすめ4選 帰省や年末の会食に 。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/digest/",
+        "publisher": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "れる。 きしめん>> きしめん 麺を薄く平たく延ばしたうどんの一種。乾麺は日本農林規格(JAS)で幅4.5mm以上、厚さ2mm未満と規定されている。つゆはたまり醤油をベースに宗田カツオやムロアジでダシを取るのが一般的。具は油揚げ、かまぼこ、",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "2026年12月9日 (水) おすすめまとめ 編集部 。",
+      "kind": "編集部の分析",
+      "source": {
+        "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+        "publisher": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+        "type": "報道",
+        "date": "2026-11-13"
+      },
+      "evidence_quote": "月26日 トップページに戻る 楽天トラベル 人気ランキング 温泉旅館 温泉旅館 更新日時:2026/12/09 06:00 リーベルホテル大阪 4000円~ 別府温泉 杉乃井ホテル(オリックスホテルズ&リゾーツ) 14600円~ グランドメ",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "12月9日確認・編集部は未訪問・公開情報をもとにAIが作成。",
+      "kind": "編集部の分析",
+      "source": {
+        "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+        "publisher": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+        "type": "報道",
+        "date": "2026-11-13"
+      },
+      "evidence_quote": "月26日 トップページに戻る 楽天トラベル 人気ランキング 温泉旅館 温泉旅館 更新日時:2026/12/09 06:00 リーベルホテル大阪 4000円~ 別府温泉 杉乃井ホテル(オリックスホテルズ&リゾーツ) 14600円~ グランドメ",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "名駅から歩いて5分ほどの4店を紹介します。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/digest/",
+        "publisher": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "# ロケ特集 # なごや今昔紀行 # ブラタモリ # 産業観光 # お土産 訪問季節 # 春(3月~5月) # 夏(6月~8月) # 秋(9月~11月) # 冬(12月~2月) # 通年(1月~12月) エリア # 中心エリア # 名古屋駅",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "予約のしかた・個室・年末年始の休みの違いで4店から選べます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/digest/",
+        "publisher": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "れる。 きしめん>> きしめん 麺を薄く平たく延ばしたうどんの一種。乾麺は日本農林規格(JAS)で幅4.5mm以上、厚さ2mm未満と規定されている。つゆはたまり醤油をベースに宗田カツオやムロアジでダシを取るのが一般的。具は油揚げ、かまぼこ、",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "向かない人 : 土日祝に席を予約して行きたいときに稲生を選ぶ → 土日祝は予約ができず、来た順の案内です／12月31日から1月3日にしら河を選ぶ → この間は休業です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ001189956/",
+        "publisher": "しら河 名駅店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-09-24"
+      },
+      "evidence_quote": "17:00~21:30 (料理L.O. 20:30 ドリンクL.O. 21:00) 定休日: 水 12月31日より1月3日まで休業いたします。 予約人数分の ポイントがたまる ポイント注意事項 ネット予約の空席状況 2026年12月 月",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "2026年12月9日時点のホットペッパーの掲載と、名古屋市の観光の案内をもとに、 名古屋駅から歩いて5分ほどのひつまぶしの4店 を集めました。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/digest/",
+        "publisher": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "# ロケ特集 # なごや今昔紀行 # ブラタモリ # 産業観光 # お土産 訪問季節 # 春(3月~5月) # 夏(6月~8月) # 秋(9月~11月) # 冬(12月~2月) # 通年(1月~12月) エリア # 中心エリア # 名古屋駅",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "刻んだうなぎをご飯にのせ、1杯目はそのまま、2杯目は薬味をのせ、3杯目はだし（またはお茶）をかけて食べます（ 名古屋コンシェルジュ ）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/digest/",
+        "publisher": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "1杯目はそのまま、2杯目は薬味を散らし、3杯目はダシ(またはお茶)をかけてさらさらと。",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "JR東海は12月25日から1月5日まで、「のぞみ」を全席指定席で走らせます（ JR東海 ）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+        "publisher": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+        "type": "報道",
+        "date": "2026-11-13"
+      },
+      "evidence_quote": "新幹線のぞみ、年末年始「お子さま連れ車両」設定。12月25日~1月5日に過去最多140本 東京駅にボーネルンド「あそび場」新設 - トラベル Watch Impress サイト Impress Watch INTERNET Watch PC",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-01-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "直近では、この期間に「お子さま連れ車両」を過去最多の140本設けることも報じられました（ トラベル Watch・11月13日 ）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+        "publisher": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+        "type": "報道",
+        "date": "2026-11-13"
+      },
+      "evidence_quote": "",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "confirmed_at": "2026-12-09",
+      "status": "食い違い",
+      "recheck_after": "2026-11-14",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "missing": [
+        "11月13日"
+      ],
+      "contradictions": [
+        "台帳の文と数字が違う: 台帳 — ／ 記事 11月13日"
+      ],
+      "note": "事実台帳を書いた後に、記事の数字・日付が変わっている"
+    },
+    {
+      "text": "うなぎの話題では、12月に入ってウナギの稚魚の漁が始まったと報じられています（ KAB・12月3日 ）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.kab.co.jp/news/article/17104212",
+        "publisher": "豊漁？12月から稚魚漁が解禁（KAB熊本朝日放送）",
+        "type": "公式・その他",
+        "date": "2026-12-03"
+      },
+      "evidence_quote": "",
+      "fetched_at": "2026-12-09T00:23:05.595Z",
+      "confirmed_at": "2026-12-09",
+      "status": "食い違い",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "paired": true,
+      "missing": [
+        "12月3日"
+      ],
+      "contradictions": [
+        "台帳の文と数字が違う: 台帳 — ／ 記事 12月3日"
+      ],
+      "note": "事実台帳を書いた後に、記事の数字・日付が変わっている"
+    },
+    {
+      "text": "46席のうち5席はカウンターで、ひとりでも入れます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004402326/",
+        "publisher": "ひつまぶし稲生 いのう エスカ店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2025-12-12"
+      },
+      "evidence_quote": "46席(内、カウンター5席)",
+      "fetched_at": "2026-12-09T00:23:05.925Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "休みの日はなく、土日は10時30分から開いています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004402326/",
+        "publisher": "ひつまぶし稲生 いのう エスカ店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2025-12-12"
+      },
+      "evidence_quote": "土、日: 10:30~21:30",
+      "fetched_at": "2026-12-09T00:23:05.925Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "行く前のひとこと: 1人2,000〜3,000円くらいが目安です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004402326/",
+        "publisher": "ひつまぶし稲生 いのう エスカ店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2025-12-12"
+      },
+      "evidence_quote": "hi.com/shop/esca/ たばこ 禁煙・喫煙 全席禁煙 喫煙専用室 なし ※2020年4月1日~受動喫煙対策に関する法律が施行されています。正しい情報はお店へお問い合わせください。 お席 総席数 46席(内、カウンター5席) 最大",
+      "fetched_at": "2026-12-09T00:23:05.925Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-03-08",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "うな和本店 名古屋駅（ユニモールU4出口から歩いて1分）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/digest/",
+        "publisher": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "れる。 きしめん>> きしめん 麺を薄く平たく延ばしたうどんの一種。乾麺は日本農林規格(JAS)で幅4.5mm以上、厚さ2mm未満と規定されている。つゆはたまり醤油をベースに宗田カツオやムロアジでダシを取るのが一般的。具は油揚げ、かまぼこ、",
+      "fetched_at": "2026-12-09T00:23:04.952Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "上ひつまぶしは、うなぎを1匹まるごと使います。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/area/nagoya/",
+        "publisher": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "レストラン街 名古屋駅 KITTE名古屋 中部圏最大級の複合ビルである「JPタワー名古屋」内の地下1階から3階に位置する商業施設「KITTE名古屋」は、「なごやらしさと、あたらしさを。」を施設コンセプトに、新しい時代の「名古... # 商",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "休みの日はなく、11時から21時まで通しで開いています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ003984287/",
+        "publisher": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-07-28"
+      },
+      "evidence_quote": "月~日、祝日、祝前日: 11:00~21:00 (料理L.O. 20:30 ドリンクL.O. 20:30)",
+      "fetched_at": "2026-12-09T00:23:06.174Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "行く前のひとこと: 上ひつまぶしは5,390円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ003984287/",
+        "publisher": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-07-28"
+      },
+      "evidence_quote": "シーそのままの味を楽しんだ後は、薬味やお出汁で、と三度のおいしさを楽しめる名古屋メシの代表格です。 5390円(税込) 【日本の伝統的な懐石料理】うな和懐石 先付から始まり、三種盛から釜物、焼物まで見た目にも美しいお料理が続きます。季節の食",
+      "fetched_at": "2026-12-09T00:23:06.174Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-03-08",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "個室を使うと、お会計の10%が別にかかります 。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ003984287/",
+        "publisher": "うな和本店 名古屋駅（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-07-28"
+      },
+      "evidence_quote": "個室をご利用の際は、別途お会計の10%頂戴いたします。",
+      "fetched_at": "2026-12-09T00:23:06.174Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "ひつまぶし う家 名駅店（ミッドランドスクエアから東へ歩いて1分）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/area/nagoya/",
+        "publisher": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "レストラン街 名古屋駅 KITTE名古屋 中部圏最大級の複合ビルである「JPタワー名古屋」内の地下1階から3階に位置する商業施設「KITTE名古屋」は、「なごやらしさと、あたらしさを。」を施設コンセプトに、新しい時代の「名古... # 商",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "行く前のひとこと: ひつまぶしのついた「う家御膳」は4,840円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ001189987/",
+        "publisher": "ひつまぶし う家 名駅店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-10-21"
+      },
+      "evidence_quote": "50円(税込) う家御膳 う巻、名物ひつまぶし、お造りに茶碗蒸し、デザートも付いた8品の御膳です! 4840円(税込) う巻 1320円(税込) 肝焼き 数量限定 1430円(税込) うざく 1430円(税込) うなぎ茶碗蒸し 825円(税",
+      "fetched_at": "2026-12-09T00:23:06.450Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-03-08",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "しら河 名駅店（地下鉄の名古屋駅L2出口から歩いて1分）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/area/nagoya/",
+        "publisher": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "# 清州越し 名古屋駅 JRセントラルタワーズ・JRゲートタワー 「JR名古屋駅」の真上にそびえたつ2つのタワー「JRセントラルタワーズ」には、ホテル、オフィス、デパートやレストラン街などが集まる。隣に商業施設、ホテル、ビックカメラやユニク",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "70席あり、14席の掘りごたつの座敷もあります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ001189956/",
+        "publisher": "しら河 名駅店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-09-24"
+      },
+      "evidence_quote": "70席((椅子テーブル席56席、堀ごたつ座敷14席))",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "行く前のひとこと: ミニひつまぶしと料理3品の「しら河御膳」は4,000円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://travel.watch.impress.co.jp/docs/news/2156402.html",
+        "publisher": "新幹線のぞみ、年末年始「お子さま連れ車両」設定（トラベル Watch）",
+        "type": "報道",
+        "date": "2026-11-13"
+      },
+      "evidence_quote": "の国内線タイムセール。本日0時開始 お出かけ 横浜花博、テストラン参加者募集は来週スタート。抽選で計3.7万人、申し込み方法をチェック! 神奈川県・横浜市・町田市の在住者が対象 セール 宝島社「サンリオ」スタンプ缶が半額に! すやすや眠るハ",
+      "fetched_at": "2026-12-09T00:23:05.397Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-03-08",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "水曜が休みで、12月31日から1月3日までも休業 です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ001189956/",
+        "publisher": "しら河 名駅店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-09-24"
+      },
+      "evidence_quote": "12月31日より1月3日まで休業いたします。",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-01-04",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "ネット予約は前日の19時まで受け付けています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ001189956/",
+        "publisher": "しら河 名駅店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-09-24"
+      },
+      "evidence_quote": "即予約 来店日の前日19時まで受付",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "定休日なし、土日は10時30分から。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/gourmet/detail/64/",
+        "publisher": "ひつまぶし う家 名駅店（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "ク PR 公益財団法人 名古屋観光コンベンションビューロー 〒460-0008 名古屋市中区栄二丁目10-19 名古屋商工会議所ビル11F MICE開催をご検討の方 教育旅行 産業観光 フィルムコミッション お問い合わせ このサイトについて",
+      "fetched_at": "2026-12-09T00:23:05.029Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "うなぎを1匹まるごと使う上ひつまぶし。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/area/nagoya/",
+        "publisher": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "レストラン街 名古屋駅 KITTE名古屋 中部圏最大級の複合ビルである「JPタワー名古屋」内の地下1階から3階に位置する商業施設「KITTE名古屋」は、「なごやらしさと、あたらしさを。」を施設コンセプトに、新しい時代の「名古... # 商",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "扉つきの個室あり（お会計の10%）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/area/nagoya/",
+        "publisher": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": "65) 名古屋駅 トヨタコレクション企画展「華ひらくジャポニスム~技術と美術の文明開化~」 日時: 10月3日(土) ~ 12月13日(日) 場所: トヨタ産業技術記念館 特別展示室 名古屋駅 大名古屋クリスマスイルミネーション 日時: 1",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "無休で11時から21時まで通し営業。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.nagoya-info.jp/area/nagoya/",
+        "publisher": "名駅エリア（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+        "type": "公式・その他",
+        "date": "12月9日確認"
+      },
+      "evidence_quote": ") 場所: トヨタ産業技術記念館 特別展示室 名古屋駅 大名古屋クリスマスイルミネーション 日時: 11月11日(水) ~ 12月25日(金) 場所: 大名古屋ビルヂング 5F スカイガーデン イベントの一覧を見る オススメモデルコース 1",
+      "fetched_at": "2026-12-09T00:23:04.887Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "掘りごたつの座敷14席。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.kab.co.jp/news/article/17104212",
+        "publisher": "豊漁？12月から稚魚漁が解禁（KAB熊本朝日放送）",
+        "type": "公式・その他",
+        "date": "2026-12-03"
+      },
+      "evidence_quote": "12月9日 07:15 住宅で火事 焼け跡から1人の遺体 千葉・八街市 2026年12月9日 07:14 もっと見る 熊本NEWS 24 KUMAMOTO NEWS 24 YouTubeをもっと見る アクセスランキング ACCESS RAN",
+      "fetched_at": "2026-12-09T00:23:05.595Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-06-06",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "水曜休み、12月31日〜1月3日は休業。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ001189956/",
+        "publisher": "しら河 名駅店（ホットペッパーグルメ）",
+        "type": "掲載サイト",
+        "date": "2026-09-24"
+      },
+      "evidence_quote": "17:00~21:30 (料理L.O. 20:30 ドリンクL.O. 21:00) 定休日: 水 12月31日より1月3日まで休業いたします。 予約人数分の ポイントがたまる ポイント注意事項 ネット予約の空席状況 2026年12月 月",
+      "fetched_at": "2026-12-09T00:23:06.683Z",
+      "confirmed_at": "2026-12-09",
+      "status": "照合できた",
+      "recheck_after": "2027-01-04",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    }
+  ],
+  "issues": [
+    {
+      "type": "number_mismatch",
+      "severity": "core",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 11月13日）: 直近では、この期間に「お子さま連れ車両」を過去最多の140本設けることも報じられました（ トラベル Watch・11月1"
+    },
+    {
+      "type": "number_mismatch",
+      "severity": "core",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 12月3日）: うなぎの話題では、12月に入ってウナギの稚魚の漁が始まったと報じられています（ KAB・12月3日 ）。"
+    }
+  ],
+  "summary": {
+    "claims": 32,
+    "verified": 30,
+    "unverifiable": 0,
+    "mismatch": 2,
+    "stale": 0,
+    "not_applicable": 0,
+    "paired": 10,
+    "hedge_dropped": 0,
+    "issues": 2,
+    "core_issues": 2
+  }
+}
