@@ -539,8 +539,8 @@
    "next_due": "2026-12-22"
   },
   "journal/2026-08-16-sakae-magari-kakigori.html": {
-   "last_checked": "2026-11-25",
-   "last_checked_at": "2026-11-25T04:07:26.374Z",
+   "last_checked": "2026-12-09",
+   "last_checked_at": "2026-12-09T05:33:27.127Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -575,11 +575,11 @@
      "reported_at": "2026-11-25"
     }
    ],
-   "next_due": "2026-12-09"
+   "next_due": "2026-12-23"
   },
   "journal/2026-09-03-meieki-meichika-sharin-tsukemen.html": {
-   "last_checked": "2026-11-25",
-   "last_checked_at": "2026-11-25T04:07:26.374Z",
+   "last_checked": "2026-12-09",
+   "last_checked_at": "2026-12-09T05:33:27.127Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -608,12 +608,19 @@
     {
      "type": "period_ended",
      "severity": "core",
+     "detail": "期間の終わり（2026-11-29）を過ぎた記述: 11月29日までの90日間、JR名古屋駅の1番線ホームで営業している六厘舎の期間限定店は、つけめん1,080円。",
+     "claim": "11月29日までの90日間、JR名古屋駅の1番線ホームで営業している六厘舎の期間限定店は、つけめん1,080円。",
+     "reported_at": "2026-12-09"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
      "detail": "期間の終わり（2026-09-06）を過ぎた記述: なお9月4日から6日までは、麺類を注文した各日先着50名に味玉が付く。",
      "claim": "なお9月4日から6日までは、麺類を注文した各日先着50名に味玉が付く。",
      "reported_at": "2026-11-25"
     }
    ],
-   "next_due": "2026-12-09"
+   "next_due": "2026-12-23"
   },
   "journal/2026-06-15-yoroniku-nagoya-haera.html": {
    "last_checked": "2026-11-25",
@@ -1191,6 +1198,23 @@
    },
    "findings": [],
    "next_due": "2026-12-20"
+  },
+  "journal/2026-12-09-meieki-hitsumabushi-4.html": {
+   "last_checked": "2026-12-09",
+   "last_checked_at": "2026-12-09T05:33:27.127Z",
+   "outcome": "ok",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 30,
+   "verified": 30,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 10,
+    "total": 10
+   },
+   "findings": [],
+   "next_due": "2027-01-08"
   }
  },
  "summary": {
@@ -1198,18 +1222,18 @@
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
   "overdue_legacy": 168,
-  "oldest_overdue_legacy_days": 215,
+  "oldest_overdue_legacy_days": 216,
   "due_total": 171,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-08",
-  "at": "2026-12-08T07:06:02.414Z",
+  "date": "2026-12-09",
+  "at": "2026-12-09T05:33:27.127Z",
   "mode": "record",
   "due": 171,
   "processed": 3,
-  "alerts": 0,
+  "alerts": 1,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
