@@ -6,6 +6,30 @@
 
 ---
 
+### [ISSUE-196] 写真なしの店の割合が基準値(3.1%)を超え、PRの自動マージQAが落ちる状態を直す
+
+- **priority**: P1 → **status**: ready
+- **detected**: 2026-12-10
+- **due**: 2026-12-17
+- **category**: data-quality / QA
+- **owner**: DataKeeper
+- **assignee**: ai:claude-code
+- **source**: 話題店発掘ループ（スケジュール実行・2026-12-10分）が自身のPR #884 のCIで発見（internal-audit）。会話/助言由来ではなく、ルーチン実行中にCI結果を読んで見つけた不整合
+- **brand-filter**: ✅ 適合 — 架空店ブロック・実在検証には触れない。写真ポリシー（優先順1〜5・最終手段）自体も変更しない。測り直すだけ
+- **背景**:
+  - `tests/audit_empty_image_frames.test.js`（G3・2026-11-13新設）が「実際のサイト: 基準値より悪化していない」で失敗し、PR #884 の `automerge` ワークフローのQAが落ちて自動マージされなかった（https://github.com/wakuwaku-labs/nagoya-bites/actions/runs/48382718875）
+  - `data/image_frames_baseline.json` の基準値は 2026-11-13 時点で `stores.noPhotoRatio: 0.0313`（158/5044店）。今回の実測は 3.6%（基準より悪化）
+  - PR #884 の差分は `data/trending_stores.json` と `data/trending_scout_health.json` の2ファイルのみで、`data/stores.json` や写真関連ファイルには触れていない（`git diff origin/main...HEAD` で確認済み）。かつ `node --test tests/audit_empty_image_frames.test.js` を手元で再実行しても同じ失敗が再現することから、**この失敗はPR #884固有ではなく、main側で既に進行していた回帰**と判断した（babysitルールの「ベースでもredなら、このPRのせいではない」に該当）
+  - この回帰は automerge ワークフローを使う**すべてのPR**をブロックする可能性があり、話題店発掘ループ自身の成果物（trending_stores.json/trending_scout_health.json）が直接mainへpushできない今回のセッション固有の事情（ブランチ制約でPR経由になった）と重なって初めて表面化した。通常運用（main直push）では気づかれていなかった可能性がある
+- **意図的にやらなかったこと**: このルーチン（話題店発掘）の本来のスコープは `data/trending_stores.json` を太らせる供給側であり、`data/stores.json` の写真カバレッジ改善はDataKeeperの管轄。原因調査・是正は本Issueに切り出し、PR #884 自体はドラフトのままオーナー/Orchestratorの判断を待つ
+- **acceptance**:
+  1. 基準値3.1%→3.6%への悪化が「新規店追加に伴う一時的な増加」か「写真補充パイプラインの不具合（取得失敗・クレジット判定の変化等）」かを `data/stores.json` の実測で区別する（`scripts/audit_empty_image_frames.js` の `measure()` が内訳を出せるか確認し、無ければ最小限のデバッグ出力を足す）
+  2. 写真ポリシー（`data/photo_policy.json`優先順）に沿って補充を試みても埋まらない分は「写真なし」のまま残す（取り繕わない・制約10）
+  3. 是正後に `node --test tests/audit_empty_image_frames.test.js` がグリーンになる、または悪化が構造的（店数増加に伴う自然な比率変化等）と確認できた場合は根拠を明記して `data/image_frames_baseline.json` を更新する（どちらの対応かをこのIssueに追記する）
+  4. PR #884 の automerge QA が通る状態にする（本Issueの修正を含むPRをmainにマージしてから #884 をrebase、または #884 を直接修正に含める、のいずれかを実装時に選ぶ）
+- **files**: `tests/audit_empty_image_frames.test.js`, `scripts/audit_empty_image_frames.js`, `data/image_frames_baseline.json`, `data/stores.json`
+- **Ondine同期**: 未実施（このセッションはOndine起票ツールにアクセスできないクラウド実行環境のため）。次回Ondineアクセス可能なセッションで本Issueを起票してください
+
 ### [SEO-155] 味噌煮込み特集の「山本屋 本店と総本家の違い」の節を出典つきの事実で書き直し、1ページ目に上げる
 
 - **priority**: P2 → **status**: in_progress
