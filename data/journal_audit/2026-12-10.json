@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "slug": "2026-12-10-nagoya-taiwan-ramen-winter-4",
+  "recorded_at": "2026-12-10T00:19:13.388Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 12月9日）: 16日（水）の名古屋の最低気温は2℃で、今季一番の冷え込みになりそうだと予報されています（ tenki.jp・12月9日"
+    },
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 10月28日）: 直近では、味仙本店が監修した台湾ラーメンが、11月3日から東海などのファミリーマートで売られています（ PR TIMES"
+    },
+    {
+      "type": "review:other",
+      "detail": "12月31日と1月1日も営業し、1月8日と9日は臨時休業です。 ／ 抜粋の予約カレンダーでは12月31日が「休」（定休日）なのに、記事は営業と書いている"
+    },
+    {
+      "type": "review:other",
+      "detail": "17時〜翌3時、12月31日・1月1日も営業。 ／ 抜粋では12月31日が「休」なのに、記事は12月31日も営業と書いている"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "台湾料理 味仙 八事店（八事駅から歩いて10分ほど）。 ／ 抜粋では八事駅から徒歩5分なのに、記事は10分ほどとしている"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 37,
+        "verified": 35,
+        "unverifiable": 0,
+        "mismatch": 2,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 10,
+        "hedge_dropped": 0,
+        "issues": 2,
+        "core_issues": 2
+      },
+      "fetch": {
+        "sources": 7,
+        "ok": 7,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 3,
+      "verified_findings": 3
+    }
+  },
+  "score": "90点（自動公開ライン 100点）。主な不足: topicality -13 / search_intent -7",
+  "sources": [
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "label": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月10日確認",
+      "fetched_at": "2026-12-10T00:18:43.096Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8553,
+        "sha256": "d3b12bc8d006818ade7d4f0a042d76dfa8972135d38fb2ab1f55123b1919b4e7"
+      }
+    },
+    {
+      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+      "label": "16日は名古屋2℃と今季一番の冷え込み（日本気象協会 tenki.jp）",
+      "type": "公式・その他",
+      "date": "2026-12-09",
+      "fetched_at": "2026-12-10T00:18:43.249Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3865,
+        "sha256": "0b3e638b28f4987223352d0d906251968fdaecc349dd1e7e4b0bc0b2b0e6ffeb"
+      }
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000002606.000046210.html",
+      "label": "味仙本店監修企画第4弾（株式会社ファミリーマート・PR TIMES）",
+      "type": "報道用の発表",
+      "date": "2026-10-28",
+      "fetched_at": "2026-12-10T00:18:43.460Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5541,
+        "sha256": "b2aff0814dd78bcb14ea77791a09dc64b464bf98b283bc65405dd5dbdb83477d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000402078/",
+      "label": "名古屋餃子×台湾ラーメン 本場台湾中華料理 梅園（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-08-21",
+      "fetched_at": "2026-12-10T00:18:44.002Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7590,
+        "sha256": "3dcd4dd93f27923e2d6b7ca0eec8a2607991f993feb8063d5ca160f3ba11f62d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001264180/",
+      "label": "台湾ラーメン仙 錦本店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2021-02-24",
+      "fetched_at": "2026-12-10T00:18:44.167Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3204,
+        "sha256": "e8cccd70f3c4a88270fd2bc39e77d9da3a7584f4694f1219a01f32e46fafba78"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000399454/",
+      "label": "台湾料理 味仙 八事店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-26",
+      "fetched_at": "2026-12-10T00:18:44.393Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7205,
+        "sha256": "45495372c0fb67b6f3c5d00fecd2174f344d3cb3dfdb4152a91b2ddabe44c607"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004698397/",
+      "label": "矢場味仙 下坪店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-09-23",
+      "fetched_at": "2026-12-10T00:18:44.603Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6194,
+        "sha256": "f1a674d772e82121e447daeef0cbbb8a176ce3e90bb6a684c5e03d77a4723124"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "12月31日と1月1日も営業し、1月8日と9日は臨時休業です。",
+      "kind": "other",
+      "quote": "29 ◎ 30 ◎ 31 休",
+      "reason": "抜粋の予約カレンダーでは12月31日が「休」（定休日）なのに、記事は営業と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "17時〜翌3時、12月31日・1月1日も営業。",
+      "kind": "other",
+      "quote": "29 ◎ 30 ◎ 31 休",
+      "reason": "抜粋では12月31日が「休」なのに、記事は12月31日も営業と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "台湾料理 味仙 八事店（八事駅から歩いて10分ほど）。",
+      "kind": "number_mismatch",
+      "quote": "【鶴舞線八事駅から徒歩5分!】駅チカでアクセス抜群!",
+      "reason": "抜粋では八事駅から徒歩5分なのに、記事は10分ほどとしている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "slug": "2026-12-10-nagoya-taiwan-ramen-winter-4",
+  "recorded_at": "2026-12-10T00:18:53.044Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "e3f0db919fa7ca8b",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "lines": 10
+    },
+    {
+      "id": "E2",
+      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+      "lines": 14
+    },
+    {
+      "id": "E3",
+      "url": "https://prtimes.jp/main/html/rd/p/000002606.000046210.html",
+      "lines": 14
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ000402078/",
+      "lines": 13
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ001264180/",
+      "lines": 12
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ000399454/",
+      "lines": 13
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ004698397/",
+      "lines": 13
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 16,
+  "findings": [
+    {
+      "sentence": "12月31日と1月1日も営業し、1月8日と9日は臨時休業です。",
+      "kind": "other",
+      "quote": "29 ◎ 30 ◎ 31 休",
+      "reason": "抜粋の予約カレンダーでは12月31日が「休」（定休日）なのに、記事は営業と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "17時〜翌3時、12月31日・1月1日も営業。",
+      "kind": "other",
+      "quote": "29 ◎ 30 ◎ 31 休",
+      "reason": "抜粋では12月31日が「休」なのに、記事は12月31日も営業と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "台湾料理 味仙 八事店（八事駅から歩いて10分ほど）。",
+      "kind": "number_mismatch",
+      "quote": "【鶴舞線八事駅から徒歩5分!】駅チカでアクセス抜群!",
+      "reason": "抜粋では八事駅から徒歩5分なのに、記事は10分ほどとしている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

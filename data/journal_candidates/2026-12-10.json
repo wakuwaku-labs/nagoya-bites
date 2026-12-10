@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-10",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋で台湾ラーメン、寒い日に温まるおすすめ4選",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 90,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 6件 (予約,シーン,価格帯,雰囲気,看板,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 108字 +4",
+          "title 24字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「栄」+1",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -13 / search_intent -7",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "栄・錦で夜遅くに台湾ラーメン、飲んだ後の〆に寄れる2店",
+      "verdict": "HOLD",
+      "total": 64,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 7
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 46字 +2",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「宴会」+1",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "台湾ラーメンを家で食べるか店で食べるか、ファミマの味仙監修と名古屋の店",
+      "verdict": "HOLD",
+      "total": 63,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 52字 +2",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "大晦日と元日も開く栄の台湾ラーメン、年末年始に寄れる中華",
+      "verdict": "HOLD",
+      "total": 63,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 49字 +2",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "車で行ける名古屋の台湾ラーメン、駐車場のある味仙2店",
+      "verdict": "HOLD",
+      "total": 60,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "ラーメン",
+          "feature": "features/nagoya-ramen.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 46字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「鶴舞・八事」+1",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ラーメン」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "ひとり飲み・ひとりごはん",
+    "week": "2026-W50",
+    "slot": 3,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -13 / search_intent -7",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "名古屋で台湾ラーメン、寒い日に温まるおすすめ4選",
+      "lead_draft": "寒い日は、辛くて熱い一杯が恋しくなります。名古屋生まれの台湾ラーメンを食べられる4店を紹介します。栄・錦で夜遅くまで開く2店と、駐車場のある東側の2店です。値段の目安、喫煙か禁煙か、年末年始の営業も一緒に書きました。",
+      "angle": "台湾ラーメン 名古屋 × 寒い日: 栄・錦で飲んだ後の〆に深夜まで寄れる2店（梅園・仙）と、駐車場があり家族で行ける東側の2店（味仙 八事店・矢場味仙 下坪店）を、看板の一杯・店の雰囲気・1杯の価格帯・予約のしかた・喫煙か禁煙か・年末年始の営業で、シーンごとに使い分けられるように並べる",
+      "main_store": {
+        "name": "名古屋餃子×台湾ラーメン 本場台湾中華料理 梅園",
+        "id": "J000402078",
+        "area": "栄",
+        "genre": "中華"
+      },
+      "sources": [
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "PR TIMES ファミリーマート 味仙本店監修",
+          "url": "https://prtimes.jp/main/html/rd/p/000002606.000046210.html",
+          "date": "2026-10-28"
+        },
+        {
+          "label": "梅園（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000402078/",
+          "date": "2026-08-21"
+        },
+        {
+          "label": "味仙 八事店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000399454/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "矢場味仙 下坪店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ004698397/",
+          "date": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "栄・錦で夜遅くに台湾ラーメン、飲んだ後の〆に寄れる2店",
+      "lead_draft": "忘年会の帰りに、辛い一杯で〆たい夜に。栄・錦で深夜まで開く台湾ラーメンの店を2つ紹介します。",
+      "angle": "忘年会シーズンの〆。栄・錦の深夜営業2店に絞る",
+      "main_store": {
+        "name": "台湾ラーメン仙 錦本店",
+        "id": "J001264180",
+        "area": "錦",
+        "genre": "ラーメン"
+      },
+      "sources": [
+        {
+          "label": "台湾ラーメン仙 錦本店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001264180/",
+          "date": "2021-02-24"
+        },
+        {
+          "label": "梅園（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000402078/",
+          "date": "2026-08-21"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "車で行ける名古屋の台湾ラーメン、駐車場のある味仙2店",
+      "lead_draft": "家族で台湾ラーメンを食べに行くなら、駐車場のある店が便利です。八事と京命の2店を紹介します。",
+      "angle": "車・家族連れで行ける郊外の味仙2店",
+      "main_store": {
+        "name": "台湾料理 味仙 八事店",
+        "id": "J000399454",
+        "area": "八事",
+        "genre": "中華"
+      },
+      "sources": [
+        {
+          "label": "味仙 八事店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000399454/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "矢場味仙 下坪店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ004698397/",
+          "date": "2026-09-23"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "台湾ラーメンを家で食べるか店で食べるか、ファミマの味仙監修と名古屋の店",
+      "lead_draft": "11月からファミリーマートで味仙本店監修の台湾ラーメンが出ています。店で食べるならどこか、を紹介します。",
+      "angle": "コンビニ商品の話題から店へつなぐ",
+      "main_store": {
+        "name": "台湾料理 味仙 八事店",
+        "id": "J000399454",
+        "area": "八事",
+        "genre": "中華"
+      },
+      "sources": [
+        {
+          "label": "PR TIMES ファミリーマート 味仙本店監修",
+          "url": "https://prtimes.jp/main/html/rd/p/000002606.000046210.html",
+          "date": "2026-10-28"
+        },
+        {
+          "label": "味仙 八事店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000399454/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "大晦日と元日も開く栄の台湾ラーメン、年末年始に寄れる中華",
+      "lead_draft": "年末年始に開いている店を探すのは大変です。栄の梅園は12月31日と1月1日も営業と掲載しています。",
+      "angle": "年末年始の営業に絞った1軒",
+      "main_store": {
+        "name": "名古屋餃子×台湾ラーメン 本場台湾中華料理 梅園",
+        "id": "J000402078",
+        "area": "栄",
+        "genre": "中華"
+      },
+      "sources": [
+        {
+          "label": "梅園（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000402078/",
+          "date": "2026-08-21"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  ]
+}
