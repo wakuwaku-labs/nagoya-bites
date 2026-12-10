@@ -1466,6 +1466,26 @@
       "plan_cell": "nb_kind=number|first_line=question|length=mid",
       "plan_experiment": "plan-exploit-2026-W50",
       "plan_followed": false
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "2026-12-10-nagoya-taiwan-ramen-winter-4",
+      "status": "failed",
+      "text": "【栄・八事ほか】台湾ラーメンのおすすめ4選\n\n寒い日にうれしい、辛くて熱い名古屋生まれの麺。\n・「梅園」：栄で翌3時まで\n・「仙」：錦の11席の店\n・「味仙 八事店」：駐車場あり\n・「矢場味仙 下坪店」：円卓の70席\n\nhttps://nagoya-bites.com/journal/2026-12-10-nagoya-taiwan-ramen-winter-4.html?utm_source=x&utm_medium=social&utm_campaign=2026-12-10-nagoya-taiwan-ramen-winter-4&utm_content=picks\n#名古屋グルメ",
+      "text_mode": "draft",
+      "attempted_at": "2026-12-10T02:30:03.117Z",
+      "error_class": "payment",
+      "reason": "http_402: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}",
+      "long_post": {
+        "tried": true,
+        "ok": false,
+        "reason": "http_402: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
+      },
+      "media": "none",
+      "media_reason": "no_store_photo",
+      "plan_cell": "nb_kind=mechanism",
+      "plan_experiment": "plan-nb_kind-2026-W48",
+      "plan_followed": false
     }
   ]
 }
