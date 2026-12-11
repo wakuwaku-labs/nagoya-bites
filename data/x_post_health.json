@@ -1,11 +1,11 @@
 {
   "_comment": "X 自動投稿の最後の実行結果（scripts/post_journal_to_x.js が live のときに書く）。見張り役は .github/workflows/x-post-watchdog.yml",
   "last_run": {
-    "date": "2026-12-10",
-    "slug": "2026-12-10-nagoya-taiwan-ramen-winter-4",
-    "result": "posted",
-    "reason": null,
-    "tweet_id": "2130913455653995003",
-    "recorded_at": "2026-12-10T06:32:13.103Z"
+    "date": "2026-12-11",
+    "slug": "2026-12-11-miso-oden-doteni-izakaya-station-4",
+    "result": "failed",
+    "reason": "http_403: {\"detail\":\"Your monthly spend cap has been reached.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"https://api.x.com/2/problems/spend-cap-reached\"}",
+    "error_class": "payment",
+    "recorded_at": "2026-12-11T02:30:03.372Z"
   }
 }
