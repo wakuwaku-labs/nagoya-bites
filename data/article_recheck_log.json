@@ -731,13 +731,13 @@
    "next_due": "2027-02-24"
   },
   "journal/2026-08-28-meieki-autumn-sweets-weekday.html": {
-   "last_checked": "2026-11-27",
-   "last_checked_at": "2026-11-27T03:37:04.494Z",
+   "last_checked": "2026-12-11",
+   "last_checked_at": "2026-12-11T10:53:20.768Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
-   "facts": 29,
-   "verified": 27,
+   "facts": 30,
+   "verified": 28,
    "unverifiable": 2,
    "mismatch": 0,
    "sources": {
@@ -748,12 +748,26 @@
     {
      "type": "period_ended",
      "severity": "core",
+     "detail": "期間の終わり（2026-11-30）を過ぎた記述: 2026年9月1日〜11月30日、栗×かぼちゃ×キャラメルの秋のアフタヌーンティーを平日4,700円／土日祝5,000円",
+     "claim": "2026年9月1日〜11月30日、栗×かぼちゃ×キャラメルの秋のアフタヌーンティーを平日4,700円／土日祝5,000円で提供（要予約・最終入店15時）。",
+     "reported_at": "2026-12-11"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-29）を過ぎた記述: 2026年9月3日〜11月29日、木・金・土日祝のみ「栗とぶどうのスイーツブッフェ〜Autumn Harvest〜」。",
+     "claim": "2026年9月3日〜11月29日、木・金・土日祝のみ「栗とぶどうのスイーツブッフェ〜Autumn Harvest〜」。",
+     "reported_at": "2026-12-11"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
      "detail": "期間の終わり（2026-11-12）を過ぎた記述: 2026年9月11日〜11月12日、開業10周年記念の「秋の北海道コース」。",
      "claim": "2026年9月11日〜11月12日、開業10周年記念の「秋の北海道コース」。",
      "reported_at": "2026-11-27"
     }
    ],
-   "next_due": "2026-12-11"
+   "next_due": "2026-12-25"
   },
   "journal/2026-08-21-meieki-1bansen-rokurinsha.html": {
    "last_checked": "2026-11-27",
@@ -1239,23 +1253,57 @@
    },
    "findings": [],
    "next_due": "2027-03-09"
+  },
+  "features/osu-food-walk.html": {
+   "last_checked": "2026-12-11",
+   "last_checked_at": "2026-12-11T10:53:20.768Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 18,
+   "verified": 0,
+   "unverifiable": 18,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-25"
+  },
+  "journal/2026-08-24-sakae-korean-buffet-price-split.html": {
+   "last_checked": "2026-12-11",
+   "last_checked_at": "2026-12-11T10:53:20.768Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 39,
+   "verified": 39,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 5,
+    "total": 5
+   },
+   "findings": [],
+   "next_due": "2027-03-10"
   }
  },
  "summary": {
-  "overdue": 168,
+  "overdue": 166,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 168,
-  "oldest_overdue_legacy_days": 217,
-  "due_total": 171,
+  "overdue_legacy": 166,
+  "oldest_overdue_legacy_days": 218,
+  "due_total": 169,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-10",
-  "at": "2026-12-10T09:25:07.656Z",
+  "date": "2026-12-11",
+  "at": "2026-12-11T10:53:20.768Z",
   "mode": "record",
-  "due": 171,
+  "due": 169,
   "processed": 3,
   "alerts": 1,
   "applied": 0
