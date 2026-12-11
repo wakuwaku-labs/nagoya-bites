@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-11",
+  "slug": "2026-12-11-miso-oden-doteni-izakaya-station-4",
+  "recorded_at": "2026-12-11T00:35:55.883Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 — ／ 記事 12月9日）: 16日（水）の名古屋の最低気温は2℃で、今季一番の冷え込みになりそうだと予報されています（ tenki.jp・12月9日"
+    },
+    {
+      "type": "review:other",
+      "detail": "行く前のひとこと: 味噌おでんは1本165円からで、大根は264円です。 ／ 抜粋で264円なのは半熟玉子で、大根ではない"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "行く前のひとこと: 味噌おでんは1本180円です。 ／ 抜粋は「180円~」で最低価格なのに、記事は一律180円と言い切っている"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "味噌おでんは冬だけで1本180円。 ／ 抜粋は「180円~」なのに、記事は1本180円と言い切っている"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 39,
+        "verified": 38,
+        "unverifiable": 0,
+        "mismatch": 1,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 6,
+        "hedge_dropped": 0,
+        "issues": 1,
+        "core_issues": 1
+      },
+      "fetch": {
+        "sources": 8,
+        "ok": 8,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 3,
+      "verified_findings": 3
+    }
+  },
+  "score": "99点（自動公開ライン 100点）。主な不足: brand_fit -4 / search_intent -4 / topicality -3",
+  "sources": [
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "label": "なごやめし（名古屋市公式観光サイト 名古屋コンシェルジュ）",
+      "type": "公式・その他",
+      "date": "12月11日確認",
+      "fetched_at": "2026-12-11T00:35:25.560Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8553,
+        "sha256": "d3b12bc8d006818ade7d4f0a042d76dfa8972135d38fb2ab1f55123b1919b4e7"
+      }
+    },
+    {
+      "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+      "label": "16日は名古屋2℃と今季一番の冷え込み（日本気象協会 tenki.jp）",
+      "type": "公式・その他",
+      "date": "2026-12-09",
+      "fetched_at": "2026-12-11T00:35:25.692Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3897,
+        "sha256": "b6e2494c653de8609a75939105ff85aa68cbc1de5e49fa523c2f606c395d3856"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003310002/",
+      "label": "串かつ 味噌おでん ぶっち 新栄（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-10",
+      "fetched_at": "2026-12-11T00:35:26.064Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7034,
+        "sha256": "b3a8dc16281d13f0325aeeaf522ef2bc9d00f6d557a360fc116469aca778f94a"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003365398/",
+      "label": "みそおでん 和風創作 湊屋（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-02-02",
+      "fetched_at": "2026-12-11T00:35:26.241Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4450,
+        "sha256": "1695d7d3bd979a2b1f4448066a0219cda879b2624540e71d77f7b0d47e78acc2"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004492785/",
+      "label": "どて煮の瑞穂（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-07-03",
+      "fetched_at": "2026-12-11T00:35:26.463Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6642,
+        "sha256": "b4c3d07087661db2f5d01c06865228e8f41232928a245a793fb8333d4fe9a525"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000397520/",
+      "label": "串カツ 味噌おでん だが屋（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-07",
+      "fetched_at": "2026-12-11T00:35:26.712Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7397,
+        "sha256": "cd7edfc95aa4e3cc630b1d53fa6885a3917edfaf2e798c7048c632c7067e9ecf"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/dagaya3986/",
+      "label": "串カツ 味噌おでん だが屋 公式Instagram",
+      "type": "公式・その他",
+      "date": "12月11日確認",
+      "fetched_at": "2026-12-11T00:35:27.411Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 673,
+        "sha256": "f3c8b9da26f89591687ce29d6c8fb2a372b1a883f356004060f9d58062df5b1d"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/bucchi_oden/",
+      "label": "串かつ 味噌おでん ぶっち 公式Instagram",
+      "type": "公式・その他",
+      "date": "12月11日確認",
+      "fetched_at": "2026-12-11T00:35:28.267Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 684,
+        "sha256": "afd7ec2112d5ed8b25165121e960c4bad29d008152513e534e4913d352ea292a"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "行く前のひとこと: 味噌おでんは1本165円からで、大根は264円です。",
+      "kind": "other",
+      "quote": "825円(税込) 半熟玉子 264円(税込) おでん盛り合わせ",
+      "reason": "抜粋で264円なのは半熟玉子で、大根ではない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "行く前のひとこと: 味噌おでんは1本180円です。",
+      "kind": "number_mismatch",
+      "quote": "おでんの出汁は和牛の牛スジと魚介から取ったダブルスープで本当に絶品★お好きなお酒に合わせて是非ご賞味下さい♪ 180円(税込)~",
+      "reason": "抜粋は「180円~」で最低価格なのに、記事は一律180円と言い切っている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "味噌おでんは冬だけで1本180円。",
+      "kind": "number_mismatch",
+      "quote": "おでんの出汁は和牛の牛スジと魚介から取ったダブルスープで本当に絶品★お好きなお酒に合わせて是非ご賞味下さい♪ 180円(税込)~",
+      "reason": "抜粋は「180円~」なのに、記事は1本180円と言い切っている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-11",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "味噌おでん・どて煮の居酒屋、新栄・御器所など駅から歩いてすぐの4選",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 99,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 22,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 2件 → 10"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 6件 (時期,予約,価格帯,雰囲気,看板,名物) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 108字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "99点（自動公開ライン 100点）。主な不足: brand_fit -4 / search_intent -4 / topicality -3",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "金山で味噌おでん・どて煮、仕事帰りに寄れる居酒屋2選",
+      "verdict": "HOLD",
+      "total": 63,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 55字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "どて煮が名物の小さな居酒屋、大曽根「どて煮 やよい」",
+      "verdict": "HOLD",
+      "total": 63,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "千種・今池",
+          "feature": "stores/area/chikusa-imaike/index.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 45字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「大曽根」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "庄内緑地公園の近くで味噌おでん、地元の居酒屋「みやにしテツオ」",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 43字 +2",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "味噌おでんとどて煮の違いは？名古屋の冬の居酒屋めし",
+      "verdict": "HOLD",
+      "total": 56,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 2,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 44字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W50",
+    "slot": 4,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "99点（自動公開ライン 100点）。主な不足: brand_fit -4 / search_intent -4 / topicality -3",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "味噌おでん・どて煮の居酒屋、新栄・御器所など駅から歩いてすぐの4選",
+      "lead_draft": "寒い夜は、味噌がしみた味噌おでんやどて煮で一杯やりたくなります。駅から歩いてすぐの居酒屋を4店集めました。新栄・御器所・瑞穂区役所・上社の駅の近くです。1本いくらか、お通しの有無、たばこ、休みの日も一緒に書きました。",
+      "angle": "味噌おでん 名古屋 × どて煮 居酒屋 × 冬: 駅から歩いて1〜5分で、掲載上は全席禁煙の4店（湊屋・ぶっち・どて煮の瑞穂・だが屋。だが屋は喫煙の表記が分かれる）を、看板・名物の味噌おでんとどて煮、店の雰囲気、1本の価格帯、予約の締め切り、味噌おでんを出す時期（だが屋は冬だけ）で選べるように並べる",
+      "main_store": {
+        "name": "みそおでん 和風創作 湊屋",
+        "id": "J003365398",
+        "area": "鶴舞・八事・御器所",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "湊屋（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003365398/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "ぶっち 新栄（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003310002/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "どて煮の瑞穂（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ004492785/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "だが屋（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000397520/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "だが屋 公式Instagram",
+          "url": "https://www.instagram.com/dagaya3986/"
+        },
+        {
+          "label": "ぶっち 公式Instagram",
+          "url": "https://www.instagram.com/bucchi_oden/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "金山で味噌おでん・どて煮、仕事帰りに寄れる居酒屋2選",
+      "lead_draft": "金山駅の近くで、どて煮が名物の居酒屋を2つ紹介します。夜遅くまで開いているので、仕事帰りにも寄りやすい店です。",
+      "angle": "金山エリアのどて煮の店2つ（ボンバー・みつだ）に絞る",
+      "main_store": {
+        "name": "東海酒場 ボンバー",
+        "id": "J001178981",
+        "area": "金山・神宮前・熱田区",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "東海酒場 ボンバー（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001178981/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "どて煮と串揚げ みつだ（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ004591592/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "どて煮が名物の小さな居酒屋、大曽根「どて煮 やよい」",
+      "lead_draft": "森下駅から歩いて2分、14席の小さな居酒屋です。名物はどて煮。仕事帰りの一杯に合う店です。",
+      "angle": "1軒をじっくり紹介する今日の1軒型",
+      "main_store": {
+        "name": "どて煮　やよい",
+        "id": "J004661256",
+        "area": "大曽根･千種･今池･池下･守山区",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "どて煮 やよい（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ004661256/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "味噌おでんとどて煮の違いは？名古屋の冬の居酒屋めし",
+      "lead_draft": "味噌おでんとどて煮、どちらも名古屋の居酒屋の定番です。違いと、食べられる店を紹介します。",
+      "angle": "料理の説明が中心で店の紹介が薄い",
+      "main_store": {
+        "name": "どて煮の瑞穂",
+        "id": "J004492785",
+        "area": "緑区・南区・天白区・瑞穂区",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "どて煮の瑞穂（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ004492785/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "庄内緑地公園の近くで味噌おでん、地元の居酒屋「みやにしテツオ」",
+      "lead_draft": "庄内緑地公園駅から歩いて4分。名古屋名物の味噌おでんを出す、アットホームな居酒屋です。",
+      "angle": "郊外の1軒を紹介",
+      "main_store": {
+        "name": "みやにしテツオ",
+        "id": "J001257768",
+        "area": "名古屋（名古屋駅/西区/中村区）",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "みやにしテツオ（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001257768/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "tenki.jp 2026年12月9日",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/09/41585.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
