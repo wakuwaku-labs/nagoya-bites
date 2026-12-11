@@ -1,12 +1,12 @@
 {
   "_comment": "日次ジャーナルの note 投稿の最後の結果（scripts/post_note.js が書き、run_journal_local.sh が push する）。見張り役は .github/workflows/note-post-watchdog.yml",
   "last_run": {
-    "error_class": null,
-    "reason": null,
-    "url": "https://note.com/nagoya_bites/n/ncf21eda6c981?app_launch=false",
-    "date": "2026-12-10",
-    "slug": "2026-12-10-nagoya-taiwan-ramen-winter-4",
-    "result": "live",
-    "recorded_at": "2026-12-10T00:23:53.349Z"
+    "error_class": "timeout",
+    "reason": "Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.",
+    "url": null,
+    "date": "2026-12-11",
+    "slug": "2026-12-11-miso-oden-doteni-izakaya-station-4",
+    "result": "failed",
+    "recorded_at": "2026-12-11T00:50:19.108Z"
   }
 }
