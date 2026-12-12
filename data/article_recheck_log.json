@@ -821,14 +821,14 @@
    "next_due": "2026-12-28"
   },
   "journal/2026-11-19-nagoya-izakaya-bonenkai-year-end-surcharge.html": {
-   "last_checked": "2026-11-28",
-   "last_checked_at": "2026-11-28T03:15:48.156Z",
+   "last_checked": "2026-12-12",
+   "last_checked_at": "2026-12-12T11:01:51.041Z",
    "outcome": "findings",
    "reason": "ledger_due",
    "basis": "ledger",
-   "facts": 63,
-   "verified": 53,
-   "unverifiable": 9,
+   "facts": 61,
+   "verified": 47,
+   "unverifiable": 13,
    "mismatch": 1,
    "sources": {
     "ok": 10,
@@ -843,7 +843,7 @@
      "reported_at": "2026-11-28"
     }
    ],
-   "next_due": "2026-12-12"
+   "next_due": "2026-12-26"
   },
   "journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html": {
    "last_checked": "2026-11-29",
@@ -1287,25 +1287,59 @@
    },
    "findings": [],
    "next_due": "2027-03-10"
+  },
+  "journal/2026-06-27-karamen-hanabi-shinsakae.html": {
+   "last_checked": "2026-12-12",
+   "last_checked_at": "2026-12-12T11:01:51.041Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 14,
+   "verified": 12,
+   "unverifiable": 2,
+   "mismatch": 0,
+   "sources": {
+    "ok": 2,
+    "total": 3
+   },
+   "findings": [],
+   "next_due": "2027-03-11"
+  },
+  "journal/2026-05-18-menya-matsuri-fukiage.html": {
+   "last_checked": "2026-12-12",
+   "last_checked_at": "2026-12-12T11:01:51.041Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 32,
+   "verified": 29,
+   "unverifiable": 3,
+   "mismatch": 0,
+   "sources": {
+    "ok": 4,
+    "total": 5
+   },
+   "findings": [],
+   "next_due": "2027-03-11"
   }
  },
  "summary": {
-  "overdue": 166,
+  "overdue": 165,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 166,
-  "oldest_overdue_legacy_days": 218,
-  "due_total": 169,
+  "overdue_legacy": 165,
+  "oldest_overdue_legacy_days": 219,
+  "due_total": 168,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-11",
-  "at": "2026-12-11T10:53:20.768Z",
+  "date": "2026-12-12",
+  "at": "2026-12-12T11:01:51.041Z",
   "mode": "record",
-  "due": 169,
+  "due": 168,
   "processed": 3,
-  "alerts": 1,
+  "alerts": 0,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
