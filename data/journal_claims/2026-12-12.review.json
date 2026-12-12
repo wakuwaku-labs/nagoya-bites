@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-12",
+  "slug": "2026-12-12-nagoyameshi-bonenkai-shinkansen-exit-4",
+  "recorded_at": "2026-12-12T00:16:40.817Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "ec930c12d2c7f7c4",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ000739607/",
+      "lines": 10
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ000739607/course_cnod06/",
+      "lines": 16
+    },
+    {
+      "id": "E3",
+      "url": "https://akr4248473759.owst.jp/",
+      "lines": 4
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ000740656/",
+      "lines": 29
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ000740656/course_cnod24/",
+      "lines": 14
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ000064568/",
+      "lines": 15
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ000064568/course_cnod13/",
+      "lines": 13
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ003560365/",
+      "lines": 19
+    },
+    {
+      "id": "E9",
+      "url": "https://www.hotpepper.jp/strJ003560365/course_cnod03/",
+      "lines": 11
+    },
+    {
+      "id": "E10",
+      "url": "https://matcha-jp.com/jp/7303",
+      "lines": 16
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 12,
+  "findings": [
+    {
+      "sentence": "本まぐろと名古屋飯 花かるた（駅から歩いて2分）。",
+      "kind": "number_mismatch",
+      "quote": "名駅からも近く、名古屋駅からは徒歩1分とアクセス抜群の居酒屋「花かるた」にぜひお越しください。",
+      "reason": "記事は駅から歩いて2分だが、抜粋では名古屋駅から徒歩1分となっている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "駅から徒歩2分。",
+      "kind": "number_mismatch",
+      "quote": "名駅からも近く、名古屋駅からは徒歩1分とアクセス抜群の居酒屋「花かるた」にぜひお越しください。",
+      "reason": "花かるたの駅からの時間が、記事は徒歩2分、抜粋は徒歩1分で違う",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

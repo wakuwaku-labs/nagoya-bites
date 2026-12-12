@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-12",
+  "slug": "2026-12-12-nagoyameshi-bonenkai-shinkansen-exit-4",
+  "recorded_at": "2026-12-12T00:17:01.085Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "本まぐろと名古屋飯 花かるた（駅から歩いて2分）。 ／ 記事は駅から歩いて2分だが、抜粋では名古屋駅から徒歩1分となっている"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "駅から徒歩2分。 ／ 花かるたの駅からの時間が、記事は徒歩2分、抜粋は徒歩1分で違う"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "12月25日から1月5日までは、東海道・山陽新幹線の「のぞみ」が 全席指定 になります（ DXマガジン ）。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "予約カレンダーでは、花かるたは12月31日から1月2日、秀よしは12月31日から1月3日が休みの印です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 50,
+        "verified": 46,
+        "unverifiable": 4,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 10,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 2,
+      "verified_findings": 2
+    }
+  },
+  "score": null,
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ000739607/",
+      "label": "名古屋再生酒場みつえもん（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-02",
+      "fetched_at": "2026-12-12T00:16:31.071Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7661,
+        "sha256": "e010b35327d5a0b4107fe8d411cc4bc17025dfca387cb724a74ebd02d835670d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000739607/course_cnod06/",
+      "label": "みつえもん「もつ鍋×名古屋めし」コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-12T00:16:31.436Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4580,
+        "sha256": "e0a16444458ac2118c3b5c1b7e3bf76de5cc0e222b65f1d16886924491385252"
+      }
+    },
+    {
+      "url": "https://akr4248473759.owst.jp/",
+      "label": "名古屋再生酒場みつえもん 公式サイト",
+      "type": "公式・その他",
+      "date": "12月12日確認",
+      "fetched_at": "2026-12-12T00:16:31.725Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2113,
+        "sha256": "419865b70e74ac2ebfa4414506a6a1d3d9b8b6b7d88799d69e63aee2fb8ebd3b"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000740656/",
+      "label": "本まぐろと名古屋飯 花かるた（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-12T00:16:32.076Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 10749,
+        "sha256": "64ec7af99af0d6a5be810756773b904019bc1468f67b7af3fd1f07199c29c608"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000740656/course_cnod24/",
+      "label": "花かるた 名古屋飯コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-12T00:16:32.568Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5617,
+        "sha256": "83fbf5cd7630e13e51b3af4ebb9df58a8d2c8b63dbe0ba27c81224792890cd48"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000064568/",
+      "label": "熱情的 名古屋名物居酒屋 わが家（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-17",
+      "fetched_at": "2026-12-12T00:16:32.830Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 10370,
+        "sha256": "edee802d2f99cac50eda90c6e38fdd1769b57298a5f365a79225da56c828c552"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000064568/course_cnod13/",
+      "label": "わが家 名古屋名物満喫コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-06-07",
+      "fetched_at": "2026-12-12T00:16:33.039Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4587,
+        "sha256": "3fc6126ac18b4f10bb9bcbf4ca50f18c0353462bfd0529fdd58e7808e8df7920"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003560365/",
+      "label": "名古屋名物居酒屋 秀よし（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-12-11",
+      "fetched_at": "2026-12-12T00:16:33.303Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8826,
+        "sha256": "ef6a0029af491b9a253ff484857232ab55bc79ea239ad9983607e4c8a54b1d9c"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003560365/course_cnod03/",
+      "label": "秀よし 名古屋名物コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-10-18",
+      "fetched_at": "2026-12-12T00:16:33.582Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5452,
+        "sha256": "f37e7fc5fc44694f0fbc09014f4d7fabb7687151f759ffb623cab78673c56c16"
+      }
+    },
+    {
+      "url": "https://matcha-jp.com/jp/7303",
+      "label": "名古屋駅の構内図・乗り換えガイド（MATCHA）",
+      "type": "公式・その他",
+      "date": "12月12日確認",
+      "fetched_at": "2026-12-12T00:16:33.837Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8801,
+        "sha256": "b7781d922aa96a90e3eefb5f35610f90cee5bf831c6d0014324bb7464b06dff8"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "本まぐろと名古屋飯 花かるた（駅から歩いて2分）。",
+      "kind": "number_mismatch",
+      "quote": "名駅からも近く、名古屋駅からは徒歩1分とアクセス抜群の居酒屋「花かるた」にぜひお越しください。",
+      "reason": "記事は駅から歩いて2分だが、抜粋では名古屋駅から徒歩1分となっている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "駅から徒歩2分。",
+      "kind": "number_mismatch",
+      "quote": "名駅からも近く、名古屋駅からは徒歩1分とアクセス抜群の居酒屋「花かるた」にぜひお越しください。",
+      "reason": "花かるたの駅からの時間が、記事は徒歩2分、抜粋は徒歩1分で違う",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

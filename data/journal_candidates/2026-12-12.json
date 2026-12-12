@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-12",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋めしの忘年会、名古屋駅の新幹線口から歩ける居酒屋4選",
+      "verdict": "PASS",
+      "total": 101,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 25,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 7件 → 15",
+          "話題の証跡URL 2件 → 10"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 3件 (予約,雰囲気,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 120字 +4",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅の個室で名古屋めしの忘年会、少人数から使える居酒屋2選",
+      "verdict": "HOLD",
+      "total": 67,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 46字 +2",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「個室」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋駅で味噌串カツと手羽先が食べ放題の居酒屋",
+      "verdict": "HOLD",
+      "total": 57,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 33字（短すぎ）→ +0",
+          "title 23字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋駅の座敷で大人数の忘年会、名古屋めし居酒屋「わが家」",
+      "verdict": "HOLD",
+      "total": 52,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 25日前 → 12"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 33字（短すぎ）→ +0",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c5",
+      "title_draft": "深夜1時まで、名古屋コーチンの焼き鳥「ちんちこちん」",
+      "verdict": "HOLD",
+      "total": 33,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "焼き鳥",
+          "feature": "features/nagoya-yakitori.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 117日前 → 0"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 39字（短すぎ）→ +0",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「名駅」+1",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「焼き鳥」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W50",
+    "slot": 5,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋めしの忘年会、名古屋駅の新幹線口から歩ける居酒屋4選",
+      "lead_draft": "遠くから来る仲間を迎える忘年会なら、名古屋めしをひととおり食べてもらいたいですね。新幹線の改札に近い太閤通口側で、手羽先や味噌串カツ、どて煮がコースにそろう居酒屋を4店集めました。どんな席があるか、たばこ、年末年始の休みも一緒に書きました。",
+      "angle": "名古屋めし 忘年会 × 名古屋駅の新幹線口（太閤通口）× 遠方の人を迎える: 手羽先・味噌串カツ・どて煮がコースでそろう4店（みつえもん・わが家・秀よし・花かるた）を、看板の料理、座敷や個室など席の様子、店の雰囲気、1人あたりの予算、予約の締め切り、たばこ、年末年始の休みで選べるように並べる",
+      "main_store": {
+        "name": "名古屋再生酒場みつえもん",
+        "id": "J000739607",
+        "area": "名古屋（名古屋駅/西区/中村区）",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "みつえもん（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000739607/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "わが家（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000064568/",
+          "date": "2026-11-17"
+        },
+        {
+          "label": "秀よし（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003560365/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "花かるた（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000740656/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "みつえもん 公式サイト",
+          "url": "https://akr4248473759.owst.jp/"
+        },
+        {
+          "label": "わが家 公式サイト",
+          "url": "https://nagoya-wagaya.owst.jp/"
+        },
+        {
+          "label": "のぞみ全席指定席（JR東海 公式）",
+          "url": "https://railway.jr-central.co.jp/nozomi/index.html"
+        },
+        {
+          "label": "DXマガジン 2026年12月5日",
+          "url": "https://dxmagazine.jp/sn/dxm-261205-newyear-nozomi-reservation/",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "名古屋駅の構内図（MATCHA）",
+          "url": "https://matcha-jp.com/jp/7303"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/souvenir/digest_detail/3/"
+        },
+        {
+          "label": "秀よし 公式Instagram",
+          "url": "https://www.instagram.com/hideyoshi_nagoya/"
+        },
+        {
+          "label": "花かるた 公式Instagram",
+          "url": "https://www.instagram.com/hanakaruta_nagoya/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅の個室で名古屋めしの忘年会、少人数から使える居酒屋2選",
+      "lead_draft": "個室で落ち着いて話せる、名古屋駅の名古屋めし居酒屋を紹介します。2名から使える店もあります。",
+      "angle": "個室の有無と人数の条件に絞り、花かるたと秀よしの2店を比べる",
+      "main_store": {
+        "name": "本まぐろと名古屋飯 花かるた",
+        "id": "J000740656",
+        "area": "名古屋（名古屋駅/西区/中村区）",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "花かるた（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000740656/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "秀よし（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003560365/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "花かるた 公式サイト",
+          "url": "https://hanakaruta-meieki.com/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅で味噌串カツと手羽先が食べ放題の居酒屋",
+      "lead_draft": "味噌串カツと手羽先が食べ放題になるコースのある居酒屋を紹介します。",
+      "angle": "食べ放題のコースに絞る（秀よし・ちんちこちん）",
+      "main_store": {
+        "name": "名古屋名物居酒屋 秀よし",
+        "id": "J003560365",
+        "area": "名古屋（名古屋駅/西区/中村区）",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "秀よし（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003560365/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "ちんちこちん（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001054040/",
+          "date": "2026-08-17"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/souvenir/digest_detail/3/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅の座敷で大人数の忘年会、名古屋めし居酒屋「わが家」",
+      "lead_draft": "2階の座敷に最大60名まで入れる、名古屋名物の居酒屋を紹介します。",
+      "angle": "大人数の座敷に絞った1軒型",
+      "main_store": {
+        "name": "熱情的 名古屋名物居酒屋 わが家",
+        "id": "J000064568",
+        "area": "名古屋（名古屋駅/西区/中村区）",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "わが家（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000064568/",
+          "date": "2026-11-17"
+        },
+        {
+          "label": "わが家 公式サイト",
+          "url": "https://nagoya-wagaya.owst.jp/"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/souvenir/digest_detail/3/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "深夜1時まで、名古屋コーチンの焼き鳥「ちんちこちん」",
+      "lead_draft": "名古屋駅の新幹線口から歩いて3分。翌1時まで開いている名古屋めしの居酒屋です。",
+      "angle": "遅い時間の2軒目に絞る",
+      "main_store": {
+        "name": "名古屋メシ ちんちこちん",
+        "id": "J001054040",
+        "area": "名古屋（名古屋駅/西区/中村区）",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ちんちこちん（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001054040/",
+          "date": "2026-08-17"
+        },
+        {
+          "label": "ちんちこちん 公式サイト",
+          "url": "https://chinchikochin.owst.jp/"
+        },
+        {
+          "label": "なごやめし（名古屋コンシェルジュ）",
+          "url": "https://www.nagoya-info.jp/souvenir/digest_detail/3/"
+        }
+      ]
+    }
+  ]
+}

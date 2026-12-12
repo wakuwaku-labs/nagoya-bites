@@ -2,6 +2,19 @@
   "_note": "ジャーナル起動時に他ルーチンの未コミット差分が検出された記録（SEO-104）",
   "entries": [
     {
+      "detected_at": "2026-12-12T09:00:09.053+09:00",
+      "files": [
+        "HANDOFF.md",
+        "agent-backlog.md",
+        "data/seo_advice_log.json",
+        ".agents/skills/source-command-solve-next/",
+        "\"data/editorreason_drafts/manual_\\343\\202\\246\\343\\203\\253\\343\\203\\225\\343\\202\\256\\343\\203\\243\\343\\203\\263\\343\\202\\260\\343\\203\\273\\343\\202\\271\\343\\203\\206\\343\\203\\274\\343\\202\\270\\343\\203\\217\\343\\202\\246\\343\\202\\271\\345\\220\\215\\345\\217\\244\\345\\261\\213\\345\\272\\227.json\"",
+        "origin/"
+      ],
+      "action": "skipped_stash",
+      "message": "ジャーナルは退避せず続行。`git stash pop` 等の手動操作は不要。他ルーチンが書いたとみられる差分。"
+    },
+    {
       "detected_at": "2026-12-11T09:01:57.716+09:00",
       "files": [
         "HANDOFF.md",
@@ -273,14 +286,6 @@
     },
     {
       "detected_at": "2026-11-08T09:00:09.112+09:00",
-      "files": [
-        ".agents/skills/source-command-solve-next/"
-      ],
-      "action": "skipped_stash",
-      "message": "ジャーナルは退避せず続行。`git stash pop` 等の手動操作は不要。他ルーチンが書いたとみられる差分。"
-    },
-    {
-      "detected_at": "2026-11-07T09:00:06.721+09:00",
       "files": [
         ".agents/skills/source-command-solve-next/"
       ],
