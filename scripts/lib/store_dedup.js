@@ -54,6 +54,18 @@ function loadConfirmedPairs() {
   }
 }
 
+// 1組ずつ確かめた記録（data/store_duplicate_reviewed.json）。same は統合して keep を残し、distinct は別の店として残す
+const REVIEWED_PATH = path.join(__dirname, '..', '..', 'data', 'store_duplicate_reviewed.json');
+
+function loadReviewedPairs() {
+  try {
+    const j = JSON.parse(fs.readFileSync(REVIEWED_PATH, 'utf8'));
+    return Array.isArray(j.pairs) ? j.pairs : [];
+  } catch (_) {
+    return [];
+  }
+}
+
 // 前回の統合の記録（build.js が書く data/store_merge_pairs.json）。残す側を入れ替えないための控え（P-265）。
 // build.js は統合のあとでこのファイルを書き換えるので、統合の前に読むこと。
 // 無い・壊れている・形が違うときは空（＝従来どおりの決め方）。ビルドは止めない。
@@ -356,14 +368,31 @@ function dedupeStores(stores, opts = {}) {
   pairs.sort((p, q) => (p[0] - q[0]) || (p[1] - q[1]));
 
   // オーナー確認済みペア: 自動判定をバイパスして先に結合する
-  const confirmedList = Array.isArray(opts.confirmedPairs) ? opts.confirmedPairs : loadConfirmedPairs();
+  // confirmedPairs を渡した呼び出し（試験）は、記録も reviewedPairs で渡したものだけを使う
+  const reviewedList = Array.isArray(opts.reviewedPairs) ? opts.reviewedPairs : Array.isArray(opts.confirmedPairs) ? [] : loadReviewedPairs();
+  const confirmedList = (Array.isArray(opts.confirmedPairs) ? opts.confirmedPairs : loadConfirmedPairs())
+    .concat(reviewedList.filter((p) => p.verdict === 'same'));
+  // keep の指定は、前回残した側（P-265）より優先する（掲載終了・店名の書き誤りの側を残さない）
+  const keepSet = new Set();
+  for (const p of reviewedList) {
+    if (p.verdict !== 'same' || !p.keep) continue;
+    const i = resolveSide(stores, p.keep);
+    if (i >= 0) keepSet.add(stores[i]);
+  }
+  const distinctKeys = new Set();
+  for (const p of reviewedList) {
+    if (p.verdict !== 'distinct') continue;
+    const i = resolveSide(stores, (p.sides || [])[0]), j = resolveSide(stores, (p.sides || [])[1]);
+    if (i >= 0 && j >= 0 && i !== j) distinctKeys.add(`${Math.min(i, j)}:${Math.max(i, j)}`);
+  }
   const confirmedKeys = new Set();
   const confirmedIdx = [];
   const unresolved = [];
   for (const cp of confirmedList) {
     const sides = cp.sides || [];
     const i = resolveSide(stores, sides[0]), j = resolveSide(stores, sides[1]);
-    if (i < 0 || j < 0 || i === j) { unresolved.push(sides); continue; }
+    // 確かめた記録の組は、統合後のデータでは片側が無いのが普通なので unresolved に数えない
+    if (i < 0 || j < 0 || i === j) { if (cp.verdict !== 'same') unresolved.push(sides); continue; }
     confirmedKeys.add(`${Math.min(i, j)}:${Math.max(i, j)}`);
     confirmedIdx.push([Math.min(i, j), Math.max(i, j)]);
   }
@@ -395,6 +424,10 @@ function dedupeStores(stores, opts = {}) {
     if (confirmedKeys.has(`${i}:${j}`)) continue;
     const v = judgePair(stores[i], stores[j]);
     if (!v.candidate) continue;
+    if (distinctKeys.has(`${i}:${j}`)) {
+      skipped.push({ names: [stores[i]['店名'], stores[j]['店名']], hpIds: [stores[i]['ホットペッパーID'] || '', stores[j]['ホットペッパーID'] || ''], reason: v.reason, blocker: v.blocker || 'reviewed_distinct', reviewed: true });
+      continue;
+    }
     if (!v.ok) {
       skipped.push({ names: [stores[i]['店名'], stores[j]['店名']], hpIds: [stores[i]['ホットペッパーID'] || '', stores[j]['ホットペッパーID'] || ''], reason: v.reason, blocker: v.blocker });
       continue;
@@ -438,7 +471,8 @@ function dedupeStores(stores, opts = {}) {
     const idx = membersOf(r).slice().sort((a, b) => a - b);
     const group = idx.map((i) => stores[i]);
     const snap = group.map((s) => ({ 店名: s['店名'] || '', エリア: s['エリア'] || '', ホットペッパーID: s['ホットペッパーID'] || '', placeId: s.placeId || '', slug: slugOf(s) }));
-    const { base, filled } = mergeGroup(group, wasKept);
+    const preferred = group.find((s) => keepSet.has(s));
+    const { base, filled } = mergeGroup(group, preferred ? (s) => s === preferred : wasKept);
     const baseIdx = idx[group.indexOf(base)];
     for (const i of idx) if (i !== baseIdx) drop.add(i);
     merged.push({
@@ -451,4 +485,22 @@ function dedupeStores(stores, opts = {}) {
   return { stores: stores.filter((_, i) => !drop.has(i)), merged, skipped, unresolved };
 }
 
-module.exports = { dedupeStores, loadConfirmedPairs, resolveSide, judgePair, mergeGroup, wardOf, looseName, pickBase, keptMatcher, loadPrevKept };
+/**
+ * 統合の判定の前に、紐付けを確かめられた店の住所を Places のキャッシュから補う（#3024）。
+ * 住所の補完（store_detail_backfill.js）は統合の後にあるため、住所が無いままだと区が読めず
+ * （または手で書いたエリアの区の誤りで）統合が漏れ、補完後の stores.json を見る監査だけが重複を見つける。
+ * 判定は後段と同じ部品を写しに当て、住所だけを元の配列へ書く。
+ */
+function fillAddressForDedup(stores, places) {
+  const copies = stores.map((s) => ({ ...s }));
+  require('./phone_link').annotatePhoneLinks(copies, places);
+  require('./map_link').annotateMapLinks(copies, places);
+  require('./store_detail_backfill').backfillStoreDetails(copies, places);
+  let n = 0;
+  stores.forEach((s, i) => {
+    if (!s['住所'] && copies[i]['住所']) { s['住所'] = copies[i]['住所']; n++; }
+  });
+  return n;
+}
+
+module.exports = { fillAddressForDedup, loadReviewedPairs, dedupeStores, loadConfirmedPairs, resolveSide, judgePair, mergeGroup, wardOf, looseName, pickBase, keptMatcher, loadPrevKept };

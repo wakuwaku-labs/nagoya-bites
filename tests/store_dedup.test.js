@@ -368,3 +368,27 @@ test('P-265: リポジトリの統合の記録を読めて、全件に ID か sl
   assert.ok(kept.length > 0, 'data/store_merge_pairs.json の kept が読めない');
   for (const k of kept) assert.ok(k['ホットペッパーID'] || k.slug, `ID も slug も無い: ${JSON.stringify(k)}`);
 });
+
+test('#3024: 住所が無くエリアの区が誤っている店は、判定前に住所を補うと統合できる', () => {
+  const places = { J1: { placeId: 'p', name: 'テスト亭', formatted_address: '日本、〒461-0003 愛知県名古屋市東区筒井３丁目１８−３' } };
+  const list = [
+    { '店名': 'テスト亭', 'ホットペッパーID': 'J1', placeId: 'p', 'エリア': '名古屋市東区', '住所': '愛知県名古屋市東区筒井3-18-3' },
+    { '店名': 'テスト亭', placeId: 'p', 'エリア': '名古屋市中区' },
+  ];
+  const opts = { confirmedPairs: [], reviewedPairs: [] };
+  assert.equal(dedupeStores(list.map((x) => ({ ...x })), opts).stores.length, 2);
+  const filled = list.map((x) => ({ ...x }));
+  assert.equal(require('../scripts/lib/store_dedup.js').fillAddressForDedup(filled, places), 1);
+  assert.equal(filled[1]['電話確認'], undefined, '補うのは住所だけ');
+  assert.equal(dedupeStores(filled, opts).stores.length, 1);
+});
+
+test('#3024: 確かめた記録の same は keep を前回の記録より優先して残し、distinct は reviewed を付けて残す', () => {
+  const list = () => [{ '店名': '甲', 'ホットペッパーID': 'A', placeId: 'p' }, { '店名': '甲', 'ホットペッパーID': 'B', placeId: 'p' }];
+  const sides = [{ 'ホットペッパーID': 'A' }, { 'ホットペッパーID': 'B' }];
+  const same = dedupeStores(list(), { confirmedPairs: [], prevKept: [{ 'ホットペッパーID': 'A' }], reviewedPairs: [{ verdict: 'same', sides, keep: sides[1] }] });
+  assert.deepEqual(same.stores.map((s) => s['ホットペッパーID']), ['B']);
+  const distinct = dedupeStores(list(), { confirmedPairs: [], reviewedPairs: [{ verdict: 'distinct', sides }] });
+  assert.equal(distinct.stores.length, 2);
+  assert.equal(distinct.skipped[0].reviewed, true);
+});

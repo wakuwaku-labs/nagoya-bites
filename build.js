@@ -1532,6 +1532,13 @@ async function main() {
     // P-265: 前回の統合で残したレコードを今回も残す。残す側が日ごとに入れ替わると、現役の店舗ページと
     // 誘導ページが入れ替わって URL が揺れる（2026-10-11 に4組が一度に入れ替わった）。この下で
     // data/store_merge_pairs.json を書き換えるので、読むのは統合の前。
+    // #3024: 区の判定に使う住所を、統合の前に補う（後段の補完を待つと統合が漏れる）
+    try {
+      const places = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'places_resolved.json'), 'utf8'));
+      console.log(`重複統合の判定用の住所の補完: ${require('./scripts/lib/store_dedup').fillAddressForDedup(stores, places)}店`);
+    } catch (e) {
+      console.error(`重複統合の判定用の住所の補完をスキップ: ${e.message}`);
+    }
     const dd = dedupeStores(stores, {
       slugOf: (s) => { try { return slugOf(s) || ''; } catch (_) { return ''; } },
       prevKept: loadPrevKept(),
