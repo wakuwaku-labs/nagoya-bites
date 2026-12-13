@@ -73,7 +73,7 @@ try {
     if (m) gscImpressions[m[1]] = (p.impressions || 0);
   }
 } catch (_) {}
-const norm = s => String(s || '').replace(/\s|　/g, '').toLowerCase();
+const norm = s => String(s || '').normalize('NFC').replace(/\s|　/g, '').toLowerCase();
 const haveReason = new Set();
 for (const s of stores) {
   if (s.editorReason && String(s.editorReason).trim()) haveReason.add(norm(s['店名']));
