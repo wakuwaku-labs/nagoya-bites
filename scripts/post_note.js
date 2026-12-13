@@ -28,6 +28,8 @@ const WAIT = {
   reply: 20000,   // 下書き保存の応答
 };
 
+const TAG_LIMIT = 30; // note の1記事のタグの上限（超えると「1つの記事につき、ハッシュタグは30個までのみ登録できます」）
+
 const readLog = () => { try { return JSON.parse(fs.readFileSync(LOG, 'utf8')); } catch { return { entries: [] }; } };
 const writeLog = (l) => fs.writeFileSync(LOG, JSON.stringify(l, null, 2) + '\n');
 
@@ -317,6 +319,29 @@ async function writeDraft(page, draft, date) {
 }
 
 /**
+ * 前の回に残った下書きに見出し画像が無ければ、入れて保存する（本文には触らない）。公開だけをやり直すと、
+ * 画像の送信で時間切れになった回の下書きが画像なしで出てしまう（2026-12-11 の下書き）。
+ * 入れられなくても投稿は止めない（setEyecatch と同じ）。付いていれば true を返す。
+ */
+async function ensureEyecatch(page, draft, url, date) {
+  await openDraft(page, url);
+  if (await eyecatchBox(page)) return true;
+  console.log('note: 残っていた下書きに見出し画像が無いので、入れてから公開します');
+  try {
+    if (!(await setEyecatch(page, draft, date))) return false;
+    await saveDraft(page);
+    // 保存の直後に開き直すと、まだ画像の無い画面が出ることがある（2026-12-14 実測）。出るまで開き直す
+    for (let i = 0; i < 3; i++) {
+      await sleep(3000);
+      await openDraft(page, url);
+      if (await eyecatchBox(page)) return true;
+    }
+    console.error('note: 見出し画像は保存しましたが、開き直した画面で確かめられませんでした');
+    return false;
+  } catch (e) { console.error('note: 見出し画像を入れた下書きを保存できませんでした（本文だけで続けます）: ' + e.message); return false; }
+}
+
+/**
  * 保存した下書きを開き直し、題・本文が入っていることを確かめる（公開の前に必ず通す）。
  * 見出し画像を入れた直後の画面は、題も本文も見えているのに note 側では空のままで、「公開に進む」で
  * 「タイトル、本文を入力してください」と出て止まる（2026-10-24 朝に公開できず下書きのまま残った）。
@@ -335,7 +360,45 @@ async function openDraft(page, url) {
   console.log(`note: 保存した下書きを確認（本文 ${got.body} 字・見出し画像 ${got.eyecatch ? 'あり' : 'なし'}）`);
 }
 
-async function publish(page, draft) {
+/** タグの欄に入っているタグ（×の付いたボタン）。欄の下の候補タグは含めない */
+const tagChips = (page) => page.evaluate(() => [...document.querySelectorAll('button')].filter((b) => b.querySelector('[aria-label="削除"]') && /^#/.test(b.innerText.trim())).map((b) => b.innerText.trim().slice(1)));
+
+/**
+ * 自分で選んだタグ以外を欄から外す。note は本文の Instagram カードの説明文にあるタグも自動で全部入れるので、
+ * 30個を超えると投稿を断られる（2026-12-11 の記事は46個）。1つ押すたびに欄が描き直されるので、毎回探し直す。
+ */
+async function keepOnlyTags(page, tags) {
+  const before = await tagChips(page);
+  for (let i = 0; i < before.length; i++) {
+    const hit = await page.evaluate((keep) => {
+      const b = [...document.querySelectorAll('button')].find((e) => e.querySelector('[aria-label="削除"]') && /^#/.test(e.innerText.trim()) && !keep.includes(e.innerText.trim().slice(1)));
+      if (b) b.click();
+      return !!b;
+    }, tags);
+    if (!hit) break;
+    await sleep(120);
+  }
+  const after = await tagChips(page);
+  if (after.length < before.length) console.log(`note: 自動で付いたタグを ${before.length - after.length} 個外しました（残り: ${after.join(' / ')}）`);
+  if (after.length > TAG_LIMIT) throw new Error(`タグが ${after.length} 個あり、note の上限 ${TAG_LIMIT} 個を超えています`);
+}
+
+/**
+ * note が出す小窓（alert・confirm）を閉じて文面を残す。閉じないと画面の操作がすべて止まり、理由の分からない
+ * 時間切れになる（2026-12-11・12-14）。「このページを離れますか」だけは進める（保存は済んでいる）。
+ */
+function watchDialogs(page) {
+  const seen = [];
+  page.on('dialog', (d) => {
+    if (d.type() === 'beforeunload') return d.accept().catch(() => {});
+    seen.push(d.message());
+    console.error('note: note の表示「' + d.message() + '」');
+    return d.dismiss().catch(() => {});
+  });
+  return seen;
+}
+
+async function publish(page, draft, dialogs = []) {
   if (!(await B.clickByText(page, ['公開に進む']))) throw new Error('「公開に進む」ボタンが見つからない');
   // 進めないときは note が出した文言を理由に載せる（ログを開かなくても原因が分かるように）
   await page.waitForFunction(() => /\/publish\//.test(location.href), { timeout: 20000 }).catch(async (e) => {
@@ -348,11 +411,14 @@ async function publish(page, draft) {
   for (const t of draft.tags) { await tagInput.type(t, { delay: 30 }); await page.keyboard.press('Enter'); await sleep(400); }
   const added = await page.evaluate((tags) => tags.filter((t) => document.body.innerText.includes('#' + t)).length, draft.tags);
   if (added < Math.min(1, draft.tags.length)) throw new Error('タグが入りませんでした');
+  await keepOnlyTags(page, draft.tags);
+  const shown = dialogs.length; // ここより後に出た小窓だけを、投稿を断られた理由とみなす
+  const refused = () => { if (dialogs.length > shown) throw new Error('投稿できません（note の表示: ' + dialogs[dialogs.length - 1] + '）'); };
   // 公開は取り消しにくいので、押す直前にもう一度だけ確認する（投稿ボタンが無ければここで止まる）
   if (!(await B.clickByText(page, ['投稿する']))) throw new Error('「投稿する」ボタンが見つからない');
   // 投稿後は /publish/ を離れる。離れなければ失敗（確認の画面が出た場合も含む）
   await page.waitForFunction(() => !/\/publish\//.test(location.href), { timeout: 30000 })
-    .catch(async () => { if (!(await B.clickByText(page, ['投稿する', 'OK'], { timeout: 3000 }))) throw new Error('投稿が完了しませんでした'); await page.waitForFunction(() => !/\/publish\//.test(location.href), { timeout: 30000 }); });
+    .catch(async () => { refused(); if (!(await B.clickByText(page, ['投稿する', 'OK'], { timeout: 3000 }))) throw new Error('投稿が完了しませんでした'); await page.waitForFunction(() => !/\/publish\//.test(location.href), { timeout: 30000 }); });
   await sleep(2000);
   return { url: page.url() };
 }
@@ -375,7 +441,7 @@ async function updatePublished(page, key, draft, date) {
   await page.waitForFunction(() => !/\/publish\//.test(location.href) || /シェアしてみましょう|記事が公開されました/.test(document.body.innerText), { timeout: 30000 });
 }
 
-module.exports = { WAIT, errorClass, waitSaveIdle, writeDraft };
+module.exports = { WAIT, errorClass, waitSaveIdle, writeDraft, ensureEyecatch, publish, watchDialogs };
 
 // 読み込んだだけでは動かさない（2026-11-23 に読み込みの確認のつもりで require して、確認用の下書きが公開された）
 if (require.main === module) (async () => {
@@ -421,8 +487,7 @@ if (require.main === module) (async () => {
   }
   const page = await browser.newPage();
   await page.setViewport({ width: 1200, height: 900 });
-  // 保存後に編集画面から開き直すとき「このページを離れますか」が出ても止まらないようにする（保存は済んでいる）
-  page.on('dialog', (d) => { if (d.type() === 'beforeunload') d.accept().catch(() => {}); });
+  const dialogs = watchDialogs(page);
   try {
     // 別のアカウントで投稿しない（2026-10-22 に vide太郎で公開してしまった）。名前が違えば何も書かずに止める
     await page.goto('https://note.com/dashboard', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -449,13 +514,14 @@ if (require.main === module) (async () => {
         if (record) recordHealth({ date: out.date, slug: out.slug, result: 'live', url: prev.url });
         return console.log(`note: ${out.slug} は公開済みでした。台帳だけ直しました ${prev.url}`);
       }
+      if (policy.eyecatch !== false) await ensureEyecatch(page, draft, url, out.date);
     } else {
       url = (await writeDraft(page, draft, out.date)).url;
       log.entries.push({ slug: out.slug, date: out.date, status: 'draft', url, at: new Date().toISOString() });
       writeLog(log); // 公開で失敗しても、保存済みの下書きを台帳に残す
     }
     let status = 'draft';
-    if (mode === 'live') { await openDraft(page, url); url = (await publish(page, draft)).url; status = 'live'; }
+    if (mode === 'live') { await openDraft(page, url); url = (await publish(page, draft, dialogs)).url; status = 'live'; }
     const rec = log.entries.find((e) => e.slug === out.slug);
     Object.assign(rec, { status, url, at: new Date().toISOString() });
     writeLog(log);

@@ -39,13 +39,14 @@ $('#save').onclick = () => fetch('/api/v1/text_notes/draft_save', { method: 'POS
 
 /**
  * delays[n] = n 回目に編集画面を開いたときの画像の送信時間（ms。-1 は終わらない）。
+ * resume = 前の回に note に残った下書き（あれば、新しく書かずに ensureEyecatch だけを動かす）。
  * loseReply = 最初の下書き保存は note 側で保存されるが応答が返らない。
  */
-async function run({ delays, loseReply = false }) {
+async function run({ delays, loseReply = false, resume = null }) {
   const puppeteer = require('puppeteer');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nb-note-slow-'));
   const browser = await puppeteer.launch({ executablePath: EXE, headless: true, userDataDir: dir });
-  const got = { created: 0, opened: 0, saves: 0, saved: { title: '', body: '', cover: false }, error: null, url: null };
+  const got = { created: 0, opened: 0, saves: 0, saved: resume || { title: '', body: '', cover: false }, error: null, url: null };
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 1200, height: 900 });
@@ -63,7 +64,8 @@ async function run({ delays, loseReply = false }) {
       }
       return r.abort();
     });
-    try { got.url = (await P.writeDraft(page, DRAFT, '2000-01-01')).url; } catch (e) { got.error = e.message; }
+    if (resume) got.eye = await P.ensureEyecatch(page, DRAFT, DRAFT_URL, '2000-01-01');
+    else try { got.url = (await P.writeDraft(page, DRAFT, '2000-01-01')).url; } catch (e) { got.error = e.message; }
   } finally {
     await browser.close();
     fs.rmSync(dir, { recursive: true, force: true });
@@ -124,4 +126,81 @@ test('2回とも終わらなければ、下書きを増やさずに失敗する'
     assert.strictEqual(got.opened, 2);
     assert.strictEqual(got.saves, 0);
   } finally { back(); }
+});
+
+const LEFT = { title: DRAFT.title, body: `<p>${'残っていた本文です。'.repeat(15)}</p>` };
+
+test('残った下書きに見出し画像が無ければ、本文を変えずに画像だけ入れて保存する', { skip, timeout: 90000 }, async () => {
+  const got = await run({ delays: [500], resume: { ...LEFT, cover: false } });
+  assert.strictEqual(got.eye, true);
+  assert.strictEqual(got.created, 0, '新しい下書きを作らない');
+  assert.strictEqual(got.saves, 1);
+  assert.deepStrictEqual(got.saved, { ...LEFT, cover: true });
+});
+
+test('残った下書きに見出し画像があれば、何も変えない', { skip, timeout: 90000 }, async () => {
+  const got = await run({ delays: [500], resume: { ...LEFT, cover: true } });
+  assert.strictEqual(got.eye, true);
+  assert.strictEqual(got.saves, 0);
+});
+
+test('残った下書きに画像を入れられなくても、落ちずに下書きをそのまま残す', { skip, timeout: 90000 }, async () => {
+  const back = short({ idle: 3000 });
+  try {
+    const got = await run({ delays: [-1], resume: { ...LEFT, cover: false } });
+    assert.strictEqual(got.eye, false);
+    assert.strictEqual(got.saves, 0);
+    assert.strictEqual(got.saved.body, LEFT.body);
+  } finally { back(); }
+});
+
+// 公開の画面（タグの欄と「投稿する」）の偽物。note と同じく、30個を超えると alert を出して投稿を断る
+const publishPage = (auto) => `<!doctype html><meta charset="utf-8"><div id="root"></div><script>
+let chips = ${JSON.stringify(auto)}; const root = document.querySelector('#root');
+const add = (t) => { if (t && !chips.includes(t)) chips.push(t); draw(); };
+function draw() {
+  root.innerHTML = '<button id="post">投稿する</button><div id="box"></div><input placeholder="ハッシュタグを追加する"><button>#候補</button>';
+  for (const t of chips) { const b = document.createElement('button'); b.innerHTML = '#' + t + '<span role="img" aria-label="削除"></span>'; b.onclick = () => { chips = chips.filter((x) => x !== t); draw(); }; root.querySelector('#box').append(b); }
+  const i = root.querySelector('input'); i.onkeydown = (e) => { if (e.key === 'Enter') { add(i.value); root.querySelector('input').focus(); } };
+  root.querySelector('#post').onclick = () => { if (window.REFUSE || chips.length > 30) return alert(window.REFUSE || '30個までのみ登録できます'); fetch('/posted', { method: 'POST', body: JSON.stringify(chips) }).then(() => { location.href = 'https://note.com/x/n/n0001'; }); };
+}
+draw();
+</script>`;
+
+async function runPublish({ auto, tags, refuse = null }) {
+  const puppeteer = require('puppeteer');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nb-note-pub-'));
+  const browser = await puppeteer.launch({ executablePath: EXE, headless: true, userDataDir: dir });
+  const got = { posted: null, error: null, url: null };
+  try {
+    const page = await browser.newPage();
+    const dialogs = P.watchDialogs(page);
+    await page.setRequestInterception(true);
+    page.on('request', (r) => {
+      const u = new URL(r.url());
+      const html = (body) => r.respond({ status: 200, contentType: 'text/html; charset=utf-8', body });
+      if (u.pathname === '/posted') { got.posted = JSON.parse(r.postData()); return r.respond({ status: 200, body: '{}' }); }
+      if (u.pathname.endsWith('/edit/')) return html(`<button onclick="location.href='/notes/n0001/publish/'">公開に進む</button>`);
+      if (u.pathname.endsWith('/publish/')) return html(publishPage(auto) + (refuse ? `<script>window.REFUSE = ${JSON.stringify(refuse)}</script>` : ''));
+      if (u.pathname === '/x/n/n0001') return html('公開済み');
+      return r.abort();
+    });
+    await page.goto(DRAFT_URL);
+    try { got.url = (await P.publish(page, { tags }, dialogs)).url; } catch (e) { got.error = e.message; }
+  } finally { await browser.close(); fs.rmSync(dir, { recursive: true, force: true }); }
+  return got;
+}
+
+test('note が自動で付けた多すぎるタグを外し、選んだタグだけで投稿する', { skip, timeout: 90000 }, async () => {
+  const auto = ['名古屋', ...Array.from({ length: 45 }, (_, i) => '自動' + i)];
+  const got = await runPublish({ auto, tags: ['名古屋グルメ', '名古屋'] });
+  assert.strictEqual(got.error, null);
+  assert.deepStrictEqual(got.posted.sort(), ['名古屋', '名古屋グルメ'].sort());
+  assert.strictEqual(got.url, 'https://note.com/x/n/n0001');
+});
+
+test('note が投稿を断った小窓は閉じて、その文面を失敗の理由にする', { skip, timeout: 90000 }, async () => {
+  const got = await runPublish({ auto: [], tags: ['名古屋'], refuse: '今は投稿できません' });
+  assert.match(got.error, /note の表示: 今は投稿できません/);
+  assert.strictEqual(got.posted, null);
 });
