@@ -10,13 +10,18 @@
 
 サイト利用者から index.html のフローティング「ご意見」ボタン経由で届く声を、**鵜呑みにせず**
 NAGOYA BITES のブランド総合フィルター（Moat / Strategic Skip）に通し、適合分だけを
-`agent-backlog.md` に `ready` で起票 → Linear Issueへ同期する。却下は理由とともにログへ残す。
-既存の `/seo-triage` と同じ思想・同じ部品（`scripts/lib/backlog_ids.js` / `sync_backlog_to_linear.js`）を流用している。
+`agent-backlog.md` に `ready` で起票 → Ondine へ起票する。却下は理由とともにログへ残す。
+既存の `/seo-triage` と同じ思想・同じ部品（`scripts/lib/backlog_ids.js`）を流用している。
 
 **使い方（手動）**: メール本文や利用者からの生の指摘テキストをこの runbook の手順に沿って渡す。
 
 **使い方（自動・スケジュール起動）**: 引数が空のときは Step 0 で Gmail から Formspree 通知メールを
-自動取得し、以降を**全自動**で処理する（人の貼り付け不要）。判定・起票・Linear同期の原理は手動時と完全に同一。
+自動取得し、以降を**全自動**で処理する（人の貼り付け不要）。判定・起票の原理は手動時と完全に同一。
+
+**動かしているもの**（2026-12-13 から・`docs/decisions/0089`）: Mac の launchd `com.nagoyabites.triage`（08:40・13:10・21:31。
+その日の分が済んでいれば何もしない）→ `scripts/run_triage_local.sh` → `scripts/run_triage_local.js`。
+コミット・push（Step 9 の最後）と Ondine への起票（Step 7）は `run_triage_local.js` が行うので、判定役の claude は行わない。
+ログは `~/nagoya-bites/.local-logs/triage-日付.log`。以前の Claude デスクトップアプリの定期タスクは使わない。
 
 ---
 
@@ -30,7 +35,7 @@ NAGOYA BITES のブランド総合フィルター（Moat / Strategic Skip）に�
 - 生存確認（このループが動いているかの記録）: `data/feedback_health.json`（心拍・毎日更新してコミット）
 - サーバ側監視: `.github/workflows/feedback-watchdog.yml`（毎日 13:00 JST。心拍が滞ると Issue 起票＝
   オーナーにメール。復旧で自動クローズ）。判定器は `node scripts/check_feedback_health.js`
-- Linear同期: `/sync-backlog` がOrca CLI経由でLinearへ反映（`ID_PREFIX_TO_OWNER` に `FB` 登録済み）
+- 起票先: Ondine（`scripts/run_triage_local.js` が採用分を自動で起票。Linear へは新規に起票しない）
 - 収集元: index.html のフローティング「ご意見」ボタン → Formspree（`https://formspree.io/f/xaqaygze`、
   `_subject: '[site-feedback] <種類>'`）→ 通知メールが Gmail（wakato1251999@gmail.com）に届く
 
@@ -191,15 +196,11 @@ node scripts/feedback_triage.js --log-append '[
 `--log-append` がメールアドレスの自動マスクと本文500字への切詰めを行う（決定的処理・手作業でのマスク不要）。
 `fingerprint` は省略可（スクリプトが正規化して自動付与）。
 
-### Step 7: Linearへ同期
+### Step 7: Ondine へ起票
 
-起票が1件以上あれば:
-```bash
-node scripts/sync_backlog_to_linear.js
-node scripts/sync_backlog_to_linear.js --apply
-```
-差分内容を確認し、Orca CLI経由でLinear Issueを作成・更新する。
-（起票ゼロ＝backlog 無変更なら同期はスキップしてよい。）
+定期実行では `scripts/run_triage_local.js` が、`data/feedback_log.json` の採用分（adopted・fact_check）のうち
+Ondine に無いものを自動で起票する（前の回が失敗していても次の回で追いつく）。判定役は何もしない。
+手動で回したときは、Skill `ondine-ops` の手順で `ondine-agent.mjs create` を使う。
 
 ### Step 8: トリアージ表を提示（可視化＋上書き余地）
 
@@ -310,5 +311,4 @@ node scripts/feedback_triage.js --health-write '{"status":"gmail_error","reason"
   復旧は対話ログインが必要でコードでは直せないため、watchdog の Issue が唯一の復旧経路になる
 - `--check-dup` / `--log-append` がエラー JSON を返す → 内容を記録し、その回のフィードバックは
   スキップして次に進む（ループ全体を止めない）
-- Step 7 の Linear同期失敗 → backlog 起票は完了しているので、その旨を残して正常終了
-  （後で `/sync-backlog` を再実行して回収する）
+- Step 7 の Ondine への起票失敗 → backlog への記録は終わっているので、次の枠の実行が自動で起票し直す

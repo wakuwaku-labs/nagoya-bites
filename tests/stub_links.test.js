@@ -6,7 +6,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { findStubLinks, renderRedirectStub } = require('../scripts/lib/store_orphans');
-const { buildHrefFor, loadDetailPageSet } = require('../scripts/inject_store_links');
+const { buildHrefFor, loadDetailPageSet, repointStubHrefs } = require('../scripts/inject_store_links');
 
 function site() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'stub-links-'));
@@ -73,4 +73,13 @@ test('全店舗一覧は誘導ページではなく現役の店舗ページへ�
   assert.strictEqual(buildHrefFor({ 'ホットペッパーID': 'J000000003', '店名': '検索対象店' }, pages), 'index.html#q=%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%BA%97');
   assert.strictEqual(buildHrefFor({ '店名': '' }, loadDetailPageSet(path.join(root, 'missing'))), 'index.html#q=');
   fs.rmSync(root, { recursive: true, force: true });
+});
+
+test('トップのどの区画でも、誘導ページへのリンクは移り先へ付け替える（移り先が無いものは残す）', () => {
+  const pages = { active: new Set(['lamian', 'J000000002']), redirects: new Map([['lamian-2', 'lamian'], ['old', 'missing']]) };
+  const html = '<a class="tp-card" href="stores/lamian-2.html">店</a><a href="stores/old.html">店</a><a href="stores/J000000002.html">店</a>';
+  const r = repointStubHrefs(html, pages);
+  assert.strictEqual(r.count, 1);
+  assert.strictEqual(r.html, html.replace('lamian-2', 'lamian'));
+  assert.strictEqual(repointStubHrefs(r.html, pages).count, 0);
 });

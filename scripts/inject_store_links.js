@@ -97,6 +97,22 @@ function buildHrefFor(store, detailPages) {
   return `index.html#q=${encodeURIComponent(name)}`;
 }
 
+/**
+ * トップのどの区画でも、誘導ページ（統合して移動した ID）への href を移り先の店舗ページへ付け替える。
+ * 「話題の店」などの区画は build.js が前日の店舗ページを見て作るので、その日の統合で残す側が
+ * 入れ替わると誘導ページを指したまま残る（2026-12-13 の lamian-2）。移り先が現役のときだけ替える。
+ */
+function repointStubHrefs(html, detailPages) {
+  let count = 0;
+  const out = html.replace(/href="stores\/([A-Za-z0-9_-]+)\.html"/g, (whole, slug) => {
+    const target = detailPages.redirects.get(slug);
+    if (!target || !detailPages.active.has(target)) return whole;
+    count++;
+    return `href="stores/${encodeURIComponent(target)}.html"`;
+  });
+  return { html: out, count };
+}
+
 /** buildHrefFor の結果が店舗ページ（stores/….html）のときだけ、そのスラグ（デコード済み）を返す。検索ディープリンクなら null */
 function storePageSlug(href) {
   const m = String(href).match(/^stores\/([^#?/]+)\.html$/);
@@ -403,13 +419,18 @@ function main() {
   }
   console.log(`ItemList を ${itemList.itemListElement.length} 件で置換しました`);
 
+  // 5. ほかの区画に残った誘導ページへのリンクを、移り先へ付け替える
+  const repointed = repointStubHrefs(html, detailPages);
+  html = repointed.html;
+  if (repointed.count) console.log(`誘導ページへのリンク ${repointed.count} 本を移り先へ付け替えました`);
+
   fs.writeFileSync(HTML_PATH, html, 'utf8');
   console.log(`index.html を更新完了（公開 ${visibleStores.length} 件）`);
 }
 
 if (require.main === module) main();
 module.exports = {
-  loadDetailPageSet, buildHrefFor, sceneLinkText, renderSceneIndexBlock,
+  loadDetailPageSet, buildHrefFor, repointStubHrefs, sceneLinkText, renderSceneIndexBlock,
   planHubLinks, renderStoreIndexBlock, buildStorePageTable, renderStorePagesScript, buildItemList, renderItemListBlock,
   storePageSlug, hubLinkText, loadHubManifest,
 };

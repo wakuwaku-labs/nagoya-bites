@@ -84,6 +84,9 @@ jobs:
               return;
             }
             core.setOutput('eligible', 'true');
+            // データだけのPR（話題店発掘の心拍など）は、main でも同じように落ちている試験に巻き込まない（docs/decisions/0089）
+            const dataOnlyPaths = policy.data_only_paths || [];
+            core.setOutput('data_only', String(files.length > 0 && files.every(x => dataOnlyPaths.includes(x.filename))));
             core.setOutput('changed_json', files.filter(x => x.status !== 'removed' && x.filename.endsWith('.json')).map(x => x.filename).join('\n'));
 
       - name: PR（main とのマージ結果）をチェックアウト
@@ -115,16 +118,37 @@ jobs:
           done
 
       - name: QA — 単体・回帰テスト
+        id: test
         if: steps.gate.outputs.eligible == 'true'
-        run: npm test
+        env:
+          DATA_ONLY: ${{ steps.gate.outputs.data_only }}
+        run: |
+          set +e
+          set -o pipefail
+          npm test 2>&1 | tee "$RUNNER_TEMP/pr.tap"
+          rc=$?
+          if [ "$rc" -eq 0 ]; then echo "known_failures=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          [ "$DATA_ONLY" = "true" ] || exit "$rc"
+          # データだけのPRで試験が落ちた: main だけでも同じ試験が落ちているかを確かめる。
+          # 比べる判定器は PR の版ではなく main の版を使う（PR が判定器を書き換えても効かない）。
+          set -e
+          git fetch --depth=1 origin main
+          git worktree add --detach "$RUNNER_TEMP/main" FETCH_HEAD
+          ln -s "$PWD/node_modules" "$RUNNER_TEMP/main/node_modules"
+          (cd "$RUNNER_TEMP/main" && npm test > "$RUNNER_TEMP/main.tap" 2>&1) || true
+          node "$RUNNER_TEMP/main/scripts/lib/tap_failures.js" "$RUNNER_TEMP/pr.tap" "$RUNNER_TEMP/main.tap"
+          echo "known_failures=1" >> "$GITHUB_OUTPUT"
 
       - name: QA — デザインシステム監査
-        if: steps.gate.outputs.eligible == 'true'
+        # データだけのPRは画面のファイルを1つも変えないので、監査の結果も変わらない
+        if: steps.gate.outputs.eligible == 'true' && steps.gate.outputs.data_only != 'true'
         run: node scripts/audit_design_system.js --check --sample 200
 
       - name: マージして Build & Deploy を起動
         if: steps.gate.outputs.eligible == 'true'
         uses: actions/github-script@v7
+        env:
+          KNOWN_FAILURES: ${{ steps.test.outputs.known_failures }}
         with:
           script: |
             const { owner, repo } = context.repo;
@@ -135,6 +159,13 @@ jobs:
               await github.graphql(`mutation($id: ID!) { markPullRequestReadyForReview(input: {pullRequestId: $id}) { clientMutationId } }`, { id: pr.node_id });
             }
             await github.rest.pulls.merge({ owner, repo, pull_number: number, merge_method: 'squash', sha: pr.head.sha });
+            if (process.env.KNOWN_FAILURES === '1') {
+              // main 自体が落ちている間は公開しない（制約6）。データと心拍だけを main に届ける
+              await github.rest.issues.createComment({ owner, repo, issue_number: number,
+                body: '✅ データだけのPRで、落ちた試験は main でも同じように落ちているものだけでした。PR が原因の失敗は無いため自動マージしました（公開はしていません。main の試験が直った後のビルドで反映されます・routine-pr-automerge.yml）。' });
+              core.info(`#${number} をマージしました（main の試験が落ちているため build.yml は起動しません）`);
+              return;
+            }
             await github.rest.issues.createComment({ owner, repo, issue_number: number,
               body: '✅ QA（JSON構文・npm test・デザインシステム監査）を通過したため自動マージしました（routine-pr-automerge.yml）。' });
             await github.rest.actions.createWorkflowDispatch({ owner, repo, workflow_id: 'build.yml', ref: 'main' });
@@ -155,6 +186,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: QA に落ちた最新のルーチンPRを試し直す
+        continue-on-error: true # 試し直しに失敗しても、下の滞留の通知は必ず出す
+        # 自動マージは PR を開いた時の1回しか走らない。main 側の不具合で落ちた PR は、main が直っても
+        # 誰も試し直さず残っていた（2026-12-06〜13 に話題店発掘の7本・docs/decisions/0089）。
+        # 同じルーチンの PR は同じ心拍ファイルを書くため、試し直すのはルーチンごとに一番新しい1本だけ。
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const { data: f } = await github.rest.repos.getContent({ owner, repo, path: 'data/routine_pr_automerge_policy.json', ref: 'main' });
+            const policy = JSON.parse(Buffer.from(f.content, 'base64').toString('utf8'));
+            const r = policy.retry;
+            if (!r || !r.enabled) { core.info('試し直しは無効'); return; }
+            const prs = await github.paginate(github.rest.pulls.list, { owner, repo, state: 'open', base: 'main', per_page: 100 });
+            const hoursSince = t => (Date.now() - new Date(t).getTime()) / 3600000;
+            for (const prefix of policy.branch_prefixes) {
+              const pr = prs.filter(p => p.head.ref.startsWith(prefix)).sort((a, b) => b.number - a.number)[0];
+              if (!pr || hoursSince(pr.created_at) > r.max_age_hours) continue;
+              const { data } = await github.rest.actions.listWorkflowRuns({ owner, repo, workflow_id: 'routine-pr-automerge.yml', event: 'pull_request', head_sha: pr.head.sha, per_page: 10 });
+              const run = data.workflow_runs[0];
+              if (!run || run.status !== 'completed' || run.conclusion !== 'failure') { core.info(`#${pr.number}: 試し直しは不要（${run ? run.status + '/' + run.conclusion : '実行なし'}）`); continue; }
+              if (run.run_attempt >= r.max_attempts) { core.info(`#${pr.number}: 上限 ${r.max_attempts} 回に達した`); continue; }
+              if (hoursSince(run.updated_at) < r.interval_hours) { core.info(`#${pr.number}: 前回から ${r.interval_hours} 時間たっていない`); continue; }
+              try {
+                await github.rest.actions.reRunWorkflow({ owner, repo, run_id: run.id });
+                core.info(`#${pr.number}: 試し直しました（${run.run_attempt + 1} 回目）`);
+              } catch (e) {
+                core.warning(`#${pr.number}: 試し直せませんでした: ${e.message}`);
+              }
+            }
+
       - name: 滞留しているルーチンPRを Issue で知らせる／解消したら閉じる
         uses: actions/github-script@v7
         with:
