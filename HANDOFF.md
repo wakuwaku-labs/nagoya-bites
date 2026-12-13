@@ -1,28 +1,28 @@
-status: done
+status: in_progress
 
-# 日次ジャーナルの停止を直す（衝突の解消と再発防止）
+# X の自動投稿を毎日 18:00 に出す（Ondine #3598・PR #895）
 
 ## 目的
-12-03・12-04 の9時の記事作成が、本体フォルダ ~/nagoya-bites の data/hotpepper_photo_sizes.json の衝突で止まった。直して再発させない。
+本人の指示（2026-12-13「18:00代の投稿でいいです」）で、X の自動投稿を 11:30 から 18:00 に変える。
 
 ## 完了条件
-本体フォルダの衝突が0件。写真の幅の台帳の衝突を自動で解く仕組みが main に入り、試験 fail 0。
+PR #895 が main に入り、合流した後の最初の投稿が 18:00 台に出たことを data/x_post_log.json で確かめる。
 
 ## できていること
-- 原因: ジャーナルの生成（リンク画像選び）が台帳に追記したまま未コミット → 毎朝のビルドが隣の行に別の写真を足す → pull --autostash の戻しで衝突 → 以後の実行が毎朝「未解決の衝突」で停止
-- 専用マージドライバ scripts/merge_hotpepper_photo_sizes.js と .gitattributes（merge=hpsizes）、起動スクリプトで登録・残った衝突の自己修復・記事のコミットに台帳を同乗
-- 本体フォルダの衝突を同じ規則で解消（両方の測定122件を残す。元の退避は stash の autostash に残してある）
-- 試験 2410件 pass
+- postSlot を 18:00 に・x-post.yml の待つジョブを分割・見張り役の猶予を投稿枠から数える・判断 0088・試験の追加
+- X の支出上限は本人が 30 ドルに上げた（画面で確認済み）。投稿が通るかは未確認
 
 ## 次にやること
-なし（#858 で合流・本体フォルダを早送りしドライバ登録済み・衝突0件）。12-05 の記事が出なければ journal-watchdog が警報を出し、出れば #855 は自動で閉じる
+- PR #894（サイト更新の直し・本人の返事待ち）が入り main のビルドが成功したら、main を取り込み、npm test が全件通ることを確かめて PR #895 を合流
+- 朝の公開（9時台）より前に合流できれば、その日から 18:00。間に合わなければその日は 11:30
 
 ## 試したが駄目だったこと
-なし（merge=union は JSON のカンマが壊れるため使わない）
+なし
 
 ## 守るルール・判断メモ
-- 12-04 は #3112 の記事3本が出ているので、今日の手動の作り直しはしない（1日の上限を超えないため）
-- stash の autostash（5469b23748）は消さずに残す
+- npm test の1件（写真なしの店が基準より増えた）は main で 12-06 から落ちている別件。基準値は上げない
+- 手で X に投稿しない（gh workflow run x-post.yml も使わない）
+- 施策 #22 は根拠が Instagram の数字だったので別の会話が取り下げる。18:00 は本人の判断
 
 ## 関連ファイル
-scripts/merge_hotpepper_photo_sizes.js / scripts/run_journal_local.sh / .gitattributes / tests/merge_hotpepper_photo_sizes.test.js
+docs/decisions/0088-x-post-slot-1800.md / data/x_post_policy.json / .github/workflows/x-post.yml / scripts/x_post_wait.js / scripts/check_x_post_health.js
