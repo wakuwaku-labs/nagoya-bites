@@ -11,5 +11,18 @@
   ],
   "_blocked_paths_note": "GITHUB_TOKEN ではワークフローを変更するPRをマージできない（GitHub の仕様）。CI自体を書き換える変更でもあるため、これらは人の確認に回す（Issueで通知）。",
   "stale_hours": 24,
-  "_stale_hours_note": "対象PRがこの時間を超えて開いたままなら Issue を起票する（＝オーナーにメール）。無くなれば自動クローズ。"
+  "_stale_hours_note": "対象PRがこの時間を超えて開いたままなら Issue を起票する（＝オーナーにメール）。無くなれば自動クローズ。",
+  "data_only_paths": [
+    "data/trending_scout_health.json",
+    "data/trending_stores.json",
+    "data/pending_stores.json"
+  ],
+  "_data_only_paths_note": "PR の変更がこの一覧のファイルだけなら、落ちた試験が main でも同じように落ちているものだけのときに限り合流する（公開はしない・docs/decisions/0089）。2026-12-06〜13、main の別の試験の失敗に巻き込まれて話題店発掘の心拍が7日届かなかったため。画面やコードのファイルは足さない。",
+  "retry": {
+    "enabled": true,
+    "interval_hours": 6,
+    "max_attempts": 12,
+    "max_age_hours": 96
+  },
+  "_retry_note": "QA に落ちた PR を毎時の点検で試し直す。対象はルーチンごとに一番新しい1本だけ（同じ心拍ファイルを書くので、古い順に入れると新しい方が競合する）。interval_hours=前回からの間隔 / max_attempts=1本あたりの実行回数の上限 / max_age_hours=これより古い PR は試さない。"
 }

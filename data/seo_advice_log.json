@@ -5130,6 +5130,46 @@
       "brand_reason": "却下（同型を 11-09 等に判定済み）。予約行動は100訪問あたり約4.1人でレポート自身が良好（🟢）と表示しており、視認性不足を示す事実が無い（制約10）。SEO-041 がカードのCTA領域を足すと予約・地図の視認性をむしろ下げると wont_fix 済み。予約を煽る強調は送客サイト化で編集独立と相反し（制約7）、大きさ・色の変更は DSN-001 経由でしか行わない",
       "category": null,
       "fingerprint": "8ab38016ed86ae7c"
+    },
+    {
+      "id": "SEO-156",
+      "date": "2026-12-04",
+      "source": "line-daily",
+      "advice": "[レポート12-02] 人気記事・特集下部に「他のシーンで店を探す」ボタンを追加し検索フィルターへ誘導",
+      "verdict": "adopted",
+      "brand_reason": "シーン別の検索導線と構造化DBの活用を強める。回遊改善で順位操作ではない",
+      "category": "SEO",
+      "fingerprint": "4e62714c20cd6a04"
+    },
+    {
+      "id": null,
+      "date": "2026-12-04",
+      "source": "line-daily",
+      "advice": "[レポート12-02] 「山本屋総本家 山本屋本店 違い」KWを journal の該当記事に比較小見出しとして追加",
+      "verdict": "duplicate",
+      "brand_reason": "SEO-155（同じKWの特集・比較節）が in_progress のため統合。新規起票しない",
+      "category": "SEO",
+      "fingerprint": "aa88298f8aefb54c"
+    },
+    {
+      "id": null,
+      "date": "2026-12-04",
+      "source": "line-daily",
+      "advice": "[レポート12-02] 予約ボタンを店舗ページ最上部のマップ導線と並べて移動（電話0回）",
+      "verdict": "rejected",
+      "brand_reason": "却下（同型を 12-01 に判定済み）。予約行動を前面に出す施策は予約送客に寄り編集独立と相反する（Strategic Skip・制約7）。電話0回は単日値で視認性不足の証拠にならない（制約10）",
+      "category": null,
+      "fingerprint": "14f359bbf6967ff6"
+    },
+    {
+      "id": null,
+      "date": "2026-12-04",
+      "source": "line-daily",
+      "advice": "[週次 11-22〜11-28] 全3件（SNS再開・電話ボタン視認性・違いの特集）",
+      "verdict": "duplicate",
+      "brand_reason": "11-30 に処理済み（ログ既存）。今回は再起票・再記録なし",
+      "category": null,
+      "fingerprint": "cb682ac2be20aee4"
     }
   ]
 }

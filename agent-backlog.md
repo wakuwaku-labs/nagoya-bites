@@ -21,6 +21,18 @@
 - **ondine**: #3593
 - **cause**: 台帳が一度の 404 で写真を永久に外していた（12-06 の19件のうち9件は12-13時点で _480 が配信中）。scripts/revive_dead_photo_urls.js を追加
 
+### [SEO-156] 特集・日次記事の下部に「他のシーンで店を探す」ボタンを置き、検索フィルターへ誘導する
+
+- **priority**: P2 → **status**: ready
+- **detected**: 2026-12-04
+- **category**: SEO
+- **owner**: Marketer
+- **assignee**: ai:claude-code
+- **due**: 2026-12-18
+- **source**: SEOアドバイス(LINE) レポート 2026-12-02 原文「人気1位のjournal記事やfeatures/の特集ページ下部に、index.htmlの検索フィルターへ飛ぶ「他のシーンで店を探す」ボタンを追加」（1訪問あたり閲覧1.3ページ）
+- **brand-filter**: ✅ 適合 — シーン別（宴会・接待・デート等）の検索導線を強め、構造化DBの店を記事から辿れるようにする。順位操作ではなく回遊の改善。
+- **acceptance**: 人気記事（journal 上位・features/nagoya-solo-dining）の下部にボタンが出て、クリックで index.html のシーン絞り込みへ遷移する。既存の見た目はDSN-001のボタン部品を使い、新規CSSを足さない。npm test と audit_design_system.js --check が通る。翌週の週次で1訪問あたり閲覧数を前後比較する。
+
 ### [SEO-155] 味噌煮込み特集の「山本屋 本店と総本家の違い」の節を出典つきの事実で書き直し、1ページ目に上げる
 
 - **priority**: P2 → **status**: done
