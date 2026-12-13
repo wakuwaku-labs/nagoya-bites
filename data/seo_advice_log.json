@@ -5170,6 +5170,416 @@
       "brand_reason": "11-30 に処理済み（ログ既存）。今回は再起票・再記録なし",
       "category": null,
       "fingerprint": "cb682ac2be20aee4"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート11-30] 「山本屋本店 総本家 違い」のコンテンツを stores/ または features/ で強化",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で 2026-11-30 に違いの節を一次情報で書き直し済み・効果の比較は 12-28 以降）。GSC 11-15〜12-12 では平均9.8位・表示1,910・クリック21。評価の前に同じ節を重ねて触らない",
+      "category": null,
+      "fingerprint": "ec730f1929edb63a"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート11-30] 予約クリック率9.2%と好調。人気特集に関連店舗の予約ボタンへの導線をより目立たせて配置",
+      "verdict": "rejected",
+      "brand_reason": "却下（同型を 12-01・12-04 に判定済み）。レポート自身が目安3%を大きく上回ると書いており、見えにくさを示す事実が無い（制約10）。予約の強調は送客に寄り、編集独立と相反する（制約7）",
+      "category": null,
+      "fingerprint": "1b3d6132ff55811c"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート11-30] 1訪問1.3ページ。人気特集の下部に features・journal・stores への内部リンクを増設",
+      "verdict": "duplicate",
+      "brand_reason": "重複（12-01 に実装済みと確認。検索フィルターへの導線は SEO-156 が ready）。solo-dining の末尾にも関連特集10本と最新ジャーナルのリンクがある",
+      "category": null,
+      "fingerprint": "83b36ecd8a017eec"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-01] 1訪問1.1ページ。トップと人気1位のジャーナルにシーン別特集への内部リンクを追加",
+      "verdict": "duplicate",
+      "brand_reason": "重複（記事下部の導線は SEO-156 に集約）。トップには solo-dining・味噌煮込みの特集へのリンクが既にある",
+      "category": null,
+      "fingerprint": "4c14e0b6dba4ea8a"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-01] 電話ボタン0回。店舗詳細モーダル内の電話ボタンを押しやすい上部に移す",
+      "verdict": "rejected",
+      "brand_reason": "却下（同型を 11-30・12-04 に判定済み）。モーダルの予約・電話・地図は画面下に常に固定する作り（.m-sticky-cta）で、上に移すとかえって届きにくい。1日0回は見えにくさの証拠にならない（制約10）",
+      "category": null,
+      "fingerprint": "41ff48308b2bf6a5"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-01] パソコン45%。PC表示でモーダルや予約ボタンが崩れず操作できるか実機で確認",
+      "verdict": "rejected",
+      "brand_reason": "却下（具体性なし）。崩れや操作の失敗を示す数字が無く、端末の比率だけを根拠にした一般的な確認の勧め。画面の変更時は DSN-001 の検査で確かめている",
+      "category": null,
+      "fingerprint": "16c13790ca980d7c"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-03] 1訪問1.2ページ。トップの主要な位置に nagoya-solo-dining などの特集リンクを目立たせる",
+      "verdict": "duplicate",
+      "brand_reason": "重複（トップから人気特集への導線は SEO-009 等で判定済み）。トップの特集カードに solo-dining が既にある",
+      "category": null,
+      "fingerprint": "c08b0e3b4a8717e5"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-03] 山本屋本店と総本家の違いを特集に加筆して1ページ目の上位へ",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で実装済み・12-28 以降に効果を比べる）",
+      "category": null,
+      "fingerprint": "b1ed99d7dc7c0df8"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-03] スマホ54%。モーダルや予約ボタンの配置・文字サイズを確認し微調整",
+      "verdict": "rejected",
+      "brand_reason": "却下（具体性なし・実装済み）。モーダルの行動ボタンは下に固定済みで、文字の大きさは DSN-001 の検査が見ている。操作しにくさを示す数字が無い（制約10）",
+      "category": null,
+      "fingerprint": "f2870d30fd6a40ba"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-04] うなぎ特集に山本屋の違いなど味噌煮込みの情報を補足しトップへ誘導",
+      "verdict": "rejected",
+      "brand_reason": "却下。うなぎの読者に主題と違う検索語を足す詰め込みで、記事の有用性を下げる（制約7）。同じ検索語の受け皿は味噌煮込み特集で、自己カニバリにもなる",
+      "category": null,
+      "fingerprint": "b380fb5e09d6e5ac"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-04] トップのフィルタの下に山本屋の違いなどに答えるAIの選定理由テキストを常設",
+      "verdict": "rejected",
+      "brand_reason": "却下。店を探す画面に1つの検索語の説明を常設しても、探す人の役に立たない。検索語の受け皿は味噌煮込み特集（SEO-155）にある",
+      "category": null,
+      "fingerprint": "82ed361fcea8ee14"
+    },
+    {
+      "id": "SEO-158",
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-04] 特集末尾の予約導線周りに「キミトテ 名古屋」「ウルフ ギャング 名古屋 レビュー」の選定根拠文言を追記",
+      "verdict": "adopted",
+      "brand_reason": "振替採用。無関係な特集への検索語の追記は却下し、該当の店舗ページを開いて見つけた不具合を直す。検索用の説明文が途中で切れるページ70件・括弧が閉じないページ126件（2026-12-13 に実測）。店舗ページの質の改善で順位操作ではない",
+      "category": "SEO",
+      "fingerprint": "7f379282cc9a6035"
+    },
+    {
+      "id": "SEO-157",
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-05] 「圧釜うどん もちり 栄店 名古屋市 レビュー」を狙い店舗ページの導入文にAI分析の選定根拠を追記",
+      "verdict": "adopted",
+      "brand_reason": "振替採用。助言が指す J004745007 は別の店（ローウェルスイーツ）。もちりの記事は開店から1か月たっても「開店する」のままで、終わった企画も残る。開店後の事実を一次情報で確かめて直す（更新鮮度）。GSC で記事は表示2,169・クリック16",
+      "category": "SEO",
+      "fingerprint": "8981d05ce719770e"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-05] 味噌煮込み特集に山本屋本店と総本家の違いを比べる見出しと店への誘導リンクを追加",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で実装済み）。違いの見出し・値段の比較・掲載4店への導線が既にある",
+      "category": null,
+      "fingerprint": "573d8a8313e9899b"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-05] features/ の各ページ下部に「次に読むべき特集」を手動で2本ずつ追加",
+      "verdict": "duplicate",
+      "brand_reason": "重複（関連特集の欄は実装済み・検索への導線は SEO-156）。手作業で足すと更新が止まるので、手書きの追記はしない",
+      "category": null,
+      "fingerprint": "9c837d1a9695fca2"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-06] 1訪問1.3ページ。モーダルと味噌煮込み特集に関連記事や類似シーンへのリンクを増やす",
+      "verdict": "duplicate",
+      "brand_reason": "重複（12-01 に特集側は実装済みと確認・検索への導線は SEO-156 に集約）",
+      "category": null,
+      "fingerprint": "3512eba649ac351a"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-06] 一人飲み特集に「山本屋総本家 山本屋本店 違い」に関連する店情報を追記",
+      "verdict": "rejected",
+      "brand_reason": "却下。一人飲みの特集に主題と違う検索語を足す詰め込みで、読者の役に立たない（制約7）。受け皿は味噌煮込み特集（SEO-155）",
+      "category": null,
+      "fingerprint": "ea63c29a88abdb8f"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-06] スマホで予約ボタンや地図の導線が親指の届く位置に常時表示されるか確認",
+      "verdict": "rejected",
+      "brand_reason": "却下（実装済み・コードで確認）。index.html のモーダルは予約・電話・地図のボタンを画面下に固定している（.m-sticky-cta）",
+      "category": null,
+      "fingerprint": "e62ec76974a3c328"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-07] 山本屋の違いを狙い journal の日次記事や店舗ページに食べ比べの比較テキストを追記",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 に集約・12-04 にも同判定）。同じ検索語を複数のページに書くと自己カニバリになる",
+      "category": null,
+      "fingerprint": "7a5116fb2a0f756b"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-07] モーダルと特集に nagoya-solo-dining への導線リンクを設置",
+      "verdict": "duplicate",
+      "brand_reason": "重複（回遊の導線は SEO-156 に集約）。店の中身と関係なく1つの特集へ送る導線は、読者の目的に合わない",
+      "category": null,
+      "fingerprint": "30cfc95741f7b4e2"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-07] 店舗ページ J004090123 の予約ボタン周辺にAIの選定根拠テキストを目立つように配置",
+      "verdict": "rejected",
+      "brand_reason": "却下。予約率8.7%は好調で、直す理由になる数字が無い（制約10）。店の紹介文は既にページにあり、予約を押させるために根拠の文を使うと編集独立と相反する（制約7）",
+      "category": null,
+      "fingerprint": "4b2cdedf67885567"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-08] トップの各店舗カードに人気特集へのリンクを配置",
+      "verdict": "rejected",
+      "brand_reason": "却下。カードは全体が店の詳細を開く作りで、別のリンクを重ねると押し間違いを招く（SEO-041 でカードへの導線追加は wont_fix）。回遊の導線は SEO-156 で扱う",
+      "category": null,
+      "fingerprint": "fc17a8385be7dec8"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-08] 味噌煮込み特集に「山本屋本店 総本家 違い」を自然に盛り込み1ページ目へ",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で実装済み）。GSC 11-15〜12-12 で平均9.8位",
+      "category": null,
+      "fingerprint": "f949b297898b5fe4"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-08] 特集の見出しや写真をそのまま使い Instagram 等で発信を強化",
+      "verdict": "duplicate",
+      "brand_reason": "重複（09-14〜11-30 に同旨を判定済み）。特集の写真をそのまま上げるのは規約違反。SNS はリポジトリの外で運用し UTM で測る",
+      "category": null,
+      "fingerprint": "4b46b55ea3b18376"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-09] モーダルと特集の末尾に、近いシーンの他特集へのリンクを新しく追加",
+      "verdict": "duplicate",
+      "brand_reason": "重複（特集末尾の関連特集は実装済み・シーン別の導線は SEO-156）",
+      "category": null,
+      "fingerprint": "e61a17fad278e998"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-09] モーダルの予約ボタンを拡大し親指が届く位置に固定配置",
+      "verdict": "rejected",
+      "brand_reason": "却下（実装済み・コードで確認）。予約ボタンは画面下に固定済み。予約率10.1%と好調で拡大の根拠が無い（制約10）",
+      "category": null,
+      "fingerprint": "3184870a70d088ce"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-09] 味噌煮込み特集にAIの選定根拠や店ごとの違いをまとめたテキストを追記",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で実装済み・12-28 以降に効果を比べる）",
+      "category": null,
+      "fingerprint": "c2dedee8192a2139"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-10] PC表示の検索・エリアフィルタの近くに nagoya-solo-dining への導線を追加",
+      "verdict": "rejected",
+      "brand_reason": "却下。トップの特集カードに solo-dining が既にある。店を絞り込む操作のそばに1つの特集への誘導を割り込ませると、探す流れを妨げる。パソコン55%は109人の1日の値（制約10）",
+      "category": null,
+      "fingerprint": "c4b518e922641d13"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-10] 店舗ページ J004745018 の予約ボタンの周りにAIの選定根拠テキストを大きく配置",
+      "verdict": "rejected",
+      "brand_reason": "却下（12-07 分と同型）。1日5回の閲覧では根拠にならない（制約10）。予約の後押しに根拠の文を使うと編集独立と相反する（制約7）",
+      "category": null,
+      "fingerprint": "1a770c9591223764"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-10] 特集や店舗ページの見出し・冒頭文に「山本屋本店 総本家 違い」などのKWを含める",
+      "verdict": "duplicate",
+      "brand_reason": "重複（違いの検索語は SEO-155 に集約）。関係の無い店のページに検索語を入れるのは詰め込み。店舗ページの説明文の不具合は SEO-158 で直す",
+      "category": null,
+      "fingerprint": "af972b3dc9294f95"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-11] 一人飲み特集に山本屋の店舗詳細ページや他シーンの特集へのリンクを追加",
+      "verdict": "duplicate",
+      "brand_reason": "重複（他特集へのリンク10本は実装済み・検索への導線は SEO-156）。山本屋は一人飲みの主題と合わないので足さない",
+      "category": null,
+      "fingerprint": "93851d7550e8423c"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-11] PC表示でフィルタとモーダルが画面幅を活用し予約ボタンへたどり着けるか確認し微調整",
+      "verdict": "rejected",
+      "brand_reason": "却下（12-01 分と同型・具体性なし）。使いにくさを示す数字が無く、端末の比率だけを根拠にしている（制約10）",
+      "category": null,
+      "fingerprint": "99ae13dfdb45ce1e"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-daily",
+      "advice": "[レポート12-11] 味噌煮込み特集などの予約導線周辺に編集の根拠を示すテキストを追記",
+      "verdict": "rejected",
+      "brand_reason": "却下（12-07・12-10 分と同型）。根拠の文は SEO-155 で本文に出典つきで入れた。予約を増やす目的で置き直すと編集独立と相反する（制約7）",
+      "category": null,
+      "fingerprint": "8581e32712874577"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-15〜2026-11-21] 総括: 訪問+39%・閲覧+28%・直帰51%（直接アクセスの急増を除いた値）",
+      "verdict": "duplicate",
+      "brand_reason": "重複（直接アクセスの急増は SEO-154 で調査中）。急増日を除いても直接アクセスが38%残るため、直帰や伸びを人の動きとして読まない",
+      "category": null,
+      "fingerprint": "d47844ebdb4631a3"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-15〜2026-11-21] 直帰率51%。トップのファーストビューに人気特集への導線を大きく配置",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-009 等で判定済み）。直帰51%は直接アクセスの急増の影響が残る値で、翌々週は29%に戻っている",
+      "category": null,
+      "fingerprint": "91860d9d667626df"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-15〜2026-11-21] SNS流入0%。solo-dining 特集の見出しと画像を使いSNSで投稿",
+      "verdict": "duplicate",
+      "brand_reason": "重複（09-14〜11-30 に判定済み）。特集の写真をそのまま上げるのは規約違反。SNS はリポジトリの外で運用",
+      "category": null,
+      "fingerprint": "8192fe93be4145ea"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-15〜2026-11-21] 「山本屋本店と総本家の違い」の特集記事を新規作成し店舗ページへリンク",
+      "verdict": "duplicate",
+      "brand_reason": "重複（11-30 に新規特集は却下し、既存特集の書き直しを SEO-155 で実装済み）",
+      "category": null,
+      "fingerprint": "2782c638f9b7f25a"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-29〜2026-12-05] 総括: 訪問+7%・閲覧+6%・訪問回数+10%・直帰29%",
+      "verdict": "rejected",
+      "brand_reason": "施策なし。すべて前週より伸びており、落ちトレンドの課題は無い。1訪問の閲覧1.2ページは SEO-156 で扱う",
+      "category": null,
+      "fingerprint": "f09256a5b1b9a1b7"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-29〜2026-12-05] 記事末尾に「他の人気シーン別特集を見る」のリンクバナーを3つ追加",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-156 と同じ場所・同じ目的。関連特集の欄は実装済み）",
+      "category": null,
+      "fingerprint": "dae8d115e5882d62"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-29〜2026-12-05] 味噌煮込み特集に山本屋の違いの比較テキストを追記し内部リンクを強化",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で 11-30 に実装済み・12-28 以降に効果を比べる）",
+      "category": null,
+      "fingerprint": "6f6affe3ab4072ee"
+    },
+    {
+      "id": null,
+      "date": "2026-12-13",
+      "source": "line-weekly",
+      "advice": "[週次 2026-11-29〜2026-12-05] 味噌煮込み特集の各店紹介に予約ボタンを目立つように再配置",
+      "verdict": "rejected",
+      "brand_reason": "却下（同型を 12-01 等に判定済み）。予約率6.5%と好調で、見えにくさを示す事実が無い（制約10）。予約の強調は送客に寄り編集独立と相反する（制約7）",
+      "category": null,
+      "fingerprint": "0c149150e3ce9755"
     }
   ]
 }
