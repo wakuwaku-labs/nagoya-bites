@@ -3,9 +3,10 @@
 /**
  * X に投稿する前の待ち合わせ（.github/workflows/x-post.yml が scripts/post_journal_to_x.js の前に呼ぶ）。
  *
- *   (a) data/x_post_policy.json の postSlot に従い、平日（JST）は 12:00 まで眠る。土日・過去日の手動実行は待たない
+ *   (a) data/x_post_policy.json の postSlot の時刻（JST）まで眠る。過去日の手動実行は待たない
  *       （枠の計算は scripts/lib/x_post.js の planWait）。mode が off・その日のジャーナルが無い・投稿済み・--now のときは眠らない。
- *       眠るのは postSlot.maxWaitMinutes 分まで（早朝に公開された日でもジョブの上限 timeout-minutes を超えないため。超える分は早めに出す）
+ *       眠るのは1回の呼び出しで postSlot.maxWaitMinutes 分まで（GitHub の1ジョブは最長6時間）。朝の公開から 18:00 までは
+ *       1ジョブで眠れないので、x-post.yml は待つだけのジョブ（--slot-only）を2つつなぎ、残りを投稿のジョブで待つ（ADR 0088）
  *   (b) 眠ったあと git pull --ff-only origin main で最新の main（保存した文面と台帳）を取り込む
  *   (c) その日の data/x_post_drafts/<date>.json がまだ無く、draft.generate と draft.useInPost が true なら、
  *       postSlot.draftWaitMinutes 分まで1分おきに pull して文面を待つ。届かなければそのまま抜ける
@@ -17,7 +18,8 @@
  *
  * git の失敗では止めない（警告を出して続ける）。待ちの失敗で投稿そのものを失わないため。
  *
- * 使い方: node scripts/x_post_wait.js [--date YYYY-MM-DD] [--now]（--now = 手動実行で枠を待たない。文面待ち (c) はする）
+ * 使い方: node scripts/x_post_wait.js [--date YYYY-MM-DD] [--now] [--slot-only]
+ *   --now = 手動実行で枠を待たない。文面待ち (c) はする / --slot-only = (a) だけ行う（待つだけのジョブ用。(b)(c) は投稿のジョブがする）
  * 終了コードは常に 0。
  */
 const fs = require('fs');
@@ -43,6 +45,7 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--date') a.date = argv[++i];
     else if (argv[i] === '--now') a.now = true;
+    else if (argv[i] === '--slot-only') a.slotOnly = true;
     else throw new Error(`知らない引数: ${argv[i]}`);
   }
   if (a.date && !/^\d{4}-\d{2}-\d{2}$/.test(a.date)) throw new Error('--date は YYYY-MM-DD');
@@ -78,10 +81,12 @@ async function run(args = {}, { root = X.ROOT, now = () => new Date(), sleep = r
     log(`投稿枠 ${plan.slot}（JST）まであと ${Math.ceil(plan.waitSeconds / 60)} 分。${waitSeconds < plan.waitSeconds ? `上限の ${capMin} 分だけ` : ''}待ちます`);
     await sleep(waitSeconds * 1000);
     out.slept = waitSeconds;
+    if (args.slotOnly) return { ...out, result: 'slot_only' };
     // (b) 眠っている間に届いた文面・台帳を取り込む
     tryPull();
   } else {
     log(`待たずに進みます（${plan.reason}）`);
+    if (args.slotOnly) return { ...out, result: 'slot_only' };
   }
 
   // (c) 保存した文面がまだ無ければ、決めた分数まで1分おきに取り込み直して待つ

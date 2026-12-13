@@ -112,6 +112,14 @@ function planWait({ policy, date, now = new Date() }) {
   return { waitSeconds: diff, slot, reason: 'wait' };
 }
 
+/** その日の投稿枠の時刻（ミリ秒）。枠が無ければ null。見張り役が「まだ枠の前」を投稿の抜けと数えないために使う。 */
+function slotTime({ policy, date }) {
+  const start = Date.parse(`${date}T00:00:00+09:00`);
+  if (!Number.isFinite(start)) return null;
+  const plan = planWait({ policy, date, now: new Date(start) });
+  return plan.reason === 'wait' ? start + plan.waitSeconds * 1000 : null;
+}
+
 /** X の文面に限って題名の言い方を置き換える（data/x_post_policy.json の titleRewrites）。 */
 function rewriteTitle(title, policy) {
   let t = String(title || '').trim();
@@ -576,7 +584,7 @@ const HUMAN_ACTION_ERRORS = new Set(['auth', 'forbidden', 'payment']);
 
 module.exports = {
   ROOT, LOG_REL, HEALTH_REL, HUMAN_ACTION_ERRORS,
-  weightedLength, loadPolicy, articleUrl, utmUrl, areaHashtag, hashtagsFor, planWait, rewriteTitle, buildTemplatePost,
+  weightedLength, loadPolicy, articleUrl, utmUrl, areaHashtag, hashtagsFor, planWait, slotTime, rewriteTitle, buildTemplatePost,
   DRAFT_DIR, draftPath, loadDraft, checkDraft, maxDraftReplies, longPostText, layoutIssues, draftLayoutIssues, draftReplies, validateReplies, buildDraftPost, insiderPoints, buildPointPosts, postCandidates,
   urlVariantFor, stripUrl, htmlToText, normalizeDigits, numbersMissingFromArticle, wordingViolations, validatePost,
   readLog, writeJson, alreadyPosted, recentTexts, oauthHeader, classifyError, pct,

@@ -227,7 +227,10 @@ test('見張り役: live でないときは鳴らさない', () => {
 test('見張り役: 猶予の間は鳴らさず、過ぎても投稿が無ければ鳴らす。投稿済みなら鳴らさない', () => {
   const early = check({ root: watchFixture({}), now: new Date('2026-10-12T01:00:00Z') }); // 公開から2時間
   assert.strictEqual(early.ok, true);
-  const late = check({ root: watchFixture({}), now: new Date('2026-10-12T12:00:00Z') }); // 公開から13時間
+  // 投稿枠 18:00 の前と直後は、公開から6時間を過ぎていても鳴らさない（ADR 0088）
+  assert.strictEqual(check({ root: watchFixture({}), now: new Date('2026-10-12T08:30:00Z') }).ok, true); // 17:30 JST
+  assert.strictEqual(check({ root: watchFixture({}), now: new Date('2026-10-12T14:30:00Z') }).ok, true); // 23:30 JST
+  const late = check({ root: watchFixture({ liveSince: '2026-10-12' }), now: new Date('2026-10-12T15:30:00Z') }); // 翌日 0:30 JST＝枠から6時間半
   assert.strictEqual(late.ok, false);
   assert.strictEqual(late.problems[0].kind, 'missing_post');
   const posted = check({ root: watchFixture({ posts: [{ slug: entry.slug, status: 'posted' }] }), now: new Date('2026-10-12T12:00:00Z') });

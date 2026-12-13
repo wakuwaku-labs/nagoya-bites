@@ -137,3 +137,49 @@ test('待ち: --now は平日の朝でも枠を待たない（文面があれば
   assert.strictEqual(r.plan.reason, 'now');
   assert.deepStrictEqual(W.parseArgs(['--date', '2026-10-23', '--now']), { date: '2026-10-23', now: true });
 });
+
+// --- 18:00 の枠（ADR 0088）---
+test('--slot-only: 枠まで眠るだけで、取り込みも文面待ちもしない', async () => {
+  assert.deepStrictEqual(W.parseArgs(['--slot-only']), { date: null, now: false, slotOnly: true });
+  for (const at of ['2026-10-23T09:00:00', '2026-10-23T13:00:00']) {
+    const root = makeRoot(); // 文面は無い
+    const slept = []; let pulls = 0;
+    const r = await W.run({ date: '2026-10-23', slotOnly: true }, { root, now: () => jst(at), sleep: async (ms) => slept.push(ms), pull: () => { pulls++; return { ok: true }; }, ...quiet });
+    assert.strictEqual(r.result, 'slot_only');
+    assert.strictEqual(pulls, 0);
+    assert.deepStrictEqual(slept, at.includes('T09') ? [3 * 3600 * 1000] : []);
+  }
+});
+
+test('本番の設定: 待つジョブ2つと投稿のジョブをつなぐと、朝の公開が平日も土日も 18:00 に出る', async () => {
+  const real = X.loadPolicy(X.ROOT);
+  for (const [date, time] of [['2026-12-14', '09:38:00'], ['2026-12-13', '09:38:00'], ['2026-12-14', '05:00:00'], ['2026-12-14', '17:59:30']]) {
+    const root = makeRoot();
+    fs.writeFileSync(path.join(root, 'data/x_post_policy.json'), JSON.stringify(real));
+    fs.writeFileSync(path.join(root, 'data/journal_published.json'), JSON.stringify({ entries: [{ date, slug: 's1', title: 't' }] }));
+    fs.writeFileSync(path.join(root, `data/x_post_drafts/${date}.json`), '{}');
+    let t = jst(`${date}T${time}`).getTime();
+    const deps = { root, now: () => new Date(t), sleep: async (ms) => { assert.ok(ms <= 300 * 60000); t += ms; }, pull: () => ({ ok: true }), ...quiet };
+    await W.run({ date, slotOnly: true }, deps);
+    await W.run({ date, slotOnly: true }, deps);
+    await W.run({ date }, deps);
+    assert.strictEqual(new Date(t + 9 * 3600000).toISOString().slice(0, 16), `${date}T18:00`, `${date} ${time}`);
+  }
+});
+
+test('x-post.yml: 待つジョブが落ちても投稿のジョブは動き、同時に1つなのは投稿のジョブだけ', () => {
+  const yml = fs.readFileSync(path.join(X.ROOT, '.github/workflows/x-post.yml'), 'utf8');
+  const head = yml.slice(0, yml.indexOf('\njobs:'));
+  const post = yml.slice(yml.indexOf('\n  post:'));
+  assert.ok(!/^concurrency:/m.test(head));
+  assert.match(post, /needs: wait2\n    if: \$\{\{ !cancelled\(\) \}\}/);
+  assert.match(post, /concurrency:\n      group: x-post\n      cancel-in-progress: false/);
+  assert.strictEqual((yml.match(/ARGS="--slot-only"/g) || []).length, 2);
+  assert.ok(!post.includes('--slot-only'));
+});
+
+test('slotTime: その日の枠の時刻。枠が無い日・壊れた日付は null', () => {
+  assert.strictEqual(X.slotTime({ policy, date: '2026-10-23' }), jst('2026-10-23T12:00:00').getTime());
+  assert.strictEqual(X.slotTime({ policy, date: '2026-10-24' }), null);
+  assert.strictEqual(X.slotTime({ policy, date: 'bad' }), null);
+});

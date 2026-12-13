@@ -7,7 +7,7 @@
  *   data/journal_published.json の公開の記録 × data/x_post_log.json の投稿の記録 × data/x_post_health.json の最後の結果
  *
  * 鳴らすとき（mode=live のときだけ）:
- *   - missing_post … 記事の公開（published_at）から graceHours を過ぎても投稿が台帳に無い
+ *   - missing_post … 記事の公開（published_at）と投稿枠（postSlot）の遅い方から graceHours を過ぎても投稿が台帳に無い
  *   - human_action … 鍵が無効・権限が無い・残高切れなど、人が直すしかない失敗が最後の結果に残っている（猶予を待たない）
  *   - blocked      … 文面の検査に落ちて送っていない（題名に使わない言い方が残っている等）
  *   - draft_unused … 保存した文面（Mac 側の Claude が書くもの・P-476）が draft.alertAfterDays 回続けて使われず、
@@ -55,7 +55,8 @@ function check({ root = X.ROOT, now = new Date() } = {}) {
       problems.push({ kind: 'human_action', date: e.date, slug: e.slug, title: e.title, error_class: errorClass, reason });
     } else {
       const published = Date.parse(e.published_at || `${e.date}T09:00:00+09:00`);
-      if (Number.isFinite(published) && now.getTime() - published >= graceMs) {
+      const due = Math.max(published, X.slotTime({ policy, date: e.date }) ?? published);
+      if (Number.isFinite(due) && now.getTime() - due >= graceMs) {
         problems.push({ kind: 'missing_post', date: e.date, slug: e.slug, title: e.title, error_class: errorClass, reason: reason || (lastHealth && lastHealth.result) || 'x-post.yml が一度も投稿を試みていない' });
       }
     }

@@ -77,7 +77,8 @@ test('series: 指示の節に出るが、投稿の数・時刻・上限（postSl
   const sec = W.seriesSection('2026-11-13', policy).join('\n');
   assert.match(sec, /シリーズ「忘年会幹事」/);
   assert.match(sec, /ランキング/);
-  assert.equal(policy.postSlot.weekday, '11:30');
+  assert.equal(policy.postSlot.weekday, '18:00'); // 2026-12-13 本人の指示（ADR 0088）
+  assert.equal(policy.postSlot.weekend, '18:00');
   assert.equal(policy.draft.maxReplies, 3);
   assert.deepStrictEqual(W.seriesSection('2026-11-13', { ...policy, series: { enabled: false } }), []);
 });
