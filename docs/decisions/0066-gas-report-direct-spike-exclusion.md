@@ -53,3 +53,9 @@ GA4 の実数では、その日の訪問 826 回のうち 692 回が直接アク
 - `scripts/fetch_ga4_views.js` の GA4 の全部の取得（閲覧数・店舗別送客・地図などの行動・site_metrics）にも同じ除外を入れた（条件は `scripts/lib/ga4_foreign_direct.js`・GAS と揃える）。上の「未適用」は解消。
 - `data/site_metrics.json` の `excludesForeignDirect: true` がある回から除いた数字。それより前の値（`data/metrics_history.json` を含む）とは直接アクセス・訪問数を比べない。過去分は書き直さない。
 - `scripts/ga4_baseline.js`（期間を指定して取り直す道具）は変えていない。
+
+## 追記（2026-12-13・日ごとの訪問の列。Ondine #3619）
+- `data/site_metrics.json` に `dailySeries`（2026-10-25 から D-2・1日1行の sessions と pageViews）を毎回書く。Ondine が過去に積んだ「サイトの訪問」をこの列で置き換える。
+- 数え方は LINE の日次レポートと同じ（本番ホストだけ・海外の直接を除く・日本からの直接が急増の日はその日の直接も除く）。判定と定数は `scripts/lib/ga4_daily_series.js`（GAS と一致することを試験で確かめる）。
+- 30日集計（`totals`・`dailyReference`）の数え方は変えていない。
+
