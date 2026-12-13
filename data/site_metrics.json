@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T16:55:48.054Z",
+  "generatedAt": "2026-12-13T19:14:32.840Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3567,
-    "pageViews": 5107,
-    "sessions": 4063,
+    "activeUsers": 3576,
+    "pageViews": 5122,
+    "sessions": 4076,
     "avgSessionDuration": 121.1,
-    "bounceRate": 0.282,
+    "bounceRate": 0.283,
     "pagesPerSession": 1.26
   },
   "dailyReference": {
@@ -269,11 +269,11 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3539,
-      "direct": 287,
+      "organic": 3547,
+      "direct": 288,
       "social": 37,
       "ai_assistant": 137,
-      "referral": 45,
+      "referral": 46,
       "paid": 0,
       "other": 2
     },
@@ -291,22 +291,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1678
+      "sessions": 1680
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1015
+      "sessions": 1018
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 813
+      "sessions": 816
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 254
+      "sessions": 255
     },
     {
       "source": "chatgpt.com",
@@ -321,7 +321,7 @@
     {
       "source": "service.smt.docomo.ne.jp",
       "medium": "referral",
-      "sessions": 25
+      "sessions": 26
     },
     {
       "source": "trend_today",
@@ -462,13 +462,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 413,
-      "sessions": 378
+      "pageViews": 415,
+      "sessions": 379
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 276,
-      "sessions": 270
+      "pageViews": 278,
+      "sessions": 272
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -487,7 +487,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 441,
+    "outboundClicks": 443,
     "ctaClickRate": 10.9,
     "byDomain": [
       {
@@ -496,7 +496,7 @@
       },
       {
         "domain": "www.google.com",
-        "clicks": 116
+        "clicks": 117
       },
       {
         "domain": "tabelog.com",
@@ -508,7 +508,7 @@
       },
       {
         "domain": "www.instagram.com",
-        "clicks": 15
+        "clicks": 16
       },
       {
         "domain": "maps.google.com",
@@ -557,7 +557,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 336,
+      "organic": 338,
       "direct": 54,
       "social": 9,
       "ai_assistant": 39,
@@ -1444,7 +1444,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3567,
+    "value": 3576,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
