@@ -1,7 +1,7 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 68,
-  "absorbedCount": 71,
+  "mergedCount": 69,
+  "absorbedCount": 72,
   "skippedCount": 23,
   "merged": [
     {
@@ -1315,6 +1315,41 @@
         "営業状況",
         "情報源URL",
         "追加日"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "食堂 蝮",
+        "エリア": "大曽根･千種･今池･池下･守山区",
+        "ホットペッパーID": "J003737444",
+        "placeId": "ChIJZ5_yAgBxA2ARDgkC3Pm1l2g",
+        "slug": "J003737444"
+      },
+      "absorbed": [
+        {
+          "店名": "食堂 蝮",
+          "エリア": "名古屋市千種区",
+          "ホットペッパーID": "",
+          "placeId": "",
+          "slug": "store-e9a39fe5a08220e8"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由",
+        "食べログURL",
+        "食べログ評価"
       ]
     },
     {
