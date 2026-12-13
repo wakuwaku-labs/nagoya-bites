@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-13",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋の年末年始、居酒屋は営業してる？大晦日・元日の確かめ方｜鉢屋・備長吉兆やほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 86,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 15,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 8件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 3件 (構造,相場,繁忙) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 129字 +4",
+          "title 41字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「名駅」+1",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -7 / uniqueness -5",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅で元日に食べるなら、ビルごとに違う営業日の見方",
+      "verdict": "HOLD",
+      "total": 67,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 89字 +4",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋駅西口で大晦日と元日に開く居酒屋「備長吉兆や」",
+      "verdict": "HOLD",
+      "total": 54,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 23日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 46字 +2",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "Googleマップの年末年始の営業時間はどこまで信じてよいか",
+      "verdict": "HOLD",
+      "total": 54,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 13日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 65字 +2",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋の居酒屋、年末年始料金の10%はいつからいつまで",
+      "verdict": "HOLD",
+      "total": 52,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 2,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 3日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 76字 +2",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W50",
+    "slot": 6,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -7 / uniqueness -5",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "industry_insider",
+      "title_draft": "名古屋の年末年始、居酒屋は営業してる？大晦日・元日の確かめ方｜鉢屋・備長吉兆やほか",
+      "lead_draft": "大晦日や元日に外で食べたいとき、困るのは「今年の休みがどこに書いてあるか」です。名古屋駅や栄のビルは、ビルごとに元日の開き方が違います。定休日なしと書いてあっても、予約カレンダーでは休みの店もありました。4つの店の案内を例に、予約の前に見る順番をまとめます。",
+      "angle": "名古屋で年末年始に開く店の確かめ方: 繁忙期に人手が足りず元日は半数以上が休む背景（マイナビ調査）、ビルの休館日に中の店が合わせる構造、年末年始料金の相場（掲載店では10%の上乗せが68店）を押さえ、4店の案内と予約カレンダーの見方へつなぐ",
+      "main_store": {
+        "name": "おばんざい鮮魚 鉢屋",
+        "id": "J000988018",
+        "area": "本山・覚王山・藤が丘",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "タワーズプラザ・ゲートタワープラザ レストラン街の年末年始（公式）",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "ミッドランドスクエア 年末年始営業のご案内（公式）",
+          "url": "https://www.midland-square.com/news/news1888.html",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "エスカ地下街 年末年始のご案内（公式）",
+          "url": "https://www.esca-sc.com/news/1333/",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "中日ビル 営業時間（公式）",
+          "url": "https://chunichi-building.jp/business/"
+        },
+        {
+          "label": "鉢屋（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000988018/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "備長吉兆や 名駅西口店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000989770/"
+        },
+        {
+          "label": "Google ビジネス プロフィール ヘルプ",
+          "url": "https://support.google.com/business/answer/6303076?hl=ja"
+        },
+        {
+          "label": "マイナビ「非正規雇用に関する企業の採用状況調査（2024年11-12月）」",
+          "url": "https://career-research.mynavi.jp/reserch/20250131_91983/",
+          "date": "2025-01-31"
+        },
+        {
+          "label": "黒川の謎解きカフェの年末年始営業の発表（PR TIMES）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000005.000186051.html",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅で元日に食べるなら、ビルごとに違う営業日の見方",
+      "lead_draft": "元日の名古屋駅は、ビルによって開いている所と休みの所に分かれます。タワーズの12・13階、ミッドランドスクエア、エスカの案内を並べて、元日に食事ができる場所の探し方をまとめます。",
+      "angle": "名古屋駅の商業ビルの営業時間の仕組みに絞る",
+      "main_store": {
+        "name": "豚捨 中日ビル店",
+        "id": "J003763055",
+        "area": "栄",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "タワーズ レストラン街（公式）",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "ミッドランドスクエア（公式）",
+          "url": "https://www.midland-square.com/news/news1888.html",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "エスカ地下街（公式）",
+          "url": "https://www.esca-sc.com/news/1333/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "industry_insider",
+      "title_draft": "名古屋の居酒屋、年末年始料金の10%はいつからいつまで",
+      "lead_draft": "年末年始は会計に10%が上乗せされる店があります。期間は店によって違い、12月18日から始まる店もあります。料金の欄のどこを見れば分かるかをまとめます。",
+      "angle": "年末年始料金の価格の書き方と期間の違いに絞る",
+      "main_store": {
+        "name": "餃子のかっちゃん 金山駅前店",
+        "id": "J003893597",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "餃子のかっちゃん 金山駅前店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003893597/",
+          "date": "2026-10-28"
+        },
+        {
+          "label": "勝男 名駅西口応援団（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ003850868/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "鉢屋（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000988018/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅西口で大晦日と元日に開く居酒屋「備長吉兆や」",
+      "lead_draft": "名古屋駅の新幹線口から歩いて2分。大晦日と三が日も夜に開くと案内している焼き鳥の居酒屋です。",
+      "angle": "年末年始に開く1軒の営業時間と席に絞る",
+      "main_store": {
+        "name": "備長吉兆や 名駅西口店",
+        "id": "J000989770",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "備長吉兆や 名駅西口店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000989770/"
+        },
+        {
+          "label": "備長吉兆や 公式サイト",
+          "url": "https://ekinishi.owst.jp"
+        },
+        {
+          "label": "エスカ地下街（公式）",
+          "url": "https://www.esca-sc.com/news/1333/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "industry_insider",
+      "title_draft": "Googleマップの年末年始の営業時間はどこまで信じてよいか",
+      "lead_draft": "Googleマップには、祝日や年末年始の営業時間を店が別に入れる欄があります。入っている店と入っていない店の見分け方をまとめます。",
+      "angle": "Googleマップの特別営業時間の仕組みに絞る",
+      "main_store": {
+        "name": "おばんざい鮮魚 鉢屋",
+        "id": "J000988018",
+        "area": "藤が丘",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "Google ビジネス プロフィール ヘルプ",
+          "url": "https://support.google.com/business/answer/6303076?hl=ja"
+        },
+        {
+          "label": "鉢屋（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000988018/",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "中日ビル 営業時間（公式）",
+          "url": "https://chunichi-building.jp/business/"
+        }
+      ]
+    }
+  ]
+}

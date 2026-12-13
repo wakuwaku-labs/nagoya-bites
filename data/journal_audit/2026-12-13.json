@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-13",
+  "slug": "2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check",
+  "recorded_at": "2026-12-13T00:37:37.147Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_fix",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "unverifiable",
+      "detail": "上乗せの形もさまざまで、黒川の謎解きカフェは12月29日から31日を、休日と同じ額の「年末料金」にすると発表しました（ 店の発表 ）。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 44,
+        "verified": 41,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 6,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "86点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -7 / uniqueness -5。初回の採点は67点（HOLD）。休む店が多い背景の調査（マイナビ）と12/11の報道発表を探して本文の節を足し、切り口の文も書き直して採点し直した（上がった19点は独自性+15・一次情報+4。独自性は切り口の文の語で決まる点なので割り引いて見ること）。PR TIMESの発表（黒川の謎解きカフェの年末料金）は本文と出典に載せた。X・Instagramの話題の投稿は見つからず0件。写真は各店のホットペッパー掲載の料理写真3枚を目視済み（代表写真とは別の画像のため帰属の機械照合は警告）。備長吉兆やの年末年始の案内は年の記載が無く、今年のものかは未確認と本文に明記。",
+  "sources": [
+    {
+      "url": "https://www.towers.jp/restaurant/news/254",
+      "label": "タワーズプラザ・ゲートタワープラザ レストラン街 年末年始の営業（公式）",
+      "type": "公式・その他",
+      "date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:37:16.107Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1405,
+        "sha256": "f4f3e459e711b54af1c04fcf7913fd6a013f0ec7a7d6459e2dc1c24c0b0a5e1c"
+      }
+    },
+    {
+      "url": "https://www.midland-square.com/news/news1888.html",
+      "label": "ミッドランドスクエア 年末年始の営業（公式）",
+      "type": "公式・その他",
+      "date": "2026-12-08",
+      "fetched_at": "2026-12-13T00:37:16.298Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3430,
+        "sha256": "925b506679def405b66917d6f6554e72016e5bc84fa18e7bf3856361e8fde32f"
+      }
+    },
+    {
+      "url": "https://www.esca-sc.com/news/1333/",
+      "label": "エスカ地下街 年末年始の営業時間（公式）",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2026-12-13T00:37:16.407Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1029,
+        "sha256": "024686653908d4bcfdc9dd8a9e47a719e7b57c87bcbfc74d2752471a5ca2df06"
+      }
+    },
+    {
+      "url": "https://chunichi-building.jp/business/",
+      "label": "中日ビル 営業時間・休館日（公式）",
+      "type": "報道",
+      "date": "12月13日確認",
+      "fetched_at": "2026-12-13T00:37:16.515Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 503,
+        "sha256": "53c00403d1611819797092abd0664ab9f15ce9a140c7d9657195f919800be83e"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000988018/",
+      "label": "おばんざい鮮魚 鉢屋（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-13T00:37:16.913Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 11145,
+        "sha256": "c970f8e54e2fcafe4f87225e4079d4988119b474a7ada652fa6667270dd6fa50"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000989770/",
+      "label": "備長吉兆や 名駅西口店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "12月13日確認",
+      "fetched_at": "2026-12-13T00:37:17.144Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7419,
+        "sha256": "78273533b66ed939860b65c692721ae8c7fa52d899e10159ab13c80cec03bade"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003893597/",
+      "label": "餃子のかっちゃん 金山駅前店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-10-28",
+      "fetched_at": "2026-12-13T00:37:17.411Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7999,
+        "sha256": "a575929f11a6366c28a8f744765ef5949dcf4b33f8edfc50e860586a52a6b11f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003763055/",
+      "label": "豚捨 中日ビル店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "12月13日確認",
+      "fetched_at": "2026-12-13T00:37:17.711Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7488,
+        "sha256": "da4d2adee7723afeddacfcee61868cbb2646e4675a848d09657a0cd20b010f86"
+      }
+    },
+    {
+      "url": "https://career-research.mynavi.jp/reserch/20250131_91983/",
+      "label": "マイナビ「非正規雇用に関する企業の採用状況調査（2024年11-12月）」",
+      "type": "公式・その他",
+      "date": "2025-01-31",
+      "fetched_at": "2026-12-13T00:37:17.828Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8324,
+        "sha256": "7e5bdc6f652718bff63267241f2ec436bbe830286ad27c03e694ed202308fa9d"
+      }
+    },
+    {
+      "url": "https://support.google.com/business/answer/6303076?hl=ja",
+      "label": "Google ビジネス プロフィール ヘルプ（祝休日の営業時間）",
+      "type": "地図",
+      "date": "12月13日確認",
+      "fetched_at": "2026-12-13T00:37:18.520Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3772,
+        "sha256": "0efa97e82d60e41b7e0d9c71c1fffc424bdb5136f2387b9a08e42b1614cfc703"
+      }
+    }
+  ],
+  "findings": []
+}
