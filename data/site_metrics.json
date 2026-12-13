@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T15:14:14.391Z",
+  "generatedAt": "2026-12-13T16:55:48.054Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3558,
-    "pageViews": 5097,
-    "sessions": 4048,
-    "avgSessionDuration": 121.5,
+    "activeUsers": 3567,
+    "pageViews": 5107,
+    "sessions": 4063,
+    "avgSessionDuration": 121.1,
     "bounceRate": 0.282,
     "pagesPerSession": 1.26
   },
@@ -269,19 +269,19 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3534,
-      "direct": 285,
+      "organic": 3539,
+      "direct": 287,
       "social": 37,
-      "ai_assistant": 135,
-      "referral": 44,
+      "ai_assistant": 137,
+      "referral": 45,
       "paid": 0,
       "other": 2
     },
     "pct": {
-      "organic": 87.5,
+      "organic": 87.4,
       "direct": 7.1,
       "social": 0.9,
-      "ai_assistant": 3.3,
+      "ai_assistant": 3.4,
       "referral": 1.1,
       "paid": 0,
       "other": 0
@@ -291,12 +291,12 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1675
+      "sessions": 1678
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1013
+      "sessions": 1015
     },
     {
       "source": "yahoo",
@@ -306,12 +306,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 253
+      "sessions": 254
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 63
+      "sessions": 65
     },
     {
       "source": "openai",
@@ -319,14 +319,14 @@
       "sessions": 59
     },
     {
-      "source": "trend_today",
-      "medium": "(not set)",
+      "source": "service.smt.docomo.ne.jp",
+      "medium": "referral",
       "sessions": 25
     },
     {
-      "source": "service.smt.docomo.ne.jp",
-      "medium": "referral",
-      "sessions": 24
+      "source": "trend_today",
+      "medium": "(not set)",
+      "sessions": 25
     },
     {
       "source": "duckduckgo",
@@ -359,6 +359,11 @@
       "sessions": 6
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 5
+    },
+    {
       "source": "l.instagram.com",
       "medium": "referral",
       "sessions": 5
@@ -367,11 +372,6 @@
       "source": "openai",
       "medium": "(not set)",
       "sessions": 5
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 4
     },
     {
       "source": "cn.bing.com",
@@ -462,13 +462,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 411,
-      "sessions": 376
+      "pageViews": 413,
+      "sessions": 378
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 274,
-      "sessions": 268
+      "pageViews": 276,
+      "sessions": 270
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -566,7 +566,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.5,
-    "ctaClickRate_direct": 18.9,
+    "ctaClickRate_direct": 18.8,
     "ctaClickRate_social": 24.3,
     "byPage": [
       {
@@ -1444,7 +1444,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3558,
+    "value": 3567,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
