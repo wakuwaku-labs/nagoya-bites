@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T10:05:49.452Z",
+  "generatedAt": "2026-12-13T11:06:40.159Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3647,
-    "pageViews": 5233,
-    "sessions": 4124,
-    "avgSessionDuration": 123,
-    "bounceRate": 0.278,
+    "activeUsers": 3656,
+    "pageViews": 5245,
+    "sessions": 4139,
+    "avgSessionDuration": 122.6,
+    "bounceRate": 0.28,
     "pagesPerSession": 1.27
   },
   "dailyReference": {
@@ -18,17 +18,17 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3618,
-      "direct": 300,
+      "organic": 3627,
+      "direct": 301,
       "social": 40,
       "ai_assistant": 137,
       "referral": 44,
       "paid": 0,
-      "other": 0
+      "other": 1
     },
     "pct": {
       "organic": 87.4,
-      "direct": 7.2,
+      "direct": 7.3,
       "social": 1,
       "ai_assistant": 3.3,
       "referral": 1.1,
@@ -40,7 +40,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1724
+      "sessions": 1730
     },
     {
       "source": "bing",
@@ -50,7 +50,7 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 821
+      "sessions": 824
     },
     {
       "source": "(direct)",
@@ -118,14 +118,14 @@
       "sessions": 5
     },
     {
-      "source": "cn.bing.com",
-      "medium": "referral",
+      "source": "(not set)",
+      "medium": "(not set)",
       "sessions": 4
     },
     {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 3
+      "source": "cn.bing.com",
+      "medium": "referral",
+      "sessions": 4
     },
     {
       "source": "facebook.com",
@@ -198,6 +198,11 @@
       "sessions": 1
     },
     {
+      "source": "trend_today",
+      "medium": "",
+      "sessions": 1
+    },
+    {
       "source": "tw.search.yahoo.com",
       "medium": "referral",
       "sessions": 1
@@ -206,8 +211,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 428,
-      "sessions": 389
+      "pageViews": 431,
+      "sessions": 392
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
@@ -221,18 +226,18 @@
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 111,
-      "sessions": 109
+      "pageViews": 112,
+      "sessions": 110
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-      "pageViews": 108,
-      "sessions": 106
+      "pageViews": 109,
+      "sessions": 107
     }
   ],
   "cta": {
     "outboundClicks": 449,
-    "ctaClickRate": 10.9,
+    "ctaClickRate": 10.8,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
@@ -1188,7 +1193,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3647,
+    "value": 3656,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,

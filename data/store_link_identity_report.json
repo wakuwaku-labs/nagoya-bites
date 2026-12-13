@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:24:08.042Z",
+  "generatedAt": "2026-12-13T11:23:03.803Z",
   "run": {
     "tabelog": {
       "attempted": 5,
@@ -15,15 +15,15 @@
   "health": {
     "tabelog": {
       "links": 2679,
-      "neverChecked": 1,
-      "unfetched": 233,
+      "neverChecked": 0,
+      "unfetched": 234,
       "lastFetchedAt": "2026-09-20T15:34:53.838Z"
     },
     "hotpepper": {
       "links": 4877,
       "neverChecked": 0,
       "unfetched": 0,
-      "lastFetchedAt": "2026-12-13T10:24:07.995Z"
+      "lastFetchedAt": "2026-12-13T11:23:03.777Z"
     }
   },
   "closures": {
@@ -3599,6 +3599,16 @@
       "検出タイトル": null,
       "エラー": "HTTP 403",
       "検証日": "2026-11-19T01:14:04.154Z"
+    },
+    {
+      "店名": "BAR CorON バーコロン",
+      "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+      "種別": "tabelog",
+      "url": "https://tabelog.com/aichi/A2301/A230103/23095096/",
+      "理由": "fetch-error",
+      "検出タイトル": null,
+      "エラー": "HTTP 403",
+      "検証日": "2026-12-13T11:17:00.230Z"
     },
     {
       "店名": "串カツ田中 大須観音店",
