@@ -128,6 +128,12 @@ jobs:
         env:
           HOTPEPPER_API_KEY: ${{ secrets.HOTPEPPER_API_KEY }}
 
+      - name: 配信終了の台帳の写真を再確認し、_480 が配信されていれば戻す（Ondine #3593）
+        # CDN は一時的に 404 を返すことや、一部の大きさだけ終了することがある。台帳は項目を消さないため、
+        # ここで戻さないと写真なしの店が増え続け、下の npm test が落ちる（2026-12-06 からの停止）。
+        run: node scripts/revive_dead_photo_urls.js
+        continue-on-error: true
+
       - name: Build (embed store data & update sitemap)
         run: node build.js
         env:

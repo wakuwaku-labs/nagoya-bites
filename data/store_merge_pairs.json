@@ -1,8 +1,8 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 71,
-  "absorbedCount": 74,
-  "skippedCount": 20,
+  "mergedCount": 69,
+  "absorbedCount": 72,
+  "skippedCount": 23,
   "merged": [
     {
       "reasons": [
@@ -78,7 +78,7 @@
         "店名": "治兵衛 名駅店",
         "エリア": "名古屋（名古屋駅/西区/中村区）",
         "ホットペッパーID": "J003324806",
-        "placeId": "ChIJxQ57de53A2ARO089Q-ip2io",
+        "placeId": "",
         "slug": "J003324806"
       },
       "absorbed": [
@@ -91,7 +91,11 @@
         }
       ],
       "filledFields": [
-        "タグ"
+        "Google評価",
+        "placeId",
+        "タグ",
+        "口コミ数",
+        "営業ステータス"
       ]
     },
     {
@@ -150,6 +154,41 @@
         "visitStatus",
         "おすすめポイント",
         "タグ",
+        "貸切"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
+        "エリア": "名古屋市中区栄3丁目",
+        "ホットペッパーID": "",
+        "placeId": "",
+        "slug": "store-e5908de58fa4e5b1"
+      },
+      "absorbed": [
+        {
+          "店名": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
+          "エリア": "栄",
+          "ホットペッパーID": "J004558969",
+          "placeId": "ChIJ7-_bv75xA2ARL6KwV7mjgoc",
+          "slug": "J004558969"
+        }
+      ],
+      "filledFields": [
+        "Google評価",
+        "placeId",
+        "お子様連れ",
+        "タグ",
+        "ホットペッパーID",
+        "価格帯",
+        "写真URL",
+        "口コミ数",
+        "営業ステータス",
+        "営業時間",
+        "条件取得日",
         "貸切"
       ]
     },
@@ -486,6 +525,28 @@
         "name_exact"
       ],
       "kept": {
+        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004026741",
+        "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
+        "slug": "J004026741"
+      },
+      "absorbed": [
+        {
+          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004026739",
+          "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
+          "slug": "J004026739"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
         "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅東口本店",
         "エリア": "名古屋（名古屋駅/西区/中村区）",
         "ホットペッパーID": "J004026742",
@@ -543,83 +604,6 @@
         "name_exact"
       ],
       "kept": {
-        "店名": "トロ壱 名古屋駅前店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004470757",
-        "placeId": "ChIJYUnf93R3A2ARB9pEQsQW3O8",
-        "slug": "J004470757"
-      },
-      "absorbed": [
-        {
-          "店名": "トロ壱 名古屋駅前店",
-          "エリア": "名古屋市中村区",
-          "ホットペッパーID": "",
-          "placeId": "",
-          "slug": "store-e38388e383ade5a3"
-        }
-      ],
-      "filledFields": [
-        "おすすめシーン",
-        "おすすめポイント",
-        "キュレーター",
-        "トレンド情報源",
-        "価格帯目安",
-        "編集部推薦",
-        "話題スコア",
-        "話題フラグ",
-        "追加日",
-        "選定理由"
-      ]
-    },
-    {
-      "reasons": [
-        "owner_confirmed"
-      ],
-      "kept": {
-        "店名": "居酒屋 権兵衛 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J003649512",
-        "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
-        "slug": "J003649512"
-      },
-      "absorbed": [
-        {
-          "店名": "権兵衛 名駅南店",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004403777",
-          "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
-          "slug": "J004403777"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004026741",
-        "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
-        "slug": "J004026741"
-      },
-      "absorbed": [
-        {
-          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004026739",
-          "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
-          "slug": "J004026739"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
         "店名": "裏の山の木の子 名古屋",
         "エリア": "名古屋市中村区",
         "ホットペッパーID": "",
@@ -662,31 +646,57 @@
     },
     {
       "reasons": [
-        "placeid_match"
+        "owner_confirmed"
       ],
       "kept": {
-        "店名": "李昇　別邸",
+        "店名": "居酒屋 権兵衛 名駅店",
         "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004745248",
-        "placeId": "ChIJOZyW_-Z2A2ARrgGh61WRa-U",
-        "slug": "J004745248"
+        "ホットペッパーID": "J003649512",
+        "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
+        "slug": "J003649512"
       },
       "absorbed": [
         {
-          "店名": "李昇 別邸",
-          "エリア": "名駅",
+          "店名": "権兵衛 名駅南店",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004403777",
+          "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
+          "slug": "J004403777"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "トロ壱 名古屋駅前店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004470757",
+        "placeId": "ChIJYUnf93R3A2ARB9pEQsQW3O8",
+        "slug": "J004470757"
+      },
+      "absorbed": [
+        {
+          "店名": "トロ壱 名古屋駅前店",
+          "エリア": "名古屋市中村区",
           "ホットペッパーID": "",
-          "placeId": "ChIJOZyW_-Z2A2ARrgGh61WRa-U",
-          "slug": "store-e69d8ee6988720e5"
+          "placeId": "",
+          "slug": "store-e38388e383ade5a3"
         }
       ],
       "filledFields": [
+        "おすすめシーン",
         "おすすめポイント",
-        "データソース",
-        "備考",
-        "営業状況",
-        "情報源URL",
-        "追加日"
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由"
       ]
     },
     {
@@ -974,6 +984,33 @@
         "name_exact"
       ],
       "kept": {
+        "店名": "pigment ピグメント",
+        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+        "ホットペッパーID": "J003497162",
+        "placeId": "ChIJrXdETBt3A2ARsOI_GZz-AcA",
+        "slug": "J003497162"
+      },
+      "absorbed": [
+        {
+          "店名": "pigment ピグメント",
+          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+          "ホットペッパーID": "J004698974",
+          "placeId": "",
+          "slug": "J004698974"
+        }
+      ],
+      "filledFields": [
+        "サブジャンル",
+        "価格帯",
+        "貸切",
+        "食べ放題"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
         "店名": "BeTogetherBeTogether 今夜Bar",
         "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
         "ホットペッパーID": "J001275181",
@@ -1034,63 +1071,6 @@
         }
       ],
       "filledFields": []
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "ジガー バー シルクロード",
-        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-        "ホットペッパーID": "J004493224",
-        "placeId": "ChIJq6oWbNNwA2ARePyqEv-zWME",
-        "slug": "J004493224"
-      },
-      "absorbed": [
-        {
-          "店名": "ジガー バー シルクロード",
-          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-          "ホットペッパーID": "J000015124",
-          "placeId": "ChIJq6oWbNNwA2ARePyqEv-zWME",
-          "slug": "J000015124"
-        }
-      ],
-      "filledFields": [
-        "Instagram"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "Cantine Rose カンティーヌロゼ",
-        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-        "ホットペッパーID": "J004026389",
-        "placeId": "ChIJGWelYalxA2ARKJ87uxSFdpI",
-        "slug": "J004026389"
-      },
-      "absorbed": [
-        {
-          "店名": "Cantine Rosé (カンティーヌ ロゼ)",
-          "エリア": "名古屋市中区",
-          "ホットペッパーID": "",
-          "placeId": "ChIJGWelYalxA2ARKJ87uxSFdpI",
-          "slug": "cantine-ros"
-        }
-      ],
-      "filledFields": [
-        "おすすめシーン",
-        "おすすめポイント",
-        "キュレーター",
-        "トレンド情報源",
-        "編集部推薦",
-        "話題スコア",
-        "話題フラグ",
-        "追加日",
-        "選定理由",
-        "食べログURL"
-      ]
     },
     {
       "reasons": [
@@ -1168,30 +1148,6 @@
     },
     {
       "reasons": [
-        "owner_confirmed"
-      ],
-      "kept": {
-        "店名": "レストラン ロワール フレンチ 名古屋東急ホテル 栄",
-        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-        "ホットペッパーID": "J003916519",
-        "placeId": "ChIJCec2uNpwA2ARICmhvTpL_00",
-        "slug": "J003916519"
-      },
-      "absorbed": [
-        {
-          "店名": "レストラン ロワール 鉄板焼",
-          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-          "ホットペッパーID": "J003916520",
-          "placeId": "ChIJCec2uNpwA2ARICmhvTpL_00",
-          "slug": "J003916520"
-        }
-      ],
-      "filledFields": [
-        "Instagram"
-      ]
-    },
-    {
-      "reasons": [
         "placeid_match"
       ],
       "kept": {
@@ -1217,6 +1173,30 @@
         "営業状況",
         "情報源URL",
         "追加日"
+      ]
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "レストラン ロワール フレンチ 名古屋東急ホテル 栄",
+        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+        "ホットペッパーID": "J003916519",
+        "placeId": "ChIJCec2uNpwA2ARICmhvTpL_00",
+        "slug": "J003916519"
+      },
+      "absorbed": [
+        {
+          "店名": "レストラン ロワール 鉄板焼",
+          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+          "ホットペッパーID": "J003916520",
+          "placeId": "ChIJCec2uNpwA2ARICmhvTpL_00",
+          "slug": "J003916520"
+        }
+      ],
+      "filledFields": [
+        "Instagram"
       ]
     },
     {
@@ -1348,30 +1328,6 @@
         "placeid_match"
       ],
       "kept": {
-        "店名": "Alta vista アルタ ヴィスタ",
-        "エリア": "鶴舞・八事・御器所",
-        "ホットペッパーID": "J004493230",
-        "placeId": "ChIJ8fyMf7F7A2ARE5vFDSBoCdI",
-        "slug": "J004493230"
-      },
-      "absorbed": [
-        {
-          "店名": "Alta vistaアルタ ヴィスタ",
-          "エリア": "鶴舞・八事・御器所",
-          "ホットペッパーID": "J003942649",
-          "placeId": "ChIJ8fyMf7F7A2ARE5vFDSBoCdI",
-          "slug": "J003942649"
-        }
-      ],
-      "filledFields": [
-        "ランチ"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
         "店名": "LYCHI ライチ",
         "エリア": "鶴舞・八事・御器所",
         "ホットペッパーID": "J004633227",
@@ -1467,28 +1423,6 @@
           "ホットペッパーID": "J003624657",
           "placeId": "ChIJB9lELnpxA2ARIozhq5qaAjw",
           "slug": "J003624657"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "ニューアラタマ 新瑞橋店",
-        "エリア": "緑区・南区・天白区・瑞穂区",
-        "ホットペッパーID": "J004493222",
-        "placeId": "ChIJzxwPNV97A2ARo9Z4V-1Mb1Y",
-        "slug": "J004493222"
-      },
-      "absorbed": [
-        {
-          "店名": "ニューアラタマ 新瑞橋店",
-          "エリア": "緑区・南区・天白区・瑞穂区",
-          "ホットペッパーID": "J003671338",
-          "placeId": "ChIJzxwPNV97A2ARo9Z4V-1Mb1Y",
-          "slug": "J003671338"
         }
       ],
       "filledFields": []
@@ -2008,6 +1942,36 @@
         "トレンド情報源",
         "話題スコア"
       ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "le Lotus",
+        "エリア": "名古屋市東区",
+        "ホットペッパーID": "",
+        "placeId": "ChIJ69kxUaBxA2AR88ey_scsvrw",
+        "slug": "le-lotus"
+      },
+      "absorbed": [
+        {
+          "店名": "le Lotus（ロテュス）",
+          "エリア": "愛知県名古屋市東区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJ69kxUaBxA2AR88ey_scsvrw",
+          "slug": "le-lotus"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "おすすめポイント",
+        "トレンド情報源",
+        "価格帯目安",
+        "話題スコア",
+        "選定理由",
+        "食べログ評価"
+      ]
     }
   ],
   "skipped": [
@@ -2061,18 +2025,6 @@
     },
     {
       "names": [
-        "炊き肉屋 しじみ倶楽部 名駅店",
-        "炊き肉屋 しじみ倶楽部"
-      ],
-      "hpIds": [
-        "J004723438",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
         "炭火焼 鰻籠 鳥籠",
         "炭火焼　鰻籠"
       ],
@@ -2085,6 +2037,18 @@
     },
     {
       "names": [
+        "炊き肉屋 しじみ倶楽部 名駅店",
+        "炊き肉屋 しじみ倶楽部"
+      ],
+      "hpIds": [
+        "J004723438",
+        ""
+      ],
+      "reason": "placeid_match",
+      "blocker": "no_corroboration"
+    },
+    {
+      "names": [
         "不二子 名駅店",
         "不二子 名駅店"
       ],
@@ -2094,6 +2058,18 @@
       ],
       "reason": "name_exact",
       "blocker": "ward_conflict"
+    },
+    {
+      "names": [
+        "焼肉 李昇 別邸 名古屋駅",
+        "李昇 別邸"
+      ],
+      "hpIds": [
+        "J004745248",
+        ""
+      ],
+      "reason": "placeid_match",
+      "blocker": "no_corroboration"
     },
     {
       "names": [
@@ -2133,8 +2109,32 @@
     },
     {
       "names": [
+        "ウルフギャング・ステーキハウス 名古屋店",
+        "ウルフギャング・ステージハウス 名古屋店"
+      ],
+      "hpIds": [
+        "",
+        ""
+      ],
+      "reason": "placeid_match",
+      "blocker": "no_corroboration"
+    },
+    {
+      "names": [
         "燈 tou",
         "つけ麺 燈 tou"
+      ],
+      "hpIds": [
+        "",
+        ""
+      ],
+      "reason": "placeid_match",
+      "blocker": "no_corroboration"
+    },
+    {
+      "names": [
+        "コーヒーハウス KAKO 花車本店",
+        "コーヒーハウス かこ 花車本店"
       ],
       "hpIds": [
         "",

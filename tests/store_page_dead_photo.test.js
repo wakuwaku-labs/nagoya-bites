@@ -16,7 +16,7 @@ const { mergeStoreWithCsv, renderStorePage } = require(path.join(ROOT, 'gen-stor
 const { loadRegistry, hotpepperPhotoId, isDeadPhotoUrl } = require(path.join(ROOT, 'scripts', 'lib', 'dead_photo_urls.js'));
 
 const registry = loadRegistry();
-const DEAD_URL = registry.entries[0].url;
+const DEAD_URL = registry.entries.find((e) => !e.replacement).url;
 const DEAD_ID = hotpepperPhotoId(DEAD_URL);
 const ALIVE_URL = 'https://imgfp.hotp.jp/IMGH/00/00/P000000000/P000000000_480.jpg';
 
