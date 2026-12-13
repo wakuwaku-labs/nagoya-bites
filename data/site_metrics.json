@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T11:06:40.159Z",
+  "generatedAt": "2026-12-13T11:29:51.870Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3656,
-    "pageViews": 5245,
-    "sessions": 4139,
-    "avgSessionDuration": 122.6,
+    "activeUsers": 3660,
+    "pageViews": 5249,
+    "sessions": 4147,
+    "avgSessionDuration": 122.4,
     "bounceRate": 0.28,
     "pagesPerSession": 1.27
   },
@@ -18,7 +18,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3627,
+      "organic": 3631,
       "direct": 301,
       "social": 40,
       "ai_assistant": 137,
@@ -28,7 +28,7 @@
     },
     "pct": {
       "organic": 87.4,
-      "direct": 7.3,
+      "direct": 7.2,
       "social": 1,
       "ai_assistant": 3.3,
       "referral": 1.1,
@@ -40,17 +40,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1730
+      "sessions": 1731
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1040
+      "sessions": 1041
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 824
+      "sessions": 826
     },
     {
       "source": "(direct)",
@@ -216,8 +216,8 @@
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 273,
-      "sessions": 268
+      "pageViews": 274,
+      "sessions": 269
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -236,8 +236,8 @@
     }
   ],
   "cta": {
-    "outboundClicks": 449,
-    "ctaClickRate": 10.8,
+    "outboundClicks": 451,
+    "ctaClickRate": 10.9,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
@@ -265,7 +265,7 @@
       },
       {
         "domain": "www.yamamotoyahonten.co.jp",
-        "clicks": 6
+        "clicks": 8
       },
       {
         "domain": "www.yamamotoya.co.jp",
@@ -306,7 +306,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 341,
+      "organic": 343,
       "direct": 55,
       "social": 10,
       "ai_assistant": 40,
@@ -327,12 +327,12 @@
         "clicks": 20
       },
       {
-        "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
+        "path": "/features/nagoya-miso-nikomi-udon.html",
         "clicks": 20
       },
       {
-        "path": "/features/nagoya-miso-nikomi-udon.html",
-        "clicks": 18
+        "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
+        "clicks": 20
       },
       {
         "path": "/journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html",
@@ -466,14 +466,14 @@
         "clicks": 8
       },
       {
-        "path": "/features/nagoya-solo-dining.html",
-        "domain": "www.hotpepper.jp",
+        "path": "/features/nagoya-miso-nikomi-udon.html",
+        "domain": "www.yamamotoyahonten.co.jp",
         "clicks": 8
       },
       {
-        "path": "/features/nagoya-miso-nikomi-udon.html",
-        "domain": "www.yamamotoyahonten.co.jp",
-        "clicks": 6
+        "path": "/features/nagoya-solo-dining.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 8
       },
       {
         "path": "/journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html",
@@ -1193,7 +1193,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3656,
+    "value": 3660,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
