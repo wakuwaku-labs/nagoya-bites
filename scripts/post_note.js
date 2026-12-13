@@ -21,6 +21,13 @@ const ROOT = path.resolve(__dirname, '..');
 const LOG = path.join(ROOT, 'data/note_post_log.json');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// 待ち時間の上限（ms）。見出し画像の送信が遅い日は「下書き保存」が「保存中」のまま押せない（2026-12-02・Ondine #3029）
+const WAIT = {
+  idle: 90000,    // 「保存中」が消えるまで
+  noImage: 30000, // 「保存中」でもないのに見出し画像が出ないとき、諦めるまで
+  reply: 20000,   // 下書き保存の応答
+};
+
 const readLog = () => { try { return JSON.parse(fs.readFileSync(LOG, 'utf8')); } catch { return { entries: [] }; } };
 const writeLog = (l) => fs.writeFileSync(LOG, JSON.stringify(l, null, 2) + '\n');
 
@@ -33,7 +40,8 @@ function recordHealth(run) {
   fs.writeFileSync(HEALTH, JSON.stringify(doc, null, 2) + '\n');
 }
 /** 失敗の分類。login = 人が直すしかない（未ログイン・別アカウント）。 */
-const errorClass = (msg) => (/アカウントが違います|未ログイン|not_login/.test(msg) ? 'login' : /timeout|Timeout|タイムアウト/.test(msg) ? 'timeout' : 'other');
+const isTimeout = (msg) => /timeout|timed out|タイムアウト/i.test(msg);
+const errorClass = (msg) => (/アカウントが違います|未ログイン|not_login/.test(msg) ? 'login' : isTimeout(msg) ? 'timeout' : 'other');
 
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const inline = (t) => esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
@@ -142,6 +150,18 @@ const eyecatchBox = (page) => page.evaluate(() => {
   if (!img) return null; const r = img.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height };
 });
 
+const isSaving = (page) => page.evaluate(() => [...document.querySelectorAll('button')].some((b) => (b.innerText || '').includes('保存中')));
+
+/** 「保存中」が消えるまで待つ。上限を過ぎても消えなければ false */
+async function waitSaveIdle(page) {
+  const end = Date.now() + WAIT.idle;
+  while (await isSaving(page)) {
+    if (Date.now() >= end) return false;
+    await sleep(500);
+  }
+  return true;
+}
+
 async function removeEyecatch(page) {
   // 既に付いている見出し画像を外す（画像の右上の×。2026-10-24 の画面では画像の右上 32px 四方のボタン）
   await page.evaluate(() => window.scrollTo(0, 0));
@@ -187,6 +207,7 @@ async function setEyecatch(page, draft, date, enabled = true, prepared = null) {
   try {
     got = prepared || await eyecatchFile(page, draft, date);
     const png = got.file;
+    await waitSaveIdle(page); // 本文の自動保存の途中で画像を送らない
     if (await eyecatchBox(page)) await removeEyecatch(page);
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.mouse.click(298, 120); // タイトル上の丸い画像アイコン（画面幅1200・高さ900で固定している）
@@ -201,42 +222,98 @@ async function setEyecatch(page, draft, date, enabled = true, prepared = null) {
       if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
     });
     if (box) await page.mouse.click(box.x, box.y);
-    // 写真の見出し画像（1280×670 の PNG）は送信に数秒〜十数秒かかるので、入るまで最大30秒待つ（2026-11-23 は 3.5 秒では間に合わなかった）
+    // 写真の見出し画像（1280×670 の PNG）は送信に数秒かかり、遅い日は30秒を超える。画像が出て「保存中」も消えるまで待つ
     let has = false;
-    for (let i = 0; i < 30 && !has; i++) { await sleep(1000); has = !!(await eyecatchBox(page)); }
+    const from = Date.now();
+    for (;;) {
+      const saving = await isSaving(page);
+      has = !!(await eyecatchBox(page));
+      const waited = Date.now() - from;
+      if ((has && !saving) || waited >= WAIT.idle || (!has && !saving && waited >= WAIT.noImage)) break;
+      await sleep(1000);
+    }
     console.log('note: 見出し画像 ' + (has ? 'を入れました' : 'は入ったか確認できません'));
     return has ? got.kind : null;
   } catch (e) { console.error('note: 見出し画像は入れられませんでした（本文だけで続けます）: ' + e.message); return null; }
-  finally { if (got && got.kind === 'photo') fs.rmSync(got.file, { force: true }); }
+  finally { if (got && got !== prepared && got.kind === 'photo') fs.rmSync(got.file, { force: true }); } // 渡された素材は、渡した側が消す
 }
 
-async function fillEditor(page, draft, date) {
-  // 見出し画像の素材は本文を書く前に用意する。記事の写真を取れなかった日は、本文から写真のクレジットの行を外す
-  const eye = N.loadPolicy(ROOT).eyecatch !== false
-    ? await eyecatchFile(page, draft, date).catch((e) => { console.error('note: 見出し画像を用意できませんでした（本文だけで続けます）: ' + e.message); return null; })
-    : null;
+const EDITOR_URL = /editor\.note\.com\/notes\/n[0-9a-f]+\/edit/;
+const BODY = '.ProseMirror[contenteditable="true"], [role="textbox"][contenteditable="true"]';
+
+/** 書きかけの下書きを開き直して空にする。空にできなければ止める（同じ内容を2回書かない） */
+async function clearDraft(page, url) {
+  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForSelector('textarea', { timeout: 30000 });
+  await page.waitForSelector(BODY, { timeout: 15000 });
+  await sleep(2000);
+  for (const sel of ['textarea', BODY]) {
+    await page.click(sel);
+    await page.keyboard.press('KeyA', { commands: ['SelectAll'] });
+    await page.keyboard.press('Backspace');
+  }
+  await sleep(500);
+  const left = await page.evaluate((b) => {
+    const el = document.querySelector(b);
+    return document.querySelector('textarea').value.trim().length + el.innerText.trim().length + el.querySelectorAll('figure').length;
+  }, BODY);
+  if (left) throw new Error('開き直した下書きを空にできないので、書き直しません');
+}
+
+/** eye = 見出し画像の素材（無ければ null）。reuseUrl があれば、新しい下書きを作らずにその下書きを書き直す */
+async function fillEditor(page, draft, eye, date, reuseUrl = null) {
+  // 記事の写真を取れなかった日は、本文から写真のクレジットの行を外す
   const text = !eye || eye.kind !== 'photo' ? { ...draft, body: N.dropPhotoCredit(draft.body) } : draft;
   await B.restoreCookies(page);
-  // editor.note.com/new を直接開くと真っ白のまま止まる（2026-10-22 実測）。note.com/notes/new から入ると下書き ID つきの編集画面へ移る
-  await page.goto('https://note.com/notes/new', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  await page.waitForFunction(() => /\/login/.test(location.href) || /editor\.note\.com\/notes\/n[0-9a-f]+\/edit/.test(location.href), { timeout: 60000 });
+  if (reuseUrl) await clearDraft(page, reuseUrl);
+  else {
+    // editor.note.com/new を直接開くと真っ白のまま止まる（2026-10-22 実測）。note.com/notes/new から入ると下書き ID つきの編集画面へ移る
+    await page.goto('https://note.com/notes/new', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForFunction(() => /\/login/.test(location.href) || /editor\.note\.com\/notes\/n[0-9a-f]+\/edit/.test(location.href), { timeout: 60000 });
+  }
   if (/login/.test(page.url())) throw new Error('未ログイン（node scripts/note_login.js --google が必要）');
   const title = await page.waitForSelector('textarea[placeholder*="タイトル"], [placeholder*="タイトル"]', { timeout: 30000 });
   await title.click(); await page.keyboard.type(draft.title, { delay: 5 });
-  const body = await page.waitForSelector('.ProseMirror[contenteditable="true"], [role="textbox"][contenteditable="true"]', { timeout: 15000 });
+  const body = await page.waitForSelector(BODY, { timeout: 15000 });
   await body.click();
   await writeBody(page, text);
-  if (eye) await setEyecatch(page, draft, date, true, eye);
+  if (!eye) return;
+  // 開き直した下書きに前の回の見出し画像が保存されていれば、送り直さない（素材は同じ）
+  if (reuseUrl && await eyecatchBox(page)) return console.log('note: 見出し画像は下書きに保存されている物をそのまま使います');
+  await setEyecatch(page, draft, date, true, eye);
 }
 
 async function saveDraft(page) {
   // HTTP は成功（201）でも本文の error / result で失敗を返すので、応答の本文で判定する
-  const reply = page.waitForResponse((r) => r.request().method() === 'POST' && /text_notes\/draft_save/.test(r.url()), { timeout: 20000 });
+  if (!(await waitSaveIdle(page))) throw new Error('タイムアウト: 「保存中」が消えず、下書き保存を押せません');
+  const reply = page.waitForResponse((r) => r.request().method() === 'POST' && /text_notes\/draft_save/.test(r.url()), { timeout: WAIT.reply });
+  reply.catch(() => {}); // ボタンが無くて先に抜けるときに、待ちの時間切れで node が落ちないように
   if (!(await B.clickByText(page, ['下書き保存']))) throw new Error('「下書き保存」ボタンが見つからない');
   const body = await (await reply).text();
   if (!/"result":\s*true/.test(body)) throw new Error('下書き保存が拒否された: ' + body.slice(0, 120));
   const m = /editor\.note\.com\/notes\/(n[0-9a-f]+)/.exec(page.url());
   return { note_key: m ? m[1] : null, url: page.url() };
+}
+
+/**
+ * 下書きを書いて保存する。時間切れのときは、同じ下書きを開き直して1回だけやり直す
+ * （新しい下書きを作らないので、二重投稿も書きかけの増加も起きない・Ondine #3029）。
+ */
+async function writeDraft(page, draft, date) {
+  // 見出し画像の素材は本文を書く前に1回だけ用意し、やり直しでも同じ物を使う
+  const eye = N.loadPolicy(ROOT).eyecatch !== false
+    ? await eyecatchFile(page, draft, date).catch((e) => { console.error('note: 見出し画像を用意できませんでした（本文だけで続けます）: ' + e.message); return null; })
+    : null;
+  try {
+    await fillEditor(page, draft, eye, date);
+    return await saveDraft(page);
+  } catch (e) {
+    const url = page.url();
+    if (!isTimeout(e.message) || !EDITOR_URL.test(url)) throw e;
+    console.log(`note: 時間切れ（${e.message.slice(0, 100)}）。同じ下書きを開き直して1回だけやり直します`);
+    await fillEditor(page, draft, eye, date, url);
+    return await saveDraft(page);
+  } finally { if (eye && eye.kind === 'photo') fs.rmSync(eye.file, { force: true }); }
 }
 
 /**
@@ -297,6 +374,8 @@ async function updatePublished(page, key, draft, date) {
   // 更新後は /publish/ のまま「記事をシェアしてみましょう」が出る
   await page.waitForFunction(() => !/\/publish\//.test(location.href) || /シェアしてみましょう|記事が公開されました/.test(document.body.innerText), { timeout: 30000 });
 }
+
+module.exports = { WAIT, errorClass, waitSaveIdle, writeDraft };
 
 // 読み込んだだけでは動かさない（2026-11-23 に読み込みの確認のつもりで require して、確認用の下書きが公開された）
 if (require.main === module) (async () => {
@@ -371,8 +450,7 @@ if (require.main === module) (async () => {
         return console.log(`note: ${out.slug} は公開済みでした。台帳だけ直しました ${prev.url}`);
       }
     } else {
-      await fillEditor(page, draft, out.date);
-      url = (await saveDraft(page)).url;
+      url = (await writeDraft(page, draft, out.date)).url;
       log.entries.push({ slug: out.slug, date: out.date, status: 'draft', url, at: new Date().toISOString() });
       writeLog(log); // 公開で失敗しても、保存済みの下書きを台帳に残す
     }
