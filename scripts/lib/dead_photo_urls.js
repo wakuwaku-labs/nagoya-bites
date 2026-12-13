@@ -29,9 +29,24 @@ function loadRegistry(p = REGISTRY_PATH) {
   return { version: 1, entries: [] };
 }
 
+/** 写真なしに倒すアセットID。`replacement`（今も配信されている URL）を持つ項目は含めない。 */
+function deadIdsOf(entries) {
+  return new Set(entries.filter((e) => !e.replacement).map((e) => e.assetId).filter(Boolean));
+}
+
+let cachedReplacements = null;
+/** 台帳の写真のうち、_480 が今も配信されているもの（scripts/revive_dead_photo_urls.js が記録）の URL。無ければ ''。 */
+function replacementFor(url, entries) {
+  const id = hotpepperPhotoId(url);
+  if (!id) return '';
+  if (entries) return (entries.find((e) => e.assetId === id) || {}).replacement || '';
+  if (!cachedReplacements) cachedReplacements = new Map(loadRegistry().entries.filter((e) => e.replacement).map((e) => [e.assetId, e.replacement]));
+  return cachedReplacements.get(id) || '';
+}
+
 let cachedIds = null;
 function deadAssetIds() {
-  if (!cachedIds) cachedIds = new Set(loadRegistry().entries.map((e) => e.assetId).filter(Boolean));
+  if (!cachedIds) cachedIds = deadIdsOf(loadRegistry().entries);
   return cachedIds;
 }
 
@@ -41,4 +56,4 @@ function isDeadPhotoUrl(url, ids = deadAssetIds()) {
   return !!id && ids.has(id);
 }
 
-module.exports = { REGISTRY_PATH, hotpepperPhotoId, loadRegistry, isDeadPhotoUrl };
+module.exports = { REGISTRY_PATH, hotpepperPhotoId, loadRegistry, isDeadPhotoUrl, deadIdsOf, replacementFor };

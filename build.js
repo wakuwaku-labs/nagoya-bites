@@ -13,7 +13,7 @@ const https = require('https');
 const fs   = require('fs');
 const path = require('path');
 const { hasVerifiableSource } = require('./scripts/lib/trending_source_gate');
-const { isDeadPhotoUrl } = require('./scripts/lib/dead_photo_urls');
+const { isDeadPhotoUrl, replacementFor } = require('./scripts/lib/dead_photo_urls');
 
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/1VUk4bRTPoIc7pHywzIJTwZr9WyUX7ioxlZzbxQHsjCQ/export?format=csv&gid=415662614';
 const HTML    = path.join(__dirname, 'index.html');
@@ -583,6 +583,9 @@ function normalizePhotoUrl(url) {
   // CDN側で配信終了が確定した写真（data/dead_photo_urls.json・ISSUE-124）は写真なし扱い。
   // 毎日の API 再取得で壊れたURLが蘇らないようにする台帳照合。
   if (isDeadPhotoUrl(u)) return '';
+  // 台帳に載っても _480 が配信されている写真は、その URL を使う（他の大きさだけ終了した写真）
+  const alive = replacementFor(u);
+  if (alive) return alive;
   return u.replace(/(imgfp\.hotp\.jp\/.+?)_(?:58|100|168|238|320)\.jpg/, '$1_480.jpg');
 }
 
@@ -667,6 +670,26 @@ function hpShopToStoreRecord(shop) {
     '料理写真URL2': '',
     '口コミ数': ''
   };
+}
+
+// Google Sheets 由来の店で、使える写真が無い（空・noimage・配信終了の台帳入り）ものだけ、
+// 同じ ID の API の写真で埋める。シートの古い写真URLが配信終了になると空のまま戻らず、
+// 写真なしの店が増え続けたため（2026-12-06 に19店）。使える写真は書き換えない。
+// ID の打ち間違いで別の店の写真が付かないよう、店名と支店名も照合する。
+function refillPhotosFromApi(stores, hpShops) {
+  const { namesMatch, branchConflict } = require('./scripts/lib/store_name_match');
+  const byId = new Map((hpShops || []).filter(s => s && s.id).map(s => [s.id, s]));
+  let filled = 0;
+  for (const s of stores || []) {
+    if (normalizePhotoUrl(s['写真URL'])) continue;
+    const shop = byId.get(s['ホットペッパーID']);
+    if (!shop || !namesMatch(s['店名'], shop.name).ok || branchConflict(s['店名'], shop.name)) continue;
+    const photo = hpShopToStoreRecord(shop)['写真URL'];
+    if (!photo) continue;
+    s['写真URL'] = photo;
+    filled++;
+  }
+  return filled;
 }
 
 // ────────────────────────────────────────────────────
@@ -1127,6 +1150,7 @@ async function main() {
     const r = SC.enrichConditions(gsGate.kept, hpShops, SC.todayJst());
     console.log(`来店前に確かめたいこと（S2-2）: 照合 ${r.matched}店中 いずれかあり ${r.withAny}店 / ${Object.entries(r.stats).map(([k, v]) => `${k} ${v}`).join(' / ')}`);
   }
+  console.log(`写真の取り直し（シートの写真が使えない店を API の写真で補う）: ${refillPhotosFromApi(gsGate.kept, hpShops)}店`);
 
   // 結合（Google Sheets → Hot Pepper新規の順）
   let mergedStores = gsGate.kept.concat(newStores);
@@ -2229,7 +2253,7 @@ async function main() {
 }
 
 // tests/ から射影関数を単体テストできるように export する（require 時は main() を走らせない）
-module.exports = { hpShopToStoreRecord, manualStoreToRecord, mergeManualStores, hpAvailability, normalizePhotoUrl, slimStoreForOutput };
+module.exports = { hpShopToStoreRecord, refillPhotosFromApi, manualStoreToRecord, mergeManualStores, hpAvailability, normalizePhotoUrl, slimStoreForOutput };
 
 if (require.main === module) {
   main().catch(e => { console.error(e.message); process.exit(1); });

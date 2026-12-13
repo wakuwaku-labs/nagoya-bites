@@ -12,8 +12,9 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const {
-  hpShopToStoreRecord, manualStoreToRecord, mergeManualStores, hpAvailability, slimStoreForOutput,
+  hpShopToStoreRecord, refillPhotosFromApi, manualStoreToRecord, mergeManualStores, hpAvailability, slimStoreForOutput,
 } = require('../build.js');
+const DEAD_PHOTOS = require('../data/dead_photo_urls.json').entries.filter(e => !e.replacement);
 
 const HP_SHOP = {
   id: 'J000000001',
@@ -83,6 +84,40 @@ test('hpShopToStoreRecord: 項目が無い店でも例外にならず空で埋�
   assert.equal(rec['個室'], '');
   assert.equal(rec['最寄駅'], '');
   assert.deepEqual(Object.keys(slimStoreForOutput(rec)).filter(k => ['定休日', '席数', '個室', '駐車場', 'ランチ'].includes(k)), []);
+});
+
+// シート由来の店の写真の取り直し。戻り値（埋めた数）と写真URLを1店ずつ見る
+const NEW_PHOTO = 'https://imgfp.hotp.jp/IMGH/00/00/P000000000/P000000000_480.jpg';
+function refillOne(store, shop) {
+  const s = Object.assign({ '店名': 'テスト居酒屋 栄店', 'ホットペッパーID': 'J000000001', '写真URL': '' }, store);
+  const filled = refillPhotosFromApi([s], [Object.assign({}, HP_SHOP, shop)]);
+  return [filled, s['写真URL']];
+}
+
+test('refillPhotosFromApi: 配信終了の台帳に入った写真・空の写真は API の写真に替わる', () => {
+  const dead = (Array.isArray(DEAD_PHOTOS) ? DEAD_PHOTOS : Object.values(DEAD_PHOTOS))[0].url;
+  assert.deepEqual(refillOne({ '写真URL': dead }), [1, NEW_PHOTO]);
+  assert.deepEqual(refillOne({}), [1, NEW_PHOTO]);
+});
+
+test('refillPhotosFromApi: 使える写真は書き換えない', () => {
+  const own = 'https://example.com/own.jpg';
+  assert.deepEqual(refillOne({ '写真URL': own }), [0, own]);
+});
+
+test('refillPhotosFromApi: API 側も noimage・台帳入りなら空のまま', () => {
+  const dead = (Array.isArray(DEAD_PHOTOS) ? DEAD_PHOTOS : Object.values(DEAD_PHOTOS))[0].url;
+  assert.deepEqual(refillOne({}, { photo: { pc: { l: 'https://imgfp.hotp.jp/SYS/cmn/images/common/diary/custom/m30_img_noimage.gif' } } }), [0, '']);
+  assert.deepEqual(refillOne({}, { photo: { pc: { l: dead } } }), [0, '']);
+  assert.deepEqual(refillOne({}, { photo: undefined }), [0, '']);
+});
+
+test('refillPhotosFromApi: ID・店名・支店が違う店の写真は付けない', () => {
+  assert.deepEqual(refillOne({ 'ホットペッパーID': 'J000000002' }), [0, '']);
+  assert.deepEqual(refillOne({ 'ホットペッパーID': '' }), [0, '']);
+  assert.deepEqual(refillOne({ '店名': '海鮮処 さくら亭' }), [0, '']);
+  assert.deepEqual(refillOne({ '店名': 'テスト居酒屋 金山店' }), [0, '']);
+  assert.equal(refillPhotosFromApi([{ '店名': 'x', 'ホットペッパーID': 'J1' }], []), 0); // キー無しビルド（API 0件）
 });
 
 test('slimStoreForOutput: 否定情報（空文字）は出力から消える', () => {
