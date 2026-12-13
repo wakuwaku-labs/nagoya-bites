@@ -42,3 +42,13 @@ test('backlog の節から起票の項目を読む。採用分だけを起票の
   const data = { seoLog: { entries: [{ id: 'SEO-900', verdict: 'adopted', date: '2026-12-13' }, { id: 'SEO-800', verdict: 'adopted', date: '2026-10-01' }, { id: null, verdict: 'rejected', date: '2026-12-13' }] }, feedbackLog: { entries: [{ id: 'FB-9', verdict: 'fact_check', date: '2026-12-12' }] } };
   assert.deepStrictEqual(T.adoptedIds(data, '2026-12-13'), ['SEO-900', 'FB-9']);
 });
+test('判定の前から「変更あり」に見えるファイルは数えず、判定中に増えた変更だけを不審とみなす', () => {
+  const before = ['?? data/x/最初からある.json'];
+  assert.deepStrictEqual(T.unexpectedChanges(before, [...before, ' M data/feedback_health.json', ' M agent-backlog.md']), []);
+  assert.deepStrictEqual(T.unexpectedChanges(before, [...before, '?? scripts/新しい.js', ' M index.html']), ['scripts/新しい.js', 'index.html']);
+});
+test('リポジトリのファイル名に、Mac で別名に見える表し方（濁点が分かれた形）が混ざっていない', () => {
+  const out = require('child_process').spawnSync('git', ['ls-files', '-z'], { cwd: require('path').join(__dirname, '..'), encoding: 'utf8', maxBuffer: 64e6 });
+  if (out.status !== 0) return; // git の無い環境では調べない
+  assert.deepStrictEqual(out.stdout.split('\0').filter((f) => f !== f.normalize('NFC')), []);
+});

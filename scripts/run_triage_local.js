@@ -154,7 +154,13 @@ function adoptedIds(data, today) {
   return [...new Set(all.filter((e) => e.date >= since && ['adopted', 'fact_check'].includes(e.verdict) && /^(SEO|FB)-\d+$/.test(e.id || '')).map((e) => e.id))];
 }
 
-module.exports = { isDone, processedReports, buildPrompt, allowedTools, isAppendOnly, keepsAllLines, backlogSection, adoptedIds, jstDate, addDays, FILES };
+/** git status -z の行のうち、判定の前には無かったもので、決められた4ファイル以外のパスを返す */
+function unexpectedChanges(beforeRows, afterRows) {
+  const before = new Set(beforeRows);
+  return afterRows.filter((r) => !before.has(r)).map((r) => r.slice(3)).filter((f) => !Object.values(FILES).includes(f));
+}
+
+module.exports = { unexpectedChanges, isDone, processedReports, buildPrompt, allowedTools, isAppendOnly, keepsAllLines, backlogSection, adoptedIds, jstDate, addDays, FILES };
 
 // ───────── ここから実行 ─────────
 
@@ -162,6 +168,12 @@ function git(...args) {
   const r = spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64e6 });
   return { ok: r.status === 0, out: (r.stdout || '').trim(), err: (r.stderr || '').trim() };
 }
+// 写しを作った直後から「変更あり」に見えるファイルがある（濁点の表し方が違うファイル名・Mac だけ）。前の状態と比べるために行のまま持つ
+const statusRows = () => {
+  const r = spawnSync('git', ['status', '--porcelain', '--no-renames', '-z', '--untracked-files=all'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64e6 });
+  if (r.status !== 0) throw new Error(`git status が失敗: ${r.stderr}`);
+  return r.stdout.split('\0').filter(Boolean);
+};
 const readText = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const readData = () => ({
   seoLog: JSON.parse(readText(FILES.seoLog)),
@@ -175,9 +187,8 @@ function discard() {
 }
 
 /** claude の変更を検査する。だめなら理由を返す（通れば null） */
-function checkChanges(beforeBacklog, beforeData) {
-  const changed = git('-c', 'core.quotepath=false', 'status', '--porcelain', '--no-renames').out.split('\n').filter(Boolean).map((l) => l.replace(/^.{1,2}\s+/, ''));
-  const bad = changed.filter((f) => !Object.values(FILES).includes(f.replace(/^"|"$/g, '')));
+function checkChanges(beforeBacklog, beforeData, beforeStatus) {
+  const bad = unexpectedChanges(beforeStatus, statusRows());
   if (bad.length) return `決められたファイル以外が変わっている: ${bad.slice(0, 5).join('、')}`;
   let after;
   try { after = readData(); } catch (e) { return `記録の JSON が壊れている: ${e.message}`; }
@@ -202,6 +213,7 @@ function pushToMain() {
 function runTask(task, today) {
   const beforeBacklog = readText(FILES.backlog);
   const before = readData();
+  const beforeStatus = statusRows();
   log(`▶ ${task} を開始`);
   const bin = process.env.CLAUDE_BIN || path.join(process.env.HOME, '.local/bin/claude');
   const r = spawnSync(bin, ['--print', '--permission-mode', 'dontAsk', '--allowedTools', allowedTools(task), '--', buildPrompt(task, before, today)], {
@@ -216,7 +228,7 @@ function runTask(task, today) {
     log(`❌ ${task}: claude が失敗（${why}）。次の枠でやり直す`);
     return false;
   }
-  const problem = checkChanges(beforeBacklog, before);
+  const problem = checkChanges(beforeBacklog, before, beforeStatus);
   if (problem) {
     console.log(git('diff', '--stat').out);
     discard();
@@ -225,7 +237,7 @@ function runTask(task, today) {
   }
   const after = readData();
   const done = isDone(task, after, today);
-  if (!git('status', '--porcelain').out) { log(`⚠️ ${task}: 記録が増えていない`); return done; }
+  if (!git('status', '--porcelain', '--', ...Object.values(FILES)).out) { log(`⚠️ ${task}: 記録が増えていない`); return done; }
   const n = task === 'feedback'
     ? `心拍を記録 ${today}（新着${after.feedbackLog.entries.length - before.feedbackLog.entries.length}件）`
     : `${today} のトリアージ（記録 ${after.seoLog.entries.length - before.seoLog.entries.length}件）`;
