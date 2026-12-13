@@ -22,6 +22,8 @@ const path = require('path');
 const { isSocialSource, isAiAssistantSource } = require('./lib/traffic_source');
 // 海外からの直接アクセスは、この取得のすべてで除く（ADR 0066・LINE レポートと同じ条件）
 const { excludeForeignDirect } = require('./lib/ga4_foreign_direct');
+// 日ごとの訪問の列（Ondine #3619）の数え方は scripts/lib/ga4_daily_series.js
+const { fetchDailySeries } = require('./lib/ga4_daily_series');
 
 const KEY_RAW    = process.env.GA4_SERVICE_ACCOUNT_KEY;
 const PROPERTY   = process.env.GA4_PROPERTY_ID;
@@ -260,6 +262,17 @@ async function fetchSiteMetrics(analyticsdata) {
     bounceRate: Math.round((parseFloat(dv[1]) || 0) * 1000) / 1000,
     pageViews: parseInt(dv[2], 10) || 0,
   } : null;
+
+  // 1-c) 日ごとの訪問の列（Ondine #3619）。失敗したら前回の列を残し、ほかの集計は続ける
+  let dailySeries;
+  try {
+    dailySeries = await fetchDailySeries(analyticsdata, PROPERTY);
+  } catch (e) {
+    console.error('dailySeries 集計エラー（前回の値を残す）:', e.message);
+    try {
+      dailySeries = JSON.parse(fs.readFileSync(METRICS_OUT_PATH, 'utf8')).dailySeries;
+    } catch (_) { /* 前回のファイルが無い・読めないときは欄を書かない */ }
+  }
 
   // 2) 流入元（source × medium）
   const srcRes = await analyticsdata.properties.runReport({
@@ -518,6 +531,7 @@ async function fetchSiteMetrics(analyticsdata) {
     excludesForeignDirect: true,
     totals,
     dailyReference,
+    dailySeries,
     channels: { sessions: channels, pct: channelPct },
     // 取得した全行（最大50）を保存する。上位10行だけだと月数件の SNS 流入が
     // 閾値の下に沈んで観測できない（2026-09-14）
