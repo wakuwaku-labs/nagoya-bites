@@ -1521,6 +1521,7 @@
 - **detected**: 2026-10-09
 - **due**: 2026-12-15
 - **resolved**: 2026-12-13
+- **resolved_by**: ac5a4be
 - **category**: SEO
 - **owner**: Marketer
 - **source**: オーナー依頼「SEOの分析と、今後より伸ばすための戦略戦術を用いた改善点」（2026-10-09）。分析・戦略・戦術の正本は `docs/seo-strategy-2026-10.md`、判断は `docs/decisions/0007-seo-north-star-metrics.md`
