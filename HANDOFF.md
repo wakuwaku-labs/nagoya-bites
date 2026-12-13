@@ -17,17 +17,18 @@ status: in_progress
 - 直しA: scripts/run_triage_local.sh（入口）・run_triage_local.js（本体）・install_triage_launchd.sh（登録。08:40・13:10・21:31、その日が済んでいれば何もしない）。`claude --print` から Gmail を読めることは確認済み
 - 直しB: routine-pr-automerge.yml と data/routine_pr_automerge_policy.json（データだけの PR は main と同じ失敗なら合流・公開はしない／落ちた最新の1本を6時間おきに試し直す）・scripts/lib/tap_failures.js
 - 12/4 に途中で止まり ~/nagoya-bites に未コミットで残っていた判定4件と SEO-156 をこのブランチに取り込んだ
+- 話題店の残り PR の中身（クヴェレの昇格・ディプント 名駅店・ココロザシ 名駅三丁目店）を取り込んだ。じん兵平は既に candidates にあるので足していない
+- 文書（ADR 0089・registry・CLAUDE.md・runbook・recovery・watchdog の対処文）を直した
+- 途中で見つけた別の不具合: トップの「話題の店」が転送ページ（lamian-2）を指し npm test が落ちていた → scripts/inject_store_links.js の repointStubHrefs で直した。全試験 2434 件合格
 
 ## 次にやること
-1. 話題店の残った PR の中身をまとめて取り込む: #892（最新・クヴェレの昇格と 12-13 の心拍）を土台に、#876・#890 の「ココロザシ 名駅三丁目店」（stores）、#890 の「ディプント 名駅店」（stores）、#884 の「らぁ麺 じん兵平」（candidates）を足す（出典 URL を開いて確かめ、stores の2店は data/stores.json にあることを確認）。#876 の candidates「ワインの酒場。Di PUNTO 名駅店」はディプントと同じ店なら足さない。参照は `git fetch origin pull/番号/head:refs/tmp/pr番号`（取得済み）
-2. 文書: docs/decisions/0089-*.md（コードから参照済み・番号が空いているか origin/main で確認）、docs/shared-files-registry.md と CLAUDE.md の索引・SEO ループの [起動]（21:01 の行）・フィードバックの [起動]、docs/feedback-triage-runbook.md（Linear→Ondine・実行役）、watchdog 3本の Issue の「対処」の文（見る所を .local-logs/triage-日付.log と launchd に）
-3. npm test 全件 → PR → 合流 → ビルド成功を確認
-4. ~/.claude ではなくアプリ側の登録（~/Library/Application Support/Claude/claude-code-sessions/…/scheduled-tasks.json）の nagoya-bites-seo-triage-daily と nagoya-bites-feedback-triage-daily を、控えを取って enabled=false に（アプリが閉じている間に。二重に動かさないため）
-5. `bash scripts/install_triage_launchd.sh` → `launchctl kickstart gui/$(id -u)/com.nagoyabites.triage` で本番の形で1回実行 → ログ・main のコミット・Ondine への SEO-156 の起票を確認
-6. 監視を手で動かす（gh workflow run の feedback-watchdog・seo-triage-daily-watchdog・trending-scout-watchdog）→ #883・#878・#867 が閉じたか確認
-7. 中身を取り込んだ #872・#876・#880・#884・#886・#890・#892 を、理由を書いて閉じる（ブランチは残す）
-8. ~/nagoya-bites の未コミット差分のうち、main に入ったもの（build.js・tests/build_projection.test.js は #894、seo_advice_log・agent-backlog はこの PR）を確かめ、控えを取って片付ける（朝9時のジャーナルの取り込みと衝突させない）
-9. 記憶 desktop-scheduler-drops-catchup-runs.md を「launchd に移した」に更新、Ondine #3609 を report・done
+1. PR → 合流 → ビルド成功を確認
+2. アプリ側の登録（~/Library/Application Support/Claude/claude-code-sessions/fe251c1d…/7502307e…/scheduled-tasks.json）の nagoya-bites-seo-triage-daily と nagoya-bites-feedback-triage-daily を、控えを取って enabled=false に（アプリが閉じている間に）
+3. `bash scripts/install_triage_launchd.sh` → `launchctl kickstart gui/$(id -u)/com.nagoyabites.triage` で本番の形で1回実行 → ログ・main のコミット・Ondine への SEO-156 の起票を確認
+4. gh workflow run の feedback-watchdog・seo-triage-daily-watchdog・trending-scout-watchdog → #883・#878・#867 が閉じたか確認
+5. 中身を取り込んだ #872・#876・#880・#884・#886・#890・#892 を、理由を書いて閉じる（ブランチは残す）
+6. ~/nagoya-bites の未コミット差分のうち main に入ったものを、控えを取って片付ける（朝9時のジャーナルの取り込みと衝突させない）
+7. 記憶 desktop-scheduler-drops-catchup-runs.md を更新、lamian の2件の登録（食べログの URL と住所が食い違う）を Ondine に起票、#3609 を report・done
 
 ## 試したが駄目だったこと
 なし

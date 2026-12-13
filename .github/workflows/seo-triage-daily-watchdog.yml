@@ -16,8 +16,8 @@ name: NAGOYA BITES — SEO日次トリアージ 生存監視
 
 on:
   schedule:
-    # 06:00 UTC = 15:00 JST。日次トリアージは 21:01 JST（12:01 UTC）に実行されるため、
-    # 前日の実行を翌日 15:00 JST に確認する（約 27 時間のバッファ）。
+    # 06:00 UTC = 15:00 JST。日次トリアージは Mac の launchd が 08:40・13:10・21:31 JST に
+    # 実行する（docs/decisions/0089）ため、その日の2つの枠が過ぎた後に確認する。
     # 許容欠測日数（既定 3 日）側で余裕を持たせているため、1 日ズレてもすぐに鳴らない。
     - cron: '0 6 * * *'
   workflow_dispatch: # 手動確認・復旧後の即時クローズ用
@@ -88,9 +88,8 @@ jobs:
             const lines = [];
             lines.push('SEO日次トリアージの **生存確認に失敗**しました（JST ' + r.today_jst + ' 時点）。');
             lines.push('');
-            lines.push('> 日次トリアージが止まると、当日のレポートが newer_than:2d の窓から落ちて');
-            lines.push('> 二度と処理されなくなります（SEO-152: 2026-10 に 3 通が消えた実例）。');
-            lines.push('> 未処理のまま放置すると、採用候補の施策が検出されません。');
+            lines.push('> 日次トリアージが止まると、レポートの助言が判定されず、採用候補の施策が検出されません。');
+            lines.push('> 止まっていた間のレポートは、動き出した回がさかのぼって処理します。');
             lines.push('');
             lines.push('## 検出内容');
             for (const p of r.problems) lines.push(`- **${p.kind}** — ${p.detail}`);
@@ -110,13 +109,13 @@ jobs:
             }
             lines.push('');
             lines.push('## 対処');
-            lines.push('1. **`stale_daily` の場合（最有力: newer_than:2d の窓から落ちた）**');
-            lines.push('   - `docs/seo-triage-daily-recovery.md` の手順で未処理レポートを遡って処理する。');
-            lines.push('   - `data/seo_advice_log.json` の最新 line-daily エントリの date が今日になれば復旧。');
-            lines.push('2. **認証切れの場合** — claude.ai で Gmail MCP の再認証を行う。');
-            lines.push('3. **ルーチン未登録の場合** — claude.ai のスケジュールで日次トリアージが登録されているか確認する。');
-            lines.push('4. 復旧後は手動で1回実行し、`data/seo_advice_log.json` に line-daily エントリが追加されることを確認する:');
+            lines.push('動かしているのは Mac の定期実行 `com.nagoyabites.triage`（08:40・13:10・21:31・docs/decisions/0089）です。');
+            lines.push('1. Mac で `~/nagoya-bites/.local-logs/triage-日付.log` の最後を見る（失敗の理由が1行で出ています）。');
+            lines.push('2. **認証切れの場合** — claude を対話起動してログインし、Gmail をつなぎ直す。');
+            lines.push('3. **登録が外れている場合** — `launchctl list | grep nagoyabites.triage` に出なければ `bash ~/nagoya-bites/scripts/install_triage_launchd.sh` で登録し直す。');
+            lines.push('4. 手で1回動かす。止まっていた間のレポートも、この1回でまとめて処理されます（詳しくは `docs/seo-triage-daily-recovery.md`）:');
             lines.push('   ```bash');
+            lines.push('   launchctl kickstart gui/$(id -u)/com.nagoyabites.triage');
             lines.push('   node scripts/check_seo_triage_daily_health.js');
             lines.push('   ```');
             lines.push('');

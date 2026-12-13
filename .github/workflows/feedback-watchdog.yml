@@ -121,17 +121,19 @@ jobs:
               }
             } else {
               lines.push('- `data/feedback_health.json` が未取得です。');
-              lines.push('- **triage ルーチンが一度も心拍を書けていない可能性があります**（スケジュール未登録 / push 権限 OFF / 起動失敗）。');
+              lines.push('- **triage ルーチンが一度も心拍を書けていない可能性があります**（launchd に未登録 / claude のログイン切れ / 起動失敗）。');
             }
             lines.push('');
             lines.push('## 対処');
-            lines.push('1. まず手で1回回して、Gmail を引けるか確認する（`docs/feedback-triage-runbook.md` の Step 0）。');
+            lines.push('動かしているのは Mac の定期実行 `com.nagoyabites.triage`（08:40・13:10・21:31・docs/decisions/0089）です。');
+            lines.push('1. Mac で `~/nagoya-bites/.local-logs/triage-日付.log` の最後を見る（失敗の理由が1行で出ています）。');
             lines.push('2. **`gmail_error` の場合** — Gmail MCP の認証切れが最有力。これはコードでは直せません。');
             lines.push('   claude を対話起動して接続し直してください。');
-            lines.push('3. **`stale_heartbeat` / `no_heartbeat` の場合** — ルーチン自体が動いていない、または');
-            lines.push('   動いてもコミット/push できていない。claude.ai のルーチン設定（スケジュール・**push 権限トグル**）を確認する。');
-            lines.push('4. 復旧したら手動で1回実行し、`data/feedback_health.json` が更新・コミットされることを確認する:');
+            lines.push('3. **`stale_heartbeat` / `no_heartbeat` の場合** — Mac が3日以上起動していない、登録が外れた、claude のログイン切れ、のどれか。');
+            lines.push('   `launchctl list | grep nagoyabites.triage` に出なければ `bash ~/nagoya-bites/scripts/install_triage_launchd.sh` で登録し直す。');
+            lines.push('4. 手で1回動かし、数分後に `data/feedback_health.json` が main で更新されることを確認する:');
             lines.push('   ```bash');
+            lines.push('   launchctl kickstart gui/$(id -u)/com.nagoyabites.triage');
             lines.push('   node scripts/check_feedback_health.js');
             lines.push('   ```');
             lines.push('5. 停止期間に投稿が来ていた可能性があるため、復旧後の1回は sweep（`from:formspree.io newer_than:14d in:anywhere`）で');

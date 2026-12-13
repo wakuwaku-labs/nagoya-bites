@@ -116,7 +116,9 @@ jobs:
             lines.push('2. **`scout_error` の場合** — WebSearch/WebFetchツールの障害や認証切れが最有力。');
             lines.push('   claude を対話起動して状況を確認してください。');
             lines.push('3. **`stale_heartbeat` / `no_heartbeat` の場合** — ルーチン自体が動いていない、または');
-            lines.push('   動いてもコミット/push できていない。claude.ai のルーチン設定（スケジュール・**push 権限トグル**）を確認する。');
+            lines.push('   動いても main に届いていない。まず開いたままの PR（ブランチ `claude/tender-carson-…`）があるかを見る。');
+            lines.push('   - PR がある場合: ルーチンは動いている。自動合流（`routine-pr-automerge.yml`）の失敗の理由を見る。6時間おきに自動で試し直します（docs/decisions/0089）。');
+            lines.push('   - PR も無い場合: claude.ai のルーチン設定（スケジュール・**push 権限トグル**）を確認する。');
             lines.push('4. 復旧したら手動で1回実行し、`data/trending_scout_health.json` が更新・コミットされることを確認する:');
             lines.push('   ```bash');
             lines.push('   node scripts/check_trending_scout_health.js');
