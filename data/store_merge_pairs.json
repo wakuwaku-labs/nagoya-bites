@@ -1,7 +1,7 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 69,
-  "absorbedCount": 72,
+  "mergedCount": 68,
+  "absorbedCount": 71,
   "skippedCount": 23,
   "merged": [
     {
@@ -154,41 +154,6 @@
         "visitStatus",
         "おすすめポイント",
         "タグ",
-        "貸切"
-      ]
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
-        "エリア": "名古屋市中区栄3丁目",
-        "ホットペッパーID": "",
-        "placeId": "",
-        "slug": "store-e5908de58fa4e5b1"
-      },
-      "absorbed": [
-        {
-          "店名": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
-          "エリア": "栄",
-          "ホットペッパーID": "J004558969",
-          "placeId": "ChIJ7-_bv75xA2ARL6KwV7mjgoc",
-          "slug": "J004558969"
-        }
-      ],
-      "filledFields": [
-        "Google評価",
-        "placeId",
-        "お子様連れ",
-        "タグ",
-        "ホットペッパーID",
-        "価格帯",
-        "写真URL",
-        "口コミ数",
-        "営業ステータス",
-        "営業時間",
-        "条件取得日",
         "貸切"
       ]
     },
