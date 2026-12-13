@@ -16,6 +16,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { replacementFor } = require('./dead_photo_urls');
 
 const SIZES_FILE = path.join(__dirname, '..', '..', 'data', 'hotpepper_photo_sizes.json');
 const DEFAULT_W = 480;
@@ -43,7 +44,8 @@ function variants(url) {
 function pick(url, sizes) {
   const table = sizes || loadSizes();
   const v = variants(url);
-  const rec = v && table[idOf(url)];
+  // 台帳に載った写真は大きい版が終了していることがあるので、渡された URL だけを使う
+  const rec = v && !replacementFor(url) && table[idOf(url)];
   if (!v || !rec || !(rec.s > 0 || rec.l > 0)) return { src: url, srcset: '', maxW: DEFAULT_W };
   // 土台は _480（あれば）。サフィックス無しが土台より広いときだけ、それを大きい側に足す（狭い店は足さない）
   const base = rec.s > 0 ? { url: v.small, w: rec.s } : { url: v.large, w: rec.l };

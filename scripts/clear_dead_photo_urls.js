@@ -28,7 +28,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { REGISTRY_PATH, hotpepperPhotoId, loadRegistry } = require('./lib/dead_photo_urls');
+const { REGISTRY_PATH, hotpepperPhotoId, loadRegistry, deadIdsOf } = require('./lib/dead_photo_urls');
 
 const ROOT = path.resolve(__dirname, '..');
 const REPORT_PATH = path.join(ROOT, 'data', 'photo_url_liveness_report.json');
@@ -77,7 +77,7 @@ function updateRegistry() {
   if (!dryRun && added.length) {
     registry.entries.push(...added);
     registry.entries.sort((a, b) => a.assetId.localeCompare(b.assetId));
-    registry.note = 'CDN配信終了が確定（404/410を2回連続観測）した HotPepper 写真アセットの台帳。追記専用。scripts/clear_dead_photo_urls.js が更新し build.js の normalizePhotoUrl が参照する（ISSUE-124）。';
+    registry.note = 'CDN配信終了が確定（404/410を2回連続観測）した HotPepper 写真アセットの台帳。項目は消さない。_480 が配信されていれば revive_dead_photo_urls.js が replacement を付け写真を戻す。scripts/clear_dead_photo_urls.js が追記し build.js の normalizePhotoUrl が参照する（ISSUE-124）。';
     fs.writeFileSync(REGISTRY_PATH, JSON.stringify(registry, null, 2) + '\n', 'utf8');
   }
   return { registry, added };
@@ -180,7 +180,7 @@ function scanRemaining(ids) {
 function main() {
   console.log(`=== 配信終了写真URLのクリア${dryRun ? '（dry-run）' : ''} ===`);
   const { registry, added } = updateRegistry();
-  const ids = new Set([...registry.entries.map((e) => e.assetId), ...added.map((e) => e.assetId)]);
+  const ids = deadIdsOf([...registry.entries, ...added]);
   console.log(`台帳: 既存 ${registry.entries.length}件 / 今回新規 ${added.length}件`);
 
   const a = patchStoresJson(ids);

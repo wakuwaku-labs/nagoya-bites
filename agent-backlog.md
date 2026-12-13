@@ -6,6 +6,21 @@
 
 ---
 
+### [ISSUE-196] 12月6日から失敗し続けている Build & Deploy を直し、店データの毎日の更新を再開する
+
+- **priority**: P1 → **status**: ready
+- **detected**: 2026-12-13
+- **category**: ops
+- **owner**: Builder
+- **assignee**: ai:claude-code
+- **due**: 2026-12-15
+- **description**: 最後の成功は 2026-12-05 23:50 UTC。2026-12-06 00:37 UTC 以降の実行はすべて失敗（12-09 以降は「単体・回帰テスト（npm test）」の段と確認）。手元で落ちるのは tests/audit_empty_image_frames.test.js の1件「写真なしの店が基準 3.1% より増えた（3.7%）」。GitHub 側のログの本文は未確認。記事の公開は pages-artifact.yml の push で動くため止まらない。
+- **proposed**: 本体フォルダ ~/nagoya-bites に未コミットで残る build.js の refillPhotosFromApi と tests/build_projection.test.js を別 worktree に移して PR にする。基準値 3.1% は動かさない。
+- **files**: build.js / tests/build_projection.test.js
+- **acceptance**: PR を合流したあとの Build & Deploy が緑になり、写真なしの店の割合が 3.1% 以下に戻る。別の店の写真が付いていないことを標本で確かめる。本体フォルダの未コミットの差分が消えている。
+- **ondine**: #3593
+- **cause**: 台帳が一度の 404 で写真を永久に外していた（12-06 の19件のうち9件は12-13時点で _480 が配信中）。scripts/revive_dead_photo_urls.js を追加
+
 ### [SEO-155] 味噌煮込み特集の「山本屋 本店と総本家の違い」の節を出典つきの事実で書き直し、1ページ目に上げる
 
 - **priority**: P2 → **status**: done
