@@ -10,9 +10,10 @@ name: NAGOYA BITES — X 自動投稿
 #   ジャーナルの公開（launchd が data/journal_published.json を push）を起点にすると数分で動ける。
 #   定時実行はその取りこぼし（Pages の反映待ちで送れなかった等）のやり直し用。
 #
-# なぜ待つか（2026-10-24）:
-#   平日は昼（12時台）が朝より見られる（総務省の時間帯別ネット利用。根拠は policy の postSlotHelp）ので、
-#   scripts/x_post_wait.js が 12:00 JST まで眠る（土日は待たない）。眠ったあとに main を取り込み直すので、
+# なぜ待つか（時刻の正本は data/x_post_policy.json の postSlot・ADR 0055 → 0088）:
+#   記事の公開は朝、投稿は 18:00 JST（2026-12-13 本人の指示）。GitHub の1ジョブは最長6時間なので、
+#   待つだけのジョブ（wait1・wait2）を2つつなぎ、残りを投稿のジョブ（post）で待つ（各 300 分・合計 900 分まで）。
+#   待つジョブが落ちても post は動き、自分で残りを待つ。post は最後に main を取り込み直すので、
 #   記事の公開より後に push される保存した文面も拾える（待たないと定型に落ちた日があった）。
 #
 # 二重投稿を防ぐ仕組みは scripts/post_journal_to_x.js の先頭に書いてある（台帳・同時に1つ・X の重複拒否）。
@@ -36,7 +37,7 @@ on:
         required: false
         default: false
       post_now:
-        description: '平日でも 12:00 JST の投稿枠を待たずに今すぐ出す（手動のやり直し用）'
+        description: '18:00 JST の投稿枠を待たずに今すぐ出す（手動のやり直し用）'
         type: boolean
         required: false
         default: false
@@ -53,14 +54,67 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: x-post
-  cancel-in-progress: false
-
 jobs:
-  post:
+  # 待つだけのジョブ。投稿はしないので同時に走ってよい（投稿のジョブだけを1つずつにして、
+  # 待っている間も手動の post_now がすぐ通るようにする）
+  wait1:
     runs-on: ubuntu-latest
-    timeout-minutes: 330   # 早朝に公開された日でも 12:00 JST まで眠れる長さ（GitHub の上限は 360）
+    timeout-minutes: 330
+    permissions:
+      contents: read
+    env:
+      INPUT_DATE: ${{ github.event.inputs.date }}
+      INPUT_POST_NOW: ${{ github.event.inputs.post_now }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 投稿枠まで待つ（1回 300 分まで）
+        run: |
+          ARGS="--slot-only"
+          if [ -n "$INPUT_DATE" ]; then ARGS="$ARGS --date $INPUT_DATE"; fi
+          if [ "$INPUT_POST_NOW" = "true" ]; then ARGS="$ARGS --now"; fi
+          node scripts/x_post_wait.js $ARGS
+
+  wait2:
+    needs: wait1
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    permissions:
+      contents: read
+    env:
+      INPUT_DATE: ${{ github.event.inputs.date }}
+      INPUT_POST_NOW: ${{ github.event.inputs.post_now }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 投稿枠まで待つ（1回 300 分まで）
+        run: |
+          ARGS="--slot-only"
+          if [ -n "$INPUT_DATE" ]; then ARGS="$ARGS --date $INPUT_DATE"; fi
+          if [ "$INPUT_POST_NOW" = "true" ]; then ARGS="$ARGS --now"; fi
+          node scripts/x_post_wait.js $ARGS
+
+  post:
+    needs: wait2
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330   # 待つジョブで待ちきれなかった残り（最大 300 分）＋文面待ち＋投稿（GitHub の上限は 360）
+    concurrency:
+      group: x-post
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,7 +125,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: 投稿枠まで待つ（平日は 12:00 JST・最新の文面を取り込む）
+      - name: 投稿枠までの残りを待つ（最新の文面を取り込む）
         env:
           INPUT_DATE: ${{ github.event.inputs.date }}
           INPUT_POST_NOW: ${{ github.event.inputs.post_now }}
