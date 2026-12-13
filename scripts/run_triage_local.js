@@ -28,6 +28,9 @@ const FILES = {
 const CLAUDE_TIMEOUT_MS = 25 * 60 * 1000;
 const FILE_LOOKBACK_DAYS = 21; // この日数以内の採用分のうち、Ondine に無いものを起票する
 const MAX_FILE_PER_RUN = 6;
+// この Mac の対話用のフック（終了時の試験・引き継ぎメモの続きを促す等）を無人実行では動かさない。
+// 2026-12-13 の初回は、判定が4分で終わった後、フックに促されて無関係な作業を9分続けた
+const CLAUDE_SETTINGS = JSON.stringify({ disableAllHooks: true });
 const GMAIL = ['mcp__claude_ai_Gmail__search_threads', 'mcp__claude_ai_Gmail__get_thread'];
 
 const jstDate = (now = new Date()) => new Date(now.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
@@ -216,7 +219,7 @@ function runTask(task, today) {
   const beforeStatus = statusRows();
   log(`▶ ${task} を開始`);
   const bin = process.env.CLAUDE_BIN || path.join(process.env.HOME, '.local/bin/claude');
-  const r = spawnSync(bin, ['--print', '--permission-mode', 'dontAsk', '--allowedTools', allowedTools(task), '--', buildPrompt(task, before, today)], {
+  const r = spawnSync(bin, ['--print', '--settings', CLAUDE_SETTINGS, '--permission-mode', 'dontAsk', '--allowedTools', allowedTools(task), '--', buildPrompt(task, before, today)], {
     cwd: ROOT, encoding: 'utf8', timeout: CLAUDE_TIMEOUT_MS, killSignal: 'SIGKILL', maxBuffer: 64e6, stdio: ['ignore', 'pipe', 'pipe'],
   });
   const out = `${r.stdout || ''}\n${r.stderr || ''}`.trim();

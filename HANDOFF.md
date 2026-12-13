@@ -20,15 +20,12 @@ status: in_progress
 - 話題店の残り PR の中身（クヴェレの昇格・ディプント 名駅店・ココロザシ 名駅三丁目店）を取り込んだ。じん兵平は既に candidates にあるので足していない
 - 文書（ADR 0089・registry・CLAUDE.md・runbook・recovery・watchdog の対処文）を直した
 - 途中で見つけた別の不具合: トップの「話題の店」が転送ページ（lamian-2）を指し npm test が落ちていた → scripts/inject_store_links.js の repointStubHrefs で直した。全試験 2434 件合格
+- 12-13 夜: #896・#897 合流・ビルド成功。アプリ側の2タスクは enabled=false（控え .bak-20261213）。launchd com.nagoyabites.triage 登録済み。利用者の声は本番で1回成功（ed27ec9df9）。#883 は閉じた。中身を取り込んだ PR 7本は閉じた。~/nagoya-bites は main に早送り済み（控え .local-logs/backup-20261213-triage）。記憶も更新済み。lamian は #3611 に起票、#3135（SEO-156）は未実装なので todo に戻した
 
 ## 次にやること
-1. PR → 合流 → ビルド成功を確認
-2. アプリ側の登録（~/Library/Application Support/Claude/claude-code-sessions/fe251c1d…/7502307e…/scheduled-tasks.json）の nagoya-bites-seo-triage-daily と nagoya-bites-feedback-triage-daily を、控えを取って enabled=false に（アプリが閉じている間に）
-3. `bash scripts/install_triage_launchd.sh` → `launchctl kickstart gui/$(id -u)/com.nagoyabites.triage` で本番の形で1回実行 → ログ・main のコミット・Ondine への SEO-156 の起票を確認
-4. gh workflow run の feedback-watchdog・seo-triage-daily-watchdog・trending-scout-watchdog → #883・#878・#867 が閉じたか確認
-5. 中身を取り込んだ #872・#876・#880・#884・#886・#890・#892 を、理由を書いて閉じる（ブランチは残す）
-6. ~/nagoya-bites の未コミット差分のうち main に入ったものを、控えを取って片付ける（朝9時のジャーナルの取り込みと衝突させない）
-7. 記憶 desktop-scheduler-drops-catchup-runs.md を更新、lamian の2件の登録（食べログの URL と住所が食い違う）を Ondine に起票、#3609 を report・done
+1. 検索アドバイスの本番の実行が成功したか `~/nagoya-bites/.local-logs/triage-2026-12-13.log` で確認（失敗なら `launchctl kickstart gui/$(id -u)/com.nagoyabites.triage`。21:31 にも自動で動く）→ Ondine への起票も確認
+2. gh workflow run の feedback-watchdog・seo-triage-daily-watchdog → #878・#867 が閉じたか確認
+3. Ondine #3609 を report・done、この HANDOFF を done に
 
 ## 試したが駄目だったこと
 なし
