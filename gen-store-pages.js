@@ -473,8 +473,9 @@ function accessSummary(access) {
     // 徒歩15分超は「最寄り駅」として役に立たない情報なので、説明文ではエリア名に譲る
     // （店舗ページ本文には元のアクセス文をそのまま掲載しているので情報は失われない）
     if (parseInt(m[2], 10) > 15) return '';
-    // 「名鉄名古屋本線左京山」→「左京山」、「空港バス栄」→「栄」
-    const station = m[1].replace(/^.*(?:本線|線|バス|地下鉄|鉄道|ＪＲ|JR|名鉄|近鉄)/, '') || m[1];
+    // 「名鉄名古屋本線左京山」→「左京山」、「空港バス栄」→「栄」、「「伏見」」→「伏見」
+    // 半角｢｣（U+FF62/63）はデータ品質の問題を示す記号なので除去しない（buildStoreGlance 側で弾く）
+    const station = (m[1].replace(/^.*(?:本線|線|バス|地下鉄|鉄道|ＪＲ|JR|名鉄|近鉄)/, '') || m[1]).replace(/^[「「""']+|[」」""']+$/g, '');
     return `${station}駅から徒歩${m[2]}分`;
   }
   // 徒歩表記が無い店は先頭セグメントだけを短く使う
@@ -599,8 +600,16 @@ function buildDescription(s) {
   const usefulTags = ['個室', '貸切', '飲み放題', '食べ放題', '女子会', '接待', 'テラス'].filter(t => tags.includes(t));
   if (usefulTags.length) parts.push(usefulTags.slice(0, 2).join('・') + '対応');
 
-  // Part5: この店のポイントのひとこと（長い場合は文単位で切る）
-  if (point) parts.push(point.length > 60 ? point.split(/[。、]/)[0] : point);
+  // Part5: この店のポイントのひとこと（60字超は句点で区切り収まる文だけを使う。読点で切らない）
+  if (point) {
+    if (point.length <= 60) {
+      parts.push(point);
+    } else {
+      const sentences = point.split('。').filter(s => s.trim());
+      const first = sentences[0];
+      if (first && first.length <= 60) parts.push(first + '。');
+    }
+  }
 
   // Part6: 複数媒体を1ページで見比べられる価値（尺が余ったときだけ）
   const tail = '予約・地図・口コミを1ページで確認できます';

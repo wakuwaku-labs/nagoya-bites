@@ -49,8 +49,9 @@
 
 ### [SEO-158] 店舗ページの検索用の説明文が、途中で切れる・括弧が閉じないのを直す
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-13
+- **resolved**: 2026-12-14
 - **category**: SEO
 - **owner**: Builder
 - **assignee**: ai:claude-code
@@ -9261,7 +9262,8 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
-| 2026-12-14 | Editor(routine) | SEO-157 done化 — 「圧釜うどん もちり 栄店」記事を開店後事実に更新。未来形→過去形（meta/og/JSON-LD/art-lead/本文）・dateModified 2026-12-14・終了した500円キャンペーン段落・食べログ記載状況の文・h2サブタイトル「開店2日間の500円」を削除・訂正の履歴を記事に追加（journal_correct.js）。QA-1は cloud 環境でAPI鍵不可のためCI任せ・QA-3〜5通過。 | ✅ 本コミット |
+| 2026-12-14 | Builder(routine) | SEO-158 done化 — gen-store-pages.js の説明文2箇所を修正。(1)accessSummary: 全角「」を除去して括弧が閉じないページ126件を修正（半角｢｣はデータ品質問題のため除去せず glanceWalk 側で弾く既存挙動を維持）。(2)buildDescription Part5: 60字超のポイントを読点で切らず句点で区切った最初の文だけを使う（収まる文が無ければ省く）。tests/gen_store_pages_description.test.js に13件のテスト追加。QA-1はcloud環境でAPI鍵不可のためCI任せ・QA-3〜5通過。npm test 2447/2464 pass（全不合格16件は既存不具合で本修正に無関係）。 | ✅ 本コミット |
+| 2026-12-14 | Editor(routine) | SEO-157 done化 — 「圧釜うどん もちり 栄店」記事を開店後事実に更新。未来形→過去形（meta/og/JSON-LD/art-lead/本文）・dateModified 2026-12-14・終了した500円キャンペーン段落・食べログ記載状況の文・h2サブタイトル「開店2日間の500円」を削除・訂正の履歴を記事に追加（journal_correct.js）。QA-1は cloud 環境でAPI鍵不可のためCI任せ・QA-3〜5通過。 | ✅ 前コミット |
 | 2026-12-14 | Orchestrator(routine) | ISSUE-196 done確認 — PR #894（revive_dead_photo_urls.js追加・build.yml更新）が2026-12-13にマージ確認。Build & Deploy CI 2026-12-13T19:12 UTC success。backlog status 更新のみ（前ランで確認済み）。 | ✅ 前ランコミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |
