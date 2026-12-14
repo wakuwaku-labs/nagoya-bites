@@ -5650,6 +5650,36 @@
       "brand_reason": "却下（実装済み・コードで確認）。店舗ページには予約・地図（出せる店は電話も）を画面下に固定する帯が既にある（gen-store-pages.js の buildActionBar）。助言自身が8.3%を好調と認めており、使いにくさを示す事実が無い（制約10）",
       "category": null,
       "fingerprint": "719c799e519272fc"
+    },
+    {
+      "id": null,
+      "date": "2026-12-15",
+      "source": "line-daily",
+      "advice": "[レポート12-13] 「山本屋総本家 山本屋本店 違い」のKWを意識し、味噌煮込み特集の見出し・写真や店舗データをSNSでそのままシェアして流入を強化",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SNSでの発信は 09-14〜12-12 分に同旨を判定済み・違いの検索語は SEO-155 で実装済み、効果の比較は 12-28 以降）。写真をそのまま上げるのは規約違反になるものがある。SNS はリポジトリの外で運用し UTM で測る",
+      "category": null,
+      "fingerprint": "5434214f352295ed"
+    },
+    {
+      "id": null,
+      "date": "2026-12-15",
+      "source": "line-daily",
+      "advice": "[レポート12-13] 1訪問1.3ページ。features/ の各特集ページ下部の導線を見直し、店舗詳細や他のおすすめ特集へのリンクを増やす",
+      "verdict": "duplicate",
+      "brand_reason": "重複（特集末尾の関連特集は実装済み・検索フィルターへの導線は SEO-156 が ready）。12-01〜12-12 分と同じ場所・同じ目的",
+      "category": null,
+      "fingerprint": "2f2c6d643083866e"
+    },
+    {
+      "id": null,
+      "date": "2026-12-15",
+      "source": "line-daily",
+      "advice": "[レポート12-13] 予約クリック率2.7%で目安3%に迫る。店舗詳細モーダルの予約ボタンと日次記事の予約導線のテキスト・配置を調整",
+      "verdict": "rejected",
+      "brand_reason": "却下（実装済み・コードで確認）。モーダルの予約・電話・地図は画面下に固定済み（index.html の .m-sticky-cta）で、日次記事にも予約導線（cta_reserve）が入っている。111人中3回と目安3%の差は1回未満で、使いにくさの証拠にならない（制約10）",
+      "category": null,
+      "fingerprint": "9f68732dda4bf14d"
     }
   ]
 }
