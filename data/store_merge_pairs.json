@@ -1,7 +1,7 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 80,
-  "absorbedCount": 88,
+  "mergedCount": 83,
+  "absorbedCount": 92,
   "skippedCount": 1,
   "merged": [
     {
@@ -503,6 +503,30 @@
     },
     {
       "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "居酒屋 結う ゆう 金山駅前店",
+        "エリア": "金山",
+        "ホットペッパーID": "J003324866",
+        "placeId": "ChIJ_yKqJdxxA2ARll0lpDJW0SI",
+        "slug": "J003324866"
+      },
+      "absorbed": [
+        {
+          "店名": "結う ゆう 金山駅前店",
+          "エリア": "金山",
+          "ホットペッパーID": "J003581285",
+          "placeId": "",
+          "slug": "J003581285"
+        }
+      ],
+      "filledFields": [
+        "Instagram"
+      ]
+    },
+    {
+      "reasons": [
         "name_exact"
       ],
       "kept": {
@@ -522,6 +546,40 @@
         }
       ],
       "filledFields": []
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "傳DEN デンデン 金山駅前店",
+        "エリア": "金山・神宮前・熱田区",
+        "ホットペッパーID": "J004612495",
+        "placeId": "ChIJ8T0Mhh1xA2AR2FR2xX3h03o",
+        "slug": "J004612495"
+      },
+      "absorbed": [
+        {
+          "店名": "居酒屋 傳DEN 金山駅前店",
+          "エリア": "金山",
+          "ホットペッパーID": "J003324868",
+          "placeId": "",
+          "slug": "J003324868"
+        },
+        {
+          "店名": "傳DEN 金山駅前店",
+          "エリア": "金山",
+          "ホットペッパーID": "J003581252",
+          "placeId": "ChIJ8T0Mhh1xA2AR2FR2xX3h03o",
+          "slug": "J003581252"
+        }
+      ],
+      "filledFields": [
+        "Instagram",
+        "Instagram投稿URL",
+        "おすすめポイント",
+        "タグ"
+      ]
     },
     {
       "reasons": [
@@ -1264,6 +1322,28 @@
           "ホットペッパーID": "J004591503",
           "placeId": "ChIJnRXJZdBwA2ARAOIm4uhh9wU",
           "slug": "J004591503"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "カラオケ SCENE SAKAE 栄店",
+        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+        "ホットペッパーID": "J004745036",
+        "placeId": "",
+        "slug": "J004745036"
+      },
+      "absorbed": [
+        {
+          "店名": "SCENE SAKAE シーンサカエ 栄店",
+          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+          "ホットペッパーID": "J004745030",
+          "placeId": "",
+          "slug": "J004745030"
         }
       ],
       "filledFields": []

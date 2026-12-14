@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T07:23:59.402Z",
+  "generatedAt": "2026-12-14T08:08:55.547Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3624,
-    "pageViews": 5185,
-    "sessions": 4086,
+    "activeUsers": 3631,
+    "pageViews": 5195,
+    "sessions": 4093,
     "avgSessionDuration": 121.7,
-    "bounceRate": 0.28,
+    "bounceRate": 0.279,
     "pagesPerSession": 1.27
   },
   "dailyReference": {
@@ -269,10 +269,10 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3594,
+      "organic": 3601,
       "direct": 298,
       "social": 37,
-      "ai_assistant": 137,
+      "ai_assistant": 139,
       "referral": 46,
       "paid": 0,
       "other": 0
@@ -281,7 +281,7 @@
       "organic": 87.4,
       "direct": 7.2,
       "social": 0.9,
-      "ai_assistant": 3.3,
+      "ai_assistant": 3.4,
       "referral": 1.1,
       "paid": 0,
       "other": 0
@@ -291,17 +291,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1697
+      "sessions": 1702
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1034
+      "sessions": 1035
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 830
+      "sessions": 831
     },
     {
       "source": "(direct)",
@@ -316,7 +316,7 @@
     {
       "source": "openai",
       "medium": "organic",
-      "sessions": 59
+      "sessions": 61
     },
     {
       "source": "trend_today",
@@ -457,8 +457,8 @@
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 283,
-      "sessions": 277
+      "pageViews": 284,
+      "sessions": 278
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -1434,7 +1434,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3624,
+    "value": 3631,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
