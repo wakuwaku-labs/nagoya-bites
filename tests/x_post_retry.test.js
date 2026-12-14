@@ -136,4 +136,6 @@ test('workflow: 失敗したときだけ出し直しと知らせが動き、同�
   assert.match(y, /gh workflow run x-post-watchdog\.yml/);
   assert.match(y, /node scripts\/x_post_retry\.js/);
   assert.strictEqual((y.match(/group: x-post/g) || []).length, 2);
+  // 出し直しが失敗で終わっても、台帳の保存と知らせは動く
+  assert.strictEqual((y.split('node scripts/x_post_retry.js')[1].match(/if: \$\{\{ !cancelled\(\) \}\}/g) || []).length, 2);
 });

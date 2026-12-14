@@ -231,6 +231,7 @@ jobs:
         run: node scripts/x_post_retry.js
 
       - name: 台帳と心拍をコミット
+        if: ${{ !cancelled() }}   # 出し直しが失敗で終わっても記録と知らせは行う
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -250,6 +251,7 @@ jobs:
           exit 1
 
       - name: 見張りを起こす（届いていれば Issue が閉じる）
+        if: ${{ !cancelled() }}   # 出し直しが失敗で終わっても記録と知らせは行う
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run x-post-watchdog.yml --repo "$GITHUB_REPOSITORY" --ref main
