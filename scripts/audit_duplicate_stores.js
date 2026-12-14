@@ -124,14 +124,17 @@ function main() {
   //               ベースラインより増えたら --check で失敗
   const dd = dedupeStores(stores);
   const mergeable = dd.merged.length;
-  const skipped = dd.skipped;
+  // 1組ずつ確かめて別の店と判定した組（data/store_duplicate_reviewed.json）は、増加の判定に数えない
+  const skipped = dd.skipped.filter(x => !x.reviewed);
+  const reviewedDistinct = dd.skipped.length - skipped.length;
   const skippedByReason = {};
   for (const x of skipped) skippedByReason[x.reason] = (skippedByReason[x.reason] || 0) + 1;
   console.log(`統合器が今すぐ統合できる組（build 後は 0 のはず）: ${mergeable}組`);
   console.log(`同一と確認できず残している組: ${skipped.length}組 ${JSON.stringify(skippedByReason)}`);
+  console.log(`確かめて別の店と判定した組: ${reviewedDistinct}組（data/store_duplicate_reviewed.json）`);
 
   if (args.has('--report')) {
-    const report = { generated: new Date().toISOString(), mergeable, skipped, confirmed, uncertain };
+    const report = { generated: new Date().toISOString(), mergeable, skipped: dd.skipped, confirmed, uncertain };
     fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2), 'utf8');
     console.log(`\nレポートを保存: ${path.relative(ROOT, REPORT_PATH)}`);
   }
