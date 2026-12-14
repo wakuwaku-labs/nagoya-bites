@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-14",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄でもつ鍋、居酒屋おすすめ5選 忘年会もひとりの昼も｜おおやま・田しゅう・仁ほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 95,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 5日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 4件 (比較,予約,シーン,雰囲気) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 120字 +4",
+          "title 40字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "95点（自動公開ライン 100点）。主な不足: topicality -10 / recency -3 / writability -2",
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c2",
+      "title_draft": "栄駅直結でもつ鍋、博多もつ鍋おおやま 栄HAERA店をひとりでも",
+      "verdict": "HOLD",
+      "total": 73,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 10日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 3件 (席,雰囲気,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 58字 +2",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "栄の台湾もつ鍋、元祖台湾もつ鍋 仁 栄店はどんな店",
+      "verdict": "HOLD",
+      "total": 73,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 5日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 3件 (席,雰囲気,名物) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 49字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "栄の古民家風の居酒屋でもつ鍋、奥だや 栄店の個室と席",
+      "verdict": "HOLD",
+      "total": 62,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 5日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 33字（短すぎ）→ +0",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「個室」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "名古屋クリスマスマーケットの帰りに寄れる、栄の居酒屋おすすめ3選",
+      "verdict": "HOLD",
+      "total": 56,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 31日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 2件 (予約,雰囲気) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 48字 +2",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W51",
+    "slot": 0,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "95点（自動公開ライン 100点）。主な不足: topicality -10 / recency -3 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "栄でもつ鍋、居酒屋おすすめ5選 忘年会もひとりの昼も｜おおやま・田しゅう・仁ほか",
+      "lead_draft": "寒い日は、湯気の立つもつ鍋が恋しくなりますよね。栄駅から歩いて5分までの店を5つ集めました。博多の味噌味、ワインに合わせる白いスープ、辛いひき肉ののった台湾もつ鍋まで、味はさまざまです。席の様子やたばこ、年末年始の休みも一緒に書いています。",
+      "angle": "栄駅から徒歩5分以内のもつ鍋の店5つを、スープの違い（博多の味噌・牛骨の白いスープ・にんにく無しも選べる醤油・台湾もつ鍋）と席の雰囲気で比較し、昼のひとり・デート・忘年会のどのシーンに合うか、1人の予算の目安、予約のしかた、たばこ、年末年始の休みまで選び方として示す",
+      "main_store": {
+        "name": "博多もつ鍋おおやま 栄HAERA店",
+        "id": "J004612406",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "好きな鍋ランキング（ウェザーニュース）",
+          "url": "https://weathernews.jp/news/202612/040101/",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "栄HAERA店 年末年始の営業について（博多もつ鍋おおやま 公式）",
+          "url": "https://www.motu-ooyama.com/news/6718/",
+          "date": "2026-12-04",
+          "kind": "公式発表"
+        },
+        {
+          "label": "名古屋クリスマスマーケット2026（東海テレビ）",
+          "url": "https://www.tokai-tv.com/xmasmarket/"
+        },
+        {
+          "label": "名古屋クリスマスマーケット2026、12月4日から栄で開催（ベストカレンダー）",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "名古屋ハエラに「博多もつ鍋おおやま」オープン（Fashion Press）",
+          "url": "https://www.fashion-press.net/news/147018",
+          "date": "2026-06-03"
+        },
+        {
+          "label": "元祖台湾もつ鍋 仁 栄店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001213396/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "もつ鍋 田しゅう 名古屋店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001231299/",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "奥だや 栄店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ001018778/",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "もつ鍋dining もつとぶどう コース（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004422252/course/",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "栄駅直結でもつ鍋、博多もつ鍋おおやま 栄HAERA店をひとりでも",
+      "lead_draft": "6月に開いた商業施設ハエラの地下2階に、博多のもつ鍋の店があります。ひとりでも一人前から頼めて、昼は定食もあります。",
+      "angle": "栄HAERAのもつ鍋店1軒を、看板の味噌味・108席の雰囲気・ひとりの昼に合うかで紹介する",
+      "main_store": {
+        "name": "博多もつ鍋おおやま 栄HAERA店",
+        "id": "J004612406",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "博多もつ鍋おおやま 栄HAERA店（公式）",
+          "url": "https://www.motu-ooyama.com/shop/sakaehaera/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "Fashion Press",
+          "url": "https://www.fashion-press.net/news/147018",
+          "date": "2026-06-03"
+        },
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ004612406/",
+          "date": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "today_one",
+      "title_draft": "栄の台湾もつ鍋、元祖台湾もつ鍋 仁 栄店はどんな店",
+      "lead_draft": "辛いひき肉がたっぷりのったもつ鍋を出す、栄の22席の店です。鍋ができるまで店の人が作ってくれます。",
+      "angle": "台湾もつ鍋という名古屋らしい辛い鍋を出す1軒を、名物と席の雰囲気で紹介する",
+      "main_store": {
+        "name": "元祖台湾もつ鍋 仁 栄店",
+        "id": "J001213396",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ001213396/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "ホットペッパーグルメ コース",
+          "url": "https://www.hotpepper.jp/strJ001213396/course/",
+          "date": "2026-10-26"
+        },
+        {
+          "label": "ウェザーニュース",
+          "url": "https://weathernews.jp/news/202612/040101/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋クリスマスマーケットの帰りに寄れる、栄の居酒屋おすすめ3選",
+      "lead_draft": "久屋大通公園のクリスマスマーケットは12月25日まで。帰りに寄れる、栄の居酒屋を3つ集めました。",
+      "angle": "久屋大通公園から歩いてすぐの店を、予約のしやすさと雰囲気で並べる",
+      "main_store": {
+        "name": "もつ鍋dining もつとぶどう",
+        "id": "J004422252",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "東海テレビ",
+          "url": "https://www.tokai-tv.com/xmasmarket/"
+        },
+        {
+          "label": "ベストカレンダー",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ004422252/",
+          "date": "2026-06-05"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "today_one",
+      "title_draft": "栄の古民家風の居酒屋でもつ鍋、奥だや 栄店の個室と席",
+      "lead_draft": "栄駅から歩いて3分、古民家のような店内でもつ鍋を囲める居酒屋です。",
+      "angle": "掘りごたつと襖の個室のある1軒を、少人数の集まりに合うかで紹介する",
+      "main_store": {
+        "name": "奥だや 栄店",
+        "id": "J001018778",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ001018778/",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "ホットペッパーグルメ コース",
+          "url": "https://www.hotpepper.jp/strJ001018778/course/",
+          "date": "2026-02-05"
+        },
+        {
+          "label": "ウェザーニュース",
+          "url": "https://weathernews.jp/news/202612/040101/",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  ]
+}

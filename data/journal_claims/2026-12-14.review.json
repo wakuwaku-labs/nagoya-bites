@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-14",
+  "slug": "2026-12-14-sakae-motsunabe-izakaya-5",
+  "recorded_at": "2026-12-14T00:22:45.597Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "a502942fa3dc50bb",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.motu-ooyama.com/news/6718/",
+      "lines": 1
+    },
+    {
+      "id": "E2",
+      "url": "https://www.motu-ooyama.com/shop/sakaehaera/",
+      "lines": 13
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ004612406/",
+      "lines": 14
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ004612406/lunch/",
+      "lines": 6
+    },
+    {
+      "id": "E5",
+      "url": "https://www.fashion-press.net/news/147018",
+      "lines": 6
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ004422252/",
+      "lines": 9
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ004422252/course/",
+      "lines": 10
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ001018778/",
+      "lines": 11
+    },
+    {
+      "id": "E9",
+      "url": "https://www.hotpepper.jp/strJ001018778/course/",
+      "lines": 11
+    },
+    {
+      "id": "E10",
+      "url": "https://www.hotpepper.jp/strJ001231299/",
+      "lines": 11
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 16,
+  "findings": [
+    {
+      "sentence": "行く前のひとこと: 昼のもつ鍋定食は2,068円です。",
+      "kind": "number_mismatch",
+      "quote": "ランチタイムには、1人でも頼みやすい「もつ鍋定食」を1680円から提供予定。",
+      "reason": "抜粋のもつ鍋定食は開店前の予定で1680円から。記事は2,068円と書いており金額が違う",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

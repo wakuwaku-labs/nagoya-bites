@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-14",
+  "slug": "2026-12-14-sakae-motsunabe-izakaya-5",
+  "recorded_at": "2026-12-14T00:23:05.961Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "行く前のひとこと: 昼のもつ鍋定食は2,068円です。 ／ 抜粋のもつ鍋定食は開店前の予定で1680円から。記事は2,068円と書いており金額が違う"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "12月25日までは、久屋大通公園で「名古屋クリスマスマーケット」も開かれています（ ベストカレンダー ）。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "予約カレンダーでは、12月24日と1月1日、2日が休みの印です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 46,
+        "verified": 43,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 1,
+        "paired": 6,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "95点（自動公開ライン 100点）。主な不足: topicality -10 / recency -3 / writability -2。X・Instagramの話題の投稿は見つからず0件。本文の事実23件は出典の文字と機械で照合済み。写真は各店のホットペッパー掲載の鍋の写真3枚を目視済み（代表写真とは別の画像のため帰属の機械照合は警告）。もつとぶどう・奥だやの年末年始の案内は見つからず、田しゅうの1月4日は休みの案内と予約カレンダーが食い違うため、いずれも店に確認と本文に明記。",
+  "sources": [
+    {
+      "url": "https://www.motu-ooyama.com/news/6718/",
+      "label": "栄HAERA店 年末年始の営業について（博多もつ鍋おおやま 公式）",
+      "type": "公式・その他",
+      "date": "2026-12-04",
+      "fetched_at": "2026-12-14T00:22:35.695Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1401,
+        "sha256": "32932199ea4949e76bbc57488f262abd1b3a781cf1a20743e00e5b159b32c391"
+      }
+    },
+    {
+      "url": "https://www.motu-ooyama.com/shop/sakaehaera/",
+      "label": "博多もつ鍋おおやま 栄HAERA店（公式）",
+      "type": "公式・その他",
+      "date": "12月14日確認",
+      "fetched_at": "2026-12-14T00:22:35.867Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 12327,
+        "sha256": "19b6b204ac9e848b36c22318fb08fcd47644602adcbb90276221acaedd3d8dac"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004612406/",
+      "label": "博多もつ鍋おおやま 栄HAERA店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-09-30",
+      "fetched_at": "2026-12-14T00:22:36.141Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8536,
+        "sha256": "6160a08ca426b9d2011630d8c44b6121abf958fdd9e87bfbf532e14c4c022d67"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004612406/lunch/",
+      "label": "おおやま 栄HAERA店 ランチ（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-09-30",
+      "fetched_at": "2026-12-14T00:22:36.318Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3282,
+        "sha256": "bd88d353b00bd18ee7f7d64ac2eea18b89b0fede6fd41f80e0bdef380e4bc847"
+      }
+    },
+    {
+      "url": "https://www.fashion-press.net/news/147018",
+      "label": "名古屋ハエラに「博多もつ鍋おおやま」オープン（Fashion Press）",
+      "type": "公式・その他",
+      "date": "2026-06-03",
+      "fetched_at": "2026-12-14T00:22:36.742Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5885,
+        "sha256": "d92c98ebbf3899f8a515117a8a2d7c475090bdf9d43b1fe5da4e96c9776a8eee"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004422252/",
+      "label": "もつ鍋dining もつとぶどう（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-06-05",
+      "fetched_at": "2026-12-14T00:22:36.894Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5576,
+        "sha256": "97c59bbc32314f3728bf6d4789cad85fa008f2c31c52f0d3254e033033359c56"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004422252/course/",
+      "label": "もつとぶどう コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-26",
+      "fetched_at": "2026-12-14T00:22:37.040Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2515,
+        "sha256": "de7729449e33612d2af2803ae1748fbb800eac5de885bce0e816b9e0c8f81f76"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001018778/",
+      "label": "奥だや 栄店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-10",
+      "fetched_at": "2026-12-14T00:22:37.257Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7138,
+        "sha256": "0ef48d5c24d0655dfd6ff4c41442cf28195483678bb5acd17f7d37df3f63bad3"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001018778/course/",
+      "label": "奥だや 栄店 コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-02-05",
+      "fetched_at": "2026-12-14T00:22:37.403Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2886,
+        "sha256": "09cb0b32dfc51cd0a0f6a53b6cfaae13d2f81608c2746d99c8624d716060b27d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001231299/",
+      "label": "もつ鍋 田しゅう 名古屋店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-12",
+      "fetched_at": "2026-12-14T00:22:37.669Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7072,
+        "sha256": "81e3885faa7042d1cabf09d8f664fa197fea2a27932c6e0d1109d101a26b45d5"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "行く前のひとこと: 昼のもつ鍋定食は2,068円です。",
+      "kind": "number_mismatch",
+      "quote": "ランチタイムには、1人でも頼みやすい「もつ鍋定食」を1680円から提供予定。",
+      "reason": "抜粋のもつ鍋定食は開店前の予定で1680円から。記事は2,068円と書いており金額が違う",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
