@@ -1,4 +1,4 @@
-status: in_progress
+status: done
 
 # 重複している店の記録を統合する（Ondine #3024）
 
@@ -13,7 +13,7 @@ build の重複統合が漏れた原因を直し、audit_duplicate_stores --chec
 - 追加: placeId が外れて二重に戻っていた組（傳DEN・結う）と店名変更で外れた組（SCENE SAKAE）を統合、特集 banquet のリンクと値を直した
 
 ## 次にやること
-PR 合流 → build.yml 確認 → report/done（Ondine #3024）
+なし（PR #907 合流・build.yml 成功・監査 exit 0）
 
 ## 試したが駄目だったこと
 作業フォルダで npm test を流すと node_modules が無く note の試験13件が落ちる（node_modules のある作業コピーでは 0 fail）
