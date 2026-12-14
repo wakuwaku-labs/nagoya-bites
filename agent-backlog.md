@@ -30,8 +30,9 @@
 
 ### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
+- **resolved**: 2026-12-14
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
@@ -66,8 +67,10 @@
 
 ### [ISSUE-196] 12月6日から失敗し続けている Build & Deploy を直し、店データの毎日の更新を再開する
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
+- **resolved**: 2026-12-13
+- **resolved_by**: 9d7ba99c55c193cff3309231e3216b1e5a8859af
 - **category**: ops
 - **owner**: Builder
 - **assignee**: ai:claude-code
@@ -78,6 +81,7 @@
 - **acceptance**: PR を合流したあとの Build & Deploy が緑になり、写真なしの店の割合が 3.1% 以下に戻る。別の店の写真が付いていないことを標本で確かめる。本体フォルダの未コミットの差分が消えている。
 - **ondine**: #3593
 - **cause**: 台帳が一度の 404 で写真を永久に外していた（12-06 の19件のうち9件は12-13時点で _480 が配信中）。scripts/revive_dead_photo_urls.js を追加
+- **結果（2026-12-13 Routine 確認）**: PR #894 が 2026-12-13 にマージ済み。Build & Deploy CI が 2026-12-13T19:12 UTC に success。tests/audit_empty_image_frames.test.js が 4/4 通過（写真なし率 3.1% 以下を確認）。git status クリーン。達成条件すべて満たす。
 
 ### [SEO-156] 特集・日次記事の下部に「他のシーンで店を探す」ボタンを置き、検索フィルターへ誘導する
 
@@ -9257,6 +9261,8 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-14 | Editor(routine) | SEO-157 done化 — 「圧釜うどん もちり 栄店」記事を開店後事実に更新。未来形→過去形（meta/og/JSON-LD/art-lead/本文）・dateModified 2026-12-14・終了した500円キャンペーン段落・食べログ記載状況の文・h2サブタイトル「開店2日間の500円」を削除・訂正の履歴を記事に追加（journal_correct.js）。QA-1は cloud 環境でAPI鍵不可のためCI任せ・QA-3〜5通過。 | ✅ 本コミット |
+| 2026-12-14 | Orchestrator(routine) | ISSUE-196 done確認 — PR #894（revive_dead_photo_urls.js追加・build.yml更新）が2026-12-13にマージ確認。Build & Deploy CI 2026-12-13T19:12 UTC success。backlog status 更新のみ（前ランで確認済み）。 | ✅ 前ランコミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |
 | 2026-12-04 | Orchestrator(routine) | 安全タスク調査 — ready 全11件を精査した結果、実装可能な安全タスクはゼロ。全件がオーナー操作必須/API鍵不可/制約8該当/サブタスク待ちのためブロック。ISSUE-151 owner を 片桐←Strategist に更新（唯一 片桐← prefix 未設定だったもの）。 | ⚠️ ISSUE-151 owner変更のみ |
