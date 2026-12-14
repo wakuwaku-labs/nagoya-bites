@@ -1,21 +1,21 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-14T01:01:18.145Z",
+  "generatedAt": "2026-12-14T07:24:04.636Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 4067,
+  "total_sessions": 4112,
   "engines": [
     {
       "key": "google",
       "label": "Google",
-      "sessions": 1684,
-      "pct": 41.4,
+      "sessions": 1698,
+      "pct": 41.3,
       "sources": [
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1683
+          "sessions": 1697
         },
         {
           "source": "search.google.com",
@@ -27,13 +27,13 @@
     {
       "key": "bing",
       "label": "Bing",
-      "sessions": 1025,
+      "sessions": 1038,
       "pct": 25.2,
       "sources": [
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 1021
+          "sessions": 1034
         },
         {
           "source": "cn.bing.com",
@@ -45,13 +45,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 822,
-      "pct": 20.2,
+      "sessions": 834,
+      "pct": 20.3,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 818
+          "sessions": 830
         },
         {
           "source": "hk.search.yahoo.com",
@@ -73,13 +73,13 @@
     {
       "key": "direct",
       "label": "直接/不明",
-      "sessions": 262,
-      "pct": 6.4,
+      "sessions": 268,
+      "pct": 6.5,
       "sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 255
+          "sessions": 261
         },
         {
           "source": "(not set)",
@@ -92,7 +92,7 @@
       "key": "ai_assistant",
       "label": "生成AI（ChatGPT/Perplexity/Claude/Gemini/Copilot）",
       "sessions": 137,
-      "pct": 3.4,
+      "pct": 3.3,
       "sources": [
         {
           "source": "chatgpt.com",
@@ -112,12 +112,7 @@
         {
           "source": "openai",
           "medium": "(not set)",
-          "sessions": 5
-        },
-        {
-          "source": "openai",
-          "medium": "",
-          "sessions": 1
+          "sessions": 6
         },
         {
           "source": "perplexity",
@@ -133,14 +128,14 @@
       "pct": 1.9,
       "sources": [
         {
+          "source": "trend_today",
+          "medium": "(not set)",
+          "sessions": 27
+        },
+        {
           "source": "service.smt.docomo.ne.jp",
           "medium": "referral",
           "sessions": 26
-        },
-        {
-          "source": "trend_today",
-          "medium": "(not set)",
-          "sessions": 25
         },
         {
           "source": "ecosia.org",
@@ -160,11 +155,6 @@
         {
           "source": "search.portal.auone.jp",
           "medium": "referral",
-          "sessions": 2
-        },
-        {
-          "source": "trend_today",
-          "medium": "",
           "sessions": 2
         },
         {
@@ -242,25 +232,25 @@
     }
   ],
   "search_only": {
-    "total": 3690,
+    "total": 3729,
     "share": [
       {
         "key": "google",
         "label": "Google",
-        "sessions": 1684,
-        "pct_of_search": 45.6
+        "sessions": 1698,
+        "pct_of_search": 45.5
       },
       {
         "key": "bing",
         "label": "Bing",
-        "sessions": 1025,
+        "sessions": 1038,
         "pct_of_search": 27.8
       },
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 822,
-        "pct_of_search": 22.3
+        "sessions": 834,
+        "pct_of_search": 22.4
       },
       {
         "key": "ai_assistant",
@@ -293,7 +283,7 @@
   "blind_spots": [
     {
       "issue": "gsc_only_covers_google",
-      "detail": "GSC が見えるのは Google の 1684 セッションのみ。Bing(1025) + 生成AI(137) の 1162 セッションは既存の改善ループの外側にある。",
+      "detail": "GSC が見えるのは Google の 1698 セッションのみ。Bing(1038) + 生成AI(137) の 1175 セッションは既存の改善ループの外側にある。",
       "action": "Bing Webmaster Tools の登録（要オーナー操作）と IndexNow 送信の有効化、AI引用面は llms.txt の維持で対応する"
     }
   ],
