@@ -938,21 +938,21 @@
    "next_due": "2027-02-27"
   },
   "features/nagoya-yakitori.html": {
-   "last_checked": "2026-11-30",
-   "last_checked_at": "2026-11-30T02:39:05.151Z",
+   "last_checked": "2026-12-14",
+   "last_checked_at": "2026-12-14T09:30:37.092Z",
    "outcome": "no_sources",
    "reason": "due",
    "basis": "machine",
-   "facts": 17,
+   "facts": 20,
    "verified": 0,
-   "unverifiable": 17,
+   "unverifiable": 20,
    "mismatch": 0,
    "sources": {
     "ok": 0,
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-14"
+   "next_due": "2026-12-28"
   },
   "journal/2026-08-04-sakae-leesar-coffee.html": {
    "last_checked": "2026-11-30",
@@ -1321,23 +1321,57 @@
    },
    "findings": [],
    "next_due": "2027-03-11"
+  },
+  "features/nagoya-izakaya.html": {
+   "last_checked": "2026-12-14",
+   "last_checked_at": "2026-12-14T09:30:37.092Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 21,
+   "verified": 0,
+   "unverifiable": 21,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-28"
+  },
+  "features/nagoya-ramen.html": {
+   "last_checked": "2026-12-14",
+   "last_checked_at": "2026-12-14T09:30:37.092Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 13,
+   "verified": 0,
+   "unverifiable": 13,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-28"
   }
  },
  "summary": {
-  "overdue": 166,
+  "overdue": 164,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 166,
-  "oldest_overdue_legacy_days": 220,
-  "due_total": 169,
+  "overdue_legacy": 164,
+  "oldest_overdue_legacy_days": 221,
+  "due_total": 167,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-13",
-  "at": "2026-12-13T09:05:27.814Z",
+  "date": "2026-12-14",
+  "at": "2026-12-14T09:30:37.092Z",
   "mode": "record",
-  "due": 169,
+  "due": 167,
   "processed": 3,
   "alerts": 0,
   "applied": 0
