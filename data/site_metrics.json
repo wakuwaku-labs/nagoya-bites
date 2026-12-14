@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T15:28:59.258Z",
+  "generatedAt": "2026-12-14T19:13:46.956Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3619,
-    "pageViews": 5154,
-    "sessions": 4072,
-    "avgSessionDuration": 119.6,
-    "bounceRate": 0.281,
+    "activeUsers": 3649,
+    "pageViews": 5194,
+    "sessions": 4099,
+    "avgSessionDuration": 119.4,
+    "bounceRate": 0.282,
     "pagesPerSession": 1.27
   },
   "dailyReference": {
@@ -274,19 +274,19 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3580,
-      "direct": 301,
-      "social": 35,
-      "ai_assistant": 138,
+      "organic": 3605,
+      "direct": 306,
+      "social": 36,
+      "ai_assistant": 144,
       "referral": 43,
       "paid": 0,
       "other": 0
     },
     "pct": {
-      "organic": 87.4,
-      "direct": 7.3,
+      "organic": 87.2,
+      "direct": 7.4,
       "social": 0.9,
-      "ai_assistant": 3.4,
+      "ai_assistant": 3.5,
       "referral": 1,
       "paid": 0,
       "other": 0
@@ -296,32 +296,32 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1686
+      "sessions": 1701
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1041
+      "sessions": 1044
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 822
+      "sessions": 829
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 262
+      "sessions": 265
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 65
+      "sessions": 70
     },
     {
       "source": "openai",
       "medium": "organic",
-      "sessions": 61
+      "sessions": 62
     },
     {
       "source": "trend_today",
@@ -341,17 +341,17 @@
     {
       "source": "note",
       "medium": "social",
-      "sessions": 15
+      "sessions": 16
+    },
+    {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 12
     },
     {
       "source": "ecosia.org",
       "medium": "organic",
       "sessions": 11
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 10
     },
     {
       "source": "x",
@@ -447,13 +447,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 407,
-      "sessions": 372
+      "pageViews": 409,
+      "sessions": 374
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 283,
-      "sessions": 276
+      "pageViews": 284,
+      "sessions": 279
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -462,8 +462,8 @@
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 109,
-      "sessions": 107
+      "pageViews": 112,
+      "sessions": 109
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -472,16 +472,16 @@
     }
   ],
   "cta": {
-    "outboundClicks": 441,
-    "ctaClickRate": 10.8,
+    "outboundClicks": 445,
+    "ctaClickRate": 10.9,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 204
+        "clicks": 206
       },
       {
         "domain": "www.google.com",
-        "clicks": 112
+        "clicks": 114
       },
       {
         "domain": "tabelog.com",
@@ -542,17 +542,17 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 340,
-      "direct": 50,
+      "organic": 341,
+      "direct": 52,
       "social": 9,
-      "ai_assistant": 39,
+      "ai_assistant": 40,
       "referral": 3,
       "paid": 0,
       "other": 0
     },
     "ctaClickRate_organic": 9.5,
-    "ctaClickRate_direct": 16.6,
-    "ctaClickRate_social": 25.7,
+    "ctaClickRate_direct": 17,
+    "ctaClickRate_social": 25,
     "byPage": [
       {
         "path": "/stores/J004090251.html",
@@ -667,11 +667,11 @@
         "clicks": 3
       },
       {
-        "path": "/stores/J004445406.html",
+        "path": "/stores/J004402326.html",
         "clicks": 3
       },
       {
-        "path": "/stores/J004470757.html",
+        "path": "/stores/J004445406.html",
         "clicks": 3
       }
     ],
@@ -797,6 +797,11 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J004402326.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J004698938.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
@@ -888,11 +893,6 @@
       },
       {
         "path": "/stores/J004090514.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J004402326.html",
         "domain": "www.hotpepper.jp",
         "clicks": 2
       },
@@ -1172,7 +1172,7 @@
         "clicks": 1
       },
       {
-        "path": "/stores/J000954776.html",
+        "path": "/stores/J000934941.html",
         "domain": "www.google.com",
         "clicks": 1
       }
@@ -1227,6 +1227,10 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J004402326.html",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J004698938.html",
         "clicks": 3
       },
@@ -1272,10 +1276,6 @@
       },
       {
         "path": "/stores/J004090514.html",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J004402326.html",
         "clicks": 2
       },
       {
@@ -1403,20 +1403,20 @@
         "clicks": 1
       }
     ],
-    "reservationClicks": 147,
+    "reservationClicks": 148,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 58,
-      "reservationOutbound": 59,
-      "naiveSum": 117,
-      "deduped": 59,
-      "overlap": 58,
+      "ctaEvents": 60,
+      "reservationOutbound": 61,
+      "naiveSum": 121,
+      "deduped": 61,
+      "overlap": 60,
       "bySite": [
         {
           "site": "hotpepper.jp",
-          "cta": 51,
-          "outbound": 52,
-          "deduped": 52
+          "cta": 53,
+          "outbound": 54,
+          "deduped": 54
         },
         {
           "site": "tabelog.com",
@@ -1429,7 +1429,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3619,
+    "value": 3649,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
