@@ -115,6 +115,8 @@ jobs:
     concurrency:
       group: x-post
       cancel-in-progress: false
+    outputs:
+      exit: ${{ steps.post.outputs.exit }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -182,3 +184,72 @@ jobs:
         run: |
           echo "::error::X に送れませんでした。理由はこの実行の Summary と data/x_post_health.json を見てください"
           exit 1
+
+  # 送れなかったら、夜の見張りを待たずにすぐ見張りを起こして知らせる（Ondine #3697）
+  notify:
+    needs: post
+    if: ${{ !cancelled() && needs.post.outputs.exit != '' && needs.post.outputs.exit != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: 見張りを起こす
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run x-post-watchdog.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+  # 利用上限（残高・上限額・回数）で失敗した日は、同じ日のうちに出し直す（data/x_post_policy.json の retry）。
+  # 上限が戻っていなければ X が断るだけで投稿は出ない。対象外の失敗ならすぐ終わる
+  retry:
+    needs: post
+    if: ${{ !cancelled() && needs.post.outputs.exit != '' && needs.post.outputs.exit != '0' && github.event.inputs.force_live != 'true' && github.event.inputs.extra_long != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    permissions:
+      contents: write
+      actions: write
+    concurrency:
+      group: x-post
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 上限が戻るのを待って出し直す
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: node scripts/x_post_retry.js
+
+      - name: 台帳と心拍をコミット
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/x_post_log.json data/x_post_health.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "台帳と心拍に変更なし"
+            exit 0
+          fi
+          git commit -m "chore: X 自動投稿の台帳を更新（出し直し） [skip actions]"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "push 失敗（試行 ${i}/5）。$((i * 5))秒待って再試行します"
+            sleep $((i * 5))
+          done
+          echo "::error::台帳を push できませんでした"
+          exit 1
+
+      - name: 見張りを起こす（届いていれば Issue が閉じる）
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run x-post-watchdog.yml --repo "$GITHUB_REPOSITORY" --ref main

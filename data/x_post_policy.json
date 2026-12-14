@@ -166,6 +166,12 @@
     "imageOnOddDays": true,
     "help": "【2026-11-13 停止・docs/decisions/0062】本人「文字ばかりで見にくく興味を引かない・数字も上がらない」により、代わりに storePhoto（店の実物写真）を使う。X の投稿に自前の画像カード（記事の題・要点・地名とサイトのロゴだけ。他社の写真・og:image は使わない）を付ける実験（競合は画像つきが伸びた・SNS分析ツールの候補 competitor-format:media=image）。enabled=false で全部やめる（画像カードを作らず、付けない）。followPlan=true のとき、SNS分析ツールの週の予定の枠に format.media（image か none）があればそれに従い、無ければ日付の偶奇で交互（imageOnOddDays=true なら奇数日に付ける）。カードは Mac 側（scripts/make_x_image_card.js・run_journal_local.sh）で assets/x-cards/<date>.png に作り、付けた・付けなかったは data/x_post_cards/<date>.json と台帳（media・media_reason）に残す。画像の上げに失敗したら画像なしで投稿を続ける。URL は本文に残す（判断記録 0055）。since（YYYY-MM-DD）を足すとその日以降だけ"
   },
+  "retry": {
+    "enabled": true,
+    "times": ["19:30", "21:00", "22:45"],
+    "errorClasses": ["payment", "rate"],
+    "help": "Ondine #3697（事業責任者の施策 #23・docs/decisions/0091）。当日の投稿が利用上限（payment＝残高切れ・月の上限額／rate＝回数の上限）で失敗したとき、同じ日の times（JST）にもう一度送る。届いた時点で終わり（出る投稿は1回だけ）。その日にほかの投稿が1本でも出ていれば送らない（1日の本数は増やさない）。日付が変わった分は出し直さない（翌日に出すと2本になるため）。送るのは scripts/x_post_retry.js、記録は台帳の failures・retry と data/x_post_days.json。止めるときは enabled を false にする1行だけ"
+  },
   "maxWeightedLength": 280,
   "duplicateWindowDays": 30,
   "livePage": {

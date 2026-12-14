@@ -1,0 +1,82 @@
+{
+  "_comment": "X に投稿できた日と、その日の表示回数（scripts/x_post_days.js が x-metrics.yml の中で毎日書く）。late・failed はその日に出なかった日",
+  "since": "2026-12-01",
+  "summary": {
+    "days": 13,
+    "success_days": 8,
+    "recovered_days": 0,
+    "missed_days": 5,
+    "impressions_avg_success_days": 53.7,
+    "success_days_without_impressions": 1
+  },
+  "days": [
+    {
+      "date": "2026-12-01",
+      "outcome": "posted",
+      "impressions": 57
+    },
+    {
+      "date": "2026-12-02",
+      "outcome": "posted",
+      "impressions": 68
+    },
+    {
+      "date": "2026-12-04",
+      "outcome": "posted",
+      "impressions": 56
+    },
+    {
+      "date": "2026-12-05",
+      "outcome": "posted",
+      "impressions": 17
+    },
+    {
+      "date": "2026-12-06",
+      "outcome": "posted",
+      "impressions": 92
+    },
+    {
+      "date": "2026-12-07",
+      "outcome": "posted",
+      "impressions": 40
+    },
+    {
+      "date": "2026-12-08",
+      "outcome": "late",
+      "impressions": null
+    },
+    {
+      "date": "2026-12-09",
+      "outcome": "late",
+      "impressions": null
+    },
+    {
+      "date": "2026-12-10",
+      "outcome": "posted",
+      "impressions": 46
+    },
+    {
+      "date": "2026-12-11",
+      "outcome": "failed",
+      "error_class": "payment",
+      "impressions": null
+    },
+    {
+      "date": "2026-12-12",
+      "outcome": "failed",
+      "error_class": "payment",
+      "impressions": null
+    },
+    {
+      "date": "2026-12-13",
+      "outcome": "failed",
+      "error_class": "payment",
+      "impressions": null
+    },
+    {
+      "date": "2026-12-14",
+      "outcome": "posted",
+      "impressions": null
+    }
+  ]
+}

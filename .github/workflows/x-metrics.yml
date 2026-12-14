@@ -63,7 +63,9 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/x_metrics.json 2>/dev/null || true
+          # 投稿できた日と、その日の表示回数を分けて記録する（Ondine #3697）。失敗しても数字の保存は止めない
+          node scripts/x_post_days.js --write || echo "::warning::data/x_post_days.json を作れませんでした"
+          git add data/x_metrics.json data/x_post_days.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "変更なし"
             exit 0

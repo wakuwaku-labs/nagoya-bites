@@ -89,7 +89,7 @@ function draftUnused(policy, log, liveSince) {
 const FIX = {
   auth: '鍵（X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_TOKEN_SECRET）が無いか無効です。X の開発者画面で Access Token を作り直し、GitHub の Settings → Secrets and variables → Actions で4つを登録し直してください（docs/x-api-setup.md）。',
   forbidden: 'アプリの権限が足りません。X の開発者画面で User authentication settings の権限を「Read and write」にし、Access Token を作り直して GitHub Secrets を更新してください（権限を変えたあとは古いトークンでは投稿できません）。',
-  payment: 'X API の残高切れか、上限額に達しています。X の開発者画面の Billing で残高と上限（Spending limit）を確かめてください。',
+  payment: 'X API の残高切れか、上限額に達しています。X の開発者画面の Billing で残高と上限（Spending limit）を確かめてください。失敗した当日のうちに直せば、19:30・21:00・22:45（JST）の回が自動で出し直します。日付が変わった分は出し直しません（1日1本のため）。',
 };
 
 function issueBody(r) {

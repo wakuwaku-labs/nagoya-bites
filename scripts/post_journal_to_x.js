@@ -189,7 +189,7 @@ function topicExpOf(built) {
 }
 
 /** 結果を台帳・心拍に書く（live のときだけ呼ぶ）。 */
-function record(root, { date, entry, result, reason, text, textMode, draftReason, tweetId, errorClass, status, thread, experiment, plan, media, topicExp, longPost, extraLong }) {
+function record(root, { date, entry, result, reason, text, textMode, draftReason, tweetId, errorClass, status, thread, experiment, plan, media, topicExp, longPost, extraLong, retry }) {
   const now = new Date().toISOString();
   if (status) {
     const log = X.readLog(root);
@@ -205,6 +205,7 @@ function record(root, { date, entry, result, reason, text, textMode, draftReason
       ...(thread ? { thread } : {}),
       ...(longPost ? { long_post: longPost } : {}),
       ...(extraLong ? { extra_long: true } : {}),
+      ...(retry ? { retry: true } : {}),
       ...(experiment ? { experiment: experiment.experiment, url_variant: experiment.url_variant } : {}),
       ...(media ? { media: media.variant, media_reason: media.reason, ...(media.id ? { media_id: media.id } : {}) } : {}),
       ...(topicExp && topicExp.experiment_id ? { topic_experiment: topicExp.experiment_id, ...(experiment ? {} : { experiment: topicExp.experiment_id }) } : {}),
@@ -213,6 +214,13 @@ function record(root, { date, entry, result, reason, text, textMode, draftReason
       ...(plan && typeof plan.followed === 'boolean' ? { plan_followed: plan.followed } : {}),
     };
     // 同じ記事の未完了の行（failed・blocked）は最新の1行に置き換える（台帳が失敗で膨らまないように）
+    // ただし置き換える前の失敗は failures に残す（出し直して届いた日も、失敗があったことを後から数えられるように）
+    const before = log.posts.filter((p) => p.slug === entry.slug && (p.status === 'failed' || p.status === 'blocked'));
+    const failures = before.flatMap((p) => [
+      ...(p.failures || []),
+      { attempted_at: p.attempted_at, ...(p.error_class ? { error_class: p.error_class } : {}), ...(p.reason ? { reason: String(p.reason).slice(0, 200) } : {}) },
+    ]).slice(-6);
+    if (failures.length) row.failures = failures;
     log.posts = log.posts.filter((p) => !(p.slug === entry.slug && (p.status === 'failed' || p.status === 'blocked')));
     log.posts.push(row);
     log.posts = log.posts.slice(-400);
@@ -235,6 +243,8 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
   const mode = effectiveMode(policy.mode, args);
   const date = args.date || todayJst(now);
   const out = { date, mode, policyMode: policy.mode };
+  // 出し直し（scripts/x_post_retry.js）の回は台帳の行に retry: true を付ける
+  const rec = (r, o) => record(r, { ...o, retry: !!args.retry });
   out.credentials = credentialStatus(env);
   out.credentialShapes = {};
   for (const n of CREDENTIAL_NAMES) if (!['set', 'empty'].includes(out.credentials[n])) out.credentialShapes[n] = credentialShape(env[n]);
@@ -257,7 +267,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
 
   const articlePath = path.join(root, 'journal', `${entry.slug}.html`);
   if (!fs.existsSync(articlePath)) {
-    if (mode === 'live') record(root, { date, entry, result: 'failed', reason: 'article_html_missing' });
+    if (mode === 'live') rec(root, { date, entry, result: 'failed', reason: 'article_html_missing' });
     return { ...out, result: 'failed', reason: 'article_html_missing', exitCode: 1 };
   }
   const articleHtml = fs.readFileSync(articlePath, 'utf8');
@@ -285,11 +295,11 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
   if (!built) {
     // 最後の候補（題名だけの定型）が落ちた理由を書く
     const last = rejected[rejected.length - 1] || { reason: 'no_candidate' };
-    if (mode === 'live') record(root, { date, entry, result: 'blocked', reason: last.reason, text: last.text, status: 'blocked' });
+    if (mode === 'live') rec(root, { date, entry, result: 'blocked', reason: last.reason, text: last.text, status: 'blocked' });
     return { ...out, result: 'blocked', reason: last.reason, ...(last.text ? { text: last.text } : {}), exitCode: 1 };
   }
   if (args.extraLong && !X.longPostText(built, policy)) {
-    if (mode === 'live') record(root, { date, entry, result: 'blocked', reason: 'extra_long_not_available', text: built.text, status: 'blocked', extraLong: true });
+    if (mode === 'live') rec(root, { date, entry, result: 'blocked', reason: 'extra_long_not_available', text: built.text, status: 'blocked', extraLong: true });
     return { ...out, result: 'blocked', reason: 'extra_long_not_available', exitCode: 1 };
   }
   if (args.extraLong) {
@@ -315,7 +325,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
     out.livePage = { ok: live.ok, status: live.status, attempts: live.attempts };
     if (!live.ok) {
       // 次の起動でやり直す。失敗としては扱わない（見張り役が猶予の後で判断する）
-      if (mode === 'live') record(root, { date, entry, result: 'page_not_live', reason: `http_${live.status}` });
+      if (mode === 'live') rec(root, { date, entry, result: 'page_not_live', reason: `http_${live.status}` });
       return { ...out, result: 'page_not_live', reason: `http_${live.status}`, exitCode: 0 };
     }
     out.ogImage = await checkOgImage(live.html, fetchImpl);
@@ -347,7 +357,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
 
   const cred = credentials(env);
   if (!cred) {
-    record(root, { date, entry, result: 'failed', reason: 'no_credentials', errorClass: 'auth', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, status: 'failed' });
+    rec(root, { date, entry, result: 'failed', reason: 'no_credentials', errorClass: 'auth', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, status: 'failed' });
     return { ...out, result: 'failed', reason: 'no_credentials', errorClass: 'auth', exitCode: 1 };
   }
 
@@ -384,7 +394,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
       if (!d.ok) {
         const reason = `delete_before_extra_long_failed:${d.code}${d.status ? `_http_${d.status}` : ''}`;
         const errorClass = d.kind || 'unknown';
-        record(root, { date, entry, result: 'failed', reason, errorClass, text: built.text, textMode: built.mode, status: 'failed', extraLong: true });
+        rec(root, { date, entry, result: 'failed', reason, errorClass, text: built.text, textMode: built.mode, status: 'failed', extraLong: true });
         return { ...out, result: 'failed', reason, errorClass, deleteFailed: { id: t.tweet_id, code: d.code, status: d.status }, exitCode: 1 };
       }
     }
@@ -401,7 +411,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
     } catch (e) {
       // 届いたか分からないので、スレッドで送り直さず失敗にする（次の起動でやり直す）
       const reason = `network:${e.message || e}`;
-      record(root, { date, entry, result: 'failed', reason, errorClass: 'server', text: longText, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost: { tried: true, ok: false, reason } });
+      rec(root, { date, entry, result: 'failed', reason, errorClass: 'server', text: longText, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost: { tried: true, ok: false, reason } });
       return { ...out, result: 'failed', reason, errorClass: 'server', longPost: { tried: true, ok: false, reason }, exitCode: 1 };
     }
     const lid = lr.body && lr.body.data && lr.body.data.id;
@@ -411,7 +421,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
       out.text = longText;
       out.longPost = longPost;
       delete out.replies; // 続きは本文の中に入れた
-      record(root, { date, entry, result: 'posted', text: longText, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, tweetId: lid, status: 'posted', longPost, extraLong: args.extraLong });
+      rec(root, { date, entry, result: 'posted', text: longText, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, tweetId: lid, status: 'posted', longPost, extraLong: args.extraLong });
       return { ...out, result: 'posted', tweetId: lid, tweetUrl: `https://x.com/i/web/status/${lid}`, exitCode: 0 };
     }
     const ld = typeof lr.body === 'string' ? lr.body.slice(0, 200) : JSON.stringify(lr.body).slice(0, 200);
@@ -419,11 +429,11 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
     out.longPost = longPost;
     if (args.extraLong) {
       const errorClass = X.classifyError(lr.status, lr.body);
-      record(root, { date, entry, result: 'failed', reason: longPost.reason, errorClass, text: longText, textMode: built.mode, draftReason, media, status: 'failed', longPost, extraLong: true });
+      rec(root, { date, entry, result: 'failed', reason: longPost.reason, errorClass, text: longText, textMode: built.mode, draftReason, media, status: 'failed', longPost, extraLong: true });
       return { ...out, result: 'failed', reason: longPost.reason, errorClass, exitCode: 1 };
     }
     if (X.classifyError(lr.status, lr.body) === 'duplicate') {
-      record(root, { date, entry, result: 'duplicate', reason: longPost.reason, errorClass: 'duplicate', text: longText, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'duplicate', longPost });
+      rec(root, { date, entry, result: 'duplicate', reason: longPost.reason, errorClass: 'duplicate', text: longText, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'duplicate', longPost });
       return { ...out, result: 'duplicate', reason: longPost.reason, errorClass: 'duplicate', exitCode: 0 };
     }
   }
@@ -438,7 +448,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
     res = await sendTweet(built.text, cred, fetchImpl, null, media.id);
   } catch (e) {
     const reason = `network:${e.message || e}`;
-    record(root, { date, entry, result: 'failed', reason, errorClass: 'server', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost });
+    rec(root, { date, entry, result: 'failed', reason, errorClass: 'server', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost });
     return { ...out, result: 'failed', reason, errorClass: 'server', exitCode: 1 };
   }
   // 画像つきの投稿が受け付けられなかったら、画像なしでもう1回だけ送る（重複の拒否は届いている印なのでそのまま扱う）
@@ -449,7 +459,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
     if (textWithoutPhoto !== built.text) { built = { ...built, text: textWithoutPhoto }; out.text = textWithoutPhoto; }
     try { res = await sendTweet(built.text, cred, fetchImpl, null, null); } catch (e) {
       const reason = `network:${e.message || e}`;
-      record(root, { date, entry, result: 'failed', reason, errorClass: 'server', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost });
+      rec(root, { date, entry, result: 'failed', reason, errorClass: 'server', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost });
       return { ...out, result: 'failed', reason, errorClass: 'server', exitCode: 1 };
     }
   }
@@ -480,7 +490,7 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
         }
       }
     }
-    record(root, { date, entry, result: 'posted', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, tweetId: id, status: 'posted', thread, longPost });
+    rec(root, { date, entry, result: 'posted', text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, tweetId: id, status: 'posted', thread, longPost });
     return { ...out, result: 'posted', tweetId: id, tweetUrl: `https://x.com/i/web/status/${id}`, ...(thread ? { repliesPosted: thread.replies.length, ...(thread.failed_reason ? { repliesFailed: thread.failed_reason } : {}) } : {}), exitCode: 0 };
   }
   const errorClass = X.classifyError(res.status, res.body);
@@ -488,10 +498,10 @@ async function run(args, { root = X.ROOT, env = process.env, fetchImpl = fetch, 
   const reason = `http_${res.status}: ${detail}`;
   if (errorClass === 'duplicate') {
     // 同じ文面が既に X にある＝前の回で届いていた。もう送らない
-    record(root, { date, entry, result: 'duplicate', reason, errorClass, text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'duplicate', longPost });
+    rec(root, { date, entry, result: 'duplicate', reason, errorClass, text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'duplicate', longPost });
     return { ...out, result: 'duplicate', reason, errorClass, exitCode: 0 };
   }
-  record(root, { date, entry, result: 'failed', reason, errorClass, text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost });
+  rec(root, { date, entry, result: 'failed', reason, errorClass, text: built.text, textMode: built.mode, experiment: out.experiment, plan: built.plan, topicExp: topicExpOf(built), draftReason, media, status: 'failed', longPost });
   return { ...out, result: 'failed', reason, errorClass, exitCode: 1 };
 }
 
