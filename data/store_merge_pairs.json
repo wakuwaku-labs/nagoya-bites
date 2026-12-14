@@ -1,8 +1,8 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 69,
-  "absorbedCount": 72,
-  "skippedCount": 23,
+  "mergedCount": 80,
+  "absorbedCount": 88,
+  "skippedCount": 1,
   "merged": [
     {
       "reasons": [
@@ -100,6 +100,35 @@
     },
     {
       "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "大衆居酒屋 やまと 名古屋駅前店",
+        "エリア": "名古屋駅",
+        "ホットペッパーID": "J001144825",
+        "placeId": "ChIJpTSFSd12A2ARvrdqcQCiVPE",
+        "slug": "J001144825"
+      },
+      "absorbed": [
+        {
+          "店名": "大衆酒場 やまと 名古屋駅前店",
+          "エリア": "名駅",
+          "ホットペッパーID": "",
+          "placeId": "ChIJpTSFSd12A2ARvrdqcQCiVPE",
+          "slug": "store-e5a4a7e8a186e985"
+        }
+      ],
+      "filledFields": [
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "話題スコア",
+        "追加日",
+        "食べログURL"
+      ]
+    },
+    {
+      "reasons": [
         "placeid_match"
       ],
       "kept": {
@@ -131,6 +160,46 @@
         "owner_confirmed"
       ],
       "kept": {
+        "店名": "さかえ酒房",
+        "エリア": "栄",
+        "ホットペッパーID": "J004470629",
+        "placeId": "ChIJVWKLcAB3A2AReBKEuQuYU2I",
+        "slug": "J004470629"
+      },
+      "absorbed": [
+        {
+          "店名": "さかえ酒房 SHUBO",
+          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+          "ホットペッパーID": "J004724266",
+          "placeId": "ChIJVWKLcAB3A2AReBKEuQuYU2I",
+          "slug": "J004724266"
+        }
+      ],
+      "filledFields": [
+        "カード可",
+        "キャッチ",
+        "コース",
+        "サブジャンル",
+        "価格帯",
+        "個室",
+        "定休日",
+        "宴会収容",
+        "市区町村",
+        "席数",
+        "平均予算",
+        "最寄駅",
+        "禁煙",
+        "経度",
+        "緯度",
+        "食べ放題",
+        "飲み放題"
+      ]
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
         "店名": "炉端焼き燻銀 伏見店にかい",
         "エリア": "栄(ミナミ)/矢場町/大須/上前津",
         "ホットペッパーID": "J004634381",
@@ -155,6 +224,33 @@
         "おすすめポイント",
         "タグ",
         "貸切"
+      ]
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "俵家商店 マルコメ 栄店",
+        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+        "ホットペッパーID": "J004723849",
+        "placeId": "ChIJg7RsvdNwA2ARTRIzFw2cyMs",
+        "slug": "J004723849"
+      },
+      "absorbed": [
+        {
+          "店名": "俵家商店 マルコメ栄 2階店",
+          "エリア": "栄",
+          "ホットペッパーID": "J000963931",
+          "placeId": "ChIJg7RsvdNwA2ARTRIzFw2cyMs",
+          "slug": "J000963931"
+        }
+      ],
+      "filledFields": [
+        "Instagram",
+        "Instagram投稿URL",
+        "おすすめポイント",
+        "タグ"
       ]
     },
     {
@@ -531,6 +627,28 @@
     },
     {
       "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "炭火焼 鰻籠 鳥籠",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004493228",
+        "placeId": "ChIJX4-hv7lvA2ARg1EOQ5XbI58",
+        "slug": "J004493228"
+      },
+      "absorbed": [
+        {
+          "店名": "炭火焼　鰻籠",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J003603009",
+          "placeId": "ChIJX4-hv7lvA2ARg1EOQ5XbI58",
+          "slug": "J003603009"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
         "placeid_match"
       ],
       "kept": {
@@ -566,6 +684,36 @@
     },
     {
       "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "炊き肉屋 しじみ倶楽部 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004723438",
+        "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
+        "slug": "J004723438"
+      },
+      "absorbed": [
+        {
+          "店名": "炊き肉屋 しじみ倶楽部",
+          "エリア": "名古屋駅西",
+          "ホットペッパーID": "",
+          "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
+          "slug": "store-e7828ae3818de882"
+        }
+      ],
+      "filledFields": [
+        "mediaFeatures",
+        "おすすめポイント",
+        "データソース",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "追加日"
+      ]
+    },
+    {
+      "reasons": [
         "name_exact"
       ],
       "kept": {
@@ -592,7 +740,6 @@
         "サブジャンル",
         "ホットペッパーID",
         "ランチ",
-        "住所",
         "価格帯",
         "個室",
         "営業時間",
@@ -662,6 +809,67 @@
         "話題フラグ",
         "追加日",
         "選定理由"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "不二子 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J003762181",
+        "placeId": "ChIJgajcASZ3A2ARk-FEDPmmDy4",
+        "slug": "J003762181"
+      },
+      "absorbed": [
+        {
+          "店名": "不二子 名駅店",
+          "エリア": "名古屋市中村区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJgajcASZ3A2ARk-FEDPmmDy4",
+          "slug": "store-e4b88de4ba8ce5ad"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由"
+      ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "焼肉 李昇 別邸 名古屋駅",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004745248",
+        "placeId": "ChIJOZyW_-Z2A2ARrgGh61WRa-U",
+        "slug": "J004745248"
+      },
+      "absorbed": [
+        {
+          "店名": "李昇 別邸",
+          "エリア": "名駅",
+          "ホットペッパーID": "",
+          "placeId": "ChIJOZyW_-Z2A2ARrgGh61WRa-U",
+          "slug": "store-e69d8ee6988720e5"
+        }
+      ],
+      "filledFields": [
+        "おすすめポイント",
+        "データソース",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "追加日"
       ]
     },
     {
@@ -995,6 +1203,51 @@
     },
     {
       "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "壺中天 こちゅうてん",
+        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+        "ホットペッパーID": "J000805511",
+        "placeId": "ChIJH_g7Jt1wA2ARQHacuuF72ZU",
+        "slug": "J000805511"
+      },
+      "absorbed": [
+        {
+          "店名": "壺中天",
+          "エリア": "名古屋市東区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJH_g7Jt1wA2ARQHacuuF72ZU",
+          "slug": "store-e5a3bae4b8ade5a4"
+        },
+        {
+          "店名": "壺中天（こちゅうてん）",
+          "エリア": "名古屋市中区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJH_g7Jt1wA2ARQHacuuF72ZU",
+          "slug": "store-e5a3bae4b8ade5a4"
+        }
+      ],
+      "filledFields": [
+        "editorReason",
+        "insiderNote",
+        "visitStatus",
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由",
+        "食べログURL",
+        "食べログ評価"
+      ]
+    },
+    {
+      "reasons": [
         "owner_confirmed"
       ],
       "kept": {
@@ -1097,7 +1350,6 @@
         "お子様連れ",
         "ホットペッパーID",
         "ランチ",
-        "住所",
         "価格帯",
         "営業時間",
         "定休日",
@@ -1109,6 +1361,38 @@
         "経度",
         "緯度",
         "駐車場"
+      ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "パンケーキハウス ホイホイ",
+        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+        "ホットペッパーID": "J000979839",
+        "placeId": "ChIJNacvjM9wA2AReiXx7bOMgE0",
+        "slug": "J000979839"
+      },
+      "absorbed": [
+        {
+          "店名": "パンケーキハウスホイホイ栄本店",
+          "エリア": "栄(矢場町)",
+          "ホットペッパーID": "",
+          "placeId": "ChIJNacvjM9wA2AReiXx7bOMgE0",
+          "slug": "store-e38391e383b3e382"
+        }
+      ],
+      "filledFields": [
+        "データソース",
+        "トレンド情報源",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "話題コメント",
+        "話題スコア",
+        "話題フラグ",
+        "追加日"
       ]
     },
     {
@@ -1354,6 +1638,39 @@
     },
     {
       "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "今池焼鳥 B7 ビーセブン",
+        "エリア": "大曽根･千種･今池･池下･守山区",
+        "ホットペッパーID": "J004723867",
+        "placeId": "ChIJf_H1FQBxA2AReo8Q63EZc7U",
+        "slug": "J004723867"
+      },
+      "absorbed": [
+        {
+          "店名": "今池焼鳥 B7",
+          "エリア": "今池",
+          "ホットペッパーID": "",
+          "placeId": "ChIJf_H1FQBxA2AReo8Q63EZc7U",
+          "slug": "store-e4bb8ae6b1a0e784"
+        }
+      ],
+      "filledFields": [
+        "おすすめポイント",
+        "データソース",
+        "トレンド情報源",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "話題コメント",
+        "話題スコア",
+        "話題フラグ",
+        "追加日"
+      ]
+    },
+    {
+      "reasons": [
         "owner_confirmed"
       ],
       "kept": {
@@ -1560,13 +1877,14 @@
     },
     {
       "reasons": [
-        "name_exact"
+        "name_exact",
+        "placeid_match"
       ],
       "kept": {
-        "店名": "ウルフギャング・ステーキハウス 名古屋店",
-        "エリア": "名古屋市中区錦",
+        "店名": "ウルフギャング・ステージハウス 名古屋店",
+        "エリア": "名古屋市中区錦1丁目",
         "ホットペッパーID": "",
-        "placeId": "",
+        "placeId": "ChIJC-7_RQB3A2ARdOpth7c6aO0",
         "slug": "store-e382a6e383abe383"
       },
       "absorbed": [
@@ -1576,18 +1894,31 @@
           "ホットペッパーID": "",
           "placeId": "ChIJC-7_RQB3A2ARdOpth7c6aO0",
           "slug": "store-e382a6e383abe383"
+        },
+        {
+          "店名": "ウルフギャング・ステーキハウス 名古屋店",
+          "エリア": "名古屋市中区錦",
+          "ホットペッパーID": "",
+          "placeId": "",
+          "slug": "store-e382a6e383abe383"
         }
       ],
       "filledFields": [
-        "Google評価",
-        "placeId",
+        "editorReason",
+        "insiderNote",
+        "mediaFeatures",
+        "visitStatus",
+        "おすすめシーン",
+        "おすすめポイント",
         "データソース",
+        "トレンド情報源",
         "価格帯",
         "備考",
-        "口コミ数",
-        "営業ステータス",
         "営業状況",
-        "情報源URL"
+        "情報源URL",
+        "話題コメント",
+        "追加日",
+        "選定理由"
       ]
     },
     {
@@ -1608,6 +1939,34 @@
           "ホットペッパーID": "",
           "placeId": "ChIJOyeYKw9xA2ARKkD4HgaRa5U",
           "slug": "pizzeria-mimi"
+        }
+      ],
+      "filledFields": [
+        "データソース",
+        "価格帯",
+        "備考",
+        "営業状況",
+        "情報源URL"
+      ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "つけ麺 燈 tou",
+        "エリア": "名古屋市中区",
+        "ホットペッパーID": "",
+        "placeId": "ChIJ85pDiGBxA2ARX513nsOSd3M",
+        "slug": "tou"
+      },
+      "absorbed": [
+        {
+          "店名": "燈 tou",
+          "エリア": "栄",
+          "ホットペッパーID": "",
+          "placeId": "ChIJ85pDiGBxA2ARX513nsOSd3M",
+          "slug": "tou"
         }
       ],
       "filledFields": [
@@ -1700,6 +2059,35 @@
         "備考",
         "営業状況",
         "情報源URL"
+      ]
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "コーヒーハウス KAKO 花車本店",
+        "エリア": "名駅",
+        "ホットペッパーID": "",
+        "placeId": "ChIJYfdCcNl2A2AR-EFP7CVJV8o",
+        "slug": "kako"
+      },
+      "absorbed": [
+        {
+          "店名": "コーヒーハウス かこ 花車本店",
+          "エリア": "名古屋市中村区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJYfdCcNl2A2AR-EFP7CVJV8o",
+          "slug": "store-e382b3e383bce383"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "選定理由",
+        "食べログ評価"
       ]
     },
     {
@@ -1820,7 +2208,8 @@
     },
     {
       "reasons": [
-        "owner_confirmed"
+        "owner_confirmed",
+        "placeid_match"
       ],
       "kept": {
         "店名": "レミニセンス (Reminiscence)",
@@ -1836,10 +2225,32 @@
           "ホットペッパーID": "",
           "placeId": "ChIJEbARMC13A2ARd_ybO79h7-8",
           "slug": "store-e383ace3839fe383"
+        },
+        {
+          "店名": "Reminiscence / レミニセンス",
+          "エリア": "名古屋市東区筒井",
+          "ホットペッパーID": "",
+          "placeId": "ChIJEbARMC13A2ARd_ybO79h7-8",
+          "slug": "reminiscence"
+        },
+        {
+          "店名": "Reminiscence (レミニセンス)",
+          "エリア": "名古屋市中区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJEbARMC13A2ARd_ybO79h7-8",
+          "slug": "reminiscence"
+        },
+        {
+          "店名": "レミニセンス（Reminiscence）",
+          "エリア": "名古屋市東区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJEbARMC13A2ARd_ybO79h7-8",
+          "slug": "reminiscence"
         }
       ],
       "filledFields": [
         "mediaFeatures",
+        "おすすめシーン",
         "トレンド情報源"
       ]
     },
@@ -1890,31 +2301,6 @@
       ],
       "filledFields": [
         "おすすめシーン"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "Reminiscence / レミニセンス",
-        "エリア": "名古屋市東区筒井",
-        "ホットペッパーID": "",
-        "placeId": "ChIJEbARMC13A2ARd_ybO79h7-8",
-        "slug": "reminiscence"
-      },
-      "absorbed": [
-        {
-          "店名": "レミニセンス（Reminiscence）",
-          "エリア": "名古屋市東区",
-          "ホットペッパーID": "",
-          "placeId": "ChIJEbARMC13A2ARd_ybO79h7-8",
-          "slug": "reminiscence"
-        }
-      ],
-      "filledFields": [
-        "トレンド情報源",
-        "食べログ評価"
       ]
     },
     {
@@ -1977,30 +2363,6 @@
   "skipped": [
     {
       "names": [
-        "大衆居酒屋 やまと 名古屋駅前店",
-        "大衆酒場 やまと 名古屋駅前店"
-      ],
-      "hpIds": [
-        "J001144825",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "さかえ酒房",
-        "さかえ酒房 SHUBO"
-      ],
-      "hpIds": [
-        "J004470629",
-        "J004724266"
-      ],
-      "reason": "placeid_match",
-      "blocker": "hp_distinct"
-    },
-    {
-      "names": [
         "居酒屋 都 みやこ",
         "居酒屋都"
       ],
@@ -2009,247 +2371,8 @@
         "J004723355"
       ],
       "reason": "placeid_match",
-      "blocker": "hp_distinct"
-    },
-    {
-      "names": [
-        "俵家商店 マルコメ栄 2階店",
-        "俵家商店 マルコメ 栄店"
-      ],
-      "hpIds": [
-        "J000963931",
-        "J004723849"
-      ],
-      "reason": "placeid_match",
-      "blocker": "hp_distinct"
-    },
-    {
-      "names": [
-        "炭火焼 鰻籠 鳥籠",
-        "炭火焼　鰻籠"
-      ],
-      "hpIds": [
-        "J004493228",
-        "J003603009"
-      ],
-      "reason": "placeid_match",
-      "blocker": "hp_distinct"
-    },
-    {
-      "names": [
-        "炊き肉屋 しじみ倶楽部 名駅店",
-        "炊き肉屋 しじみ倶楽部"
-      ],
-      "hpIds": [
-        "J004723438",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "不二子 名駅店",
-        "不二子 名駅店"
-      ],
-      "hpIds": [
-        "J003762181",
-        ""
-      ],
-      "reason": "name_exact",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "焼肉 李昇 別邸 名古屋駅",
-        "李昇 別邸"
-      ],
-      "hpIds": [
-        "J004745248",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "壺中天 こちゅうてん",
-        "壺中天（こちゅうてん）"
-      ],
-      "hpIds": [
-        "J000805511",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "パンケーキハウス ホイホイ",
-        "パンケーキハウスホイホイ栄本店"
-      ],
-      "hpIds": [
-        "J000979839",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "今池焼鳥 B7 ビーセブン",
-        "今池焼鳥 B7"
-      ],
-      "hpIds": [
-        "J004723867",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "ウルフギャング・ステーキハウス 名古屋店",
-        "ウルフギャング・ステージハウス 名古屋店"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "燈 tou",
-        "つけ麺 燈 tou"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "コーヒーハウス KAKO 花車本店",
-        "コーヒーハウス かこ 花車本店"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "no_corroboration"
-    },
-    {
-      "names": [
-        "壺中天",
-        "壺中天（こちゅうてん）"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "レミニセンス (Reminiscence)",
-        "Reminiscence / レミニセンス"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "transitive_ward_conflict"
-    },
-    {
-      "names": [
-        "レミニセンス (Reminiscence)",
-        "Reminiscence (レミニセンス)"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "レミニセンス (Reminiscence)",
-        "レミニセンス（Reminiscence）"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "transitive_ward_conflict"
-    },
-    {
-      "names": [
-        "レミニセンス",
-        "Reminiscence / レミニセンス"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "レミニセンス",
-        "Reminiscence (レミニセンス)"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "transitive_ward_conflict"
-    },
-    {
-      "names": [
-        "レミニセンス",
-        "レミニセンス（Reminiscence）"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "Reminiscence / レミニセンス",
-        "Reminiscence (レミニセンス)"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
-    },
-    {
-      "names": [
-        "Reminiscence (レミニセンス)",
-        "レミニセンス（Reminiscence）"
-      ],
-      "hpIds": [
-        "",
-        ""
-      ],
-      "reason": "placeid_match",
-      "blocker": "ward_conflict"
+      "blocker": "hp_distinct",
+      "reviewed": true
     }
   ]
 }

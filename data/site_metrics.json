@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T19:14:32.840Z",
+  "generatedAt": "2026-12-14T00:38:02.632Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3576,
-    "pageViews": 5122,
-    "sessions": 4076,
-    "avgSessionDuration": 121.1,
-    "bounceRate": 0.283,
+    "activeUsers": 3583,
+    "pageViews": 5136,
+    "sessions": 4078,
+    "avgSessionDuration": 121.2,
+    "bounceRate": 0.282,
     "pagesPerSession": 1.26
   },
   "dailyReference": {
@@ -269,8 +269,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3547,
-      "direct": 288,
+      "organic": 3555,
+      "direct": 290,
       "social": 37,
       "ai_assistant": 137,
       "referral": 46,
@@ -291,17 +291,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1680
+      "sessions": 1683
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1018
+      "sessions": 1021
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 816
+      "sessions": 818
     },
     {
       "source": "(direct)",
@@ -349,6 +349,11 @@
       "sessions": 8
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 7
+    },
+    {
       "source": "websearch.rakuten.co.jp",
       "medium": "referral",
       "sessions": 7
@@ -357,11 +362,6 @@
       "source": "gemini.google.com",
       "medium": "ai-assistant",
       "sessions": 6
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 5
     },
     {
       "source": "l.instagram.com",
@@ -482,8 +482,8 @@
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-      "pageViews": 107,
-      "sessions": 105
+      "pageViews": 108,
+      "sessions": 106
     }
   ],
   "cta": {
@@ -566,7 +566,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.5,
-    "ctaClickRate_direct": 18.8,
+    "ctaClickRate_direct": 18.6,
     "ctaClickRate_social": 24.3,
     "byPage": [
       {
@@ -1444,7 +1444,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3576,
+    "value": 3583,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,

@@ -1,10 +1,10 @@
 {
  "_README": "既存記事の棚卸し台帳（段階5・S5-1・ADR 0069）。scripts/build_article_review_ledger.js が作る。並べ替えの材料で、公開の条件には使わない。gsc は data/gsc_metrics.json の直近28日。確認日は本文に書かれた「◯月◯日確認」の最新（特集の「更新日」は機械の一括更新で進むので使わない）。",
  "generatedFrom": {
-  "gscGeneratedAt": "2026-12-13T19:14:37.076Z",
+  "gscGeneratedAt": "2026-12-14T00:38:07.264Z",
   "gscRange": {
-   "startDate": "2026-11-15",
-   "endDate": "2026-12-12"
+   "startDate": "2026-11-16",
+   "endDate": "2026-12-13"
   }
  },
  "totals": {
@@ -27,8 +27,8 @@
    "kind": "feature",
    "title": "名古屋 一人飲み完全ガイド 2026｜カウンター名店から立ち飲みまで10店｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 227,
-   "searchImpressions28d": 2786,
+   "searchClicks28d": 215,
+   "searchImpressions28d": 2691,
    "searchPosition": 6,
    "problems": [
     "wording_selection",
@@ -36,18 +36,18 @@
    ],
    "lastFactCheckedDate": "2026-11-23",
    "inboundArticleLinks": 42,
-   "inboundHubLinks": 2220,
+   "inboundHubLinks": 2218,
    "storeLinks": 15,
-   "priority": 2938.4
+   "priority": 2804.4
   },
   {
    "path": "features/nagoya-miso-nikomi-udon.html",
    "kind": "feature",
    "title": "名古屋 味噌煮込みうどん完全ガイド｜山本屋本店・総本家の違いと厳選4店【2026年最新】｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 97,
-   "searchImpressions28d": 6647,
-   "searchPosition": 9.3,
+   "searchClicks28d": 96,
+   "searchImpressions28d": 6576,
+   "searchPosition": 9.2,
    "problems": [
     "wording_selection"
    ],
@@ -55,16 +55,16 @@
    "inboundArticleLinks": 9,
    "inboundHubLinks": 6,
    "storeLinks": 4,
-   "priority": 2151.8
+   "priority": 2129
   },
   {
    "path": "features/nagoya-tebasaki.html",
    "kind": "feature",
    "title": "名古屋の手羽先、風来坊と山ちゃんの違い｜8店【2026】｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 34,
-   "searchImpressions28d": 2275,
-   "searchPosition": 5.3,
+   "searchClicks28d": 33,
+   "searchImpressions28d": 2219,
+   "searchPosition": 5.2,
    "problems": [
     "wording_selection",
     "rating_no_count",
@@ -74,15 +74,15 @@
    "inboundArticleLinks": 14,
    "inboundHubLinks": 15,
    "storeLinks": 8,
-   "priority": 1636.3
+   "priority": 1594.4
   },
   {
    "path": "features/nagoya-yakitori.html",
    "kind": "feature",
    "title": "名古屋の焼き鳥おすすめ10選【2026年版】｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 38,
-   "searchImpressions28d": 1626,
+   "searchClicks28d": 37,
+   "searchImpressions28d": 1597,
    "searchPosition": 9.8,
    "problems": [
     "wording_selection",
@@ -90,17 +90,17 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 15,
-   "inboundHubLinks": 105,
+   "inboundHubLinks": 104,
    "storeLinks": 10,
-   "priority": 842.1
+   "priority": 825
   },
   {
    "path": "journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
    "kind": "journal",
    "title": "東別院のラーメン『チャーシューメン ススル』950円とカウンター12席の一人ランチ｜NAGOYA BITES Journal",
    "date": "2026-11-10",
-   "searchClicks28d": 36,
-   "searchImpressions28d": 2366,
+   "searchClicks28d": 35,
+   "searchImpressions28d": 2306,
    "searchPosition": 8.4,
    "problems": [
     "no_confirm_date",
@@ -110,15 +110,15 @@
    "inboundArticleLinks": 2,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 465.9
+   "priority": 453.9
   },
   {
    "path": "journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
    "kind": "journal",
    "title": "丸の内のフレンチ『BISTRO DIA』ほか3店、デート・ランチ・二次会に｜NAGOYA BITES Journal",
    "date": "2026-10-26",
-   "searchClicks28d": 60,
-   "searchImpressions28d": 1606,
+   "searchClicks28d": 59,
+   "searchImpressions28d": 1582,
    "searchPosition": 7.8,
    "problems": [
     "no_confirm_date",
@@ -128,7 +128,7 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 423.9
+   "priority": 417.3
   },
   {
    "path": "features/private-room.html",
@@ -144,7 +144,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 24,
-   "inboundHubLinks": 244,
+   "inboundHubLinks": 243,
    "storeLinks": 10,
    "priority": 373.5
   },
@@ -153,8 +153,8 @@
    "kind": "feature",
    "title": "名古屋の冬グルメ10選【2026-27年版】ふぐ・牡蠣・かに・鍋を食材で選ぶ｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 28,
-   "searchImpressions28d": 254,
+   "searchClicks28d": 27,
+   "searchImpressions28d": 248,
    "searchPosition": 5,
    "problems": [
     "wording_selection",
@@ -164,7 +164,7 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 10,
    "storeLinks": 10,
-   "priority": 291.9
+   "priority": 282.8
   },
   {
    "path": "journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
@@ -172,7 +172,7 @@
    "title": "栄・白川公園『圧釜うどん もちり』一人ランチに、大盛り無料とぶっかけ1,100円から｜NAGOYA BITES Journal",
    "date": "2026-11-08",
    "searchClicks28d": 16,
-   "searchImpressions28d": 2169,
+   "searchImpressions28d": 2104,
    "searchPosition": 8.9,
    "problems": [
     "no_confirm_date"
@@ -181,7 +181,7 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 250.9
+   "priority": 244.4
   },
   {
    "path": "features/nagoya-morning.html",
@@ -189,8 +189,8 @@
    "title": "名古屋のモーニング・喫茶おすすめ10選【2026年版】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 12,
-   "searchImpressions28d": 394,
-   "searchPosition": 10.1,
+   "searchImpressions28d": 385,
+   "searchPosition": 9.9,
    "problems": [
     "wording_selection",
     "no_confirm_date"
@@ -199,42 +199,7 @@
    "inboundArticleLinks": 7,
    "inboundHubLinks": 10,
    "storeLinks": 10,
-   "priority": 228.9
-  },
-  {
-   "path": "features/girls-party.html",
-   "kind": "feature",
-   "title": "名古屋 女子会おすすめレストラン10選【2026年版】｜NAGOYA BITES",
-   "date": null,
-   "searchClicks28d": 3,
-   "searchImpressions28d": 382,
-   "searchPosition": 9.1,
-   "problems": [
-    "wording_selection",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 16,
-   "inboundHubLinks": 474,
-   "storeLinks": 10,
-   "priority": 161.7
-  },
-  {
-   "path": "journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
-   "kind": "journal",
-   "title": "栄・伏見の干物定食「ひものや 官兵衛」、おかわり自由のコスパを読む｜NAGOYA BITES Journal",
-   "date": "2026-10-13",
-   "searchClicks28d": 20,
-   "searchImpressions28d": 1157,
-   "searchPosition": 7.3,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 3,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 157.7
+   "priority": 225.8
   },
   {
    "path": "features/hard-to-book.html",
@@ -242,7 +207,7 @@
    "title": "名古屋の予約が取れない店【予約困難な理由と攻略法完全版2026年】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 6,
-   "searchImpressions28d": 303,
+   "searchImpressions28d": 294,
    "searchPosition": 7,
    "problems": [
     "wording_selection",
@@ -252,16 +217,51 @@
    "inboundArticleLinks": 6,
    "inboundHubLinks": 5,
    "storeLinks": 5,
-   "priority": 155
+   "priority": 151.9
+  },
+  {
+   "path": "features/girls-party.html",
+   "kind": "feature",
+   "title": "名古屋 女子会おすすめレストラン10選【2026年版】｜NAGOYA BITES",
+   "date": null,
+   "searchClicks28d": 2,
+   "searchImpressions28d": 368,
+   "searchPosition": 9,
+   "problems": [
+    "wording_selection",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 16,
+   "inboundHubLinks": 472,
+   "storeLinks": 10,
+   "priority": 149.8
+  },
+  {
+   "path": "journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
+   "kind": "journal",
+   "title": "栄・伏見の干物定食「ひものや 官兵衛」、おかわり自由のコスパを読む｜NAGOYA BITES Journal",
+   "date": "2026-10-13",
+   "searchClicks28d": 17,
+   "searchImpressions28d": 1090,
+   "searchPosition": 7.2,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 3,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 145
   },
   {
    "path": "journal/2026-11-03-kakuozan-amelie-french-date-course.html",
    "kind": "journal",
    "title": "覚王山フレンチ『Amélie（アメリ）』デートに全10品9,900円、12席の予約制｜NAGOYA BITES Journal",
    "date": "2026-11-03",
-   "searchClicks28d": 39,
-   "searchImpressions28d": 678,
-   "searchPosition": 4.8,
+   "searchClicks28d": 38,
+   "searchImpressions28d": 660,
+   "searchPosition": 4.7,
    "problems": [
     "no_confirm_date"
    ],
@@ -269,24 +269,7 @@
    "inboundArticleLinks": 4,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 147.8
-  },
-  {
-   "path": "journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html",
-   "kind": "journal",
-   "title": "札幌らーめん 戸倉（金山）とサッポロラーメン専門 荒畑（神宮前）、熱田区の新店2軒｜NAGOYA BITES Journal",
-   "date": "2026-10-05",
-   "searchClicks28d": 9,
-   "searchImpressions28d": 1186,
-   "searchPosition": 9.6,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 2,
-   "inboundHubLinks": 2,
-   "storeLinks": 2,
-   "priority": 138.6
+   "priority": 144
   },
   {
    "path": "journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html",
@@ -294,7 +277,7 @@
    "title": "名駅『鎌倉紅谷』クルミッ子が常設に、バターのいとこも 手土産は予算で｜NAGOYA BITES Journal",
    "date": "2026-11-02",
    "searchClicks28d": 14,
-   "searchImpressions28d": 622,
+   "searchImpressions28d": 615,
    "searchPosition": 9.3,
    "problems": [
     "no_confirm_date",
@@ -304,7 +287,7 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 138.3
+   "priority": 137.3
   },
   {
    "path": "features/osu-food-walk.html",
@@ -325,6 +308,23 @@
    "priority": 135.5
   },
   {
+   "path": "journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html",
+   "kind": "journal",
+   "title": "札幌らーめん 戸倉（金山）とサッポロラーメン専門 荒畑（神宮前）、熱田区の新店2軒｜NAGOYA BITES Journal",
+   "date": "2026-10-05",
+   "searchClicks28d": 8,
+   "searchImpressions28d": 1136,
+   "searchPosition": 9.6,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 2,
+   "inboundHubLinks": 2,
+   "storeLinks": 2,
+   "priority": 131.6
+  },
+  {
    "path": "features/nagoya-izakaya.html",
    "kind": "feature",
    "title": "名古屋の居酒屋おすすめ10選【2026年版】｜NAGOYA BITES",
@@ -338,7 +338,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 43,
-   "inboundHubLinks": 142,
+   "inboundHubLinks": 141,
    "storeLinks": 10,
    "priority": 121.5
   },
@@ -348,17 +348,17 @@
    "title": "名古屋カフェ おすすめ9選【2026年版】スペシャルティ・モーニング・隠れ家カフェ｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 2,
-   "searchImpressions28d": 283,
-   "searchPosition": 22.2,
+   "searchImpressions28d": 282,
+   "searchPosition": 22.3,
    "problems": [
     "wording_selection",
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 10,
-   "inboundHubLinks": 511,
+   "inboundHubLinks": 509,
    "storeLinks": 9,
-   "priority": 120
+   "priority": 119.7
   },
   {
    "path": "journal/2026-10-18-kurokawa-sakutako-nagoya-shoyu-takoyaki.html",
@@ -366,7 +366,7 @@
    "title": "黒川『さく蛸』たこ焼きのコスパ、名古屋焼き醤油10個600円と持ち帰り専門の22時営業を読む｜NAGOYA BITES Journal",
    "date": "2026-10-18",
    "searchClicks28d": 8,
-   "searchImpressions28d": 611,
+   "searchImpressions28d": 587,
    "searchPosition": 8.9,
    "problems": [
     "no_confirm_date",
@@ -376,7 +376,7 @@
    "inboundArticleLinks": 1,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 118.7
+   "priority": 115.1
   },
   {
    "path": "features/nagoya-hitsumabushi.html",
@@ -384,8 +384,8 @@
    "title": "名古屋ひつまぶし完全ガイド｜名駅・栄・伏見の8店【2026年最新】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 6,
-   "searchImpressions28d": 327,
-   "searchPosition": 10.3,
+   "searchImpressions28d": 317,
+   "searchPosition": 10.4,
    "problems": [
     "wording_selection"
    ],
@@ -393,7 +393,7 @@
    "inboundArticleLinks": 9,
    "inboundHubLinks": 29,
    "storeLinks": 14,
-   "priority": 116.8
+   "priority": 114.3
   },
   {
    "path": "journal/2026-10-19-sakae-sumibi-sakaba-cowcow.html",
@@ -401,7 +401,7 @@
    "title": "栄・矢場町『炭火酒場COWCOW』一人飲みと二軒目に、26席・深夜1時までを読む｜NAGOYA BITES Journal",
    "date": "2026-10-19",
    "searchClicks28d": 1,
-   "searchImpressions28d": 1080,
+   "searchImpressions28d": 1067,
    "searchPosition": 9.5,
    "problems": [
     "no_confirm_date"
@@ -410,25 +410,7 @@
    "inboundArticleLinks": 5,
    "inboundHubLinks": 2,
    "storeLinks": 2,
-   "priority": 112
-  },
-  {
-   "path": "features/nagoya-industry-pick-izakaya.html",
-   "kind": "feature",
-   "title": "名古屋の居酒屋10選【2026年版】｜NAGOYA BITES",
-   "date": null,
-   "searchClicks28d": 4,
-   "searchImpressions28d": 219,
-   "searchPosition": 25.6,
-   "problems": [
-    "wording_selection",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 10,
-   "inboundHubLinks": 10,
-   "storeLinks": 10,
-   "priority": 111.7
+   "priority": 110.7
   },
   {
    "path": "journal/2026-10-10-shinsakae-chihiro-kashiten-nagoya-first.html",
@@ -436,7 +418,7 @@
    "title": "新栄町の「ちひろ菓子店 新栄葵店」名古屋初上陸｜フィナンシェ330円を手土産に買う前に｜NAGOYA BITES Journal",
    "date": "2026-10-10",
    "searchClicks28d": 13,
-   "searchImpressions28d": 835,
+   "searchImpressions28d": 795,
    "searchPosition": 8.7,
    "problems": [
     "no_confirm_date"
@@ -445,7 +427,7 @@
    "inboundArticleLinks": 4,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 111.5
+   "priority": 107.5
   },
   {
    "path": "journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html",
@@ -453,7 +435,7 @@
    "title": "中川区「なかがわ 街仲食堂」開店、シニアが握るおむすび550円と3時間営業を読む｜NAGOYA BITES Journal",
    "date": "2026-10-12",
    "searchClicks28d": 19,
-   "searchImpressions28d": 688,
+   "searchImpressions28d": 668,
    "searchPosition": 6.8,
    "problems": [
     "no_confirm_date"
@@ -462,25 +444,25 @@
    "inboundArticleLinks": 0,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 108.8
+   "priority": 106.8
   },
   {
-   "path": "journal/2026-11-12-meieki-yashiori-kaiseki-settai-anniversary.html",
-   "kind": "journal",
-   "title": "名駅『八塩折 yashiori』接待と記念日に、会席12,400円と17,400円・焚き火を囲む22席｜NAGOYA BITES Journal",
-   "date": "2026-11-12",
-   "searchClicks28d": 15,
-   "searchImpressions28d": 400,
-   "searchPosition": 6.3,
+   "path": "features/nagoya-industry-pick-izakaya.html",
+   "kind": "feature",
+   "title": "名古屋の居酒屋10選【2026年版】｜NAGOYA BITES",
+   "date": null,
+   "searchClicks28d": 3,
+   "searchImpressions28d": 212,
+   "searchPosition": 25.9,
    "problems": [
-    "no_confirm_date",
-    "no_store_links"
+    "wording_selection",
+    "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 6,
-   "inboundHubLinks": 0,
-   "storeLinks": 0,
-   "priority": 108
+   "inboundArticleLinks": 10,
+   "inboundHubLinks": 10,
+   "storeLinks": 10,
+   "priority": 102.2
   },
   {
    "path": "features/nagoya-ramen.html",
@@ -506,7 +488,7 @@
    "title": "名古屋のコスパ最強グルメ【見極め方】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 6,
-   "searchImpressions28d": 240,
+   "searchImpressions28d": 230,
    "searchPosition": 6.5,
    "problems": [
     "wording_selection"
@@ -515,7 +497,7 @@
    "inboundArticleLinks": 21,
    "inboundHubLinks": 5,
    "storeLinks": 5,
-   "priority": 95
+   "priority": 92.5
   },
   {
    "path": "features/nagoya-sweets.html",
@@ -523,8 +505,8 @@
    "title": "名古屋のスイーツ・デザートおすすめ10選【2026年版】パティスリー・パフェ・フルーツ大福・かき氷｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 3,
-   "searchImpressions28d": 104,
-   "searchPosition": 15.1,
+   "searchImpressions28d": 102,
+   "searchPosition": 15.2,
    "problems": [
     "wording_selection",
     "rating_no_count",
@@ -534,7 +516,25 @@
    "inboundArticleLinks": 8,
    "inboundHubLinks": 10,
    "storeLinks": 10,
-   "priority": 92
+   "priority": 91
+  },
+  {
+   "path": "journal/2026-11-12-meieki-yashiori-kaiseki-settai-anniversary.html",
+   "kind": "journal",
+   "title": "名駅『八塩折 yashiori』接待と記念日に、会席12,400円と17,400円・焚き火を囲む22席｜NAGOYA BITES Journal",
+   "date": "2026-11-12",
+   "searchClicks28d": 10,
+   "searchImpressions28d": 383,
+   "searchPosition": 6.4,
+   "problems": [
+    "no_confirm_date",
+    "no_store_links"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 6,
+   "inboundHubLinks": 0,
+   "storeLinks": 0,
+   "priority": 90.4
   },
   {
    "path": "features/nagoya-meieki-business-dinner.html",
@@ -560,8 +560,8 @@
    "title": "リサールコーヒー(Leesar)名古屋・栄のメニューと400円の設計を読む｜NAGOYA BITES Journal",
    "date": "2026-08-04",
    "searchClicks28d": 5,
-   "searchImpressions28d": 714,
-   "searchPosition": 8.9,
+   "searchImpressions28d": 698,
+   "searchPosition": 8.8,
    "problems": [
     "no_confirm_date"
    ],
@@ -569,7 +569,7 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 0,
    "storeLinks": 1,
-   "priority": 83.4
+   "priority": 81.8
   },
   {
    "path": "features/nagoya-kaoawase-washoku.html",
@@ -577,8 +577,8 @@
    "title": "名古屋 顔合わせ・結納 個室 和食ランチ おすすめ6選【2026年版】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 6,
-   "searchImpressions28d": 75,
-   "searchPosition": 23.6,
+   "searchImpressions28d": 71,
+   "searchPosition": 23.5,
    "problems": [
     "wording_selection",
     "no_confirm_date"
@@ -587,7 +587,7 @@
    "inboundArticleLinks": 1,
    "inboundHubLinks": 108,
    "storeLinks": 5,
-   "priority": 75.3
+   "priority": 73.9
   },
   {
    "path": "journal/2026-10-15-ikeshita-qq-quinto-quinte-kakuuchi-pairing.html",
@@ -595,8 +595,8 @@
    "title": "池下のイタリアン「QQ（クイント・クインテ）」でデート、棚のワインと抜栓料20%｜NAGOYA BITES Journal",
    "date": "2026-10-15",
    "searchClicks28d": 8,
-   "searchImpressions28d": 309,
-   "searchPosition": 9.1,
+   "searchImpressions28d": 288,
+   "searchPosition": 9,
    "problems": [
     "no_confirm_date",
     "no_store_links"
@@ -605,16 +605,16 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 73.4
+   "priority": 70.2
   },
   {
    "path": "features/nagoya-miso-oden-doteni.html",
    "kind": "feature",
    "title": "名古屋の味噌おでん・どて煮ガイド｜違いと頼み方、看板にしている店13選【2026-27冬】｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 18,
-   "searchImpressions28d": 297,
-   "searchPosition": 5.9,
+   "searchClicks28d": 17,
+   "searchImpressions28d": 287,
+   "searchPosition": 6,
    "problems": [
     "no_confirm_date"
    ],
@@ -622,7 +622,7 @@
    "inboundArticleLinks": 4,
    "inboundHubLinks": 13,
    "storeLinks": 13,
-   "priority": 67.7
+   "priority": 64.7
   },
   {
    "path": "journal/2026-11-01-meito-nishiyama-pizzeria-belo-solo-lunch.html",
@@ -630,8 +630,8 @@
    "title": "名東区・西山商店街『ピッツェリア ベーロ』一人ランチと家族に、薪窯マルゲリータ1,080円｜NAGOYA BITES Journal",
    "date": "2026-11-01",
    "searchClicks28d": 3,
-   "searchImpressions28d": 103,
-   "searchPosition": 9.1,
+   "searchImpressions28d": 94,
+   "searchPosition": 9.2,
    "problems": [
     "rank_numbering",
     "no_confirm_date",
@@ -642,7 +642,7 @@
    "inboundArticleLinks": 0,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 64.1
+   "priority": 60.9
   },
   {
    "path": "journal/2026-10-24-sakae-conrad-house-of-mon-rooftop-bar.html",
@@ -650,7 +650,7 @@
    "title": "栄・コンラッド名古屋『ハウス・オブ・モン』デートと一人飲みのバー｜NAGOYA BITES Journal",
    "date": "2026-10-24",
    "searchClicks28d": 11,
-   "searchImpressions28d": 322,
+   "searchImpressions28d": 307,
    "searchPosition": 8.5,
    "problems": [
     "no_confirm_date"
@@ -659,24 +659,7 @@
    "inboundArticleLinks": 5,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 56.2
-  },
-  {
-   "path": "features/nagoya-autumn-2026.html",
-   "kind": "feature",
-   "title": "名古屋の秋グルメおすすめ10選【2026年版】｜NAGOYA BITES",
-   "date": null,
-   "searchClicks28d": 5,
-   "searchImpressions28d": 82,
-   "searchPosition": 4.9,
-   "problems": [
-    "wording_selection"
-   ],
-   "lastFactCheckedDate": "2026-11-23",
-   "inboundArticleLinks": 2,
-   "inboundHubLinks": 10,
-   "storeLinks": 10,
-   "priority": 50.5
+   "priority": 54.7
   },
   {
    "path": "journal/2026-06-27-karamen-hanabi-shinsakae.html",
@@ -697,12 +680,29 @@
    "priority": 50
   },
   {
+   "path": "features/nagoya-autumn-2026.html",
+   "kind": "feature",
+   "title": "名古屋の秋グルメおすすめ10選【2026年版】｜NAGOYA BITES",
+   "date": null,
+   "searchClicks28d": 5,
+   "searchImpressions28d": 77,
+   "searchPosition": 4.8,
+   "problems": [
+    "wording_selection"
+   ],
+   "lastFactCheckedDate": "2026-11-23",
+   "inboundArticleLinks": 2,
+   "inboundHubLinks": 10,
+   "storeLinks": 10,
+   "priority": 49.3
+  },
+  {
    "path": "journal/2026-06-14-yoroniku-nagoya-haera.html",
    "kind": "journal",
    "title": "専属焼き手が焼く名古屋の夜 ── YORONIKU NAGOYA｜NAGOYA BITES Journal",
    "date": "2026-06-14",
    "searchClicks28d": 3,
-   "searchImpressions28d": 417,
+   "searchImpressions28d": 409,
    "searchPosition": 9.1,
    "problems": [
     "no_confirm_date"
@@ -711,25 +711,7 @@
    "inboundArticleLinks": 1,
    "inboundHubLinks": 0,
    "storeLinks": 1,
-   "priority": 49.7
-  },
-  {
-   "path": "features/meieki-hitori-nomi.html",
-   "kind": "feature",
-   "title": "名古屋駅 一人飲みガイド｜名駅でふらっと入れるカウンター酒場6選【2026年版】｜NAGOYA BITES",
-   "date": null,
-   "searchClicks28d": 4,
-   "searchImpressions28d": 41,
-   "searchPosition": 7.6,
-   "problems": [
-    "wording_selection",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 5,
-   "inboundHubLinks": 6,
-   "storeLinks": 6,
-   "priority": 49.4
+   "priority": 48.9
   },
   {
    "path": "features/nagoya-gyoza.html",
@@ -774,7 +756,7 @@
    "title": "名古屋 誕生日サプライズにおすすめの店9選【2026年版】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 2,
-   "searchImpressions28d": 71,
+   "searchImpressions28d": 70,
    "searchPosition": 10.9,
    "problems": [
     "wording_selection",
@@ -784,7 +766,25 @@
    "inboundArticleLinks": 1,
    "inboundHubLinks": 9,
    "storeLinks": 9,
-   "priority": 45.9
+   "priority": 45.5
+  },
+  {
+   "path": "features/birthday.html",
+   "kind": "feature",
+   "title": "名古屋 誕生日・記念日ディナーおすすめ5選【2026年版】｜NAGOYA BITES",
+   "date": null,
+   "searchClicks28d": 1,
+   "searchImpressions28d": 85,
+   "searchPosition": 15.8,
+   "problems": [
+    "wording_selection",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 19,
+   "inboundHubLinks": 157,
+   "storeLinks": 5,
+   "priority": 43.8
   },
   {
    "path": "journal/2026-10-29-sakae-chitaka-tonkatsu-donabe-solo.html",
@@ -792,7 +792,7 @@
    "title": "栄・セントラルパーク『CHITAKA』一人飲みと昼1,280円の御膳、とんかつ知多家の新店｜NAGOYA BITES Journal",
    "date": "2026-10-29",
    "searchClicks28d": 3,
-   "searchImpressions28d": 221,
+   "searchImpressions28d": 211,
    "searchPosition": 8.8,
    "problems": [
     "no_confirm_date",
@@ -802,52 +802,33 @@
    "inboundArticleLinks": 8,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 45.2
+   "priority": 43.7
   },
   {
-   "path": "features/birthday.html",
+   "path": "features/meieki-hitori-nomi.html",
    "kind": "feature",
-   "title": "名古屋 誕生日・記念日ディナーおすすめ5選【2026年版】｜NAGOYA BITES",
+   "title": "名古屋駅 一人飲みガイド｜名駅でふらっと入れるカウンター酒場6選【2026年版】｜NAGOYA BITES",
    "date": null,
-   "searchClicks28d": 1,
-   "searchImpressions28d": 87,
-   "searchPosition": 15.7,
+   "searchClicks28d": 3,
+   "searchImpressions28d": 39,
+   "searchPosition": 7.7,
    "problems": [
     "wording_selection",
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 19,
-   "inboundHubLinks": 160,
-   "storeLinks": 5,
-   "priority": 44.4
-  },
-  {
-   "path": "journal/2026-05-27-chigame-cochin-insider.html",
-   "kind": "journal",
-   "title": "栄『千亀』が名古屋コーチンと三河赤鶏を使い分ける理由｜NAGOYA BITES Journal",
-   "date": "2026-05-27",
-   "searchClicks28d": 3,
-   "searchImpressions28d": 31,
-   "searchPosition": 7,
-   "problems": [
-    "rating_no_count",
-    "rank_numbering",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 2,
-   "inboundHubLinks": 0,
-   "storeLinks": 1,
-   "priority": 44.4
+   "inboundArticleLinks": 5,
+   "inboundHubLinks": 6,
+   "storeLinks": 6,
+   "priority": 41.7
   },
   {
    "path": "journal/2026-11-05-sakae-teiban-tune-aozakana-izakaya.html",
    "kind": "journal",
    "title": "栄の青魚居酒屋『定番チューン。』一人飲みにアジフライ790円と〆さば1貫500円｜NAGOYA BITES Journal",
    "date": "2026-11-05",
-   "searchClicks28d": 2,
-   "searchImpressions28d": 364,
+   "searchClicks28d": 1,
+   "searchImpressions28d": 354,
    "searchPosition": 10.3,
    "problems": [
     "no_confirm_date"
@@ -856,7 +837,7 @@
    "inboundArticleLinks": 5,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 42.4
+   "priority": 39.4
   },
   {
    "path": "features/nagoya-kaiseki-guide.html",
@@ -901,16 +882,35 @@
    "title": "名古屋・栄・錦グルメおすすめ15選【2026年版】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 2,
-   "searchImpressions28d": 300,
+   "searchImpressions28d": 296,
    "searchPosition": 11.4,
    "problems": [
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 82,
-   "inboundHubLinks": 1683,
+   "inboundHubLinks": 1680,
    "storeLinks": 15,
-   "priority": 36
+   "priority": 35.6
+  },
+  {
+   "path": "journal/2026-05-27-chigame-cochin-insider.html",
+   "kind": "journal",
+   "title": "栄『千亀』が名古屋コーチンと三河赤鶏を使い分ける理由｜NAGOYA BITES Journal",
+   "date": "2026-05-27",
+   "searchClicks28d": 2,
+   "searchImpressions28d": 27,
+   "searchPosition": 7.3,
+   "problems": [
+    "rating_no_count",
+    "rank_numbering",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 2,
+   "inboundHubLinks": 0,
+   "storeLinks": 1,
+   "priority": 34.8
   },
   {
    "path": "features/no-fake-reviews.html",
@@ -918,34 +918,17 @@
    "title": "なぜ食べログ・Googleの口コミは信用できないのか — 飲食業界の「桜」の実態と、開示義務で抜け道を塞ぐ仕組み｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 4,
-   "searchImpressions28d": 132,
-   "searchPosition": 13.3,
+   "searchImpressions28d": 130,
+   "searchPosition": 13.2,
    "problems": [
     "no_confirm_date",
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 291,
-   "inboundHubLinks": 6008,
+   "inboundHubLinks": 5994,
    "storeLinks": 0,
-   "priority": 34.8
-  },
-  {
-   "path": "journal/2026-07-27-owarisanso-kurogi.html",
-   "kind": "journal",
-   "title": "尾張山荘 くろぎ（名駅）予約困難な日本料理を接待で使う、コース3.8万円〜と個室8部屋｜NAGOYA BITES Journal",
-   "date": "2026-07-27",
-   "searchClicks28d": 5,
-   "searchImpressions28d": 216,
-   "searchPosition": 9.3,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 0,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 33.6
+   "priority": 34.5
   },
   {
    "path": "features/nagoya-gourmet-guide.html",
@@ -962,7 +945,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 291,
-   "inboundHubLinks": 6040,
+   "inboundHubLinks": 6026,
    "storeLinks": 0,
    "priority": 31.2
   },
@@ -980,9 +963,26 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 4,
-   "inboundHubLinks": 292,
+   "inboundHubLinks": 289,
    "storeLinks": 8,
    "priority": 30.8
+  },
+  {
+   "path": "journal/2026-07-27-owarisanso-kurogi.html",
+   "kind": "journal",
+   "title": "尾張山荘 くろぎ（名駅）予約困難な日本料理を接待で使う、コース3.8万円〜と個室8部屋｜NAGOYA BITES Journal",
+   "date": "2026-07-27",
+   "searchClicks28d": 4,
+   "searchImpressions28d": 203,
+   "searchPosition": 9.3,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 0,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 30.3
   },
   {
    "path": "journal/2026-08-19-sakae-solo-last-order-signs.html",
@@ -1003,41 +1003,6 @@
    "priority": 30.3
   },
   {
-   "path": "journal/2026-08-31-nagoya-roadside-newstores-price.html",
-   "kind": "journal",
-   "title": "札幌ラーメン みそ吟 中川区高杉店、栄の味噌ラーメンが郊外で1,300円になる理由｜NAGOYA BITES Journal",
-   "date": "2026-08-31",
-   "searchClicks28d": 1,
-   "searchImpressions28d": 70,
-   "searchPosition": 10.4,
-   "problems": [
-    "rating_no_count",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 1,
-   "inboundHubLinks": 4,
-   "storeLinks": 4,
-   "priority": 27.5
-  },
-  {
-   "path": "journal/2026-10-31-yabacho-gotoni-sushi-kushikatsu.html",
-   "kind": "journal",
-   "title": "栄・矢場町『鮨食人 五と二』一人飲みと宴会に、1貫142円からの寿司と串カツ｜NAGOYA BITES Journal",
-   "date": "2026-10-31",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 252,
-   "searchPosition": 9.4,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 6,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 27.2
-  },
-  {
    "path": "journal/2026-05-14-last-order-timing-guide.html",
    "kind": "journal",
    "title": "ラストオーダー30分前に入っていい店・ダメな店 — 「終盤サイン」の読み方｜NAGOYA BITES Journal",
@@ -1056,21 +1021,39 @@
    "priority": 26.9
   },
   {
-   "path": "journal/2026-05-23-yakisoba-stand-rafu-tsuruzato.html",
+   "path": "journal/2026-08-31-nagoya-roadside-newstores-price.html",
    "kind": "journal",
-   "title": "焼きそばスタンド らふ（鶴里駅1分）850円からの焼きそば、8席のランチ専業店｜NAGOYA BITES Journal",
-   "date": "2026-05-23",
-   "searchClicks28d": 3,
-   "searchImpressions28d": 165,
+   "title": "札幌ラーメン みそ吟 中川区高杉店、栄の味噌ラーメンが郊外で1,300円になる理由｜NAGOYA BITES Journal",
+   "date": "2026-08-31",
+   "searchClicks28d": 1,
+   "searchImpressions28d": 66,
+   "searchPosition": 10.2,
+   "problems": [
+    "rating_no_count",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 1,
+   "inboundHubLinks": 4,
+   "storeLinks": 4,
+   "priority": 26.5
+  },
+  {
+   "path": "journal/2026-10-31-yabacho-gotoni-sushi-kushikatsu.html",
+   "kind": "journal",
+   "title": "栄・矢場町『鮨食人 五と二』一人飲みと宴会に、1貫142円からの寿司と串カツ｜NAGOYA BITES Journal",
+   "date": "2026-10-31",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 239,
    "searchPosition": 9.4,
    "problems": [
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 1,
+   "inboundArticleLinks": 6,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 24.5
+   "priority": 25.9
   },
   {
    "path": "journal/2026-08-06-meieki-toribura-yakitori-90yen.html",
@@ -1091,13 +1074,30 @@
    "priority": 24.3
   },
   {
+   "path": "journal/2026-05-23-yakisoba-stand-rafu-tsuruzato.html",
+   "kind": "journal",
+   "title": "焼きそばスタンド らふ（鶴里駅1分）850円からの焼きそば、8席のランチ専業店｜NAGOYA BITES Journal",
+   "date": "2026-05-23",
+   "searchClicks28d": 3,
+   "searchImpressions28d": 162,
+   "searchPosition": 9.5,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 1,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 24.2
+  },
+  {
    "path": "journal/2026-11-07-ozone-daikinboshi-hakata-kushiyaki-solo-bonenkai.html",
    "kind": "journal",
    "title": "大曽根の焼き鳥『大金星』一人飲みと忘年会、串275円と12月の2時間制｜NAGOYA BITES Journal",
    "date": "2026-11-07",
    "searchClicks28d": 1,
-   "searchImpressions28d": 189,
-   "searchPosition": 8.9,
+   "searchImpressions28d": 184,
+   "searchPosition": 9,
    "problems": [
     "no_confirm_date"
    ],
@@ -1105,7 +1105,7 @@
    "inboundArticleLinks": 0,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 22.9
+   "priority": 22.4
   },
   {
    "path": "features/nagoya-kakuozan.html",
@@ -1120,28 +1120,9 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 6,
-   "inboundHubLinks": 150,
+   "inboundHubLinks": 149,
    "storeLinks": 9,
    "priority": 22.2
-  },
-  {
-   "path": "journal/2026-06-17-shinya-eigyo-jorei-to-genba.html",
-   "kind": "journal",
-   "title": "名古屋の深夜営業、条例とリアル運用の差——「届出」と「許可」の違いを業界目線で｜NAGOYA BITES Journal",
-   "date": "2026-06-17",
-   "searchClicks28d": 1,
-   "searchImpressions28d": 14,
-   "searchPosition": 9.1,
-   "problems": [
-    "wording_selection",
-    "no_confirm_date",
-    "no_store_links"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 3,
-   "inboundHubLinks": 0,
-   "storeLinks": 0,
-   "priority": 21.6
   },
   {
    "path": "journal/2026-10-17-sakae-rokurokudou-settai-enkai-wine-cellar.html",
@@ -1149,7 +1130,7 @@
    "title": "栄『お台所 六六堂』接待・宴会に、150席と元金庫室のワインセラーを読む｜NAGOYA BITES Journal",
    "date": "2026-10-17",
    "searchClicks28d": 3,
-   "searchImpressions28d": 124,
+   "searchImpressions28d": 121,
    "searchPosition": 8.1,
    "problems": [
     "no_confirm_date"
@@ -1158,7 +1139,7 @@
    "inboundArticleLinks": 4,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 20.4
+   "priority": 20.1
   },
   {
    "path": "journal/2026-08-24-sakae-korean-buffet-price-split.html",
@@ -1166,7 +1147,7 @@
    "title": "ヤムヤムビュッフェ（Yum Yum Buffet）栄、韓国料理食べ放題2,500円と5,000円｜NAGOYA BITES Journal",
    "date": "2026-08-24",
    "searchClicks28d": 0,
-   "searchImpressions28d": 164,
+   "searchImpressions28d": 161,
    "searchPosition": 10.1,
    "problems": [
     "no_confirm_date"
@@ -1175,25 +1156,7 @@
    "inboundArticleLinks": 5,
    "inboundHubLinks": 2,
    "storeLinks": 2,
-   "priority": 18.4
-  },
-  {
-   "path": "journal/2026-10-14-sakae-yakiniku-niji-tsurami-bui.html",
-   "kind": "journal",
-   "title": "知多牛焼肉と馬肉 虹（栄）で一人飲み、ツラミ1,078円の部位の話｜NAGOYA BITES Journal",
-   "date": "2026-10-14",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 53,
-   "searchPosition": 9.8,
-   "problems": [
-    "rating_no_count",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 4,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 18.3
+   "priority": 18.1
   },
   {
    "path": "journal/2026-10-11-hoshigaoka-afros-bbq-enkai.html",
@@ -1214,13 +1177,31 @@
    "priority": 18
   },
   {
+   "path": "journal/2026-10-14-sakae-yakiniku-niji-tsurami-bui.html",
+   "kind": "journal",
+   "title": "知多牛焼肉と馬肉 虹（栄）で一人飲み、ツラミ1,078円の部位の話｜NAGOYA BITES Journal",
+   "date": "2026-10-14",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 52,
+   "searchPosition": 9.8,
+   "problems": [
+    "rating_no_count",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 4,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 18
+  },
+  {
    "path": "journal/2026-10-22-nagono-new-poppy-kissa-night-hours.html",
    "kind": "journal",
    "title": "名古屋・那古野の喫茶ニューポピー、金・土は22時まで。モーニングも夜の一杯も使える純喫茶｜NAGOYA BITES Journal",
    "date": "2026-10-22",
    "searchClicks28d": 5,
-   "searchImpressions28d": 43,
-   "searchPosition": 5.2,
+   "searchImpressions28d": 41,
+   "searchPosition": 5.1,
    "problems": [
     "no_confirm_date"
    ],
@@ -1228,7 +1209,7 @@
    "inboundArticleLinks": 1,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 16.3
+   "priority": 16.1
   },
   {
    "path": "features/nagoya-yakiniku-guide.html",
@@ -1247,23 +1228,6 @@
    "inboundHubLinks": 8,
    "storeLinks": 8,
    "priority": 15.4
-  },
-  {
-   "path": "journal/2026-05-18-menya-matsuri-fukiage.html",
-   "kind": "journal",
-   "title": "千種・吹上『麺屋まつり』を読む｜NAGOYA BITES Journal",
-   "date": "2026-05-18",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 131,
-   "searchPosition": 10.5,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 1,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 15.1
   },
   {
    "path": "features/nagoya-dining-professionals.html",
@@ -1303,35 +1267,35 @@
    "priority": 14.5
   },
   {
+   "path": "journal/2026-05-18-menya-matsuri-fukiage.html",
+   "kind": "journal",
+   "title": "千種・吹上『麺屋まつり』を読む｜NAGOYA BITES Journal",
+   "date": "2026-05-18",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 124,
+   "searchPosition": 10.6,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 1,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 14.4
+  },
+  {
    "path": "journal/2026-11-09-sakae-mitsukoshi-sushi-no-midori-alain-ducasse.html",
    "kind": "journal",
    "title": "栄三越の寿司「すしの美登利」とアラン・デュカス・ショコラ、新店2軒を予約と時間で使い分け｜NAGOYA BITES Journal",
    "date": "2026-11-09",
    "searchClicks28d": 1,
-   "searchImpressions28d": 105,
-   "searchPosition": 11.5,
+   "searchImpressions28d": 99,
+   "searchPosition": 11.1,
    "problems": [
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 5,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 14.5
-  },
-  {
-   "path": "journal/2026-11-14-yabacho-yakitori-goryo-sakae-date-solo.html",
-   "kind": "journal",
-   "title": "焼鳥ごりょう 栄（矢場町）でデートと一人飲み、コース3本の差は〆の土鍋｜NAGOYA BITES Journal",
-   "date": "2026-11-14",
-   "searchClicks28d": 1,
-   "searchImpressions28d": 99,
-   "searchPosition": 8,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 4,
    "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 13.9
@@ -1353,23 +1317,6 @@
    "inboundHubLinks": 3,
    "storeLinks": 3,
    "priority": 13.5
-  },
-  {
-   "path": "journal/2026-10-25-motoyama-laughs-bistro-counter-solo-date.html",
-   "kind": "journal",
-   "title": "本山・猫洞通『Laughs ラフス』一人飲みとデートに、カウンター8席と600円台の小皿｜NAGOYA BITES Journal",
-   "date": "2026-10-25",
-   "searchClicks28d": 1,
-   "searchImpressions28d": 93,
-   "searchPosition": 10,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 2,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 13.3
   },
   {
    "path": "journal/2026-05-31-grill-tsubaki-meiekimae.html",
@@ -1403,9 +1350,26 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 17,
-   "inboundHubLinks": 575,
+   "inboundHubLinks": 573,
    "storeLinks": 10,
    "priority": 13
+  },
+  {
+   "path": "journal/2026-10-25-motoyama-laughs-bistro-counter-solo-date.html",
+   "kind": "journal",
+   "title": "本山・猫洞通『Laughs ラフス』一人飲みとデートに、カウンター8席と600円台の小皿｜NAGOYA BITES Journal",
+   "date": "2026-10-25",
+   "searchClicks28d": 1,
+   "searchImpressions28d": 89,
+   "searchPosition": 10.1,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 2,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 12.9
   },
   {
    "path": "journal/2026-06-18-yoyaku-jikan-doori-ka.html",
@@ -1426,13 +1390,32 @@
    "priority": 12.6
   },
   {
+   "path": "journal/2026-06-17-shinya-eigyo-jorei-to-genba.html",
+   "kind": "journal",
+   "title": "名古屋の深夜営業、条例とリアル運用の差——「届出」と「許可」の違いを業界目線で｜NAGOYA BITES Journal",
+   "date": "2026-06-17",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 10,
+   "searchPosition": 10.2,
+   "problems": [
+    "wording_selection",
+    "no_confirm_date",
+    "no_store_links"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 3,
+   "inboundHubLinks": 0,
+   "storeLinks": 0,
+   "priority": 12
+  },
+  {
    "path": "journal/2026-08-09-nagoyadome-pekin-honten.html",
    "kind": "journal",
    "title": "北京本店（名古屋・ナゴヤドーム前）北京飯980円はコスパか、安城の行列中華を読む｜NAGOYA BITES Journal",
    "date": "2026-08-09",
    "searchClicks28d": 1,
-   "searchImpressions28d": 43,
-   "searchPosition": 7.9,
+   "searchImpressions28d": 40,
+   "searchPosition": 7.8,
    "problems": [
     "no_confirm_date",
     "no_store_links"
@@ -1441,24 +1424,24 @@
    "inboundArticleLinks": 2,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 12.5
+   "priority": 12
   },
   {
-   "path": "journal/2026-10-23-hisaya-halloween-snowpeak-cafe-lantern.html",
+   "path": "journal/2026-11-14-yabacho-yakitori-goryo-sakae-date-solo.html",
    "kind": "journal",
-   "title": "栄・久屋大通のハロウィン、スノーピークカフェでデート前に食べてランタンの抽選へ（10/24）｜NAGOYA BITES Journal",
-   "date": "2026-10-23",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 55,
-   "searchPosition": 8.7,
+   "title": "焼鳥ごりょう 栄（矢場町）でデートと一人飲み、コース3本の差は〆の土鍋｜NAGOYA BITES Journal",
+   "date": "2026-11-14",
+   "searchClicks28d": 1,
+   "searchImpressions28d": 78,
+   "searchPosition": 8.1,
    "problems": [
-    "rating_no_count"
+    "no_confirm_date"
    ],
-   "lastFactCheckedDate": "2026-10-23",
+   "lastFactCheckedDate": null,
    "inboundArticleLinks": 4,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 11.3
+   "priority": 11.8
   },
   {
    "path": "journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
@@ -1530,6 +1513,23 @@
    "inboundHubLinks": 0,
    "storeLinks": 1,
    "priority": 10.7
+  },
+  {
+   "path": "journal/2026-10-23-hisaya-halloween-snowpeak-cafe-lantern.html",
+   "kind": "journal",
+   "title": "栄・久屋大通のハロウィン、スノーピークカフェでデート前に食べてランタンの抽選へ（10/24）｜NAGOYA BITES Journal",
+   "date": "2026-10-23",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 51,
+   "searchPosition": 8.7,
+   "problems": [
+    "rating_no_count"
+   ],
+   "lastFactCheckedDate": "2026-10-23",
+   "inboundArticleLinks": 4,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 10.6
   },
   {
    "path": "journal/2026-06-06-nagotei-teppan-meieki.html",
@@ -1700,23 +1700,6 @@
    "priority": 9
   },
   {
-   "path": "journal/2026-10-27-nonami-ramen-arch-nagoya-cochin-kosupa.html",
-   "kind": "journal",
-   "title": "野並『拉麺あるひ』天白区のラーメンをコスパで読む、名古屋コーチンの鶏清湯1,100円｜NAGOYA BITES Journal",
-   "date": "2026-10-27",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 67,
-   "searchPosition": 8.8,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 3,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 8.7
-  },
-  {
    "path": "journal/2026-05-24-yanagibashi-beer-garden-insider.html",
    "kind": "journal",
    "title": "初夏のビアガーデンは柳橋市場直結｜NAGOYA BITES Journal",
@@ -1749,6 +1732,23 @@
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 5,
    "inboundHubLinks": 0,
+   "storeLinks": 1,
+   "priority": 8.5
+  },
+  {
+   "path": "journal/2026-10-27-nonami-ramen-arch-nagoya-cochin-kosupa.html",
+   "kind": "journal",
+   "title": "野並『拉麺あるひ』天白区のラーメンをコスパで読む、名古屋コーチンの鶏清湯1,100円｜NAGOYA BITES Journal",
+   "date": "2026-10-27",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 65,
+   "searchPosition": 8.9,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 3,
+   "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 8.5
   },
@@ -1790,32 +1790,13 @@
    "priority": 8.4
   },
   {
-   "path": "journal/2026-11-04-meieki-luca-bar-contract-farm-vegetables.html",
-   "kind": "journal",
-   "title": "名駅 Lucaバルの農家直送バーニャカウダ、契約農家の開示で野菜の鮮度を読む｜NAGOYA BITES Journal",
-   "date": "2026-11-04",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 1,
-   "searchPosition": 6,
-   "problems": [
-    "rating_no_count",
-    "rank_numbering",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 5,
-   "inboundHubLinks": 3,
-   "storeLinks": 3,
-   "priority": 8.4
-  },
-  {
    "path": "journal/2026-06-07-susuru-toripaitan-marunouchi.html",
    "kind": "journal",
    "title": "丸の内のランチ激戦区で行列が絶えない——鶏そば 啜る 丸の内本店を読む｜NAGOYA BITES Journal",
    "date": "2026-06-07",
    "searchClicks28d": 0,
-   "searchImpressions28d": 62,
-   "searchPosition": 8.6,
+   "searchImpressions28d": 61,
+   "searchPosition": 8.7,
    "problems": [
     "no_confirm_date"
    ],
@@ -1823,7 +1804,7 @@
    "inboundArticleLinks": 1,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 8.2
+   "priority": 8.1
   },
   {
    "path": "features/become-reviewer.html",
@@ -1860,7 +1841,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 3,
-   "inboundHubLinks": 5146,
+   "inboundHubLinks": 5133,
    "storeLinks": 0,
    "priority": 8
   },
@@ -1901,6 +1882,25 @@
    "priority": 8
   },
   {
+   "path": "journal/2026-11-04-meieki-luca-bar-contract-farm-vegetables.html",
+   "kind": "journal",
+   "title": "名駅 Lucaバルの農家直送バーニャカウダ、契約農家の開示で野菜の鮮度を読む｜NAGOYA BITES Journal",
+   "date": "2026-11-04",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 0,
+   "searchPosition": null,
+   "problems": [
+    "rating_no_count",
+    "rank_numbering",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 5,
+   "inboundHubLinks": 3,
+   "storeLinks": 3,
+   "priority": 8
+  },
+  {
    "path": "journal/2026-11-11-sakae-teppanya-daikichi-10-seats-late-night.html",
    "kind": "journal",
    "title": "栄の地下「鉄板屋大吉」10席で朝5時まで、一人飲み・二軒目の少席店が回る理由｜NAGOYA BITES Journal",
@@ -1935,23 +1935,6 @@
    "inboundArticleLinks": 2,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 7.8
-  },
-  {
-   "path": "journal/2026-10-30-hisaya-taichung-yeshi-osu-sarikaka.html",
-   "kind": "journal",
-   "title": "台中夜市2026（久屋大通）を食べ歩き 大須の台湾屋台 SARIKAKAも出店｜NAGOYA BITES Journal",
-   "date": "2026-10-30",
-   "searchClicks28d": 1,
-   "searchImpressions28d": 38,
-   "searchPosition": 10.9,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 2,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
    "priority": 7.8
   },
   {
@@ -1992,6 +1975,23 @@
    "priority": 7.7
   },
   {
+   "path": "journal/2026-10-30-hisaya-taichung-yeshi-osu-sarikaka.html",
+   "kind": "journal",
+   "title": "台中夜市2026（久屋大通）を食べ歩き 大須の台湾屋台 SARIKAKAも出店｜NAGOYA BITES Journal",
+   "date": "2026-10-30",
+   "searchClicks28d": 1,
+   "searchImpressions28d": 37,
+   "searchPosition": 10.9,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 2,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 7.7
+  },
+  {
    "path": "features/nagoya-lunch-washoku.html",
    "kind": "feature",
    "title": "名古屋 接待・個室 和食ランチ おすすめ10選【2026年版】｜NAGOYA BITES",
@@ -2005,7 +2005,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 12,
-   "inboundHubLinks": 557,
+   "inboundHubLinks": 556,
    "storeLinks": 10,
    "priority": 7.4
   },
@@ -2023,7 +2023,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 11,
-   "inboundHubLinks": 36,
+   "inboundHubLinks": 35,
    "storeLinks": 8,
    "priority": 7.4
   },
@@ -2033,8 +2033,8 @@
    "title": "栄の忘年会・宴会に海鮮居酒屋『サカナのハチベエ 栄3丁目店』、飲み放題4,500円から｜NAGOYA BITES Journal",
    "date": "2026-11-15",
    "searchClicks28d": 0,
-   "searchImpressions28d": 54,
-   "searchPosition": 10.8,
+   "searchImpressions28d": 53,
+   "searchPosition": 10.9,
    "problems": [
     "no_confirm_date"
    ],
@@ -2042,7 +2042,7 @@
    "inboundArticleLinks": 5,
    "inboundHubLinks": 1,
    "storeLinks": 1,
-   "priority": 7.4
+   "priority": 7.3
   },
   {
    "path": "journal/2026-05-12-katteguchi-kawachiya-marunouchi.html",
@@ -2075,7 +2075,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 40,
-   "inboundHubLinks": 2243,
+   "inboundHubLinks": 2240,
    "storeLinks": 15,
    "priority": 7
   },
@@ -2201,7 +2201,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 10,
-   "inboundHubLinks": 356,
+   "inboundHubLinks": 355,
    "storeLinks": 10,
    "priority": 7
   },
@@ -2442,8 +2442,8 @@
    "title": "「八丁味噌」と「赤味噌」の違いを語れる店・語れない店——名古屋めしの仕入を読む｜NAGOYA BITES Journal",
    "date": "2026-06-22",
    "searchClicks28d": 0,
-   "searchImpressions28d": 24,
-   "searchPosition": 6.5,
+   "searchImpressions28d": 22,
+   "searchPosition": 6.9,
    "problems": [
     "no_confirm_date",
     "no_store_links"
@@ -2452,7 +2452,7 @@
    "inboundArticleLinks": 2,
    "inboundHubLinks": 0,
    "storeLinks": 0,
-   "priority": 6.6
+   "priority": 6.3
   },
   {
    "path": "journal/2026-09-05-meieki-nagoyameshi-izakaya-enkai.html",
@@ -2527,24 +2527,6 @@
    "priority": 6.1
   },
   {
-   "path": "journal/2026-10-20-otoshi-refuse-sakae-cowcow.html",
-   "kind": "journal",
-   "title": "居酒屋のお通しは断れるのか——栄の新店330円で読む、価格帯と席に着く前の説明の境目｜NAGOYA BITES Journal",
-   "date": "2026-10-20",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 21,
-   "searchPosition": 8,
-   "problems": [
-    "no_confirm_date",
-    "no_store_links"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 4,
-   "inboundHubLinks": 0,
-   "storeLinks": 0,
-   "priority": 6.1
-  },
-  {
    "path": "features/review-trust.html",
    "kind": "feature",
    "title": "口コミ信頼度の読み方｜NAGOYA BITES — SS〜Dの5段階を1分で",
@@ -2559,7 +2541,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 291,
-   "inboundHubLinks": 6046,
+   "inboundHubLinks": 6032,
    "storeLinks": 0,
    "priority": 6
   },
@@ -2619,24 +2601,6 @@
    "priority": 6
   },
   {
-   "path": "journal/2026-09-06-mizuho-asian-games-venue-yakiniku.html",
-   "kind": "journal",
-   "title": "アジア大会の瑞穂、栄へ戻る前に会場徒歩5分の焼肉で宴会を組む｜NAGOYA BITES Journal",
-   "date": "2026-09-06",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 4,
-   "searchPosition": 12.3,
-   "problems": [
-    "rating_no_count",
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 2,
-   "inboundHubLinks": 3,
-   "storeLinks": 3,
-   "priority": 6
-  },
-  {
    "path": "journal/2026-09-09-meieki-izakaya-jikyu1500-enkai.html",
    "kind": "journal",
    "title": "名駅の居酒屋、時給1,500円でも人が集まらない — 宴会予約前の3点｜NAGOYA BITES Journal",
@@ -2655,21 +2619,21 @@
    "priority": 6
   },
   {
-   "path": "journal/2026-09-25-sakae-unafuji-autumn-course.html",
+   "path": "journal/2026-10-20-otoshi-refuse-sakae-cowcow.html",
    "kind": "journal",
-   "title": "栄・炭焼うな富士の秋コース8800円——接待向きのひつまぶし店が本店ではコースを出さない理由｜NAGOYA BITES Journal",
-   "date": "2026-09-25",
+   "title": "居酒屋のお通しは断れるのか——栄の新店330円で読む、価格帯と席に着く前の説明の境目｜NAGOYA BITES Journal",
+   "date": "2026-10-20",
    "searchClicks28d": 0,
-   "searchImpressions28d": 4,
-   "searchPosition": 12.5,
+   "searchImpressions28d": 20,
+   "searchPosition": 8.1,
    "problems": [
-    "rating_no_count",
-    "no_confirm_date"
+    "no_confirm_date",
+    "no_store_links"
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 4,
-   "inboundHubLinks": 2,
-   "storeLinks": 2,
+   "inboundHubLinks": 0,
+   "storeLinks": 0,
    "priority": 6
   },
   {
@@ -2688,6 +2652,42 @@
    "inboundArticleLinks": 6,
    "inboundHubLinks": 1,
    "storeLinks": 1,
+   "priority": 5.8
+  },
+  {
+   "path": "journal/2026-09-06-mizuho-asian-games-venue-yakiniku.html",
+   "kind": "journal",
+   "title": "アジア大会の瑞穂、栄へ戻る前に会場徒歩5分の焼肉で宴会を組む｜NAGOYA BITES Journal",
+   "date": "2026-09-06",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 3,
+   "searchPosition": 15.7,
+   "problems": [
+    "rating_no_count",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 2,
+   "inboundHubLinks": 3,
+   "storeLinks": 3,
+   "priority": 5.8
+  },
+  {
+   "path": "journal/2026-09-25-sakae-unafuji-autumn-course.html",
+   "kind": "journal",
+   "title": "栄・炭焼うな富士の秋コース8800円——接待向きのひつまぶし店が本店ではコースを出さない理由｜NAGOYA BITES Journal",
+   "date": "2026-09-25",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 3,
+   "searchPosition": 12.3,
+   "problems": [
+    "rating_no_count",
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 4,
+   "inboundHubLinks": 2,
+   "storeLinks": 2,
    "priority": 5.8
   },
   {
@@ -3318,24 +3318,6 @@
    "priority": 4.7
   },
   {
-   "path": "journal/2026-08-12-sakae-qr-order-kyakutanka.html",
-   "kind": "journal",
-   "title": "栄の居酒屋のQR注文、客単価の分かれ目を読む｜NAGOYA BITES Journal",
-   "date": "2026-08-12",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 9,
-   "searchPosition": 3.4,
-   "problems": [
-    "no_confirm_date",
-    "no_store_links"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 4,
-   "inboundHubLinks": 0,
-   "storeLinks": 0,
-   "priority": 4.4
-  },
-  {
    "path": "features/editorial-policy.html",
    "kind": "feature",
    "title": "編集規約｜NAGOYA BITES — 店の選び方と、守っていること",
@@ -3349,7 +3331,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 291,
-   "inboundHubLinks": 6008,
+   "inboundHubLinks": 5994,
    "storeLinks": 0,
    "priority": 4.2
   },
@@ -3386,6 +3368,24 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 3,
+   "inboundHubLinks": 0,
+   "storeLinks": 0,
+   "priority": 4.1
+  },
+  {
+   "path": "journal/2026-08-12-sakae-qr-order-kyakutanka.html",
+   "kind": "journal",
+   "title": "栄の居酒屋のQR注文、客単価の分かれ目を読む｜NAGOYA BITES Journal",
+   "date": "2026-08-12",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 7,
+   "searchPosition": 3.6,
+   "problems": [
+    "no_confirm_date",
+    "no_store_links"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 4,
    "inboundHubLinks": 0,
    "storeLinks": 0,
    "priority": 4.1
@@ -3446,23 +3446,6 @@
    "priority": 3.9
   },
   {
-   "path": "journal/2026-09-19-kiyosu-yabaton-boochan-house.html",
-   "kind": "journal",
-   "title": "矢場とん「ぶーちゃんハウス」が清須に開店、名古屋のとんかつ店が市内を選ばなかった理由を読む｜NAGOYA BITES Journal",
-   "date": "2026-09-19",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 19,
-   "searchPosition": 8.1,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 1,
-   "inboundHubLinks": 2,
-   "storeLinks": 2,
-   "priority": 3.9
-  },
-  {
    "path": "journal/2026-09-26-sakae-chanko-kokonoe-bonenkai.html",
    "kind": "journal",
    "title": "栄の忘年会に「ちゃんこ九重」10月16日開店、横綱コース1万円の読み方｜NAGOYA BITES Journal",
@@ -3478,6 +3461,23 @@
    "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 3.9
+  },
+  {
+   "path": "journal/2026-09-19-kiyosu-yabaton-boochan-house.html",
+   "kind": "journal",
+   "title": "矢場とん「ぶーちゃんハウス」が清須に開店、名古屋のとんかつ店が市内を選ばなかった理由を読む｜NAGOYA BITES Journal",
+   "date": "2026-09-19",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 18,
+   "searchPosition": 7.9,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 1,
+   "inboundHubLinks": 2,
+   "storeLinks": 2,
+   "priority": 3.8
   },
   {
    "path": "journal/2026-11-20-fushimi-aoi-saba-bonenkai-private-room.html",
@@ -4058,8 +4058,8 @@
    "title": "千亀（栄）── ミシュラン・百名店で「電話のみ予約」を貫く焼鳥の聖域｜NAGOYA BITES Journal",
    "date": "2026-06-11",
    "searchClicks28d": 0,
-   "searchImpressions28d": 8,
-   "searchPosition": 4.9,
+   "searchImpressions28d": 6,
+   "searchPosition": 5.3,
    "problems": [
     "no_confirm_date"
    ],
@@ -4067,24 +4067,7 @@
    "inboundArticleLinks": 7,
    "inboundHubLinks": 0,
    "storeLinks": 1,
-   "priority": 2.8
-  },
-  {
-   "path": "journal/2026-11-13-meieki-endoji-paris-festival-kaisen-en-solo.html",
-   "kind": "journal",
-   "title": "名駅・円頓寺「秋のパリ祭」の後に海鮮食堂 enで一人飲み（11/14・15）｜NAGOYA BITES Journal",
-   "date": "2026-11-13",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 7,
-   "searchPosition": 8,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 4,
-   "inboundHubLinks": 2,
-   "storeLinks": 2,
-   "priority": 2.7
+   "priority": 2.6
   },
   {
    "path": "journal/2026-09-03-meieki-meichika-sharin-tsukemen.html",
@@ -4121,6 +4104,23 @@
    "priority": 2.6
   },
   {
+   "path": "journal/2026-11-13-meieki-endoji-paris-festival-kaisen-en-solo.html",
+   "kind": "journal",
+   "title": "名駅・円頓寺「秋のパリ祭」の後に海鮮食堂 enで一人飲み（11/14・15）｜NAGOYA BITES Journal",
+   "date": "2026-11-13",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 5,
+   "searchPosition": 8,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 4,
+   "inboundHubLinks": 2,
+   "storeLinks": 2,
+   "priority": 2.5
+  },
+  {
    "path": "journal/2026-06-09-hitsumabushi-touga-nagono.html",
    "kind": "journal",
    "title": "築90年の古民家でうなぎを食べる——四間道『ひつまぶし 登河 那古野本店』を読む｜NAGOYA BITES Journal",
@@ -4133,40 +4133,6 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 2,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 2.4
-  },
-  {
-   "path": "journal/2026-08-27-sakae-mitsukoshi-kihachi-cafe.html",
-   "kind": "journal",
-   "title": "キハチ カフェ 名古屋三越（栄）6階に再出店、19時閉店・予約なしの設計を読む｜NAGOYA BITES Journal",
-   "date": "2026-08-27",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 4,
-   "searchPosition": 8.3,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 6,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 2.4
-  },
-  {
-   "path": "journal/2026-09-29-sakae-tsukemen-tou-counter12.html",
-   "kind": "journal",
-   "title": "栄の深夜ラーメン新店「燈 tou」つけ麺1100円と12席を読む｜NAGOYA BITES Journal",
-   "date": "2026-09-29",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 4,
-   "searchPosition": 9,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 4,
    "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 2.4
@@ -4189,6 +4155,23 @@
    "priority": 2.3
   },
   {
+   "path": "journal/2026-08-27-sakae-mitsukoshi-kihachi-cafe.html",
+   "kind": "journal",
+   "title": "キハチ カフェ 名古屋三越（栄）6階に再出店、19時閉店・予約なしの設計を読む｜NAGOYA BITES Journal",
+   "date": "2026-08-27",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 3,
+   "searchPosition": 8.7,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 6,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
+   "priority": 2.3
+  },
+  {
    "path": "journal/2026-09-21-meieki-dote-daikoku-bel-butter-waffle.html",
    "kind": "journal",
    "title": "名駅の一人飲み、99円の居酒屋「どての大黒」とBEL BUTTER WAFFLE｜NAGOYA BITES Journal",
@@ -4203,6 +4186,23 @@
    "inboundArticleLinks": 3,
    "inboundHubLinks": 2,
    "storeLinks": 2,
+   "priority": 2.3
+  },
+  {
+   "path": "journal/2026-09-29-sakae-tsukemen-tou-counter12.html",
+   "kind": "journal",
+   "title": "栄の深夜ラーメン新店「燈 tou」つけ麺1100円と12席を読む｜NAGOYA BITES Journal",
+   "date": "2026-09-29",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 3,
+   "searchPosition": 9.3,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 4,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
    "priority": 2.3
   },
   {
@@ -4359,23 +4359,6 @@
    "priority": 2.1
   },
   {
-   "path": "journal/2026-07-31-sakae-settai-sushi.html",
-   "kind": "journal",
-   "title": "栄で接待の鮨をどう選ぶか——高級ホテル開業日の名古屋｜NAGOYA BITES Journal",
-   "date": "2026-07-31",
-   "searchClicks28d": 0,
-   "searchImpressions28d": 1,
-   "searchPosition": 1,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 6,
-   "inboundHubLinks": 2,
-   "storeLinks": 2,
-   "priority": 2.1
-  },
-  {
    "path": "journal/2026-08-29-fujigaoka-nama-donut-cospa.html",
    "kind": "journal",
    "title": "藤が丘に北海道の生ドーナツ、290円のスイーツをコスパで読む｜NAGOYA BITES Journal",
@@ -4422,7 +4405,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 60,
-   "inboundHubLinks": 1105,
+   "inboundHubLinks": 1101,
    "storeLinks": 15,
    "priority": 2
   },
@@ -4580,6 +4563,23 @@
    "priority": 2
   },
   {
+   "path": "journal/2026-07-31-sakae-settai-sushi.html",
+   "kind": "journal",
+   "title": "栄で接待の鮨をどう選ぶか——高級ホテル開業日の名古屋｜NAGOYA BITES Journal",
+   "date": "2026-07-31",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 0,
+   "searchPosition": null,
+   "problems": [
+    "no_confirm_date"
+   ],
+   "lastFactCheckedDate": null,
+   "inboundArticleLinks": 6,
+   "inboundHubLinks": 2,
+   "storeLinks": 2,
+   "priority": 2
+  },
+  {
    "path": "journal/2026-08-02-meieki-honoma-namahiyamugi.html",
    "kind": "journal",
    "title": "名駅の生ひやむぎ『穂の間』、猛暑の一杯を読む｜NAGOYA BITES Journal",
@@ -4704,12 +4704,12 @@
    "title": "名古屋 デートディナーおすすめ10選｜予算・エリア別【2026年版】｜NAGOYA BITES",
    "date": null,
    "searchClicks28d": 12,
-   "searchImpressions28d": 527,
-   "searchPosition": 12.6,
+   "searchImpressions28d": 500,
+   "searchPosition": 12.7,
    "problems": [],
    "lastFactCheckedDate": "2026-11-23",
    "inboundArticleLinks": 35,
-   "inboundHubLinks": 706,
+   "inboundHubLinks": 703,
    "storeLinks": 10,
    "priority": 0
   },
@@ -4828,7 +4828,7 @@
    "searchPosition": 8.6,
    "problems": [],
    "lastFactCheckedDate": "2026-11-25",
-   "inboundArticleLinks": 6,
+   "inboundArticleLinks": 5,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -4993,7 +4993,7 @@
    "searchPosition": 8.7,
    "problems": [],
    "lastFactCheckedDate": "2026-12-05",
-   "inboundArticleLinks": 6,
+   "inboundArticleLinks": 5,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -5008,7 +5008,7 @@
    "searchPosition": 8.2,
    "problems": [],
    "lastFactCheckedDate": "2026-12-06",
-   "inboundArticleLinks": 6,
+   "inboundArticleLinks": 5,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -5083,7 +5083,7 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-11",
-   "inboundArticleLinks": 4,
+   "inboundArticleLinks": 3,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -5128,8 +5128,8 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-14",
-   "inboundArticleLinks": 7,
-   "inboundHubLinks": 0,
+   "inboundArticleLinks": 11,
+   "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
   }
