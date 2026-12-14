@@ -1,6 +1,6 @@
 {
   "_note": "重複の疑いを1組ずつ確かめた記録（Ondine #3024）。verdict=same は統合し keep の側を残す。verdict=distinct は別の店として残し、監査の「未確認で残す組の増加」に数えない。オーナー本人が確認した組は data/store_merge_confirmed.json。side の指定方法は同ファイルと同じ",
-  "reviewedAt": "2026-12-13",
+  "reviewedAt": "2026-12-14",
   "pairs": [
     {
       "verdict": "same",
@@ -135,6 +135,72 @@
         "店名": "コーヒーハウス KAKO 花車本店"
       },
       "evidence": "同じ placeId・同じ住所（名駅5-16-17）で表記がローマ字かかなかの違い。過去記事がリンクしている URL（stores/kako.html）の側を残す"
+    },
+    {
+      "verdict": "same",
+      "sides": [
+        {
+          "店名": "傳DEN 金山駅前店",
+          "ホットペッパーID": "J003581252"
+        },
+        {
+          "店名": "傳DEN デンデン 金山駅前店",
+          "ホットペッパーID": "J004612495"
+        }
+      ],
+      "keep": {
+        "店名": "傳DEN デンデン 金山駅前店",
+        "ホットペッパーID": "J004612495"
+      },
+      "evidence": "同じ住所・ビル・階（金山4-6-2 ニューズ金山6階）・同じ placeId・同じ営業時間。J003581252 と J003324868（オーナー確認済みで同じ店）のホットペッパーのページは 404 で、J004612495 が掲載中",
+      "checkedUrls": [
+        "https://www.hotpepper.jp/strJ003581252/",
+        "https://www.hotpepper.jp/strJ004612495/"
+      ]
+    },
+    {
+      "verdict": "same",
+      "sides": [
+        {
+          "店名": "居酒屋 結う ゆう 金山駅前店",
+          "ホットペッパーID": "J003324866"
+        },
+        {
+          "店名": "結う ゆう 金山駅前店",
+          "ホットペッパーID": "J003581285"
+        }
+      ],
+      "keep": {
+        "店名": "居酒屋 結う ゆう 金山駅前店",
+        "ホットペッパーID": "J003324866"
+      },
+      "evidence": "オーナー確認済み（data/store_merge_confirmed.json）の組。Google の紐付けが残る側を残す（両方ともホットペッパーのページは 404）",
+      "checkedUrls": [
+        "https://www.hotpepper.jp/strJ003324866/",
+        "https://www.hotpepper.jp/strJ003581285/"
+      ]
+    },
+    {
+      "verdict": "same",
+      "sides": [
+        {
+          "店名": "カラオケ SCENE SAKAE 栄店",
+          "ホットペッパーID": "J004745036"
+        },
+        {
+          "店名": "SCENE SAKAE シーンサカエ 栄店",
+          "ホットペッパーID": "J004745030"
+        }
+      ],
+      "keep": {
+        "店名": "カラオケ SCENE SAKAE 栄店",
+        "ホットペッパーID": "J004745036"
+      },
+      "evidence": "掲載ページの電話番号（052-212-5905）・住所（栄4丁目6-18 パールプラザビル 301）・営業時間が同じ（総席数は 10 席と 15 席で掲載ごとに違う）。過去の build でも統合していた組で、店名の変更で外れた",
+      "checkedUrls": [
+        "https://www.hotpepper.jp/strJ004745036/",
+        "https://www.hotpepper.jp/strJ004745030/"
+      ]
     }
   ]
 }

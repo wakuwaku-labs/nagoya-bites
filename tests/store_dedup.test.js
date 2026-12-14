@@ -392,3 +392,16 @@ test('#3024: 確かめた記録の same は keep を前回の記録より優先�
   assert.equal(distinct.stores.length, 2);
   assert.equal(distinct.skipped[0].reviewed, true);
 });
+
+test('#3024: 確認済みの組は、片側の placeId が外れても統合する（別の placeId には当てない）', () => {
+  const mk = (name, id, placeId) => ({ '店名': name, 'ホットペッパーID': id, ...(placeId ? { placeId } : {}) });
+  const confirmedPairs = [{ sides: [
+    { '店名': '甲', 'ホットペッパーID': 'J1', placeId: 'P' },
+    { '店名': '乙', 'ホットペッパーID': 'J2', placeId: 'P' },
+  ] }];
+  const lost = dedupeStores([mk('甲', 'J1'), mk('乙', 'J2', 'P')], { confirmedPairs });
+  assert.equal(lost.stores.length, 1);
+  const other = dedupeStores([mk('甲', 'J1', 'Q'), mk('乙', 'J2', 'P')], { confirmedPairs });
+  assert.equal(other.stores.length, 2);
+  assert.equal(other.unresolved.length, 1);
+});

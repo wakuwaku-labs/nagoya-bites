@@ -82,12 +82,15 @@ function loadPrevKept(file = MERGE_PAIRS_PATH) {
 
 // side（店名・ホットペッパーID・placeId・エリアのうち書かれたものが全一致）に当たるレコードの index。
 // ちょうど1件に特定できたときだけ返す（0件・複数は -1）
+// ホットペッパーID のある side は、レコードの placeId が空でも当てる（紐付けの取り直しで placeId が
+// 外れると、確認済みの組が解決できず二重に戻るため・#3024）。別の placeId を持つレコードには当てない
 function resolveSide(stores, side) {
   const keys = Object.keys(side || {}).filter((k) => side[k]);
   if (!keys.length) return -1;
   let found = -1;
   for (let i = 0; i < stores.length; i++) {
-    if (keys.every((k) => stores[i][k] === side[k])) {
+    const lostPlaceId = (k) => k === 'placeId' && side['ホットペッパーID'] && !stores[i].placeId;
+    if (keys.every((k) => stores[i][k] === side[k] || lostPlaceId(k))) {
       if (found >= 0) return -1;
       found = i;
     }
