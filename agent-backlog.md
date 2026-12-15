@@ -30,7 +30,7 @@
 
 ### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
 - **category**: SEO
 - **owner**: Editor
@@ -45,6 +45,7 @@
   3. 題と URL は変えない（ADR 0082 で題の書き直しは元に戻した）。口コミの文章は転載しない
   4. `node scripts/recheck_due_articles.js --slug <記事のパス> --no-write` で period_ended が出ない。`npm test` が通る
   5. 28日後に GSC で記事のクリックと平均順位を上の値と比べ、結果を追記する
+- **resolved**: 2026-12-15（未来形→過去形・終了告知削除・電話番号追記。営業時間・定休日は名古屋情報通・Threads @nagoya.mj で開店後も同一（11:00-21:00 L.O.20:30・無休不定休）を確認。品書き・値段・席数は開店時の発表値と矛盾する情報なし。journal_correct.js で訂正履歴に記録、dateModified=2026-12-15）
 
 ### [SEO-158] 店舗ページの検索用の説明文が、途中で切れる・括弧が閉じないのを直す
 
@@ -9259,6 +9260,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-15 | Editor(routine) | SEO-157 実装 — journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html の開店後更新。未来形→過去形・終了告知（500円・食事券）削除・電話番号追記。名古屋情報通・Threads @nagoya.mj で営業時間・定休日（開店後も同一）を確認。journal_correct.js で訂正履歴スタンプ。npm test 6件全通過。 | ✅ 本コミット |
 | 2026-12-15 | Builder(routine) | ISSUE-196 done化 — Build & Deploy CI が2026-12-14以降緑復帰（revive_dead_photo_urls.js の CI 組み込み済みを確認）。写真なし比率0.75%（基準3.1%以下）。SEO-158 実装 — gen-store-pages.js の accessSummary（隅付き括弧除去）・buildDescription（60字超ポイントは句点文のみ採用）を修正。tests/store_description.test.js 追加・6件全通過。 | ✅ 本コミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |
