@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T19:13:46.956Z",
+  "generatedAt": "2026-12-15T00:22:40.417Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3649,
-    "pageViews": 5194,
-    "sessions": 4099,
-    "avgSessionDuration": 119.4,
+    "activeUsers": 3657,
+    "pageViews": 5204,
+    "sessions": 4110,
+    "avgSessionDuration": 119.2,
     "bounceRate": 0.282,
     "pagesPerSession": 1.27
   },
@@ -274,8 +274,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3605,
-      "direct": 306,
+      "organic": 3613,
+      "direct": 307,
       "social": 36,
       "ai_assistant": 144,
       "referral": 43,
@@ -296,22 +296,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1701
+      "sessions": 1706
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1044
+      "sessions": 1046
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 829
+      "sessions": 830
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 265
+      "sessions": 266
     },
     {
       "source": "chatgpt.com",
@@ -447,8 +447,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 409,
-      "sessions": 374
+      "pageViews": 410,
+      "sessions": 375
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
@@ -462,8 +462,8 @@
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 112,
-      "sessions": 109
+      "pageViews": 114,
+      "sessions": 111
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -472,12 +472,12 @@
     }
   ],
   "cta": {
-    "outboundClicks": 445,
+    "outboundClicks": 447,
     "ctaClickRate": 10.9,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 206
+        "clicks": 208
       },
       {
         "domain": "www.google.com",
@@ -543,15 +543,15 @@
     "note": null,
     "byChannel": {
       "organic": 341,
-      "direct": 52,
+      "direct": 54,
       "social": 9,
       "ai_assistant": 40,
       "referral": 3,
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 9.5,
-    "ctaClickRate_direct": 17,
+    "ctaClickRate_organic": 9.4,
+    "ctaClickRate_direct": 17.6,
     "ctaClickRate_social": 25,
     "byPage": [
       {
@@ -848,6 +848,11 @@
       },
       {
         "path": "/stores/J000024933.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 2
+      },
+      {
+        "path": "/stores/J000740648.html",
         "domain": "www.hotpepper.jp",
         "clicks": 2
       },
@@ -1170,11 +1175,6 @@
         "path": "/stores/J000796477.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000934941.html",
-        "domain": "www.google.com",
-        "clicks": 1
       }
     ],
     "reservationClicksByPage": [
@@ -1248,6 +1248,10 @@
       },
       {
         "path": "/features/nagoya-yakitori.html",
+        "clicks": 2
+      },
+      {
+        "path": "/stores/J000740648.html",
         "clicks": 2
       },
       {
@@ -1403,7 +1407,7 @@
         "clicks": 1
       }
     ],
-    "reservationClicks": 148,
+    "reservationClicks": 150,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 60,
@@ -1429,7 +1433,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3649,
+    "value": 3657,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,

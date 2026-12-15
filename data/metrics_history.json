@@ -2,58 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-08-06",
-      "totals": {
-        "activeUsers": 604,
-        "pageViews": 971,
-        "sessions": 717,
-        "avgSessionDuration": 141.1,
-        "bounceRate": 0.384,
-        "pagesPerSession": 1.35
-      },
-      "channels_pct": {
-        "organic": 56.9,
-        "direct": 28.9,
-        "social": 10.9,
-        "referral": 1.8,
-        "paid": 0,
-        "other": 1.5
-      },
-      "search_channels": {
-        "bing": 205,
-        "direct": 180,
-        "ai_assistant": 141,
-        "google": 121,
-        "yahoo": 47,
-        "other": 11
-      },
-      "cta": {
-        "outboundClicks": 59,
-        "ctaClickRate": 8.2
-      },
-      "gsc": {
-        "generatedAt": "2026-08-06T23:57:52.336Z",
-        "dateRange": {
-          "startDate": "2026-07-09",
-          "endDate": "2026-08-05"
-        },
-        "totals": {
-          "clicks": 381,
-          "impressions": 37283,
-          "ctr": 0.0102,
-          "position": 15.8,
-          "impressionsPerDay": 1331.5
-        },
-        "intent_kpi": {
-          "discovery_impressions": 270,
-          "discovery_clicks": 3,
-          "discovery_impressions_share": 1.2
-        },
-        "pageTypes": null,
-        "backfilledFrom": "4977413011"
-      }
-    },
-    {
       "date": "2026-08-07",
       "totals": {
         "activeUsers": 598,
@@ -9453,6 +9401,106 @@
         "ctaClickRate": 10.9,
         "ctaClickRate_organic": 9.5,
         "ctaClickRate_direct": 17,
+        "ctaClickRate_social": 25
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "totals": {
+        "activeUsers": 3657,
+        "pageViews": 5204,
+        "sessions": 4110,
+        "avgSessionDuration": 119.2,
+        "bounceRate": 0.282,
+        "pagesPerSession": 1.27
+      },
+      "gsc": {
+        "generatedAt": "2026-12-15T00:22:45.892Z",
+        "dateRange": {
+          "startDate": "2026-11-17",
+          "endDate": "2026-12-14"
+        },
+        "totals": {
+          "clicks": 1428,
+          "impressions": 119983,
+          "ctr": 0.0119,
+          "position": 10.3,
+          "impressionsPerDay": 4285.1
+        },
+        "intent_kpi": {
+          "discovery_impressions": 4097,
+          "discovery_clicks": 149,
+          "discovery_impressions_share": 7.5
+        },
+        "pageTypes": {
+          "feature": {
+            "pages": 46,
+            "clicks": 549,
+            "impressions": 19940,
+            "ctr": 0.0275,
+            "position": 9.2
+          },
+          "journal": {
+            "pages": 156,
+            "clicks": 336,
+            "impressions": 19837,
+            "ctr": 0.0169,
+            "position": 8.5
+          },
+          "store": {
+            "pages": 2607,
+            "clicks": 517,
+            "impressions": 76082,
+            "ctr": 0.0068,
+            "position": 10.2
+          },
+          "area_hub": {
+            "pages": 128,
+            "clicks": 25,
+            "impressions": 3257,
+            "ctr": 0.0077,
+            "position": 16.1
+          },
+          "home": {
+            "pages": 1,
+            "clicks": 2,
+            "impressions": 1347,
+            "ctr": 0.0015,
+            "position": 43.2
+          },
+          "other": {
+            "pages": 1,
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          }
+        }
+      },
+      "channels_pct": {
+        "organic": 87.2,
+        "direct": 7.4,
+        "social": 0.9,
+        "ai_assistant": 3.5,
+        "referral": 1,
+        "paid": 0,
+        "other": 0
+      },
+      "search_channels": {
+        "google": 1707,
+        "bing": 1050,
+        "yahoo": 834,
+        "direct": 278,
+        "ai_assistant": 144,
+        "other": 74,
+        "social": 36,
+        "duckduckgo": 20
+      },
+      "cta": {
+        "outboundClicks": 447,
+        "ctaClickRate": 10.9,
+        "ctaClickRate_organic": 9.4,
+        "ctaClickRate_direct": 17.6,
         "ctaClickRate_social": 25
       }
     }
