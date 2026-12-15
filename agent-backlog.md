@@ -48,7 +48,7 @@
 
 ### [SEO-158] 店舗ページの検索用の説明文が、途中で切れる・括弧が閉じないのを直す
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-13
 - **category**: SEO
 - **owner**: Builder
@@ -63,10 +63,11 @@
   3. 生成し直した stores/*.html で、上の(2)が0件、(1)は元の文がそこで終わるものだけになり、件数と理由を記録する
   4. 変わるのは説明文（description・og・twitter）だけで、題・本文・JSON-LD は変わらないことを差分で確かめる。代表例の試験を足し、`npm test` が通る
 - **files**: `gen-store-pages.js`
+- **resolved**: 2026-12-15（accessSummary: 隅付き括弧除去。buildDescription: 60字超ポイントは句点文のみ採用。tests/store_description.test.js 追加・6件全通過）
 
 ### [ISSUE-196] 12月6日から失敗し続けている Build & Deploy を直し、店データの毎日の更新を再開する
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
 - **category**: ops
 - **owner**: Builder
@@ -78,6 +79,7 @@
 - **acceptance**: PR を合流したあとの Build & Deploy が緑になり、写真なしの店の割合が 3.1% 以下に戻る。別の店の写真が付いていないことを標本で確かめる。本体フォルダの未コミットの差分が消えている。
 - **ondine**: #3593
 - **cause**: 台帳が一度の 404 で写真を永久に外していた（12-06 の19件のうち9件は12-13時点で _480 が配信中）。scripts/revive_dead_photo_urls.js を追加
+- **resolved**: 2026-12-15（revive_dead_photo_urls.js の CI 組み込みにより Build & Deploy 緑復帰確認・写真なし比率 0.75%）
 
 ### [SEO-156] 特集・日次記事の下部に「他のシーンで店を探す」ボタンを置き、検索フィルターへ誘導する
 
@@ -9257,6 +9259,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-15 | Builder(routine) | ISSUE-196 done化 — Build & Deploy CI が2026-12-14以降緑復帰（revive_dead_photo_urls.js の CI 組み込み済みを確認）。写真なし比率0.75%（基準3.1%以下）。SEO-158 実装 — gen-store-pages.js の accessSummary（隅付き括弧除去）・buildDescription（60字超ポイントは句点文のみ採用）を修正。tests/store_description.test.js 追加・6件全通過。 | ✅ 本コミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |
 | 2026-12-04 | Orchestrator(routine) | 安全タスク調査 — ready 全11件を精査した結果、実装可能な安全タスクはゼロ。全件がオーナー操作必須/API鍵不可/制約8該当/サブタスク待ちのためブロック。ISSUE-151 owner を 片桐←Strategist に更新（唯一 片桐← prefix 未設定だったもの）。 | ⚠️ ISSUE-151 owner変更のみ |

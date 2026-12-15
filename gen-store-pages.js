@@ -474,7 +474,9 @@ function accessSummary(access) {
     // （店舗ページ本文には元のアクセス文をそのまま掲載しているので情報は失われない）
     if (parseInt(m[2], 10) > 15) return '';
     // 「名鉄名古屋本線左京山」→「左京山」、「空港バス栄」→「栄」
-    const station = m[1].replace(/^.*(?:本線|線|バス|地下鉄|鉄道|ＪＲ|JR|名鉄|近鉄)/, '') || m[1];
+    // 駅名の前後に残る括弧（「伏見」→伏見、「名古屋→名古屋）を除く（SEO-158）
+    const rawStation = m[1].replace(/^.*(?:本線|線|バス|地下鉄|鉄道|ＪＲ|JR|名鉄|近鉄)/, '') || m[1];
+    const station = rawStation.replace(/[「『【〔「\[」』】〕」\]]/g, '') || rawStation;
     return `${station}駅から徒歩${m[2]}分`;
   }
   // 徒歩表記が無い店は先頭セグメントだけを短く使う
@@ -599,8 +601,15 @@ function buildDescription(s) {
   const usefulTags = ['個室', '貸切', '飲み放題', '食べ放題', '女子会', '接待', 'テラス'].filter(t => tags.includes(t));
   if (usefulTags.length) parts.push(usefulTags.slice(0, 2).join('・') + '対応');
 
-  // Part5: この店のポイントのひとこと（長い場合は文単位で切る）
-  if (point) parts.push(point.length > 60 ? point.split(/[。、]/)[0] : point);
+  // Part5: この店のポイントのひとこと（60字超は句点で終わる文だけ使い、収まる文が無ければ載せない・SEO-158）
+  if (point) {
+    if (point.length <= 60) {
+      parts.push(point);
+    } else {
+      const segs = point.split(/。/);
+      if (segs.length > 1 && segs[0].length <= 60) parts.push(segs[0] + '。');
+    }
+  }
 
   // Part6: 複数媒体を1ページで見比べられる価値（尺が余ったときだけ）
   const tail = '予約・地図・口コミを1ページで確認できます';
@@ -1673,4 +1682,4 @@ if (require.main === module) {
   main().catch(err => { console.error('エラー:', err); process.exit(1); });
 }
 
-module.exports = { renderStorePage, buildActionBar, buildGeo, mergeStoreWithCsv, buildEditorReason, buildTrustBreakdown, buildStoreGlance, toSlug, buildRelatedStores, buildRelatedFeatures, buildSitemap };
+module.exports = { renderStorePage, buildActionBar, buildGeo, mergeStoreWithCsv, buildEditorReason, buildTrustBreakdown, buildStoreGlance, toSlug, buildRelatedStores, buildRelatedFeatures, buildSitemap, accessSummary, buildDescription };
