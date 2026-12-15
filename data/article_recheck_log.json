@@ -972,8 +972,8 @@
    "next_due": "2027-02-27"
   },
   "journal/2026-10-03-fushimi-jardin-pierre-herme-afternoon-tea.html": {
-   "last_checked": "2026-12-01",
-   "last_checked_at": "2026-12-01T09:52:26.027Z",
+   "last_checked": "2026-12-16",
+   "last_checked_at": "2026-12-15T15:23:44.692Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -1001,7 +1001,7 @@
      "reported_at": "2026-12-01"
     }
    ],
-   "next_due": "2026-12-15"
+   "next_due": "2026-12-30"
   },
   "journal/2026-11-03-kakuozan-amelie-french-date-course.html": {
    "last_checked": "2026-12-01",
@@ -1021,8 +1021,8 @@
    "next_due": "2027-02-28"
   },
   "journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html": {
-   "last_checked": "2026-12-01",
-   "last_checked_at": "2026-12-01T09:52:26.027Z",
+   "last_checked": "2026-12-16",
+   "last_checked_at": "2026-12-15T15:23:44.692Z",
    "outcome": "findings",
    "reason": "due",
    "basis": "machine",
@@ -1043,7 +1043,7 @@
      "reported_at": "2026-12-01"
     }
    ],
-   "next_due": "2026-12-15"
+   "next_due": "2026-12-30"
   },
   "journal/2026-06-14-yoroniku-nagoya-haera.html": {
    "last_checked": "2026-12-04",
@@ -1355,6 +1355,23 @@
    },
    "findings": [],
    "next_due": "2026-12-28"
+  },
+  "features/no-fake-reviews.html": {
+   "last_checked": "2026-12-16",
+   "last_checked_at": "2026-12-15T15:23:44.692Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 1,
+   "verified": 0,
+   "unverifiable": 1,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-30"
   }
  },
  "summary": {
@@ -1362,14 +1379,14 @@
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
   "overdue_legacy": 164,
-  "oldest_overdue_legacy_days": 221,
+  "oldest_overdue_legacy_days": 223,
   "due_total": 167,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-14",
-  "at": "2026-12-14T09:30:37.092Z",
+  "date": "2026-12-16",
+  "at": "2026-12-15T15:23:44.692Z",
   "mode": "record",
   "due": 167,
   "processed": 3,
