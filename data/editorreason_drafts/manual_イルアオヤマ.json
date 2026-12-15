@@ -1,0 +1,76 @@
+{
+  "status": "OK",
+  "editorReason": "伝統的なトスカーナ料理の技法をベースに、日本料理の出汁や旬の食材を取り入れた独自の和製イタリアンを構築。完全予約制のカウンター席で、極上の料理とワインペアリングを提供する超人気店。",
+  "insiderNote": "ミシュラン1つ星やゴ・エ・ミヨの高評価を獲得。半年先まで予約が埋まる名古屋屈指の予約困難店として知られる。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnbAxAiYCMiQ_ywS7YVt3XHwWwRe78Qz9wLSU9j_GBpK9QLQDBwACBc5dwp50OT_1ey9c2e3N-WNm82bFx7ZnVwAkhuSwTFoxyPaWYEscmA9yjOHIUzxdKNg==",
+      "snippet_quote": "トスカーナ料理店で10年以上研鑽を積んだ後",
+      "supports": "トスカーナ料理店での修行経験"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHflC_FxVK3UO2TAaMHs_4hJb9ZYJBK4LxlQJRcSy5eI-oW0cwN4BU5fuP7eQfbZP7hZWZ3zVYw8VRQq9IIX3U8Z3D6ej3lk_IblU4rpktVA5Z7Ly747ZevKQ==",
+      "snippet_quote": "日本料理の奥深さや出汁の旨味、旬の日本の食材を巧みに取り入れ、日本人の舌に合う「和製イタリアン」",
+      "supports": "和製イタリアンの構築について"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で確認できた、名古屋のイタリア料理店「イル アオヤマ」に関する業界視点の情報は以下の通りです。\n\n* **店主のこだわり**\n  * オーナーシェフの青山直之氏は大学卒業後に料理の道へ進み、伝統的なトスカーナ料理店で10年以上研鑽を積んだ後、名古屋市内の店を経て2014年に独立・オープン（2024年1月に東区徳川へ移転）。\n  * イタリア料理をベースとしながらも、日本料理の奥深さや出汁の旨味、旬の日本の食材を巧みに取り入れ、日本人の舌に合う「和製イタリアン（青山流“和製イタリアン”）」を構築している。\n  * 料理への真摯な姿勢と同様に調理環境の美しさや清潔さにもこだわりを持ち、厨房内は床から10cm以上かさ上げしてロボット掃除機が入る設計にするなど、細部にまで気を配っている。\n\n* **提供スタイルの特徴**\n  * 席はカウンター席（8席）のみで、目の前がオープンキッチンとなっているライブ感のある構成。\n  * ディナータイムのみの営業で、完全予約制のおまかせコースを提供している。\n  * シェフとマダム（妻）の息の合った温かいサービスや、ゲストの好みに合わせた常時約300種類のワインペアリングが提供されている。\n\n* **地元グルメメディア・食通からの評価**\n  * 名古屋市内で「いちばん予約が取りにくい」「半年以上先まで予約が埋まっている」と言われるほどの超予約困難店・人気店として広く知られている。\n  * 『ミシュランガイド』で1つ星を獲得しているほか、レストランガイド『ゴ・エ・ミヨ（Gault&Millau）』などでも高く評価されている。\n  * グルメメディアや食通の間では、イタリア料理と日本料理の要素を見事に調和させた独創的なセンスや、素材の持ち味を極限まで引き出したコース内容（手打ちパスタやリゾット、出汁や和食材を活かした皿など）が高く絶賛されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUhMrunEm31bKO5oB65hERPxn0LMRqz_lj0cYK1vsZsrPAw9qzPjvZ-ibwpiMw51pMwZmLFAadwTbIAQY0RcZJusul3vOQf5UEklvWpPsMvj7xBQOSbVvxZ7g9QJIdBtvI4wz4hXlI97cyybMrcq3oivCUrOAi41_l16Sp_Cv9Jkinie4U3Lc=",
+        "title": "toyokitchen.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnbAxAiYCMiQ_ywS7YVt3XHwWwRe78Qz9wLSU9j_GBpK9QLQDBwACBc5dwp50OT_1ey9c2e3N-WNm82bFx7ZnVwAkhuSwTFoxyPaWYEscmA9yjOHIUzxdKNg==",
+        "title": "teriyaki.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDaIQuEh3rxItxlJ1PH87AAVgtGHndBVhLxKmgGpn3NKjraoUEbLWsCIGkOwy8xb9oBc-KQyMgArBcoF3J3ayFPkbP7j5QKBfM47uJ4lrWQMG_M5HVK-l5HQ==",
+        "title": "teriyaki.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6UnMSaDsBgcsi6XVHxtpybd94pEyd1W6jCf7LBIu8JnfYYK_5fh8JrqIZJhkzk1M4no_hI0Yu9-oo83VaCjYkP531VlbHsO45_xylQ8PcKM1sRJ0o5XQT0RFmlv0W5GzZ4H0quA-WiCwM9UQg",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBS54Hn55RNJ0UKt-W9QfcS4tUdfsvRB1Q45JoRTYNVm72OMlq4z2x5RX_dIw569zF_2DgFDgB6u-pyEGV0vCKUWMfCvrw-6ikieVW_CwxVVTXhHYVIe4ad1M=",
+        "title": "delovedesu2020.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEEG-2vXSf6hAC5oEhB3575gmRhTuF-LyAvv5oyYcD_rJc-fN81vurgXsYj3anXiO13yW-MBHhINSMSwPfliVboZ2RusxB41z_HSSiUnitKqCJbdWQp0meh3T41YISN309Xw==",
+        "title": "lade.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHflC_FxVK3UO2TAaMHs_4hJb9ZYJBK4LxlQJRcSy5eI-oW0cwN4BU5fuP7eQfbZP7hZWZ3zVYw8VRQq9IIX3U8Z3D6ej3lk_IblU4rpktVA5Z7Ly747ZevKQ==",
+        "title": "menage.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIybKdyPVvQnuGlDrzA0HWASi4hB11wNarzvJvkICtjb_zGNg3CohGPcbi5f2gwz4_MPFGSUDtnSq97lcLsfeayjWpafffuNrWeN4IzMgzDemapyrm24mspXngea3Zp4VHa7lk_RKzNEW6uQEzh6E7edY7jGtfCnWGPZs9Satb",
+        "title": "premium-gourmet.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFibja6GbWoCfMfHAF-AKktoOCRiKBFpmICXiiLqhyEIZ3tN8bjHzMX7FsSHKIBjn9_KLFDW-Lqb96vLLuYvh2kLOqkm0lxt93uCMtJ_XshLYJIwQFI4V69kqUkeVggTt7Ie0qLcTdazDs=",
+        "title": "ameblo.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrySYSb5Yr0CzCNQLe_kh4IN0OVTsZPYEC0ZQYD6FB8UuZg4k-c_QZA8V2mzwWS5EdotaXZDBQ2Wa111FddWTSupGtcXkP0vQSmEcLkUHiw9Xe_CaL8NFI1wwMn0C8WFUOiPWP-2JRkwU=",
+        "title": "gaultmillau.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjRqCokji5heSOFdai0Ksb6RlY2iwcE3ZgSFe3zy-FU7zLTiTE8J7zMayzkhuFsiBTDA2cC2acw2YfSBpfa4MeU1Lr5DGiZTQF0iOuAG59PavmXoAnXn65s7bCpbWGB2aZXuXKnESvdBuA3X72",
+        "title": "ameblo.jp"
+      }
+    ]
+  },
+  "store_id": "manual_イルアオヤマ",
+  "store_name": "イル アオヤマ",
+  "area": "名古屋市東区",
+  "genre": "イタリア料理・イノベーティブ",
+  "rating": "4.5",
+  "generated_at": "2026-12-15T13:45:13.856Z"
+}

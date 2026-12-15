@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "ミシュラン和食料理人の監修による居酒屋×分子栄養学という新たな試みを取り入れ、健康と美味しさを両立する料理を提供している点。",
+  "insiderNote": "",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzgCiniuaHvdU_oEVf09JJNZW57aecATtAtfv6W2AnJZSrEMVzhFrqiLoL7q_YgNPQ8JyHtH2PmkpRw2nbKPFerYpmca2XqAcuwVjoGeUEgKqi1LhY6GAK",
+      "snippet_quote": "ミシュラン和食料理人の監修、および「居酒屋×分子栄養学」というコンセプト",
+      "supports": "ミシュラン和食料理人の監修や居酒屋×分子栄養学のコンセプトを取り入れている点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEufR9PFG8t0Ag1U_Drr3GpHWuqbIrKQGnaKPEgTH2aMyA1RilLWwqTf79kLMTOONR3MZ_J8ECuWqC_q9y86WXe3OOlHF6VZb8yejArNLq-7zaTplqp0HKrb1LgTR8FFBi13lyQRvBxujYTnuOd",
+      "snippet_quote": "「健康と美味しさを両立する」ことを店主のこだわりとして掲げている。",
+      "supports": "健康と美味しさを両立することを店主のこだわりとしている点"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "検索で見つかった情報をもとに、名古屋の飲食店「食堂 蝮」に関する業界視点の情報をまとめます。\n\n* **店主のこだわり・料理人としての評価**\n  * 「健康と美味しさを両立する」ことを店主のこだわりとして掲げている。\n  * ミシュラン和食料理人の監修、および「居酒屋×分子栄養学」というコンセプトを取り入れている。\n  * グルテンフリー、カゼインフリー、低糖質である事を極力考慮し、科学的なエビデンス（美容・ダイエット・健康）に基づいた「食べても太らない」「美しさをキープ」「食べたら勝手に整う」料理を開発・提供している。\n\n* **提供スタイルの特徴**\n  * **コンセプト**: 「食べたら勝手に整う酒場（居酒屋）」「健康目的で居酒屋に行く」という新しい食の楽しみ方を提示している。\n  * **出汁へのこだわり**: “飲む美容液”と評される「ボーンブロス」を出汁に使用している。\n  * **調理法・食材**: 食材の旨味を引き出す“原始焼き”や“炭火焼き”を取り入れているほか、〆やメインとしてお米マイスター厳選のササニシキなどを使用した「土鍋ご飯」、ユッケ提供認可店ならではの「刺身」を提供している。\n  * **空間づくり**: ライブ感のあるカウンター席、和モダンなテーブル席、掘りごたつ個室のほか、レトロゲーム機が設置されたテーブル席などがある、大人の隠れ家的な空間となっている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzgCiniuaHvdU_oEVf09JJNZW57aecATtAtfv6W2AnJZSrEMVzhFrqiLoL7q_YgNPQ8JyHtH2PmkpRw2nbKPFerYpmca2XqAcuwVjoGeUEgKqi1LhY6GAK",
+        "title": "ikyu.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEufR9PFG8t0Ag1U_Drr3GpHWuqbIrKQGnaKPEgTH2aMyA1RilLWwqTf79kLMTOONR3MZ_J8ECuWqC_q9y86WXe3OOlHF6VZb8yejArNLq-7zaTplqp0HKrb1LgTR8FFBi13lyQRvBxujYTnuOd",
+        "title": "ikeshita-smile.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5y4Zr7wK-fK4b5_AaX_yk9hD8IDccgekvPWUg0mL1r61mTcW79ASZQSIF9nMxdlVXL5RSG9xUnXIdUbU8YcG20tlfqzcXgmzOPcPN4lw=",
+        "title": "gorp.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqjH0qfCGULy2T75tP55HFP1Kx8JXydXPFIIVIAQ6-FVV248JOtGhBZ-ClFrATXPVkFV_PmobX70Z_DPx-Bu_-J-brEG24Z2R4ZhTSJVYUigxpNGygLTIVUb5lR00=",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0-zEAtLgUimAQ63VPcDXyXdtNvYjTrulZkb1sSGyjNrbTqQupI4Dmpqr5SGtnLMeSpsxWuhOSZF36TYkYNTMROPFq-0jorNIm6dFwKZ4PWT9iOO4mjXz7DnKNCdMWfqoTHzme",
+        "title": "hotpepper.jp"
+      }
+    ]
+  },
+  "store_id": "J003737444",
+  "store_name": "食堂 蝮",
+  "area": "大曽根･千種･今池･池下･守山区",
+  "genre": "居酒屋",
+  "rating": "4.4",
+  "generated_at": "2026-12-15T13:44:29.497Z"
+}

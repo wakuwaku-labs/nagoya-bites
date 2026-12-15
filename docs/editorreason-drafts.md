@@ -1,10 +1,10 @@
 # editorReason 自動生成 draft レビュー（ISSUE-045）
 
-> **生成**: 2026-12-08T06:01:00.684Z
+> **生成**: 2026-12-15T13:45:31.034Z
 > **対象**: 上位 50 候補 / 生成 48 件
 > **結果**: OK 47 / INSUFFICIENT 1 / WARN 0 / ERR 2
-> **自動マージ候補** (confidence ≥ 0.85): 22 件
-> **人手レビュー要**: 25 件
+> **自動マージ候補** (confidence ≥ 0.85): 28 件
+> **人手レビュー要**: 19 件
 
 ## レビュー手順
 
@@ -14,91 +14,6 @@
 4. `node build.js` → `git push origin main` で公開
 
 ## draft 一覧
-
-### トロ壱 名古屋駅前店（名古屋（名古屋駅/西区/中村区） / 居酒屋・★4.7）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: S.H.N.の新業態1号店として、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を両立。手頃な価格で幅広い客層が気軽に利用でき、名古屋駅前の好立地と長時間営業で集客力も高い。
-- **insiderNote**: S.H.N.の新業態1号店として、全国の日本酒セルフ飲み放題と手頃な海鮮料理で幅広い客層を狙う。名古屋駅前好立地、長時間営業、多フロア展開で集客力に期待。
-- **sources_used**:
-  1. [S.H.N.株式会社の新業態1号店であること、幅広い客層をターゲットにしていること、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を提供していること、名古屋駅前の好立地、長時間営業、3フロア146席の多フロア展開を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo6jrFNaVViBGIGA1EpAh5RZdz5xalnHjJubadU9jQjCpEyp6RR7FUBp0Su1hDMVC0jWIA_H5Lu0H5X3PDbsrPbfWd07uPbIIuO2bqhK8xdPDDKgT3Z8QEwOJ7bK8r)
-     > S.H.N.株式会社が展開する新業態の居酒屋1号店として、2025年11月28日にオープンしました。学生から社会人まで幅広い客層が、気軽に本格的な日本酒と海鮮料理を味わえる店舗づくりを目指しているのが特徴です。全国47都道府県の日本酒を60分580円から楽しめる飲み放題と、旬の海鮮や逸品料理を99円から提供するという、手頃な価格設定にこだわっています。また、日本酒との相性を考慮し、旬と鮮度を重視し
-  2. [S.H.N.株式会社の新業態1号店であること、幅広い客層をターゲットにしていること、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を提供していること、名古屋駅前の好立地、長時間営業、3フロア146席の多フロア展開を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_sovYQZbWrXd9pb_IQZEVKldDn5cJUjbO2ka49VhmxqGax00HUKH8ElBs6DGZsefyHgOCF6b7_BeoW6yLXC2Ua93C3SYG4y1qK5VeMe8CyHiUdUEAYtPcagmNb6bOedmBjZbeyMPKuHluciPWLQlq19m9og==)
-     > S.H.N.株式会社（本社：東京都港区、代表取締役：高橋 竜太）は、新業態の居酒屋1号店「トロ壱 名古屋駅前店」を2025年11月28日（金）にオープンいたします。学生から社会人まで幅広い客層が、気軽に本格的な日本酒と海鮮料理を味わえる店舗づくりを目指しています。全国47都道府県の日本酒を60分580円から楽しめる飲み放題と、旬の海鮮や逸品料理を99円から提供するという、手頃な価格設定にこだわって
-  3. [S.H.N.株式会社の新業態1号店であること、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を提供していること、名古屋駅前の好立地、長時間営業を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAjmT0m2-IMbeMY3VL0Of-TrqcvhUSNg4_TKn0uIrzIT3KX89faMFufRhotFPGoet8YCkE46yik79QIDYL3uqmmpY7SvfyCCkceWDDwKjdDyWY2yoO9c__WwV8smWZVdxen08KnSFiXpDxruWNtg==)
-     > S.H.N.の新業態1号店「トロ壱 名古屋駅前店」が11月28日オープン。全国47都道府県の日本酒飲み放題と99円からの海鮮料理を提供。名古屋駅東口から徒歩1分、12:00～翌6:00まで営業。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004470757 -->
-
----
-
-### 壺中天（こちゅうてん）（名古屋市中区 / フランス料理・★4.6）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 伝統を重んじつつ時代に合わせた進化を続ける正統派フレンチ。国内外で研鑽を積んだ上井シェフの確かな技術が光る。ミシュラン一つ星、ゴ・エ・ミヨ連続掲載の実績がその実力を裏付ける。
-- **insiderNote**: 上井シェフはフレンチを「時代を映す料理」と捉え、顧客を喜ばせる料理を常に模索。河村シェフの国際コンクール優勝実績も光る。
-- **sources_used**:
-  1. [伝統を重んじつつ時代に合わせた進化を続ける正統派フレンチであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJxQOVWxl_nt4rcMlrOyKD7jBbqla0t_XF0EfEyDUv1nL1vgLpS1ymRf08gICQYlt-7zKUuEZfRtGouXYRaG2X4c6R6TAWTebBGy9RIZqWRO-lSa1aqrOHL1-db_eksK3ajEhnMEs2AxBDGg74)
-     > 伝統的なフランス料理を追求しつつ、時代に合わせて進化させることで、名古屋の食通たちに愛されてきた名店です。
-  2. [オーナーシェフ上井氏の国内外での修行経験](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJxQOVWxl_nt4rcMlrOyKD7jBbqla0t_XF0EfEyDUv1nL1vgLpS1ymRf08gICQYlt-7zKUuEZfRtGouXYRaG2X4c6R6TAWTebBGy9RIZqWRO-lSa1aqrOHL1-db_eksK3ajEhnMEs2AxBDGg74)
-     > オーナーシェフの上井克輔氏は、岐阜のフランス料理店「ラーモニー・ドゥ・ラ・ルミエール」で修業後、27歳でヨーロッパに渡り、イタリアの「レ・カランドレ」やフランスの「シェ・ミッシェル」などで経験を積みました。
-  3. [上井シェフがフレンチを「時代を映す料理」と捉えていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJxQOVWxl_nt4rcMlrOyKD7jBbqla0t_XF0EfEyDUv1nL1vgLpS1ymRf08gICQYlt-7zKUuEZfRtGouXYRaG2X4c6R6TAWTebBGy9RIZqWRO-lSa1aqrOHL1-db_eksK3ajEhnMEs2AxBDGg74)
-     > 上井シェフは、フランス料理を「時代を映す料理」と捉え、世代ごとの感性も重要だと語っています。
-  4. [上井シェフが顧客を喜ばせ、人気を維持する料理を模索していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJxQOVWxl_nt4rcMlrOyKD7jBbqla0t_XF0EfEyDUv1nL1vgLpS1ymRf08gICQYlt-7zKUuEZfRtGouXYRaG2X4c6R6TAWTebBGy9RIZqWRO-lSa1aqrOHL1-db_eksK3ajEhnMEs2AxBDGg74)
-     > 日本のフランス料理が記念日に食されることが多いという認識から、顧客を喜ばせ、人気を維持する料理を常に模索しています。
-  5. [河村シェフがフランスの大会で優勝経験を持つこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJxQOVWxl_nt4rcMlrOyKD7jBbqla0t_XF0EfEyDUv1nL1vgLpS1ymRf08gICQYlt-7zKUuEZfRtGouXYRaG2X4c6R6TAWTebBGy9RIZqWRO-lSa1aqrOHL1-db_eksK3ajEhnMEs2AxBDGg74)
-     > 河村シェフは「フォアグラとピスタチオのパテ・クルート」でフランスの大会で優勝した経験を持つ実力者です。
-  6. [オーナーシェフ上井氏の国内外での修行経験](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGGmfg2Wdbc5xcNgCKlNMOBAjZIqS9NZ74BZsii7v4m2doSvXDnWZbflIbPXEFCjNu1_i6DhMBJYWQ5afqN5D_nkQNo8pJXEBQbqLVXCp49Etq-zTnWtMlxWQE4EbE5zwSd1PV0kA=)
-     > オーナーシェフの上井克輔氏は、岐阜のフランス料理店「ラーモニー・ドゥ・ラ・ルミエール」で修業後、27歳でヨーロッパに渡り、イタリアの「レ・カランドレ」やフランスの「シェ・ミッシェル」などで経験を積みました。
-  7. [オーナーシェフ上井氏の国内外での修行経験](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjNFzebCzosdxQMbRnLjB5OnsihefFm02Pk_iz65zhflPQ1TS8imNMavUsio5BxrDo6bFkDu3IKE9u71q25yOshDn3aA_TRclhNrVA5EIjYDuysZTeccnoth87P-Fp)
-     > オーナーシェフの上井克輔氏は、岐阜のフランス料理店「ラーモニー・ドゥ・ラ・ルミエール」で修業後、27歳でヨーロッパに渡り、イタリアの「レ・カランドレ」やフランスの「シェ・ミッシェル」などで経験を積みました。
-  8. [ミシュラン一つ星を獲得していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdI6LmcwAWvhJb11PiRKFPFN1SFav_G05F4tyipIseD2OXaqyqZVAFHPjYQmAZ61ZvPICVrSPEz_QQ93BhqHVofR-Uy4pbWitSCP82JrkXY8ZPg1wN0wjWRAPJELA_TD6JfrNGxJo=)
-     > 「壺中天」は2019年東海ミシュランガイドで一つ星を獲得しています。
-  9. [ミシュラン一つ星を獲得していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQTsKoG1rH59UKRDL6rRNbHqkSCpd-I5RZNG8OXD_S1ZLyZW4gABXgRKwxKOm9_nIAJjfyP1CgjQgwfJvK7_uYCQWwZmphHdWEgtSjJCfOuDIvzKAkhPijaB0echmxZpFOkrBrBmyguTexIIM=)
-     > 新栄エリアのミシュラン一つ星フレンチとして、「何を食べてもハズレなし！」と紹介されています。
-  10. [名古屋の高級フレンチの名店であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbhWL2TczbicySlpFeaFvjwL66qI09U-zbJtHR6U5MoAh2Mn3J6K-k_oBYWco48SSVjOnzPNitbW7OT_lrkL4r0isOkR6ZVlHjjwtJG6WNe8_39bAU7Pt4mDgCY96bbb-5UoXx0wwVryZWmO1E)
-     > 「名古屋の高級フレンチの代名詞。名店中の名店」と評されています。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_壺中天（こちゅうてん） -->
-
----
-
-### すしの美登利 名古屋栄三越店（栄 / 寿司・★3.8）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 東京で創業した人気店が名古屋栄三越に出店。手頃な価格で高品質な寿司を提供し、予約可能や限定メニューで差別化。複数の地元メディアで注目される。
-- **insiderNote**: 創業以来の『手頃な価格で高品質』というコンセプトを継承し、名古屋栄三越店では予約受付や限定メニューで多様な顧客ニーズに対応。商業施設内での集客戦略が光る。
-- **sources_used**:
-  1. [すしの美登利が東京で創業し、手頃な価格で高品質な寿司を提供するコンセプトであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
-     > 「すしの美登利」は1977年に東京・世田谷区で創業し、そのコンセプトは「見てびっくり、食べてびっくり、お会計してびっくり」と、とびきりの鮮度とクオリティを手頃な価格で提供することにあります。
-  2. [すしの美登利が東京で創業し、手頃な価格で高品質な寿司を提供するコンセプトであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEHJ6mHWJGZr6M9dtTNQMVXYIsENxa1DJm3JQ36Pm9Vw8LgwLoaCM3mfny7CR9sDKgYigTYoc3TcvYhrbiHyyOhhbab4jUfMRydfa6hWBqdCXa-lz64D3qvmwF5bketeLHHA==)
-     > 「すしの美登利」は、1977年に東京・梅丘で創業した寿司店で、「見てびっくり、食べてびっくり、お会計してびっくり」をコンセプトに、新鮮で質の高い寿司を手頃な価格で提供し続けている人気店です。
-  3. [すしの美登利が東京で創業した人気店であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaSuXLrcbi1wlndD3kUSMOk0KEKsziDp1D3mVX12C8TjR4uB3vkex6YoBX7e2NokPS51iWtGqMAEu9nnWigj16NXP8KTlixp6TpYlnQAOAsiWUXAX79uuOpilgk-ozsL-zrpP0Mn48fPERkQ9L_uPsCs8vcmN-SoBXJuBZhGTaPJVIvKN1g==)
-     > 東京や名古屋のJRゲートタワー店で長年行列ができる人気店であること
-  4. [名古屋栄三越店が予約を受け付けていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
-     > 名古屋駅のJRゲートタワー店が行列必至であるのに対し、栄三越店では予約を受け付けている点が特徴です。
-  5. [名古屋栄三越店が予約可能であること、および限定メニューを提供していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaSuXLrcbi1wlndD3kUSMOk0KEKsziDp1D3mVX12C8TjR4uB3vkex6YoBX7e2NokPS51iWtGqMAEu9nnWigj16NXP8KTlixp6TpYlnQAOAsiWUXAX79uuOpilgk-ozsL-zrpP0Mn48fPERkQ9L_uPsCs8vcmN-SoBXJuBZhGTaPJVIvKN1g==)
-     > 栄三越店が予約可能である点や限定メニューが提供される点が特に注目されています。
-  6. [名古屋栄三越店が限定メニューを提供していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
-     > 名古屋栄三越店限定メニューとして、「海鮮ひつまぶし」と「三つ星にぎり」を提供しています。
-  7. [複数の地元グルメメディアで広く紹介されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
-     > 「すしの美登利 名古屋栄三越店」のオープンは、Yahoo! JAPAN、サカエ経済新聞、名古屋情報通、Dtimes、KELLY Web、NAGOYA BITES Journalなど、複数の地元グルメメディアや情報サイトで広く紹介されています。
-  8. [サカエ経済新聞でオープンが報じられていること（複数の地元メディアでの紹介の一例）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEHJ6mHWJGZr6M9dtTNQMVXYIsENxa1DJm3JQ36Pm9Vw8LgwLoaCM3mfny7CR9sDKgYigTYoc3TcvYhrbiHyyOhhbab4jUfMRydfa6hWBqdCXa-lz64D3qvmwF5bketeLHHA==)
-     > 「すしの美登利 名古屋栄三越店」が2023年10月31日、名古屋栄三越（名古屋市中区栄3）にオープンした。
-  9. [名古屋情報通でオープンが報じられていること（複数の地元メディアでの紹介の一例）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCpSt1HiJ1x56dNpSn0cC4_FDcHgjS6wnVZNfAt9Mo3pyX6KUxJEwrPJB1y0JqZ-z2ZVFIUJ7NnHKpJT8CI89XHqNhd9R9r7SZgW-8uwed_UdQur2ap1T2tmJeAz7ZRaD-)
-     > 名古屋栄三越に「すしの美登利」がオープン！
-  10. [Dtimesでオープンが報じられていること（複数の地元メディアでの紹介の一例）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsx3Z8U35Dr5bB0wFLpiZc0_Cnut4N8JROxxop_Cr0Z2YHkUo0K2eYArTt-rsdKhJ_N6I-dxQgifTm_lBBFbS8-kutAv2cmqSNGS-mfEF5Obh6fWZ3O_imxhI=)
-     > 「すしの美登利 名古屋栄三越店」2023年10月31日オープン！
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_すしの美登利名古屋栄三越店 -->
-
----
 
 ### 宮きしめん伊兵衛 栄店（名古屋市中区栄 / きしめん会席、日本料理・★4.2）
 
@@ -151,162 +66,6 @@
 
 ---
 
-### LOUANGE TOKYO Le Château（栄 / パティスリー・洋菓子・★4.7）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 世界大会2冠の藤田氏と三ツ星経験の二橋氏が手掛ける、まさに究極のパティスリーサロン。五感を刺激するアートのようなスイーツに加え、名古屋限定の体験型イートインやテイクアウトも充実し、非日常の感動体験を提供します。
-- **insiderNote**: 世界大会2冠の藤田グランシェフと、三ツ星経験を持ちソムリエ・チーズプロフェッショナル資格を持つ二橋シェフパティシエの共演は、まさに業界注目の「究極のパティスリーサロン」と言えるでしょう。
-- **sources_used**:
-  1. [グランシェフ藤田浩司氏がパティシエ世界大会で2冠を達成したこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC94zVDfjQsu-RKZv-wD08CcZYN5ULrb1_tXuY207ZAOtAwhJ5ZS8g4gjoVpRYBMVtcwoRyfvfskT2-Rwn37UYXLu6EuTrYTP3R7UvnrtO8dGNJU9b9dzSjRpsJnr-5FHnUXm_gxbPoUX-Jpt3yp9bzYOyU_bsgoD3_daDCnvQ5RQ=)
-     > グランシェフは藤田浩司氏で、パティシエ世界大会で2冠を達成しています。 藤田氏は2007年の「WPTC」国内予選チョコレートピエス部門で優勝し、2008年の本戦では日本代表チームとしてチーム総合準優勝および部門優勝を獲得しました。
-  2. [シェフパティシエ二橋勇人氏がソムリエとチーズプロフェッショナルの資格を持ち、三ツ星レストランでシェフパティシエを務めた経験があること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWpDZmFufNpTecjcIU-Feo72KuUQgxgEerb1WgQH1_8pIuPkBxUVZX1WuOYMnq6f8O3L_xzzh1aqTwFaj_0tBZ2zwJ21fI1LNQqyM5ap-QvAtSf5SsURXcXYymwesGR4aE-BJA5OY=)
-     > シェフパティシエは二橋勇人氏で、ソムリエとチーズプロフェッショナルの資格を持ち、三ツ星レストランでシェフパティシエを務めた経験があります。 二橋氏はホテル、レストラン、洋菓子店、洋菓子製造業と幅広い分野に携わってきたデザートのスペシャリストであり、ミシュラン三つ星店を含む数々の名店で研鑽を積んでいます。 彼はCPA認定Cheese Professional、JSA認定ソムリエ、WSET Level
-  3. [藤田浩司シェフと二橋勇人シェフが手掛ける「究極のパティスリーサロン」であること、および両シェフの経歴](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiChbw-QWZ5fLXV8qpWL2hREfPypJoMr0FiNtB8mPhOFsbdTGHnYtwpTZcS77BtMxNlYhMAdF5Q28s1V4tOX4sdsleau_sk_70vhrNgyvE0zmpFBBUIEUFBwZmCay7UsP0QMmufHX_cz0U89xCFekT6jUbbQ==)
-     > 名古屋グルメ「なごめ」では、「世界大会優勝パティシエ・藤田浩司シェフと、三ツ星レストランで腕を磨いた二橋勇人シェフが手がける、まさに“究極のパティスリーサロン”として注目されています」と紹介されています。
-  4. [提供されるスイーツが「五感を刺激するアートスイーツ」と称されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnXFF3yd6kD2U8lErunoa1p-uK2UHwZbuDzINBPkmF3clpIVT46y2MIkBmjEl-MfLjJKggbPvYCgfiaL2K1EvOT2muWYU4WCcNGZNiIo-uJHm_2h_j3n3-Y4RLkiyQTs_hw6_w1sY=)
-     > 「LOUANGE TOKYO Le Château」は、地元グルメメディア「ナゴレコ」で「名古屋・栄に「LOUANGE TOKYO Le Château」がグランドオープン！五感を刺激するアートスイーツを体験」として紹介されています。
-  5. [提供されるスイーツが「五感を刺激するスイーツ」であり、美しいアート作品のようであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfWdyaPahs_oHZVsDAYllTk1kC5v_0ePR_8JQEFt38Fmx2xd8qsxjKR8fOCP5UroRzRKN4BwpCORAz9QKP429pYc1uPdsjf1RzQBoG-vcNm_gHdnutXTTEZzP_3kyowT_457aH4JRKiUSCXuFLCw==)
-     > 提供されるスイーツは「五感を刺激するスイーツ」と称され、食べるのが惜しまれるほど美しいアート作品のようです。
-  6. [「時間」や「空間」を含めた体験創造をコンセプトとし、顧客の記憶に残る感動体験や非日常体験を追求していること、および名古屋店限定のイートインメニューが豊富であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDUytrWnL6wxlqwJbSSPX0fNkR1ZK4_TiHP4gdQnqTvvrLkGqxK6p9_a0eSoTbpU5gwac4gtaxJFhBpfUBhZWnpVGokUw8qK8KLbFI92HrtgtKcKT3eqm6eMTuc-es5pK1jMug)
-     > 同店は、単にスイーツを提供するだけでなく、「時間」や「空間」を含めた体験そのものを創造することをコンセプトとしています。 味覚だけでなく、視覚、香り、空間演出にまでこだわり、顧客の記憶に残る感動体験を追求しています。 「Le Château」のコンセプトは「ノスタルジー＆アバンギャルド」であり、過ぎ去った時代や時間への郷愁や追憶といった感情的要素に、前衛美術を思わせる革新的なエッセンスを融合させ、
-  7. [名古屋店限定のテイクアウトコレクションとして「パウンドドーナツ」や「プティ マトラッセ」が提供されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUYna48OX4h-Dc40UrwEhjqdGqxLeKUiFeU5yCrNSvlTZuxPrFQ15NaT6hclMTcNzyqYwLqOA7pYZWxZRazuiCtHe0zf9gf09yxFWhZ2IPdkNEZ9SkAnC3-QA54aubvkoAisJXdOQPVajaWY27R7OVS9ATd6k=)
-     > テイクアウトコレクションとして、名古屋店限定の「パウンドドーナツ」や、バッグ型のチョコレートボックスの中にチーズケーキが入った「プティ マトラッセ」なども提供されています。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_louangetokyolechâteau -->
-
----
-
-### ソングバード (SONGBIRD)（栄 / カフェ・★）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.8
-- **editorReason**: 2026年7月31日開業のコンラッド名古屋31階に位置し、栄駅直結の利便性が魅力。ホテルならではの質の高いコーヒーやパティスリーを、気軽に楽しめるカジュアルな空間で提供。新規店のため口コミは少ないが、今後の注目が期待される一軒です。
-- **insiderNote**: コンラッド名古屋31階というロケーションと栄駅直結の利便性は、集客において大きな強み。ホテルカフェとして質の高いスイーツを提供し、カジュアル利用を促す戦略が伺える。
-- **sources_used**:
-  1. [コンラッド名古屋の開業日と場所、駅直結の立地](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvYTkL_Aj8dnZKgg69jua6b5g4gMKYnpSQMR5SagRX1hobsOeScoBi04_RUuWbJSXTyT5-4y1iydtfUdibpOY4IS4TK4Jeki7HkVKyLdL6_a6tT_yNfOnttua6fe8ORx-p58tM)
-     > 2026年7月31日に開業した「コンラッド名古屋」の31階にあるカフェ＆テラスです。地下鉄栄駅に直結した「ザ・ランドマーク名古屋栄」内に位置しています。
-  2. [コンラッド名古屋の開業日と場所、駅直結の立地](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3QiXfWqf6rWgtzCEDAqw0U4pPr0zMA-d7xP4zlEdAxo5P4LJeqY_4vYBWeGfZfR46KAd1WrXix3hoA9KYk243RzAKn1M6LfwQfZu7f0Velxs9wk8AasEPk2YwpXM-qzWDQ1bS8SbzpkAwamJJqD_tOmaGafgm9wI=)
-     > 2026年7月31日に開業した「コンラッド名古屋」の31階にあるカフェ＆テラスです。地下鉄栄駅に直結した「ザ・ランドマーク名古屋栄」内に位置しています。
-  3. [提供されるメニューと空間のコンセプト](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ3K0HWr5_fhLH5g5y98CL4y3BbvPEcX4CkPyVqd4_iKBMEZCVAw9g3ASgs9UH-vWUzR8yLIRBYAtqp1Fk3REjjtHigP4P5QRsc4SVeFG9WxwcFLfshUa9d6Iv--r3CGLGVkexNkyDzQ==)
-     > 香り高いコーヒー、パティスリー、エスプレッソ、ティラミス、季節のジェラートなどのスイーツを提供している点が挙げられます。レストランほどフォーマルではない、気軽に立ち寄れるカジュアルな空間とされており、滞在中のリフレッシュや待ち合わせに適しています。
-  4. [提供されるメニューと空間のコンセプト](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMwNWadXiW5yRm2JkjwoKFna8sXKeSKpBVWAFe-H3CMllNieLriy8vKvI4yRP4swQkolZjCIyNrBbLXTpJ3nH6sz3HulA0UQq7boFqJN4OT1ZgUGpxyCOnoZav)
-     > 香り高いコーヒー、パティスリー、エスプレッソ、ティラミス、季節のジェラートなどのスイーツを提供している点が挙げられます。レストランほどフォーマルではない、気軽に立ち寄れるカジュアルな空間とされており、滞在中のリフレッシュや待ち合わせに適しています。
-  5. [Google口コミ評価や件数が取得できていない状況](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ3K0HWr5_fhLH5g5y98CL4y3BbvPEcX4CkPyVqd4_iKBMEZCVAw9g3ASgs9UH-vWUzR8yLIRBYAtqp1Fk3REjjtHigP4P5QRsc4SVeFG9WxwcFLfshUa9d6Iv--r3CGLGVkexNkyDzQ==)
-     > 「NAGOYA BITES」ではGoogleの口コミ評価や件数が取得できていないため、「口コミ信頼度」が判定できないと記載されています。
-  6. [AutoReserveで口コミがまだ投稿されていない状況](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI4ep15iFsloK69Za4OwQPHxHIjrCAjWGUsalh2KZdsc0HswMuVfCaq4WWbFlSbeAdVZb8pd43kRdJ3Cpe8qXTCOcm3mOfwHAVn0KsWA1XxOfJC-6u0epO1BqTtbuIvTSegEfEUI3tCP1-cXKlAlr7zKBgCKZN)
-     > また、「AutoReserve」では口コミがまだ投稿されていない状況です。
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_ソングバード(songbird) -->
-
----
-
-### 蒼流 (SŌRYŪ)（栄 / 日本料理（鮨懐石）・★5）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: コンラッド名古屋内に位置する「蒼流」は、上質な鮨懐石を提供する日本料理店。名古屋の新たな食のランドマークとして、洗練された体験が期待されます。
-- **insiderNote**: ミシュラン2つ星「京料理たか木」高木一雄氏監修。愛知県産希少米「ミネアサヒ」や伊勢湾・三河湾の旬の食材、2種の酢を使い分けるこだわりが光る。
-- **sources_used**:
-  1. [蒼流がコンラッド名古屋内に位置すること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE6wM_ZisX9dYnrbsYQwgaA_qf7oOcjWdZteezNxvZuhg5DYZZvXEoTItxWa5Re-GKZWBXNfvdTK8kAdLskU6EuY-Uyu4LeEovDxQ8TaD5BNMVJWjwGCIT7yLsM1nPzhoKQTdoKdAf1bHlSgdVzLoY51cw)
-     > 2026年7月31日に開業したコンラッド名古屋の40階に位置する日本料理（鮨懐石）店です。
-  2. [蒼流が鮨懐石店であること、および食材へのこだわり](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFII4MOdCYYQXFAa6U-lJJGMwrs48vCOpMu58bqUQIz7CqhJPka0RYeLWqLKhD3mTT3Rmuo4f_jR9l6Ed29TZ-siUpQ0OYpFUWdYcoEZFf_LNyzRGWiW_Qfqgr4KscAnqyvzLE=)
-     > 「蒼流」が鮨懐石として、愛知県産の希少米「ミネアサヒ」や三重県産の2種類の酢、伊勢湾・三河湾の食材を使用している点などが詳しく紹介されています。
-- **warnings**: 2件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_蒼流(sōryū) -->
-
----
-
-### おしゃべりバー（栄(ミナミ)/矢場町/大須/上前津 / バー・カクテル・★4.8）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 「日本一敷居の低いバー」を掲げ、多様な人々が集い交流できる場を提供。店主の情熱と人柄が魅力で、ノンアルコールにも注力し、幅広い客層に支持される独自のバー体験を創出しています。
-- **insiderNote**: 飲食店未経験から「日本一敷居の低いバー」を創り上げた店主の情熱と、来店客を巻き込むコミュニティ形成力が成功の鍵。コイン制や紹介文など、独自の仕掛けも秀逸です。
-- **sources_used**:
-  1. [「日本一敷居の低いバー」というコンセプト](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 「おしゃべりバー」の店主は木下翔平さんで、「日本一敷居の低いバー」をコンセプトに掲げています。
-  2. [多様な人々が集まり交流できる場であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 「おしゃべりバー」では、「可能性が広がる場所」として、世界一周した旅人、プロギャンブラー、イベンター、お笑い芸人、Youtuber、アイドル、会社の社長、医師、介護士、看護師、事務員、サラリーマン、OL、公務員、大学生、専業主婦、子連れ、フリーターなど、多様なバックグラウンドを持つ人々が集まり、人生の可能性を広げる機会を提供しています。
-  3. [多様な人々が集まり交流できる場であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 「おしゃべりバー」は、「友達作りができる場所」として広く認識されています。スタッフはフランクな人柄で、会話のきっかけ作りをサポートしています。
-  4. [店主の情熱](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > バーの成功のためには1日2時間睡眠で働くほどの情熱を持つ一方で、準備の多くを友人に手伝ってもらうなど、周囲の力を借りることも厭わない人物像がうかがえます。
-  5. [店主の人柄](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 口コミでは「店長さんがとても良い方」「気さくでおしゃべりも絶え間なく喋り続けてしまう」と評されており、その親しみやすい人柄が居心地の良い空間作りに貢献していることがうかがえます。
-  6. [ノンアルコールドリンクへの注力](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 緊急事態宣言下でアルコール提供ができない時期には、店長が研究を重ねて美味しいノンアルコールドリンクを提供していたという評価もあります。
-  7. [ノンアルコールドリンクへの注力](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 特に、アルコール提供ができない期間に店長が研究を重ねて提供したノンアルコールドリンクも「とてもおいしかった」と評価されています。
-  8. [幅広い客層に支持されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 客層は20代から60代と幅広く、男女比は男性がやや多めの6:4です。ナンパや勧誘目的ではなく、純粋に友達や話し相手を求める人が集まる場所とされています。
-  9. [幅広い客層に支持されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 初めて来店する人、女性一人での来店、ノンアルコールドリンクのみの利用も歓迎しており、敷居の低いバーとして運営されています。客層は20代から60代と幅広く、男女比は男性がやや多めの6:4です。
-  10. [飲食店未経験からバーを始めたことと店主の情熱](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 飲食店での経験や資金が全くない状態からバーを始めたとされています。バーの成功のためには1日2時間睡眠で働くほどの情熱を持つ一方で、準備の多くを友人に手伝ってもらうなど、周囲の力を借りることも厭わない人物像がうかがえます。
-  11. [飲食店未経験からバーを始めたことと「日本一敷居の低いバー」というコンセプト](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 「おしゃべりバー」の店主は木下翔平さんで、「日本一敷居の低いバー」をコンセプトに掲げています。飲食店での経験や資金が全くない状態からバーを始めたとされています。
-  12. [来店客を巻き込むコミュニティ形成力](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 来店客もバーを一緒に作り上げる仲間として尊重する「フランクな場所」であることを重視しています。
-  13. [来店客を巻き込むコミュニティ形成力](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 店長は顔が広く、来店客同士の交流を促す役割も果たしているようです。
-  14. [コイン制と店内紹介文という独自の仕掛け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkk_UUFSbzavXYzcgFPrTY37Y_84MAC0yj1pOWy3snHzCyWhzqIV74mtvr-pC_kHDWsYiMG5XVLmEIpED9Lk_a6I37-6kp-tTodv0Q1JRXuQXWc2nRucMVRzyJ-r-UYI2p3ou0eFSfcwJDoUPbLvA=)
-     > 料金システムとして、チャージした金額に応じてドリンクと交換できる「コイン制」を導入しているようです。店内には、これから何かを頑張りたいという人々の紹介文が貼られており、他のバーにはないユニークなポイントと評されています。
-  15. [コイン制と店内紹介文という独自の仕掛け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpRw9-BF26NdEyNVxJWueqxDdAlGeGrxHJzTjvsx2ftpxSE24DDf7fNiSKXhQdqr8Pa1vwupgUOfD0t0Vy80tPSSisOw2i6WTk1RYWTmw2_PlrQRw0leXjPHfC1IAx5D3KtvdaDPNDVws0LDgi5NHwph7JSXmmYEoB4EpnHa7FmnmkpQxmphfgqm8g2Hv1BkuET8iEme0A6Vq2i_Q3va1ZW_DkNjb_BHx29yGnARDu_cZ5N7QeyrYlJB7OalbHOK3uZ1wmuY6rjVEElguo6U_vn0MhX_kVo77s5NclAUDoP-ldJDZTCty2yRKqCWDyDoV5QT59YqCvtQjPEq8jFIYiNPVDxuhTq8O7dsbxf6xT)
-     > 料金システムとして、チャージした金額に応じてドリンクと交換できる「コイン制」を導入しているようです。店内には、これから何かを頑張りたいという人々の紹介文が貼られており、他のバーにはないユニークなポイントと評されています。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J001285296 -->
-
----
-
-### 焼き鳥 大五郎（栄(ミナミ)/矢場町/大須/上前津 / 居酒屋・★4.7）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 名駅・伏見の人気店で経験を積んだ店主が、一本一本手打ちで丁寧に串を打ち、こだわりの炭火で焼き上げる絶妙な焼き鳥を提供。特に白肝はオリーブオイルとトリュフ塩で味わう逸品。昼飲みや貸切にも対応し、幅広いシーンで利用できる。
-- **insiderNote**: 人気店での経験を持つ店主が、手打ち・炭火にこだわり抜いた焼き鳥を提供。白肝の味付けも特徴的で、昼飲みや貸切対応など利用シーンの幅広さも魅力。
-- **sources_used**:
-  1. [店主が名古屋駅や伏見の人気店で経験を積んだこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7txtfEMMDLG8Fj0-evFSxJNfa7wP1xgF22QOOzjaSMVIXJ9yH-EL9S1fPgzEUGSEfaKCBRX_G9z_50_ENzCDW7su1iqEIzZVrIR-6Pu5cUxNjIT6JuOY83T45XdNPXejD3Y2ZgueZNMFenVxbs8OfBNaZQoVZtvlGXLc5J94nCH6TBUYvF8GEO8437h3ehw==)
-     > 店主は、名古屋駅や伏見の人気店で経験を積んだ後に独立して店をオープンしました。
-  2. [一本一本手打ちで串に刺し、厳選した炭火で焼き上げるこだわり](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7txtfEMMDLG8Fj0-evFSxJNfa7wP1xgF22QOOzjaSMVIXJ9yH-EL9S1fPgzEUGSEfaKCBRX_G9z_50_ENzCDW7su1iqEIzZVrIR-6Pu5cUxNjIT6JuOY83T45XdNPXejD3Y2ZgueZNMFenVxbs8OfBNaZQoVZtvlGXLc5J94nCH6TBUYvF8GEO8437h3ehw==)
-     > 一本一本丁寧に手打ちで串に刺し、厳選した炭火で焼き上げることにこだわっています。
-  3. [白肝がオリーブオイルとトリュフ塩で味付けされていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7txtfEMMDLG8Fj0-evFSxJNfa7wP1xgF22QOOzjaSMVIXJ9yH-EL9S1fPgzEUGSEfaKCBRX_G9z_50_ENzCDW7su1iqEIzZVrIR-6Pu5cUxNjIT6JuOY83T45XdNPXejD3Y2ZgueZNMFenVxbs8OfBNaZQoVZtvlGXLc5J94nCH6TBUYvF8GEO8437h3ehw==)
-     > 特に白肝は、甘みと脂身が特徴で、オリーブオイルとトリュフ塩で味付けされています。
-  4. [白肝がオリーブオイルとトリュフ塩で味付けされていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_98CRJY7uWST7Nh9aLzS9I_Wpv3sMe-vPoT5gfy2PUGBaa-AX4Z6gFNikBZpFBHkQslKDZDfSlTnb_dRurT6LQW1koS2FdTjYczIY8O9v4ZMCefWFVrsxclgL_k7OyJ8vfw==)
-     > 特に白肝は、甘みと脂身が特徴で、オリーブオイルとトリュフ塩で味付けされています。
-  5. [土日祝日の昼飲み対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7txtfEMMDLG8Fj0-evFSxJNfa7wP1xgF22QOOzjaSMVIXJ9yH-EL9S1fPgzEUGSEfaKCBRX_G9z_50_ENzCDW7su1iqEIzZVrIR-6Pu5cUxNjIT6JuOY83T45XdNPXejD3Y2ZgueZNMFenVxbs8OfBNaZQoVZtvlGXLc5J94nCH6TBUYvF8GEO8437h3ehw==)
-     > 土日祝日は12時から昼飲みが可能で、生ビールやハイボールなどを楽しめます。
-  6. [土日祝日の昼飲み対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_98CRJY7uWST7Nh9aLzS9I_Wpv3sMe-vPoT5gfy2PUGBaa-AX4Z6gFNikBZpFBHkQslKDZDfSlTnb_dRurT6LQW1koS2FdTjYczIY8O9v4ZMCefWFVrsxclgL_k7OyJ8vfw==)
-     > 土日祝日は12時から昼飲みが可能で、生ビールやハイボールなどを楽しめます。
-  7. [10名からの貸切対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7txtfEMMDLG8Fj0-evFSxJNfa7wP1xgF22QOOzjaSMVIXJ9yH-EL9S1fPgzEUGSEfaKCBRX_G9z_50_ENzCDW7su1iqEIzZVrIR-6Pu5cUxNjIT6JuOY83T45XdNPXejD3Y2ZgueZNMFenVxbs8OfBNaZQoVZtvlGXLc5J94nCH6TBUYvF8GEO8437h3ehw==)
-     > また、10名からの貸切にも対応しています。
-  8. [10名からの貸切対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_98CRJY7uWST7Nh9aLzS9I_Wpv3sMe-vPoT5gfy2PUGBaa-AX4Z6gFNikBZpFBHkQslKDZDfSlTnb_dRurT6LQW1koS2FdTjYczIY8O9v4ZMCefWFVrsxclgL_k7OyJ8vfw==)
-     > 10名からの貸切にも対応しています。
-- **warnings**: 2件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J003611005 -->
-
----
-
-### 串たつ 名古屋駅本店（名古屋駅 / 居酒屋・★3.9）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.95
-- **editorReason**: 創業から継ぎ足す秘伝のタレと、朝挽き鶏を備長炭で手作業により丁寧に焼き上げるこだわりが光る、地元でも人気の老舗居酒屋です。
-- **insiderNote**: 昭和52年創業の歴史を持ち、朝引き鶏の串打ちや秘伝のタレなど、仕込みから焼きの工程まで職人技が光る名店。
-- **sources_used**:
-  1. [創業からの秘伝のタレを使用している点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAWRlymcAjBKtzPrg1r5jbyLiNAFnMfC4b3o23B3-BOz5Ul_Pyqtqqh6kdGf7M_RQYYZHlJ3p_NFGLVCKs6NXZtVCWn3FfmQ==)
-     > 創業（1977年／昭和52年）から毎日継ぎ足し続けている、コクのある秘伝のタレを使用
-  2. [新鮮な朝引き鶏を使用している点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMub4fxpbFpz1fAn252PePY23lsS6HN_1Kb0z3rrOoCVhzwME1WSUEaACuWFSybh_SXNdFv9hzI1cviMKDb35IJjNfxcOKdWcHAOPzEfv_RTQr_WojEg==)
-     > 生でも食べられるほど新鮮な朝引き鶏（朝挽き鶏）を使用
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J003763596 -->
-
----
-
 ### 個室居酒屋 こころざし 栄店（栄 / 居酒屋・★3.7）
 
 - **status**: OK 🟡 review-required
@@ -324,63 +83,19 @@
 
 ---
 
-### 島正（伏見・栄 / 郷土料理・どて焼き・★4）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 昭和24年創業の老舗「島正」は、4代にわたり伝統のどて焼きの味を守り続ける名古屋を代表する名店です。八丁味噌ベースのどて焼きは、手間暇かけたこだわりの逸品。多数のメディアで紹介され、ミシュラン掲載店と評される実力で、地元客から観光客まで幅広い層に愛されています。
-- **sources_used**:
-  1. [昭和24年（1949年）創業の老舗であること、八丁味噌をベースとしたどて焼きにこだわりがあること、多数のメディアで紹介されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSPwjhsjwf6ezPaATdAovgJs9LfdLkX-aEuMLa4H9jlPjrzHstGjskXjzWZaq0igAuC7MzaAzoAcg6bG4Ih9FXmQu3m8u6yDiEhjUtRnZRF9hubFnDAJZF0P5qDSDkxl9yqAnrCjoP2Iin3MK7Nh3Y9J2miSo99HKbU1718hkVEX3grb1wNZcCknuyq9VpwYIFE09JuhLh4YWzvII4HhH2vORnLQ==)
-     > 昭和24年創業の老舗
-  2. [昭和24年（1949年）創業の老舗であること、多数のメディアで紹介されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn56z_IcwAJgoNoJB0nqySZqmpzGQh6EXEVoSheaxpR4T3PXxBfUBCE4ODig_f_m_XWGFhFGqbZnal2_Q2uMErVQ5H_3_5PknKRKUrHtHfPpc16wOV3h2EMsPawnzdXufhJHTFysGULx-Q)
-     > 昭和24年（1949年）に屋台「きむらや」として創業
-  3. [昭和24年（1949年）創業の老舗であること、八丁味噌をベースとしたどて焼きにこだわりがあること、多数のメディアで紹介されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx3Yvi5o_XOgEmHWUll14ebrFNJNQRLEvA6z27_fBbsykk8aGQd8RiYSwGQEvCSLLnE9hTw2oTrWWulOPMDZJ6oglMbvssp-ttwuPRhGN7mU_HIkV-ZFBDSYAvoehQp4Xt702ndenOrUINIpYcszEF)
-     > 昭和24年創業の老舗
-  4. [ミシュラン掲載店と評価される名古屋を代表する名店であること、昭和24年（1949年）創業の老舗であること、地元客から観光客まで幅広い層に愛されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7gc0JeFEAzmcaLYpmrmfYhfoa9PUn-N1r335mKmEh0RonbEo6yT2vRdcmgF-j2HfbzJAKCBQzHwccsQpKpIVL9yn5En8JHmcifHx4jSAqT_nULiJOIcNM7t0AjJ5LmjQPLRro-sBO6QHJ0Hrg1hspQsk0cFUXAuzZ8lbAmRNE)
-     > ミシュランにも掲載されるほどの実力を持つ店
-- **warnings**: 3件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_島正 -->
-
----
-
-### 居酒屋 都 みやこ（栄 / 居酒屋・★3.7）
+### 串たつ 名古屋駅本店（名古屋駅 / 居酒屋・★3.9）
 
 - **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.9
-- **editorReason**: 「健康第一 家内安全 その次、みやこ。」のモットーを掲げ、活気と落ち着きを両立した空間で、名物の味噌レアカツや水餃子など、こだわりの料理を提供する。幅広いシーンに対応し、顧客満足度の高さが伺える一軒。
-- **insiderNote**: 「健康第一 家内安全 その次、みやこ。」のモットーと「ハッピーなスタッフ」重視は、安定したサービス品質に繋がる。５大名物と多様な空間提供で幅広い客層を掴む戦略が光る。
+- **confidence**: 0.95
+- **editorReason**: 創業から継ぎ足す秘伝のタレと、朝挽き鶏を備長炭で手作業により丁寧に焼き上げるこだわりが光る、地元でも人気の老舗居酒屋です。
+- **insiderNote**: 昭和52年創業の歴史を持ち、朝引き鶏の串打ちや秘伝のタレなど、仕込みから焼きの工程まで職人技が光る名店。
 - **sources_used**:
-  1. [店主のモットー、店内の雰囲気、名物料理の提供、幅広いシーンへの対応、顧客からの高い評価](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3cj7tqb5LQYtyrxPCpUyqqRJk5Z_9btWYRAYIkZlwQ7_PhQ026iRq3TG1NN-YDS8BCKWO9SDqe9aU5bLwpuj0lt1T1QfQWhXwJoe0g_iY41kBIhKAsZvKbpNQp-miiw1iHfaGiF3ekg8by1BNw-TcTAdZubvZqCOo8mMbqvQ1wt43Vw==)
-     > 「居酒屋 都 みやこ」は、「健康第一 家内安全 その次、みやこ。」というモットーを掲げています。空間へのこだわりとして、オープンキッチンで活気ある雰囲気を提供し、新鮮な食材と「ハッピーなスタッフ」が客を迎えることを重視しています。また、刺身の提供においては「素材の鮮度と品質にこだわり」があることが言及されています。店内は「にぎやか」でありながら「落ち着いた」雰囲気も持ち合わせており、友人・知人との
-  2. [店主のモットー、店内の雰囲気、名物料理の提供、幅広いシーンへの対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkgmKK8yFHtbiHqBLw11MWJxvCN6EEr-PpqPanVWhT2-ceNkM2GeSd9QutSz23VKHtLub05duc_402iTbKW2ni680ATlc7fIx5OPhzuVhNnFiDCS0TvMWGFZ83LuexR2fOQz6fuDWW9mo=)
-     > 「居酒屋 都 みやこ」は、「健康第一 家内安全 その次、みやこ。」というモットーを掲げています。空間へのこだわりとして、オープンキッチンで活気ある雰囲気を提供し、新鮮な食材と「ハッピーなスタッフ」が客を迎えることを重視しています。店内は「にぎやか」でありながら「落ち着いた」雰囲気も持ち合わせており、友人・知人との利用が72%、デートでの利用が19%と、幅広いシーンに対応しています。お一人様でも利用
-  3. [顧客からの高い評価](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJUxs8BxwEFPFE4zTIcZyYoA_JhKr9YmjvK5Eky4zCZgROo1AaeEG3Ugz48_CLiq8mF6nLfAlY9ZB-ogOBKKp2gqgFpJ7EKNihQQhVM-vDYtwsrOAvh2f1m4ao-wuzPFtsgh3frm03lMfICENt-M_MQAk=)
-     > 特定の料理人個人の評価に関する直接的な記述は見当たりませんでしたが、料理の品質については顧客からの高い評価が見られます。特に「味噌レアかつがとても美味しかった」といった具体的な感想が寄せられています。
-  4. [店内の雰囲気、幅広いシーンへの対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaF_CwVbTHH9rNAmtP3DMlzblUz0iOc9Zzn7q3dd2YHgEt56_dC34BQ-Wo2MW_Mre7B90Dj6madW9xQY7us7c3wzovYLCuAAhVhizwgJUu6pBDlt35O0mhiHARD1ZO8g==)
-     > 店内は「にぎやか」でありながら「落ち着いた」雰囲気も持ち合わせており、友人・知人との利用が72%、デートでの利用が19%と、幅広いシーンに対応しています。お一人様でも利用しやすいオープンキッチンがあり、夏には扉を全開放して「外飲み気分」を味わえる開放的な空間も提供しています。奥の席は貸し切りで個室利用も可能です。
-  5. [名物料理の提供](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlIoqtOvlydLiQRrvTT1eo-P_LlItbvV2v1AJD7bpwqEDKlIZW2-TXffxxNqsIBi8q5-JQL71bcO5uVLNHY9H-mXVaRGvYVw56xN9et9vFvQy3uQrxc5n158DcGnDL)
-     > 「５大名物」として以下の料理が挙げられています: 味噌レアカツ、むちむち水餃子、新鮮なお刺身の５種盛り、本マグロのトロたく巻き、飲み放題つきで4,000円～のお得なコース。
+  1. [創業からの秘伝のタレを使用している点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAWRlymcAjBKtzPrg1r5jbyLiNAFnMfC4b3o23B3-BOz5Ul_Pyqtqqh6kdGf7M_RQYYZHlJ3p_NFGLVCKs6NXZtVCWn3FfmQ==)
+     > 創業（1977年／昭和52年）から毎日継ぎ足し続けている、コクのある秘伝のタレを使用
+  2. [新鮮な朝引き鶏を使用している点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMub4fxpbFpz1fAn252PePY23lsS6HN_1Kb0z3rrOoCVhzwME1WSUEaACuWFSybh_SXNdFv9hzI1cviMKDb35IJjNfxcOKdWcHAOPzEfv_RTQr_WojEg==)
+     > 生でも食べられるほど新鮮な朝引き鶏（朝挽き鶏）を使用
 
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J003736136 -->
-
----
-
-### 寿司の銀之丞（栄 / 居酒屋・★）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.8
-- **editorReason**: 職人が握る本格寿司を一貫80円から提供し、大衆寿司居酒屋として手軽に楽しめる点が魅力。ランチ営業も行い、幅広いシーンで利用できる。
-- **insiderNote**: 職人が握る本格寿司を謳いながら、一貫80円からの手頃な価格設定で大衆寿司居酒屋として展開。ランチ営業も開始し、集客チャネルを広げている。
-- **sources_used**:
-  1. [職人が握る本格寿司、一貫80円からの寿司、大衆寿司居酒屋、ランチ営業の事実](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqp_4NNE6_lzAJTO7lNNF7FewPQIY-4obMvBR4oZIZeqeyvWX_IQuGdUa2oc5UgXywxppZoWQvBKn18exgELGUTKC794bmhur8a_jdmg7yO3HNExyoChVWie__k2zXG1nEMw==)
-     > 産地直送で毎日新鮮な魚介を仕入れ、職人が握る本格寿司を提供しております。寿司は一貫80円から提供しており、日替わりの刺身や活魚の焼き物、揚げ物も揃っております。大衆寿司居酒屋として、夕方からはお得なちょい飲みセットも提供しております。ランチ営業も行っております。
-  2. [職人が握る本格寿司、一貫80円からの寿司、大衆寿司居酒屋、ランチ営業の事実](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb9et2zbAiXNZLI9WDWiBk5xanl5bOFGQ6UEdDjEc9A9eSee3DUzHvLSiGYgsVCFp3U1xGnpTr2UNZyXUhahBSPzEYVLwfyc83OrBj_zi94ZjXNi9TIfHlY1nwTYQ_WkOa-pfJH49sfXoH0MJzXq6HSeX1dhX12032kyVw2W65i7ZYSw==)
-     > 産地直送で毎日新鮮な魚介を仕入れ、職人が握る本格寿司を提供しております。寿司は一貫80円から提供しており、日替わりの刺身や活魚の焼き物、揚げ物も揃っております。大衆寿司居酒屋として、夕方からはお得なちょい飲みセットも提供しております。ランチ営業も行っております。
-  3. [ランチ営業が始まったという事実](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFva6aQSxzRGb6p9I45ObRLpXB_UU26UBbKbp5aThKcSOa_Rzzn1CVt3F96FXKPe0LkIR2K62k6evJG2dGUnkQD2fYmIfC39hM-DWasI6OBEK9_w42ckR61SId9CtZ8dXBZHEmtCdVtntGqLCGoulY=)
-     > 大衆寿司居酒屋として夕方から営業していたお店がランチ営業が始まったと聞き、早速行ってきました。
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J003737375 -->
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J003763596 -->
 
 ---
 
@@ -430,70 +145,6 @@
 
 ---
 
-### 居酒屋 ヒノカミ 名古屋駅前店（名古屋駅 / 居酒屋・★3.9）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.9
-- **editorReason**: 名古屋駅から徒歩3分の好立地で、職人の技が光る炉端焼きと旬の海鮮炭火焼きを囲炉裏カウンターで楽しめる点が魅力。落ち着いた大人の隠れ家空間で、素材を活かした本格和食を堪能できます。
-- **insiderNote**: 料理人の技と創作性が光る炉端焼きが店の強み。求人情報からも専門スキルを重視する姿勢が伺え、質の高い料理提供へのこだわりが感じられます。
-- **sources_used**:
-  1. [名古屋駅から徒歩3分の好立地、大人の隠れ家空間、職人の技、炉端焼きと旬の海鮮炭火焼き、素材を活かした料理](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFss_LQRMM1z8JJQy-VWuyn5utQyWPloCwcpHW_HOw6tKGrZtuTW0n3CzTUKlc9tmdXYchA1nEREruBMgz4ErpMNDtH2EBK1v6KqG_go2_VJ9ThXR7_yFfbJmjhmK9J)
-     > 名古屋駅から徒歩3分圏内に位置し、カウンター16席、テーブル6席、完全個室2席を完備しています。店内は「大人の隠れ家的空間」や「落ち着いた大人な空間」と表現され、温もりのある雰囲気で日々の疲れを癒せる場所としています。カウンター席では、魚が焼かれる様子を見ながら食事を楽しめる特等席が提供されます。炉端焼きをメインとし、特に炭火で焼く海鮮が特徴です。メニューには「こぼれる中トロ鉄火巻き」「大海老の塩
-  2. [名古屋駅から徒歩3分の好立地、大人の隠れ家空間、職人の技、炉端焼きと旬の海鮮炭火焼き、素材を活かした料理](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETAOqbZXES0qSsqLKO_dx6qh1ardJ8_ofuHw53I72uVQo03iSOrQdxeRYRDouf5XnEyI2SB_TYoJKwJ4Sj0o8mGC0ZYDCHu4O8pvFeXFee5jX2cqGmEjfUz3qJ-I-2Riavr_48zPjE7Q==)
-     > 名古屋駅から徒歩3分圏内に位置し、カウンター16席、テーブル6席、完全個室2席を完備しています。店内は「大人の隠れ家的空間」や「落ち着いた大人な空間」と表現され、温もりのある雰囲気で日々の疲れを癒せる場所としています。カウンター席では、魚が焼かれる様子を見ながら食事を楽しめる特等席が提供されます。炉端焼きをメインとし、特に炭火で焼く海鮮が特徴です。メニューには「こぼれる中トロ鉄火巻き」「大海老の塩
-  3. [職人の技](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlzsHXGXcAGrcqRDIIbUCzNKu1Qdmg-MNpuEtHfaAp1ZS5sZTBg_7QmqLnm90Ad7Ej-99WDPPBUptfZl5vCFKjSNWg2BlikzoE4DrxLAILWl1RclTQdGI7dJIK)
-     > 「職人の技が輝る当店自慢のコース」という表現から、料理人の技術が店の魅力の一つとして打ち出されています。
-  4. [料理人の専門性やスキルを重視していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi3_nvOyDaIpw5E-bQcKLd83C2jAVvGRuoZqQTKgMm_p8uHwPYlYPKYLhaidaU0xUi1u2gJXDKpTZt5emKXJc7eT4HOSMG_yCn59meNrz1wMVCpzn3UdNw2npCy2ZIgk6wFWPGBLqPwYQYS95bwsEVJaKMUuIP)
-     > 求人情報では「料理長候補」や「調理・キッチンスタッフ」を募集しており、「あなたのスキルを活かせる職場です！」と記載されていることから、料理人の専門性やスキルを重視していることがうかがえます。
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004402131 -->
-
----
-
-### どて煮の平針（名古屋（天白区） / 居酒屋・★4.2）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 「やぶやグループ」が展開する「どて煮の平針」は、駅徒歩30秒の好立地で「どて煮の新名所」を目指す。事前仕込みによる効率的な運営モデルと、「完成形」と評されるどて煮の品質が、業界からも注目されるポイントです。気軽に立ち寄れる大衆居酒屋として、地域に根差した展開が期待されます。
-- **insiderNote**: 事前仕込みによる効率的な運営モデルは、少ない人数での店舗運営を可能にし、ピーク時でも厨房が滞らないビジネス戦略として業界から注目されています。
-- **sources_used**:
-  1. [やぶやグループによる展開、駅徒歩30秒の好立地、どて煮の新名所を目指すコンセプト、どて煮の品質評価、効率的な運営モデルに関する記述を裏付けます。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcG2fGMQx0NvcllqcyUJ5Vx0bPfHul7vDC9SBvW6C-9Yi0ZD5xWxbh8G__xz0L38CN7uAk3EWc7UCFhopzVRL1V3kAniR6KtrADIY7L4XfxDP09xTiUhfEuA-Ey11ImtmEarYBNccodMUEVHeRfrjb33x4_wAk5DcZC5v7EjsfliS_SFx1ujfAmLTcQs5EAnAlUaWSY6Jb6fs1uqNYLOg8i-J34ztG6KJrgVVv8ZAxYfd7-Tz6z4QGVJwjDfCihdfgei2RAAlNCE61hYdHw8HN)
-     > 「どて煮の平針」は「やぶやグループ」が展開するフランチャイズ店舗であり、グループ役員の奥様がフランチャイズオーナーを務めています。同店は、平針駅から徒歩30秒という立地で「どて煮の新名所」となることを目指しており、「とりあえず一杯」のつもりで気軽に立ち寄れる店としての利用を想定しています。提供するどて煮は「じっくり煮込んだ牛すじに、コク深い味噌がしっかり絡む。どて煮の基本にして“完成形”と呼びたく
-  2. [効率的なビジネスモデルや提供スタイルが「NAGOYA BITES Journal」で業界視点から分析・評価されていることを裏付けます。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG98Ygq1xKwd9Ln7nUEk3wlPmgfmejtnEq8QuhbL1CzFaT3ZWQ_QBxfsvrKIHwttsZEC2FV-VliSu_qwIAbRnRT6T_F1wviYaswXpsJ0xj-USD_p45I6czuViXBC6v_WYymVLpbbUtfFDK7eK6tWVY6p0I--myQ9RwPqm70uXUQRlQe8w==)
-     > 「NAGOYA BITES Journal」では、「業界人の目利き」として、そのビジネスモデルや提供スタイルについて分析・評価されており、地元業界からの注目がうかがえます。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_どて煮の平針 -->
-
----
-
-### 引手数多（栄(ミナミ)/矢場町/大須/上前津 / 居酒屋・★）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 栄駅直結の新施設HAERAにオープンした、昼飲みも楽しめる立ち飲み居酒屋。和洋中の枠を超えた本格的な創作小皿料理を、おしゃれな空間で提供。グルメサイトでも高評価を得ており、質の高い料理と活気ある雰囲気が魅力です。
-- **insiderNote**: 立ち飲みながら本格的な調理環境を完備し、和洋中の枠を超えたクリエイティブな小皿料理を年4回開発。お客様に喜ばれる店づくりを追求する姿勢が、業界内で注目されています。
-- **sources_used**:
-  1. [栄駅直結の新施設HAERAにオープンしたこと、昼飲みも楽しめる立ち飲み居酒屋であること、おしゃれな空間であること、和洋中の枠を超えた創作小皿料理を提供していること、活気ある雰囲気であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk3dBk3hSxGald1itCXY-9GM50YrMMlyKQzW5zvbnXz1DnNZcNHJKgB2TFzS9DEX3yRUz7ndS_O6e5sUi-XqWEdLjXQOHbp4iAVMUn6HLnpReY92HIL3hiDwxwDY55Uu46usDkyHtb4fBvTPYMQRJystsQ4Yg=)
-     > 名古屋・栄駅直結の新商業施設「HAERA」の地下2階に2026年6月11日にオープンした立ち飲み居酒屋です。昼の11時から営業しており、昼飲みも楽しめるカジュアルな酒場として利用できます。
-  2. [昼飲みも楽しめる立ち飲み居酒屋であること、和洋中の枠を超えた創作小皿料理を提供していること、おしゃれな空間であること、活気ある雰囲気であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuqYewri4LpIuyJEbA5Shf3hGQzKw8xk6MRxsLFh-UPFDWTWsX18psAw5K8msV-8jtH05WGeXuMbXGghX7DSyF89Ewe2AjzN0lbXRpx-xafanXg22Mrrf30FzbZ35Io1_WUZBZWGTnL9ZIgKzFB8fY0MWxDBJ8IGgCDkxuTJW8H_j85SY=)
-     > 昼の11時から営業しており、昼飲みも楽しめるカジュアルな酒場として利用できます。提供される料理は和洋中オールジャンルの小皿料理が中心で、おしゃれで活気あふれるモダンな和洋スタンドであり、洗練されたインテリアと和の情緒が融合した和洋折衷の空間が特徴です。
-  3. [昼飲みも楽しめる立ち飲み居酒屋であること、和洋中の枠を超えた創作小皿料理を提供していること、おしゃれな空間であること、活気ある雰囲気であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQGG9hn8KPZULI9EkR-3dH5gS3dUoYQca4BDEThkeEIffJt3V5C0tdXWnO1wJkAn2a7oMI7neihKhixI3p_RN0i4DCSdzUId5Y-PHXZ_WVmhlnoc7tV9d8zsRPK8CvSXIjBsblUdxL_QUPSClkUun38YX_r6oxJVCiV-bUISndXwNjzw==)
-     > 昼の11時から営業しており、昼飲みも楽しめるカジュアルな酒場として利用できます。提供される料理は和洋中オールジャンルの小皿料理が中心で、おしゃれで活気あふれるモダンな和洋スタンドであり、洗練されたインテリアと和の情緒が融合した和洋折衷の空間が特徴です。
-  4. [昼飲みも楽しめる立ち飲み居酒屋であること、和洋中の枠を超えた創作小皿料理を提供していること、おしゃれな空間であること、活気ある雰囲気であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF4t96wG6FNgGrphl_8xkZx6qh1e0PMLFsnglP5CD7Law604yxkKQMGgMYael3DaGGNES3VKrkIRlxdLCsjCrvbV3zk1ipbyRLbqQTSrqFKUOA8rZvbnwUkH6HZLYUxAmw-SUi3MPx5O1fa3A=)
-     > 昼の11時から営業しており、昼飲みも楽しめるカジュアルな酒場として利用できます。提供される料理は和洋中オールジャンルの小皿料理が中心で、おしゃれで活気あふれるモダンな和洋スタンドであり、洗練されたインテリアと和の情緒が融合した和洋折衷の空間が特徴です。
-  5. [和洋中の枠を超えた本格的な創作小皿料理を提供していること、グルメサイトでも高評価を得ていること、質の高い料理であること、本格的な調理環境を完備していること、クリエイティブな小皿料理を年4回開発していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2PFYI7fUSh9WbEq43nfpzeUDxqbfah8id6ozF2pbQT0dQSEfX-a-34vLv-pbVvrAihHewVwkD9LpwNxOEL4FtmQFCUKfvUqQYnQnLyF5qCV6crwvZ6o47_dW2sJ5urtxckvdDFHL8DScH0L9z)
-     > 立ち飲み居酒屋でありながら、せいろ、フライヤー、コンロといった本格機材に加え、炭火での調理環境も完備されており、本格的な調理が可能な環境が整っています。メニューは春夏秋冬（年4回）で開発され、クリエイティブな料理への取り組みが見られます。グルメサイトで高評価を得ている店舗の一つとして紹介されています。
-  6. [昼飲みも楽しめる立ち飲み居酒屋であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEoKG-e52N0tepWnXseLW8xNh-1gpNCRiVSF5vIuJY5tEVlbayq1HbrijIF-Lg7bKYQGb3otTK6xsHOlUfGRmsPXhfxbEeCuPVchgvTckKh3JMQ8fRh34Za6iJdXGOmhc=)
-     > 昼の11時から営業しており、昼飲みも楽しめるカジュアルな酒場として利用できます。
-  7. [和洋中の枠を超えた創作小皿料理を提供していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9R9Lge5cP-Vq2DSLLsqUHPOG_QmNU3zH_OMYs8S_6znmKueiMVqtWRdvdEAsjoxemxW4nDQsv-3K-Sao0ufl6_QKyp4GFXy8nCknNduCjpgKa2ZE4UvQ=)
-     > 料理は「旨い」と「新しい」をテーマにした小皿料理を多数提供しており、和洋中のジャンルを超えた創作料理にこだわりが見られます。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004612844 -->
-
----
-
 ### 裏の山の木の子 名古屋（名古屋市中村区 / きのこ火鍋専門店・★4.5）
 
 - **status**: OK 🟡 review-required
@@ -525,6 +176,25 @@
 
 ---
 
+### トロ壱 名古屋駅前店（名古屋（名古屋駅/西区/中村区） / 居酒屋・★4.7）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: S.H.N.の新業態1号店として、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を両立。手頃な価格で幅広い客層が気軽に利用でき、名古屋駅前の好立地と長時間営業で集客力も高い。
+- **insiderNote**: S.H.N.の新業態1号店として、全国の日本酒セルフ飲み放題と手頃な海鮮料理で幅広い客層を狙う。名古屋駅前好立地、長時間営業、多フロア展開で集客力に期待。
+- **sources_used**:
+  1. [S.H.N.株式会社の新業態1号店であること、幅広い客層をターゲットにしていること、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を提供していること、名古屋駅前の好立地、長時間営業、3フロア146席の多フロア展開を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo6jrFNaVViBGIGA1EpAh5RZdz5xalnHjJubadU9jQjCpEyp6RR7FUBp0Su1hDMVC0jWIA_H5Lu0H5X3PDbsrPbfWd07uPbIIuO2bqhK8xdPDDKgT3Z8QEwOJ7bK8r)
+     > S.H.N.株式会社が展開する新業態の居酒屋1号店として、2025年11月28日にオープンしました。学生から社会人まで幅広い客層が、気軽に本格的な日本酒と海鮮料理を味わえる店舗づくりを目指しているのが特徴です。全国47都道府県の日本酒を60分580円から楽しめる飲み放題と、旬の海鮮や逸品料理を99円から提供するという、手頃な価格設定にこだわっています。また、日本酒との相性を考慮し、旬と鮮度を重視し
+  2. [S.H.N.株式会社の新業態1号店であること、幅広い客層をターゲットにしていること、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を提供していること、名古屋駅前の好立地、長時間営業、3フロア146席の多フロア展開を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_sovYQZbWrXd9pb_IQZEVKldDn5cJUjbO2ka49VhmxqGax00HUKH8ElBs6DGZsefyHgOCF6b7_BeoW6yLXC2Ua93C3SYG4y1qK5VeMe8CyHiUdUEAYtPcagmNb6bOedmBjZbeyMPKuHluciPWLQlq19m9og==)
+     > S.H.N.株式会社（本社：東京都港区、代表取締役：高橋 竜太）は、新業態の居酒屋1号店「トロ壱 名古屋駅前店」を2025年11月28日（金）にオープンいたします。学生から社会人まで幅広い客層が、気軽に本格的な日本酒と海鮮料理を味わえる店舗づくりを目指しています。全国47都道府県の日本酒を60分580円から楽しめる飲み放題と、旬の海鮮や逸品料理を99円から提供するという、手頃な価格設定にこだわって
+  3. [S.H.N.株式会社の新業態1号店であること、全国47都道府県の日本酒セルフ飲み放題と99円からの海鮮料理を提供していること、名古屋駅前の好立地、長時間営業を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAjmT0m2-IMbeMY3VL0Of-TrqcvhUSNg4_TKn0uIrzIT3KX89faMFufRhotFPGoet8YCkE46yik79QIDYL3uqmmpY7SvfyCCkceWDDwKjdDyWY2yoO9c__WwV8smWZVdxen08KnSFiXpDxruWNtg==)
+     > S.H.N.の新業態1号店「トロ壱 名古屋駅前店」が11月28日オープン。全国47都道府県の日本酒飲み放題と99円からの海鮮料理を提供。名古屋駅東口から徒歩1分、12:00～翌6:00まで営業。
+- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004470757 -->
+
+---
+
 ### La Floraison de TAKEUCHI（名古屋市東区 / フランス料理・★4.4）
 
 - **status**: OK 🟡 review-required
@@ -549,43 +219,6 @@
 - **warnings**: 3件のURLが実際の検索結果に無いため除外（要確認）
 
 <!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_lafloraisondetakeuchi -->
-
----
-
-### Reminiscence (レミニセンス)（名古屋市中区 / フランス料理・★4.5）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.6
-- **editorReason**: 「カンテサンス」「HAJIME」で研鑽を積んだ葛原シェフが、「余韻と記憶」をコンセプトに紡ぐストーリー仕立てのフランス料理。ミシュラン二つ星、ゴ・エ・ミヨ「明日のグランシェフ賞」獲得の実力で、東海地方の厳選食材を独自の感性で昇華させる名古屋を代表する一軒です。
-- **insiderNote**: 若くして独立し、ミシュラン二つ星、ゴ・エ・ミヨ「明日のグランシェフ賞」を獲得した葛原シェフ。修業先の技法に留まらず、愛知県の鰻を独自の表現で提供するなど、自身の世界観を追求する姿勢が際立ちます。
-- **sources_used**:
-  1. [葛原シェフが「Quintessence（カンテサンス）」と「HAJIME（ハジメ）」で研鑽を積んだこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2OPtjZn3vIJON9GuhjGUWfd4FKhUnZZgFgltliM-2PVekjTuasfxFQtNp9iuvRFmJMIDaMnTFikMudHxN7o7TXJ5JxPfvGh76C0oClRcqwA9QmjQ9fKiUTA07F6xUVkWRiz6LP7TR)
-     > オーナーシェフの葛原将季氏は、東京の「Quintessence（カンテサンス）」と大阪の「HAJIME（ハジメ）」という、日本のフレンチ界を代表する二つの名店で研鑽を積みました。
-  2. [葛原シェフが「Quintessence（カンテサンス）」と「HAJIME（ハジメ）」で研鑽を積んだこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4N666h_u7InmNWrzSaFduI1ShuhpdX2w4CRJ1p7UXATAWxErR8V3TysVbLmmaYjy9RJudQiV9cbarUKUqQvyA4pDV1NlHdxulCyvRq8mHd-b-Yo4a0-G3RBiuq2cTNdegpuBTvrruTV3v6pk=)
-     > オーナーシェフの葛原将季氏は、東京の「Quintessence（カンテサンス）」と大阪の「HAJIME（ハジメ）」という、日本のフレンチ界を代表する二つの名店で研鑽を積みました。
-  3. [「余韻と記憶」をコンセプトにしたストーリー仕立てのフランス料理であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF60kOPhguPSd0yQLMgRfqoJ4NKG277ggmF2QgTokch8qaxEuPRSIhLqP_xVTMq8BSkEzU9hnppbBBvD7zFU3H__FbHjV-scS43G-L3vu99VrgvBI38t7sRxenPH5QOhsPNO5SVCQ==)
-     > 「レミニセンス」の料理は「余韻と記憶」をテーマとしたストーリー仕立てのフランス料理です。
-  4. [ミシュラン二つ星、ゴ・エ・ミヨ「明日のグランシェフ賞」を獲得していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExp7fh2OvaySVwTW7BfoYA0IGR0FnBvnjcoWZjPbGl-uiFp8HmE3WKHjfFiP4bigaJKJPRxttr4C6JyZaCWuepgfT-JINRcDu5E4f3j_rnSNAdsb43QSKLUD-t8vGpRm9kfCgWSFXd)
-     > ミシュランガイドでは2021年、2022年と連続で二つ星を獲得しています。ゴ・エ・ミヨでは毎年16.5点（3トック）を獲得し、2026年度には「明日のグランシェフ賞」を受賞しています。
-  5. [ゴ・エ・ミヨ「明日のグランシェフ賞」を獲得していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi11ZYhG5vWes5PvrbNdhghK3VFPKVBly39tdTtv1lqmTTiOOzpISCzacLhjQzvxM5ZO9jUelvJagXu1VjNru5Yu88Ue0XHDkqSAz1gc127Lz6NvjPI7eNWA82559tryoRptqa6iY-4YdjgrSnLtA=)
-     > ゴ・エ・ミヨでは毎年16.5点（3トック）を獲得し、2026年度には「明日のグランシェフ賞」を受賞しています。
-  6. [東海地方の最高の生産物を料理に取り入れていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExp7fh2OvaySVwTW7BfoYA0IGR0FnBvnjcoWZjPbGl-uiFp8HmE3WKHjfFiP4bigaJKJPRxttr4C6JyZaCWuepgfT-JINRcDu5E4f3j_rnSNAdsb43QSKLUD-t8vGpRm9kfCgWSFXd)
-     > 愛知、静岡、岐阜、三重といった東海地方の最高の生産物を料理に取り入れています。
-  7. [東海地方の最高の生産物を料理に取り入れていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8b2O_yYAkd2jdTrht1cQliZSDxoAXfQdzxL_89WYTeFspbY23dCKvLYHxA1VpQrp7KWixc7vuQYncWeOEwy5a8atkBDF7exK4CUSFcA__71gNkxmdms-9J_ZU_Q==)
-     > 愛知、静岡、岐阜、三重といった東海地方の最高の生産物を料理に取り入れています。
-  8. [愛知県で最も人気のあるフレンチレストランの一つと評されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExp7fh2OvaySVwTW7BfoYA0IGR0FnBvnjcoWZjPbGl-uiFp8HmE3WKHjfFiP4bigaJKJPRxttr4C6JyZaCWuepgfT-JINRcDu5E4f3j_rnSNAdsb43QSKLUD-t8vGpRm9kfCgWSFXd)
-     > 彼は30代前半という若さで独立し、愛知県で最も人気のあるフレンチレストランの一つと評されています。
-  9. [愛知県で最も人気のあるフレンチレストランの一つと評されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8b2O_yYAkd2jdTrht1cQliZSDxoAXfQdzxL_89WYTeFspbY23dCKvLYHxA1VpQrp7KWixc7vuQYncWeOEwy5a8atkBDF7exK4CUSFcA__71gNkxmdms-9J_ZU_Q==)
-     > 彼は30代前半という若さで独立し、愛知県で最も人気のあるフレンチレストランの一つと評されています。
-  10. [葛原シェフが30代前半で独立したこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExp7fh2OvaySVwTW7BfoYA0IGR0FnBvnjcoWZjPbGl-uiFp8HmE3WKHjfFiP4bigaJKJPRxttr4C6JyZaCWuepgfT-JINRcDu5E4f3j_rnSNAdsb43QSKLUD-t8vGpRm9kfCgWSFXd)
-     > 彼は30代前半という若さで独立し
-  11. [愛知県の鰻を店の顔とし、修業先では使わない食材で自身の個性を出していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExp7fh2OvaySVwTW7BfoYA0IGR0FnBvnjcoWZjPbGl-uiFp8HmE3WKHjfFiP4bigaJKJPRxttr4C6JyZaCWuepgfT-JINRcDu5E4f3j_rnSNAdsb43QSKLUD-t8vGpRm9kfCgWSFXd)
-     > 特に、愛知県の鰻をこの店の顔ともいえる料理として提供しており、これは修業先では使わない食材で、葛原シェフの「自分の色を出す」という意識の表れとされています。
-  12. [愛知県の鰻を店の顔とし、修業先では使わない食材で自身の個性を出していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8b2O_yYAkd2jdTrht1cQliZSDxoAXfQdzxL_89WYTeFspbY23dCKvLYHxA1VpQrp7KWixc7vuQYncWeOEwy5a8atkBDF7exK4CUSFcA__71gNkxmdms-9J_ZU_Q==)
-     > 特に、愛知県の鰻をこの店の顔ともいえる料理として提供しており、これは修業先では使わない食材で、葛原シェフの「自分の色を出す」という意識の表れとされています。
-- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_reminiscence(レミニセンス) -->
 
 ---
 
@@ -628,19 +261,81 @@
 
 ---
 
-### 鳥ぶら 名古屋伏見店（栄(ミナミ)/矢場町/大須/上前津 / 居酒屋・★）
+### 食堂 蝮（大曽根･千種･今池･池下･守山区 / 居酒屋・★4.4）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.9
+- **editorReason**: ミシュラン和食料理人の監修による居酒屋×分子栄養学という新たな試みを取り入れ、健康と美味しさを両立する料理を提供している点。
+- **sources_used**:
+  1. [ミシュラン和食料理人の監修や居酒屋×分子栄養学のコンセプトを取り入れている点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzgCiniuaHvdU_oEVf09JJNZW57aecATtAtfv6W2AnJZSrEMVzhFrqiLoL7q_YgNPQ8JyHtH2PmkpRw2nbKPFerYpmca2XqAcuwVjoGeUEgKqi1LhY6GAK)
+     > ミシュラン和食料理人の監修、および「居酒屋×分子栄養学」というコンセプト
+  2. [健康と美味しさを両立することを店主のこだわりとしている点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEufR9PFG8t0Ag1U_Drr3GpHWuqbIrKQGnaKPEgTH2aMyA1RilLWwqTf79kLMTOONR3MZ_J8ECuWqC_q9y86WXe3OOlHF6VZb8yejArNLq-7zaTplqp0HKrb1LgTR8FFBi13lyQRvBxujYTnuOd)
+     > 「健康と美味しさを両立する」ことを店主のこだわりとして掲げている。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J003737444 -->
+
+---
+
+### 喫茶モーニング（名古屋市西区 / カフェ・喫茶店・モーニング・★4.5）
 
 - **status**: OK 🟢 high-conf (自動マージ候補)
 - **confidence**: 0.95
-- **editorReason**: 一度も冷凍しない厳選国産生肉の「生串打ち」と、開発に20年をかけたオリジナルの「さの塩」で仕上げるこだわりの焼鳥が魅力 [1, 2]。焼鳥1本90円台からの高いコストパフォーマンスも注目 [1]。
-- **insiderNote**: 居酒屋チェーン新時代を展開するファッズの兄弟ブランド。素材の良さを引き出す「さの塩」や、一度も冷凍を行わない徹底した鮮度管理によるふわふわとした食感が特徴。
+- **editorReason**: 駅西銀座通商店街の古民家を改装し、一日中モーニングが楽しめる革新的なスタイルを展開。次世代の聖地として注目を集める店づくりが光る。
+- **insiderNote**: 名駅の人気ホステルが手掛け、120軒以上の食べ歩き経験を生かした多様性感じる空間やセルフ焙煎機の導入などこだわりが満載。
 - **sources_used**:
-  1. [生串打ちとさの塩を使用した焼鳥の提供](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS5YxzbHvp776r-9k88K0PrXkqzOqRiX3HPola-FeY1Ey16VuqfIv8SE3Pg2z611ZPwuE3xGwVar3l0OaP5uUbo7IuVD5z-Cs_KrCMIZc8dXU5bloikvDFCjaFWK5j1fB7kXJQ9SHSxlwqXfov2ws=)
-     > 一度も冷凍しない生串打ちと、20年かけて完成した秘伝の『さの塩』で仕上げるこだわりの絶品塩焼鳥が楽しめる店
-  2. [生串打ちやさの塩に関する詳細](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8fxY2F12X44-SUXYCDrFD4dx9Bs1pEz63Mf2RMh8VUNBdXfnVy4FGY1BOH2K5lUaKGvt3oPUV9j1tvV-NqkJTixU82VbVwK5dNOdVO508SZcX9gtw9SlpBh_HLvusuppWjay4kx0u4y-QjHCKgTU3)
-     > 一度も冷凍しない生串打ちと、20年かけて完成した秘伝の『さの塩』で仕上げるこだわりの絶品塩焼鳥
+  1. [一日中モーニングが楽しめるというコンセプトについての裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5QzcxX6k_iRY9NvZl2bXyiyj1H5L3Xox9DdTm0MuVk3x8CSOelNF4ClOZqvU6kJSBDzD9OBtwOiS9pxKdUfFiCRJhRWODzDEycn7-MJwRsnQxeuk0qtkyxUw=)
+     > 一日中モーニングが楽しめる（モーニングの領域を飛び越えた多彩なメニューが終日注文できる）
+  2. [次世代の名古屋モーニングの聖地として特集されていることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcvJw36L5GjdsWK9uwJijc7opFKn-ORGWY0u4N6TA5vWjXLAcD_5KFfgEgJ0c_WX28j-N2_vQk1ipNPyounzLbjaLEMf0COTcZP3rWb14zZKYziPNW2CafsmXW2WA=)
+     > 「次世代の名古屋モーニングの聖地」として幾度も特集・推薦されている。
 
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004698876 -->
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_喫茶モーニング -->
+
+---
+
+### 瓦町久屋 浮世ばなれ（愛知県名古屋市中区 / 和食・創作居酒屋・しゃぶしゃぶ・★4.4）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.7
+- **editorReason**: 人気店の新店として注目を集める和食店。樹齢100年超の一枚板カウンターや骨董の器など、細部までこだわり抜いた上質な空間が魅力です。
+- **insiderNote**: 有田焼や九谷焼などの骨董を中心とした器使いや、対馬直送の一本釣り穴子など、素材から空間演出まで洗練された大人の隠れ家として高く評価されています。
+- **sources_used**:
+  1. [大人の隠れ家として紹介されている点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqda9l-SLXgyD8LrzYBp2jK_y9H1jpNp-0aiVQcqzCn2AK2jSYTLSyUSwpzZr2FhYOAjI5sGKNJGWJC2tFnqXL3P8jhnjlVzumObIrbQtpeAgXR2drNELWr4XC3TAGc_Gobf7IXF3Qp1oKoSg=)
+     > 名古屋のローカル情報・グルメメディア「KELLY」などで、クオリティの高い料理と上質な空間が楽しめる大人の隠れ家として紹介されている。
+- **warnings**: sources_used が 2 件未満（人手レビュー必須）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_瓦町久屋浮世ばなれ -->
+
+---
+
+### 鮨 花車（名古屋市中村区名駅 / 寿司（江戸前寿司）・★4.4）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: 東京・銀座の名店「鮨 あらい」の大将がプロデュースし、三河湾や伊勢湾などの厳選素材を用いた本格的な江戸前鮨が名古屋で味わえると高く評価されている話題店。
+- **insiderNote**: 素材の良さだけでなく、握り手の技量や細やかな心遣いを感じさせる江戸前の仕事ぶりが光る。
+- **sources_used**:
+  1. [「鮨 花車」が銀座の名店「鮨 あらい」プロデュースによる名古屋の店舗であることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0J2utYMU_wfsMz6FNVcan1O9Sn8bFqhG_FCr6SGX3h7PAHwxflFn2iPrgpbKpaUX0Us1X8nym7VoTIJ3CCtllEIBXnK3H0uvrC3NrGW_KVnyMJq78oi8a)
+     > 東京・銀座の名店「鮨 あらい」の大将である新井祐一がプロデュースする鮨屋として、名古屋（中村区名駅）に展開している。
+  2. [厳選された地元素材を活用した仕込みや提供を行っていることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScciMRDbobTJ2SkaluBA-dcwAmFNNN5eXdjysTnATxpgbPf4LQehKwJ7JOfvEIvY5sC-M8iRZl9yZoQ0FayXIl-eJcUbshmAbBEgaungs-lLZp5L7mVqKw8-cZsJahIRrU8kBfw==)
+     > 三河湾・伊勢湾、および日本海から厳選した魚介を使用しており、名古屋ならではの地元の素材を最大限に活かした仕込み・一品一品を提供している。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_鮨花車 -->
+
+---
+
+### le Lotus（ロテュス）（愛知県名古屋市東区 / コンテンポラリー・フレンチ / イノベーティブ・★4.6）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: JR西日本の周遊型寝台列車「瑞風」の初代料理長を務めた井口シェフが手掛けるイノベーティブレストラン。フレンチの技法をベースに和食やイタリアンの手法を融合させ、五島列島や東海3県の食材を取り入れた独自のコースを展開している。
+- **insiderNote**: ひと皿の始まりを産地訪問からとし、自らの舌で確かめた素材を使用。名古屋めしをオマージュしたアミューズなど、高いフレンチの技術をベースに遊び心を利かせた構成が支持を集めている。
+- **sources_used**:
+  1. [店主の経歴（瑞風の初代料理長）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHthpamJzF7JL5A-pJkm3R-ApeFCUOIcuIjmyODg5yfhbqCT8vFbz5uXoBo88_dw3YPeuPdt4tIR4c3f59N9xjPPM6gnQHeAnUykQ==)
+     > JR西日本の周遊型寝台列車「瑞風」の立ち上げに参加し、ダイニングカーの初代料理長を務めた
+  2. [料理のジャンルと調理法の特長](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYa9itPRI9hBOfaY47druiA1fnucWHdrUb3cWyMFLQPShX3rdwSkb2PPzcukAHxOgqKU3kS7v6twdWRpvN61KOwTwm7fQa-yiw6WC1YFocLQefD7MWs12O)
+     > フレンチの技法をベースにしながら、和食の繊細な手法やイタリアンの調理技法も取り入れ、国籍やジャンルを超えて自由に融合させた「イノベーティブ・フュージョン」を展開する。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_lelotus（ロテュス） -->
 
 ---
 
@@ -738,6 +433,22 @@
      > 「鮨てんび」では、魚介の新鮮さと質の追求にこだわり、季節ごとの最高の素材を取り入れています。寿司の握りにおいては、職人の技術と丁寧な仕事にこだわり、素材の持ち味を最大限に引き出し、見た目の美しさ、食感、味わいのバランスを重視しています。醤油は店内で自家製し、シャリには赤と白で異なる種類の米を使用することで、それぞれのネタに適した旨みと食感を実現しています。
 
 <!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_鮨てんび -->
+
+---
+
+### 鳥ぶら 名古屋伏見店（栄(ミナミ)/矢場町/大須/上前津 / 居酒屋・★）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: 一度も冷凍しない厳選国産生肉の「生串打ち」と、開発に20年をかけたオリジナルの「さの塩」で仕上げるこだわりの焼鳥が魅力 [1, 2]。焼鳥1本90円台からの高いコストパフォーマンスも注目 [1]。
+- **insiderNote**: 居酒屋チェーン新時代を展開するファッズの兄弟ブランド。素材の良さを引き出す「さの塩」や、一度も冷凍を行わない徹底した鮮度管理によるふわふわとした食感が特徴。
+- **sources_used**:
+  1. [生串打ちとさの塩を使用した焼鳥の提供](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS5YxzbHvp776r-9k88K0PrXkqzOqRiX3HPola-FeY1Ey16VuqfIv8SE3Pg2z611ZPwuE3xGwVar3l0OaP5uUbo7IuVD5z-Cs_KrCMIZc8dXU5bloikvDFCjaFWK5j1fB7kXJQ9SHSxlwqXfov2ws=)
+     > 一度も冷凍しない生串打ちと、20年かけて完成した秘伝の『さの塩』で仕上げるこだわりの絶品塩焼鳥が楽しめる店
+  2. [生串打ちやさの塩に関する詳細](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8fxY2F12X44-SUXYCDrFD4dx9Bs1pEz63Mf2RMh8VUNBdXfnVy4FGY1BOH2K5lUaKGvt3oPUV9j1tvV-NqkJTixU82VbVwK5dNOdVO508SZcX9gtw9SlpBh_HLvusuppWjay4kx0u4y-QjHCKgTU3)
+     > 一度も冷凍しない生串打ちと、20年かけて完成した秘伝の『さの塩』で仕上げるこだわりの絶品塩焼鳥
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004698876 -->
 
 ---
 
@@ -866,22 +577,6 @@
 
 ---
 
-### 名古屋メシとお酒 きしめんズズズ 栄三丁目店（名古屋市中区栄3丁目 / 名古屋めし・居酒屋・きしめん・★3.6）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.95
-- **editorReason**: 人気きしめん店と大手うどんチェーンのタッグが生んだ新業態。ランチの食事需要から夜のきしめん居酒屋まで二面性を持つ営業スタイルが光る。
-- **insiderNote**: 星が丘製麺所とハナマルうどんがタッグを組んだ新業態。昼はきしめん、15時以降はおつまみと締めのきしめんを楽しめる二面性を持つ営業スタイル。
-- **sources_used**:
-  1. [星が丘製麺所とはなまるうどんがタッグを組んで展開する新しいきしめん専門店である点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURIHZOa5kI3a2Uch1zwO1i86_qshBTgZroKqi6XPGiG-N-BOTcmL4Cj13GImSXrvEiDF19p8DRmwCCRFAru6qQoI364ESPzYC5O3c_-GPxwMd8ldLxYS9OGouxg==)
-     > 名古屋の人気きしめん店「星が丘製麺所」と「はなまるうどん」がタッグを組んで展開する、新しいきしめん専門店
-  2. [昼は食事・ランチ需要、15時以降はお酒と名古屋めしを楽しみ締めにきしめんを食べるきしめん居酒屋としての二面性を持つ点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1G8UsEbI6NRxZ-ZRZdCDvgpkptz-4LpU1LLoe7z2mjDRdoKapGL9QCvinAf7O7pkxq3CctlMYOeTsG7pPvlBCUA8HvG_hOcAUQv19zh5IZVCTuA5yHb68wJI7XQbqvGtUPtPA)
-     > 昼は「星が丘製麺所」の幅広きしめんを中心とした食事・ランチ需要に対応し、15時以降は味噌おでんや味噌串かつ、どて煮、天ぷらといった豊富な名古屋めしの一品料理をつまみにお酒を楽しみ、締めにきしめんを食べる「きしめん居酒屋」としての二面性を持つ営業スタイル
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004558969 -->
-
----
-
 ### 鰻 木屋（名古屋市中区 / うなぎ・★4.2）
 
 - **status**: OK 🟢 high-conf (自動マージ候補)
@@ -956,83 +651,36 @@
 
 ---
 
-### Cantine Rose カンティーヌロゼ（栄(ミナミ)/矢場町/大須/上前津 / カフェ・スイーツ・★2.9）
+### すしの美登利 名古屋栄三越店（栄 / 寿司・★3.8）
 
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.9
-- **editorReason**: 白基調の空間に韓国風の“かわいい”要素を散りばめ、グリークヨーグルトやクロッフル、愛犬同伴OKのスタイルでメディア注目を集めるカフェです。
-- **insiderNote**: 白を基調とした無機質な空間にピンクやリボンをあしらった韓国風カフェ。グリークヨーグルトやクロッフル、愛犬同伴可能な点などがメディアでも紹介されています。
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: 東京で創業した人気店が名古屋栄三越に出店。手頃な価格で高品質な寿司を提供し、予約可能や限定メニューで差別化。複数の地元メディアで注目される。
+- **insiderNote**: 創業以来の『手頃な価格で高品質』というコンセプトを継承し、名古屋栄三越店では予約受付や限定メニューで多様な顧客ニーズに対応。商業施設内での集客戦略が光る。
 - **sources_used**:
-  1. [KELLY等の地元メディアで愛犬と楽しめる韓国系カフェとして紹介されている点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhsWNG-2Q95QJW6yyVL_qRZA38QvIs3wURkcr_kURCLK-4CXUeWL71QvHgxUcJQzRGXlZd3ToXpQeV6GhPtmeVPFV8ObFN_ZFHJ7LPQ2foO9ZGGz-qYAHS2-gOuO94ZEOgwkShS9NOjAUW8RA=)
-     > 愛犬と楽しめる韓国系“リボン”カフェ
-  2. [グリークヨーグルトやクロッフルなどのメニュー展開](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEArZfHyyY8Nhb-Oc4ack4NPlGu0aqy_Ll2YD7PA5potQJ7ySuYfxrCdMMiMKjgT1S65_AUwIki7ouhluxBwhwI3FO_x31fuAEAkHMAP7PhQQGI69OaJnQwa6iaQmM6J44pE-f1Bp5drkDRs_QKyd0WRTDlAYOukcNFLZ5mv5a5)
-     > 韓国で話題のギリシャ発祥のヨーグルト「グリークヨーグルト」や、季節ごとに変わる彩り豊かなクロッフル
+  1. [すしの美登利が東京で創業し、手頃な価格で高品質な寿司を提供するコンセプトであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
+     > 「すしの美登利」は1977年に東京・世田谷区で創業し、そのコンセプトは「見てびっくり、食べてびっくり、お会計してびっくり」と、とびきりの鮮度とクオリティを手頃な価格で提供することにあります。
+  2. [すしの美登利が東京で創業し、手頃な価格で高品質な寿司を提供するコンセプトであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEHJ6mHWJGZr6M9dtTNQMVXYIsENxa1DJm3JQ36Pm9Vw8LgwLoaCM3mfny7CR9sDKgYigTYoc3TcvYhrbiHyyOhhbab4jUfMRydfa6hWBqdCXa-lz64D3qvmwF5bketeLHHA==)
+     > 「すしの美登利」は、1977年に東京・梅丘で創業した寿司店で、「見てびっくり、食べてびっくり、お会計してびっくり」をコンセプトに、新鮮で質の高い寿司を手頃な価格で提供し続けている人気店です。
+  3. [すしの美登利が東京で創業した人気店であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaSuXLrcbi1wlndD3kUSMOk0KEKsziDp1D3mVX12C8TjR4uB3vkex6YoBX7e2NokPS51iWtGqMAEu9nnWigj16NXP8KTlixp6TpYlnQAOAsiWUXAX79uuOpilgk-ozsL-zrpP0Mn48fPERkQ9L_uPsCs8vcmN-SoBXJuBZhGTaPJVIvKN1g==)
+     > 東京や名古屋のJRゲートタワー店で長年行列ができる人気店であること
+  4. [名古屋栄三越店が予約を受け付けていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
+     > 名古屋駅のJRゲートタワー店が行列必至であるのに対し、栄三越店では予約を受け付けている点が特徴です。
+  5. [名古屋栄三越店が予約可能であること、および限定メニューを提供していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaSuXLrcbi1wlndD3kUSMOk0KEKsziDp1D3mVX12C8TjR4uB3vkex6YoBX7e2NokPS51iWtGqMAEu9nnWigj16NXP8KTlixp6TpYlnQAOAsiWUXAX79uuOpilgk-ozsL-zrpP0Mn48fPERkQ9L_uPsCs8vcmN-SoBXJuBZhGTaPJVIvKN1g==)
+     > 栄三越店が予約可能である点や限定メニューが提供される点が特に注目されています。
+  6. [名古屋栄三越店が限定メニューを提供していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
+     > 名古屋栄三越店限定メニューとして、「海鮮ひつまぶし」と「三つ星にぎり」を提供しています。
+  7. [複数の地元グルメメディアで広く紹介されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UvEqdZEVVCSkz0Fxa-lDHVw6iAfec-k92-z0RviOXOl5bCkW5b3G1JqwNBnkEHL-GuqzQsFFPkfFnUXEf-xGj-L3Y_5zGA78SbAOxtOg2Cxvk0fplkFQtVYhE_XjQmJH)
+     > 「すしの美登利 名古屋栄三越店」のオープンは、Yahoo! JAPAN、サカエ経済新聞、名古屋情報通、Dtimes、KELLY Web、NAGOYA BITES Journalなど、複数の地元グルメメディアや情報サイトで広く紹介されています。
+  8. [サカエ経済新聞でオープンが報じられていること（複数の地元メディアでの紹介の一例）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEHJ6mHWJGZr6M9dtTNQMVXYIsENxa1DJm3JQ36Pm9Vw8LgwLoaCM3mfny7CR9sDKgYigTYoc3TcvYhrbiHyyOhhbab4jUfMRydfa6hWBqdCXa-lz64D3qvmwF5bketeLHHA==)
+     > 「すしの美登利 名古屋栄三越店」が2023年10月31日、名古屋栄三越（名古屋市中区栄3）にオープンした。
+  9. [名古屋情報通でオープンが報じられていること（複数の地元メディアでの紹介の一例）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCpSt1HiJ1x56dNpSn0cC4_FDcHgjS6wnVZNfAt9Mo3pyX6KUxJEwrPJB1y0JqZ-z2ZVFIUJ7NnHKpJT8CI89XHqNhd9R9r7SZgW-8uwed_UdQur2ap1T2tmJeAz7ZRaD-)
+     > 名古屋栄三越に「すしの美登利」がオープン！
+  10. [Dtimesでオープンが報じられていること（複数の地元メディアでの紹介の一例）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsx3Z8U35Dr5bB0wFLpiZc0_Cnut4N8JROxxop_Cr0Z2YHkUo0K2eYArTt-rsdKhJ_N6I-dxQgifTm_lBBFbS8-kutAv2cmqSNGS-mfEF5Obh6fWZ3O_imxhI=)
+     > 「すしの美登利 名古屋栄三越店」2023年10月31日オープン！
+- **warnings**: 1件のURLが実際の検索結果に無いため除外（要確認）
 
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: J004026389 -->
-
----
-
-### le Lotus（名古屋市東区 / イノベーティブ・フレンチ（完全予約制）・★4.7）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.95
-- **editorReason**: JR西日本の寝台列車「瑞風」の初代料理長を務めた経歴を持つオーナーシェフが、フレンチの技法をベースに和食やイタリアンの手法も取り入れた独創的なイノベーティブ・フレンチを提供。産地に足を運び厳選した食材を活かしたコース構成や、名古屋めしを昇華させたアミューズなど細部までこだわりが光る実力派店です。
-- **insiderNote**: 寝台列車「瑞風」の初代料理長という経歴を持ち、フレンチの技巧をベースに産地直送の食材を活かした独創的なコースが高く評価されている。
-- **sources_used**:
-  1. [寝台列車「瑞風」の初代料理長を務めた経歴について](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEf7NzM8XddEzVuNwrw1uZ6DlOAU3mcO7yoKhfhSs_jif0rXc8l1o1YbIsJz9OKS2X3b4ii11z4e0_TPOLh-U-B9-_PYjuithe)
-     > JR西日本の周遊型寝台列車「瑞風」の立ち上げに参加し、ダイニングカーの初代料理長を務めた。
-  2. [寝台列車「瑞風」の初代料理長という経歴とフレンチの技巧をベースにしたコース内容について](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtKRsGlzgc1SIxkQdBF5js_srE8HD3oyHicYSWOU8-1XQa1o-SzoZi4iEQznaDWgQVF9cwpRzbpeKMZKJYvugxnBZs4ZdgFvyo5l3JbbNFC0VNz8qieq4=)
-     > 寝台列車「瑞風」の初代料理長という経歴や、フレンチの技巧をベースにしつつ産地直送の食材を活かしたコース内容
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_lelotus -->
-
----
-
-### le Lotus（ロテュス）（愛知県名古屋市東区 / コンテンポラリー・フレンチ / イノベーティブ・★4.6）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.95
-- **editorReason**: JR西日本の周遊型寝台列車「瑞風」の初代料理長を務めた井口シェフが手掛けるイノベーティブレストラン。フレンチの技法をベースに和食やイタリアンの手法を融合させ、五島列島や東海3県の食材を取り入れた独自のコースを展開している。
-- **insiderNote**: ひと皿の始まりを産地訪問からとし、自らの舌で確かめた素材を使用。名古屋めしをオマージュしたアミューズなど、高いフレンチの技術をベースに遊び心を利かせた構成が支持を集めている。
-- **sources_used**:
-  1. [店主の経歴（瑞風の初代料理長）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHthpamJzF7JL5A-pJkm3R-ApeFCUOIcuIjmyODg5yfhbqCT8vFbz5uXoBo88_dw3YPeuPdt4tIR4c3f59N9xjPPM6gnQHeAnUykQ==)
-     > JR西日本の周遊型寝台列車「瑞風」の立ち上げに参加し、ダイニングカーの初代料理長を務めた
-  2. [料理のジャンルと調理法の特長](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYa9itPRI9hBOfaY47druiA1fnucWHdrUb3cWyMFLQPShX3rdwSkb2PPzcukAHxOgqKU3kS7v6twdWRpvN61KOwTwm7fQa-yiw6WC1YFocLQefD7MWs12O)
-     > フレンチの技法をベースにしながら、和食の繊細な手法やイタリアンの調理技法も取り入れ、国籍やジャンルを超えて自由に融合させた「イノベーティブ・フュージョン」を展開する。
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_lelotus（ロテュス） -->
-
----
-
-### 池下 成る（名古屋市千種区 / イノベーティブ・和食・★4.5）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.95
-- **editorReason**: 伝統的な和食の手法をベースに、西洋文化に学ぶ「和魂洋才」の皿を追求。食材管理や火入れにこだわり、食中酒との至福のマリアージュを提供する隠れ家レストラン。
-- **insiderNote**: 産地直送の食材を最高の状態で提供するため徹底的な管理と火入れを行い、ストーリー性のあるおまかせコースを展開している。
-- **sources_used**:
-  1. [和食ベースのイノベーティブスタイルであることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhKcwglTnf5ELblbMymQh90nA_UMbctNRhosqZg4Mg_EZ7iMl005TUHU00P7cq28L_Gxm0APtjbvc4fXExvHjPz4htrMsbk_BUbEoZ6pvpf6BBIezXujQn)
-     > 「日本の伝統を守り、西洋の文化に学ぶ」を掲げるイノベーティブ・和食店。
-  2. [和魂洋才の皿や伝統的手法へのこだわりの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaKRbnr9f_5Lm2nH9PpYzzxGYUWgWst-Dou6DgztJYIkWKMTNxBm4n2Yhb4hxtFwb_Gw8IN7Q1XZoKLDZvQRV-KyyAnpa09PLMOLyzXbsX6Nj4ZmfHvHMGb_Djczzo)
-     > 伝統的な和食の手法（〆る、煮る、蒸す、漬ける、漬け込む、寝かせるなど）の旨味を活かしつつ試行錯誤の末に到達した「和魂洋才」を表現した皿
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_池下成る -->
-
----
-
-### 喫茶モーニング（名古屋市西区 / カフェ・喫茶店・モーニング・★4.5）
-
-- **status**: OK 🟢 high-conf (自動マージ候補)
-- **confidence**: 0.95
-- **editorReason**: 駅西銀座通商店街の古民家を改装し、一日中モーニングが楽しめる革新的なスタイルを展開。次世代の聖地として注目を集める店づくりが光る。
-- **insiderNote**: 名駅の人気ホステルが手掛け、120軒以上の食べ歩き経験を生かした多様性感じる空間やセルフ焙煎機の導入などこだわりが満載。
-- **sources_used**:
-  1. [一日中モーニングが楽しめるというコンセプトについての裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5QzcxX6k_iRY9NvZl2bXyiyj1H5L3Xox9DdTm0MuVk3x8CSOelNF4ClOZqvU6kJSBDzD9OBtwOiS9pxKdUfFiCRJhRWODzDEycn7-MJwRsnQxeuk0qtkyxUw=)
-     > 一日中モーニングが楽しめる（モーニングの領域を飛び越えた多彩なメニューが終日注文できる）
-  2. [次世代の名古屋モーニングの聖地として特集されていることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcvJw36L5GjdsWK9uwJijc7opFKn-ORGWY0u4N6TA5vWjXLAcD_5KFfgEgJ0c_WX28j-N2_vQk1ipNPyounzLbjaLEMf0COTcZP3rWb14zZKYziPNW2CafsmXW2WA=)
-     > 「次世代の名古屋モーニングの聖地」として幾度も特集・推薦されている。
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_喫茶モーニング -->
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_すしの美登利名古屋栄三越店 -->
 
 ---
 
@@ -1060,50 +708,35 @@
 
 ---
 
-### 鮨 花車（名古屋市中村区名駅 / 寿司（江戸前寿司）・★4.4）
+### 池下 成る（名古屋市千種区 / イノベーティブ・和食・★4.5）
 
 - **status**: OK 🟢 high-conf (自動マージ候補)
 - **confidence**: 0.95
-- **editorReason**: 東京・銀座の名店「鮨 あらい」の大将がプロデュースし、三河湾や伊勢湾などの厳選素材を用いた本格的な江戸前鮨が名古屋で味わえると高く評価されている話題店。
-- **insiderNote**: 素材の良さだけでなく、握り手の技量や細やかな心遣いを感じさせる江戸前の仕事ぶりが光る。
+- **editorReason**: 伝統的な和食の手法をベースに、西洋文化に学ぶ「和魂洋才」の皿を追求。食材管理や火入れにこだわり、食中酒との至福のマリアージュを提供する隠れ家レストラン。
+- **insiderNote**: 産地直送の食材を最高の状態で提供するため徹底的な管理と火入れを行い、ストーリー性のあるおまかせコースを展開している。
 - **sources_used**:
-  1. [「鮨 花車」が銀座の名店「鮨 あらい」プロデュースによる名古屋の店舗であることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0J2utYMU_wfsMz6FNVcan1O9Sn8bFqhG_FCr6SGX3h7PAHwxflFn2iPrgpbKpaUX0Us1X8nym7VoTIJ3CCtllEIBXnK3H0uvrC3NrGW_KVnyMJq78oi8a)
-     > 東京・銀座の名店「鮨 あらい」の大将である新井祐一がプロデュースする鮨屋として、名古屋（中村区名駅）に展開している。
-  2. [厳選された地元素材を活用した仕込みや提供を行っていることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScciMRDbobTJ2SkaluBA-dcwAmFNNN5eXdjysTnATxpgbPf4LQehKwJ7JOfvEIvY5sC-M8iRZl9yZoQ0FayXIl-eJcUbshmAbBEgaungs-lLZp5L7mVqKw8-cZsJahIRrU8kBfw==)
-     > 三河湾・伊勢湾、および日本海から厳選した魚介を使用しており、名古屋ならではの地元の素材を最大限に活かした仕込み・一品一品を提供している。
+  1. [和食ベースのイノベーティブスタイルであることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhKcwglTnf5ELblbMymQh90nA_UMbctNRhosqZg4Mg_EZ7iMl005TUHU00P7cq28L_Gxm0APtjbvc4fXExvHjPz4htrMsbk_BUbEoZ6pvpf6BBIezXujQn)
+     > 「日本の伝統を守り、西洋の文化に学ぶ」を掲げるイノベーティブ・和食店。
+  2. [和魂洋才の皿や伝統的手法へのこだわりの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaKRbnr9f_5Lm2nH9PpYzzxGYUWgWst-Dou6DgztJYIkWKMTNxBm4n2Yhb4hxtFwb_Gw8IN7Q1XZoKLDZvQRV-KyyAnpa09PLMOLyzXbsX6Nj4ZmfHvHMGb_Djczzo)
+     > 伝統的な和食の手法（〆る、煮る、蒸す、漬ける、漬け込む、寝かせるなど）の旨味を活かしつつ試行錯誤の末に到達した「和魂洋才」を表現した皿
 
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_鮨花車 -->
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_池下成る -->
 
 ---
 
-### 瓦町久屋 浮世ばなれ（愛知県名古屋市中区 / 和食・創作居酒屋・しゃぶしゃぶ・★4.4）
-
-- **status**: OK 🟡 review-required
-- **confidence**: 0.7
-- **editorReason**: 人気店の新店として注目を集める和食店。樹齢100年超の一枚板カウンターや骨董の器など、細部までこだわり抜いた上質な空間が魅力です。
-- **insiderNote**: 有田焼や九谷焼などの骨董を中心とした器使いや、対馬直送の一本釣り穴子など、素材から空間演出まで洗練された大人の隠れ家として高く評価されています。
-- **sources_used**:
-  1. [大人の隠れ家として紹介されている点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqda9l-SLXgyD8LrzYBp2jK_y9H1jpNp-0aiVQcqzCn2AK2jSYTLSyUSwpzZr2FhYOAjI5sGKNJGWJC2tFnqXL3P8jhnjlVzumObIrbQtpeAgXR2drNELWr4XC3TAGc_Gobf7IXF3Qp1oKoSg=)
-     > 名古屋のローカル情報・グルメメディア「KELLY」などで、クオリティの高い料理と上質な空間が楽しめる大人の隠れ家として紹介されている。
-- **warnings**: sources_used が 2 件未満（人手レビュー必須）
-
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_瓦町久屋浮世ばなれ -->
-
----
-
-### ウルフギャング・ステージハウス 名古屋店（名古屋市中区錦1丁目 / 伝統적アメリカンステーキハウス・★4.8）
+### 大銀杏 名古屋西店（名古屋市西区 / 炭火焼き鳥・居酒屋・★4.1）
 
 - **status**: OK 🟢 high-conf (自動マージ候補)
 - **confidence**: 0.95
-- **editorReason**: USDA最上級プライムグレードの牛肉を専用熟成庫で28日間ドライエイジング。約900℃の専用オーブンで焼き上げる本格派ステーキハウスです。
-- **insiderNote**: 店内の専用熟成庫で28日間ドライエイジングしたプライムグレードの肉を、約900℃の専用オーブンで一気に焼き上げるこだわりが光ります。
+- **editorReason**: 愛知県産の「錦爽どり」を備長炭で素早く焼き上げるこだわりを持ち、予約困難な人気店の味が西区でも楽しめると焼鳥通の間で評価されている実力派の店舗です。
+- **insiderNote**: 鰹や昆布のだしを使い1週間かけて作る化学調味料不使用の自家製無添加塩や、フレンチの要素を取り入れたメニュー構成など、細部までこだわりが光るお店です。
 - **sources_used**:
-  1. [最上級品質のプライムグレードを使用している点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzGl2JN6yINXFNLxkLkKQXltdlLXTbboobdNa7hxmHFZU6xUxa2dJy46L-mUL4Cq02FNyPLWgFLh2oacxo_EdLalKLDQI-thQHH4fBXhQIk-yHkSPG)
-     > USDAの格付けで最上級品質と認定された希少な「プライムグレード」
-  2. [28日間のドライエイジングを行う点](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhG-9a__XB8MZK1xbFpDnf7wim1K9HRE7iS8hlwQ91k04CvOjxWnftpaEgwqKkILBBwtoDngrqt0n0dowHo9m5A8fMD4JFpCbFjMwWuz0bpXWtFq8=)
-     > 28日間ドライエイジングを行う
+  1. [愛知県産の錦爽どりを使用していることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3iKH2VME3ob_uR21Pk4qhSDSqROMWEd9aI0ZpQjQ7HeaU4w_dCsWlTM0lYVJGJiE-n8t0SQFmZR85u1USnu-6gex7e6o4oa8koB9B5524930=)
+     > 愛知県産の「錦爽どり」を使用しており
+  2. [予約の取りづらい人気店の味が西区でも楽しめるという評価の裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8df-kJOtYun3hp4o0LhyBU-z1uS1UXKkPrPiutfyWaq6_FC0WX1Nk983MAcX9IpVm-a9h4Npy-SQjNfH3viajTPZ1lBUO_tcTvitA8pb7M52s-yKr4suDNnuyaQ==)
+     > 「予約の取りづらい人気店の味が西区でも楽しめる」といった文脈で語られている
 
-<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_ウルフギャング・ステージハウス名古屋店 -->
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_大銀杏名古屋西店 -->
 
 ---
 
@@ -1140,5 +773,317 @@
 - **warnings**: 2件のURLが実際の検索結果に無いため除外（要確認）
 
 <!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_ハウセストライフ＋カフェ -->
+
+---
+
+### 宮きしめん 神宮店（名古屋市熱田区 / きしめん・和食・麺類・★4.2）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: 大正12年創業の歴史を持ち、熱田神宮の境内で親しまれる名古屋めしの名店。特等粉の小麦と4種の節を使った出汁にこだわり、スピーディーな提供を実現する。
+- **insiderNote**: 熱田神宮の宮司様から頂戴した店名を持ち、ISO 9001を取得するなど品質管理や素材・製法へのこだわりを徹底している。
+- **sources_used**:
+  1. [大正12年創業の歴史的背景を裏付ける](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa0XfN0soCkKbtaEOVyzqtFH-Q5Sa5EJqDt2bwk0cTFzXROio8NLvLWuEyb8zIqZd5kk8zeDLHd-IHXBQvcwY0g43s4ouEqLfyJFdtfGgdArstxjKPZsyvlqk=)
+     > 大正12年（1923年）に小麦粉や砂糖の卸売業として創業
+  2. [名古屋めしの代表格として親しまれている点を裏付ける](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5ZmS3vJmmkL9k1Ku8PjFoild5ousKz0YAHH2mRiVxkZDOldsNP4D6tMb28BpbH4ZRxuFg8XhbtK7KidhdFbNegblKuHqeo6pQ8_S7J7a-P4tL1eiKba16T_KXklk7U_q-t_z_aqE_xcl5kmw=)
+     > 名古屋めし・ご当地グルメの代表格として、多くの観光客や地元の人々に親しまれる名店
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_宮きしめん神宮店 -->
+
+---
+
+### BRIANZA NAGOYA HAERA（名古屋市中区錦 / モダンイタリアン・★3）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: ミシュラン選出実績を持つ奥野シェフ率いるBrianza Groupの名古屋店。煌びやかな空間でモダンイタリアンを提供し、多数のグルメメディアやラグジュアリーモール「HAERA」への出店で注目を集める。
+- **insiderNote**: 奥野シェフは料亭出身で、イタリア全州を巡りミシュラン店で研鑽を積んだ実力者。Brianza Groupの他店舗はミシュラン選出実績があり、経営コンサルティングも手掛けるなど、その手腕は業界内で高く評価されている。
+- **sources_used**:
+  1. [モダンイタリアン提供、煌びやかな空間、多数のグルメメディアでの紹介](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcO0qxeqfZuiR4GaJ68J_gmtpX196tTSIgnPAo0yGAvloxeFIP1znM7C0J8sMnR1rHq4XAGOmYYCOkF5AspGtMzJvfyiMOsJdfWU6P8D9KQU9ZpdOB7b2m5OdktSP-6nBpt7YnfEnZirTSSAfzKeJ6)
+     > 「伝統と革新が出会う、イタリアンの新しい定番」をコンセプトに、モダンイタリアンを提供しています。名古屋のパノラマビューを望む煌びやかな空間で、ランチとディナーのコース料理が提供されます。「BRIANZA NAGOYA HAERA」は、一休.comレストラン、エキサイト、TRILL、ライブドアニュース、アットプレス、TableCheck などのグルメ情報サイトやニュースメディアで紹介されています。
+  2. [モダンイタリアン提供、煌びやかな空間、多数のグルメメディアでの紹介、ラグジュアリーモール「HAERA」への出店](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiEH_IonQVSx7shYW6KHeiey3R8gg9K5P8DGtWMGzZQME2x8eiE3r5PlBYSQ2eo_CmISD1pDkc6yWjHoftDhLmuVhnOSiKXES3cEe7as6xRCxzuRFKNSo4Vem5ye-Wp1I=)
+     > 「伝統と革新が出会う、イタリアンの新しい定番」をコンセプトに、モダンイタリアンを提供しています。名古屋のパノラマビューを望む煌びやかな空間で、ランチとディナーのコース料理が提供されます。「BRIANZA NAGOYA HAERA」は、一休.comレストラン、エキサイト、TRILL、ライブドアニュース、アットプレス、TableCheck などのグルメ情報サイトやニュースメディアで紹介されています。ま
+  3. [奥野シェフが率いるBrianza Groupのミシュラン選出実績、奥野シェフの経歴、経営コンサルティング活動](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxw7Oe83JMCekn3e-qQAbFevBaQAl55gGICxtpEvrqn_b8SQKOQsnJjhrYpFUFk29WHopXxUFTj8ZPHyl9m8Cu0680iQD96ycbpC71bXe2ppNKVTENSawi53m4v-15yhvz)
+     > オーナーシェフ奥野義幸が率いるBrianza Groupは、La BrianzaとDepTH brianzaが2年連続でミシュランセレクテッドに選出されています。奥野氏は和歌山県の料亭に生まれ育ち、アメリカの大学を卒業後にイタリア料理の世界へ転身。イタリア全州を巡り郷土料理を学び、ミシュラン1つ星・2つ星を獲得した8店舗で経験を積んでいます。オーナーシェフとしてイタリアンを軸とした「奥野スタイル」
+  4. [多数のグルメメディアでの紹介](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnH2xtSU12SLxoFFEeLjM3ZfD9_7-wvulqKq0fMP2LmJcjy7V2WvDtePc942nM93qAvkQliDdvCWVQxecrd-eG_cg_CrYyZMkqP9W1uOJ0t5meZvh1k2Y39ImqFJLquMUK)
+     > 「BRIANZA NAGOYA HAERA」は、一休.comレストラン、エキサイト、TRILL、ライブドアニュース、アットプレス、TableCheck などのグルメ情報サイトやニュースメディアで紹介されています。
+  5. [ラグジュアリーモール「HAERA」への出店](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvYccrrqxGpwKXJPSlwyUV9H0gGEAXG-13ajCez6RjWXrWIWqaJP9Rot3a26ZoJ8Y7fmgAsixvkB3o1GcRLbPPB2cMtVZd4rz-hlI79qJV2g7kakijTK-31-Qfw6tXfrHJ0k8Cc6G0Tw==)
+     > また、「HAERA」という新たなラグジュアリーモール内にオープンした店舗としても注目されています。
+  6. [奥野シェフが率いるBrianza Groupのミシュラン選出実績](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcoq-VOksgZsY3eIGywUS_16klxNM3dXYd7rRPIsHb2piTO2hE8_hZCwO1NF-15DBcTiiT0K-QNqHGwOyMPOMCok7HXUq_Se-qXICIneubYBVzi_T4hqUhFnbWZCVz6OE7yrVh26RHNSOOw5t63aM7JdI=)
+     > オーナーシェフの奥野義幸氏は、「名店を率いる」と評されており、彼が手掛けるBrianza Groupは、「La Brianza」と「DepTH brianza」が2年連続でミシュランセレクテッドに選出されています。
+  7. [多数のグルメメディアでの紹介](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmHxRjOxuQP6xtenAj6cSStamU4E3B3u16RyCFj-edDsmohsItSbYQ-svc09KuzAHQYuOgmIk0KTC8IublyMHOeV_3nK4e98MXqDD2r7iuHV3Bvw7CpEcrKZr5-p8=)
+     > 「BRIANZA NAGOYA HAERA」は、一休.comレストラン、エキサイト、TRILL、ライブドアニュース、アットプレス、TableCheck などのグルメ情報サイトやニュースメディアで紹介されています。
+- **warnings**: 2件のURLが実際の検索結果に無いため除外（要確認）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_brianzanagoyahaera -->
+
+---
+
+### 飛騨牛一頭家 馬喰一代 名古屋栄（名古屋市中区 / 焼肉・飛騨牛専門店・★4.3）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: 週に1頭出るかという厳選された「最飛び牛」の雌牛を一頭買いし、素材を生かした多彩な調理法で提供する本格派の飛騨牛専門店です。
+- **insiderNote**: 栄店では初の飛騨牛雌牛にこだわり、岐阜県産の食材や美濃焼の器を使用するなど地域の魅力も発信しています。
+- **sources_used**:
+  1. [「最飛び牛」の一頭買いと目利きに関する情報](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfYgT5SICE_6rQ2GNVu5M0D4YWmzp1a2Yk0H5y2vOfy6jZo1RhcTe1ktQ1zHwnXuGVHf9bV-YWQBu8zYJ244ZHAueHygseywXuAhA_a6lHrzv_ZZ4JqlMyxcTFVLWgdVmW)
+     > A5等級の飛騨牛の中でも、さらに優れたごく一部（週に1頭出るか出ないかとされる）の「最飛び牛」にこだわり、半世紀にわたり培った熟練の目利きで一頭買いを行っている。
+  2. [飛騨牛雌牛へのこだわりに関する情報](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAdmEeqa4rvezPvebCQqje4-B8lJxBBokd0zIJMQJFhceMqvaxCYeie1uc_e7gPqLK8ugrO6nCq6Q8fVwuWo293uppW0jqrKWzMIcQdnL6PvUpo8dtK8xxbAFrD6YRB6zrfPhp)
+     > 栄店は馬喰一代の店舗の中で初めて「飛騨牛 雌牛」にこだわって提供している店舗であり、きめ細かい肉質や絹のような舌ざわり、低い融点によるあっさりとした甘みを持つ雌牛の魅力を打ち出している。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_飛騨牛一頭家馬喰一代名古屋栄 -->
+
+---
+
+### BEUTEA -PINK-（名古屋市昭和区 / ティースタンド・中国茶カフェ・★4）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: 鶴舞公園内の店舗限定メニューとして、ジャスミン茶をベースにピンクのチーズフォーム等を合わせたティーマキアートロゼを提供している点や、お茶の香りを広げる3連ストローを採用している点が業界視点で特徴的です。
+- **insiderNote**: 素材の選定において40種類以上の牛乳を取り寄せて北海道牛乳を選定するなど、品質へのこだわりが光る国内初のコンセプトショップ。
+- **sources_used**:
+  1. [鶴舞公園の店舗限定ドリンクについての事実を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZON6dOPWAxuMIAXUG1Prk3GUQmlijZT8dSR-p7sa5PxdXzYiEscpuAK_gSiIuH34nSSfKIroYKU4KjzOIYytZxc_c-P2-FvKYdtc5sDz1aDrb7z0XpHMp)
+     > 鶴舞公園の店舗限定ドリンクとして、ジャスミン茶をベースにいちごを混ぜ込んだピンクのチーズフォームやフリーズドライストロベリーを合わせた「ティーマキアートロゼ プレミアム」が提供されています
+  2. [特殊形状の3連ストローを採用している点を裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEujiP8BqLTTymWLBqW24k-wOUgR_byetzGr1iFQEj2vNHUrLXQQARvaKSwp52-r_DGkCDyQ65rwKg2ZKdcMP7DMCx_FO5plj2kK2GWXScmltDrkbEj75YKBNpmEECvIv_VjI0V990glCFlPA==)
+     > 香りを口内にダイレクトに広げるため、極細のストローが横に3本並んだ特殊形状の「3連ストロー」を採用しています。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_beutea-pink- -->
+
+---
+
+### 炭焼 うな富士 栄HAERA店（名古屋市中区 / うなぎ (炭焼うなぎ)・★4.3）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.9
+- **editorReason**: うなぎ激戦区名古屋で、創業者のこだわりが光る厳選「青うなぎ」と秘伝のタレ、熟練の地焼きで高い評価を確立。栄の中心地で安定した品質と多様な利用シーンを提供し、幅広い層に支持される名店。
+- **insiderNote**: 創業者の養鰻業者との関係で厳選「青うなぎ」を安定供給。秘伝のタレと熟練の地焼きで、食べログ百名店選出の安定した高品質を栄の中心地で提供。
+- **sources_used**:
+  1. [創業者のこだわり、厳選された青うなぎの安定した仕入れ、秘伝のタレ、地焼きの調理法](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR6SbckJ6JDtLkNbomXqyTtFKeSBmi-U_gloH39kvkhKFW5i5FP_qE4n0xm2y7kzpA0Cry96L1F072B66OML6EKuAHpmk2QHRCBhlhPrVuCk47hTQ_ZRIR_dWbLQY=)
+     > 「炭焼 うな富士」の創業者は、うなぎの飼料メーカーでの経験から養鰻業者との関係を築き、一般的なうなぎよりも3割以上大きい厳選された「青うなぎ」の安定した仕入れを実現しています。創業者の「お客様にお腹一杯に旨いうなぎを食べてもらいたい」という強い想いと、最高のおもてなしを提供することへのこだわりが受け継がれています。また、全国のうなぎを食べ歩き、名古屋で好まれる味を独自に研究して完成させた門外不出の
+  2. [多様な利用シーンへの対応、安定した品質](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8Swf_SLCuaHg5uh4iwTkNyXduWF0sl_1QVJRALq5h1VqEdH1LiMyXdv3XkL12IgbqB99fGsHRNTkm_DkOD5HrhUx8vsJjN88a0Wplqh8Q3OV0gJR66md4oWihSg==)
+     > 店内は漆喰や古材を用いた古民家風の落ち着いた空間で、テーブル席、カウンター席、個室を備え、様々なシーンに対応しています。個室は利用料金が設定されています。
+  3. [多様な利用シーンへの対応、安定した品質](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYuOCURV1b6MnRCJpkcMpq8hpWj050syFGs-pku2_WKQ_5oQkl9eXBovgD2dLTfckzpksBwXVyLw_e60ovCFEJGB-6Ctf5EdRQThWaOle8Mlhy58UxljcChi9-tyFULqaZKTaowjQE_4s=)
+     > 店内は漆喰や古材を用いた古民家風の落ち着いた空間で、テーブル席、カウンター席、個室を備え、様々なシーンに対応しています。個室は利用料金が設定されています。
+  4. [栄の中心地での立地](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeRuWWY6r9k2If5LHjPm4sm81bUNPZ20eYq8Nbrqqr-40npHzG-_7uBdRVXJ6p9Glp3RrQCGZVOWKxX5q3QKWuTtg6DY4fbhIeAdu4xsbTjPBN8sF9Xd6zFz55iYD2)
+     > 名古屋情報通では、栄HAERA店が窓際席からの眺望や限定メニューに注目して紹介されました。
+  5. [創業者のこだわり、厳選された青うなぎの安定した仕入れ、秘伝のタレ、地焼きの調理法](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcLL89hlLYrxmcIgTgQEvozDfT0eyckHZHWFIcp9XQ_ovFNClvkNZx-luAndeybaQ0okM7-sOvd47btIBpUozPdeOZgfrV1MYEGCJmpyLxPEJ1RavYl1Km2BGvwv6rKToyb75DIGTGSB7UfUSqNFhQvyo=)
+     > 「炭焼 うな富士」の創業者は、うなぎの飼料メーカーでの経験から養鰻業者との関係を築き、一般的なうなぎよりも3割以上大きい厳選された「青うなぎ」の安定した仕入れを実現しています。創業者の「お客様にお腹一杯に旨いうなぎを食べてもらいたい」という強い想いと、最高のおもてなしを提供することへのこだわりが受け継がれています。また、全国のうなぎを食べ歩き、名古屋で好まれる味を独自に研究して完成させた門外不出の
+  6. [高い評価の確立、食べログ百名店選出](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXOSOvobs9KTtKX72RYZl9aS4WgW5HRKjdOLkGY4R1cx8yoL3B34RzFJ05DUR5H1j5yfF2oqAcijiQ2RcsqpXan7cVZk-Feiqia02fHkzVkYi0RoBNshhQTQZ1BS6ZovAPQQvPz6HxfiUIVy4=)
+     > 「炭焼 うな富士」は、創業からわずか25年でミシュランガイドに掲載され、食べログ百名店にも複数回選出されるなど、「うなぎ激戦区」である愛知県で高い評価を得ています。
+  7. [栄の中心地での立地、多様な利用シーンへの対応](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC-YmcXbevIe6gWbeWC51ZbyKSNXSsFUlvGSTvqlwV4tXiZDrCyAi6aUWOZA6dUuuSM8GbQ6KT1m5Ov17sMElOwrWPKVHU-FhvH6t1p9lN7e--zlgFxwJvvAFP2TBEtRKV__omznnPrhJmxopxAqhJ6v3cqQ==)
+     > PR TIMESでは、名古屋市内7店舗目として栄の中心部にオープンすることや、観光や会食など様々な利用シーンに対応する店舗として誕生することが報じられています。
+  8. [創業者のこだわり、厳選された青うなぎの安定した仕入れ、秘伝のタレ、地焼きの調理法](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXLXH1Ud-NH_FLVMZET7S0zdcXdLKY6JzpQA9lMgFTGmfFGMnqKRcWkY01F4IANfAvITKVDVEcDfe3lEmtxQgAv-O1vrjSzkVJzszwu_X6srpP2Aq1bpuSx251UTE8Dh0UVqTixFv9X_A=)
+     > 「炭焼 うな富士」の創業者は、うなぎの飼料メーカーでの経験から養鰻業者との関係を築き、一般的なうなぎよりも3割以上大きい厳選された「青うなぎ」の安定した仕入れを実現しています。創業者の「お客様にお腹一杯に旨いうなぎを食べてもらいたい」という強い想いと、最高のおもてなしを提供することへのこだわりが受け継がれています。また、全国のうなぎを食べ歩き、名古屋で好まれる味を独自に研究して完成させた門外不出の
+  9. [安定した品質、高い評価の確立](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiDFrKiEy-oWCE8wK8NbEY_7VLD09l6kn7bwY7pptlp4lq0rJTRIjvcP7mtaeM_Y6nToFqQeV4FlQ72q-63h8_E2B_evJQO9nwwyof7M4rqv7a3eSuUFhJjoeFtWl8awOYVs8k)
+     > 栄HAERA店においても、「どの店舗でも安定した焼き」「安心・安定のクオリティ」と評価されており、職人の努力によって高い品質が維持されていることがうかがえます。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_炭焼うな富士栄haera店 -->
+
+---
+
+### 名古屋コーチン鶏料理 清水 名古屋店（名古屋市中村区 / 鶏料理（名古屋コーチン、水炊き、鶏しゃぶしゃぶ、鶏すき焼き）・★4.3）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.9
+- **editorReason**: 名古屋駅直結の大名古屋ビルヂングに位置し、和モダンな完全個室で上質な名古屋コーチン料理を堪能できる。熟練シェフのこだわりが詰まった水炊きや鶏すき焼きは、スタッフによるフルサービスで最高の状態で提供され、接待や特別な日に最適だ。
+- **sources_used**:
+  1. [名古屋駅直結の大名古屋ビルヂングに位置し、和モダンな空間で名古屋コーチン料理を提供していること、友人や家族との利用に適していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwdpbtS0hFEfmGMjTKXUqjA6GXDN-faTY93CJb7uK6a1NGWimZZyrScEEFWXsXPgygnn2atba5RyMTUNOJPvioyWt25lseOHd5m2-b1pX68cbshVKm3RC4qSjPyM1lDNubYBOlQKtIrLni4PY=)
+     > 名古屋駅直結の大名古屋ビルヂングにあり、日本三大地鶏の王様「名古屋コーチン」の旨みを凝縮した熟撰水炊きや、秘伝の割下で味わう鶏すき焼きなどをコースで堪能できると紹介しています。和モダンで落ち着く空間で、友人や家族とゆったり語らうひとときを過ごせる点も強調されています。
+  2. [大名古屋ビルヂングに位置し、名古屋コーチン料理を提供していること、名物の鶏鍋料理はスタッフが全て調理するフルサービスであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-e2kBG1CVGmzAfSdtC3wFyK13ng8mkckifYrxw4-okMYybGLKNnB9Xyu3_tsJb-b-VUiHY7ymK7W221-ZVKHrGudYDC2BYbMDVUWVl26GslGKrQCiCUf9420sK7Ks8PvXlyukGxD0Pkcbg==)
+     > 「大名古屋ビルヂング」3階に2026年4月にオープンした名古屋コーチンや厳選鶏を使った鶏料理店として紹介されており、名物の鶏鍋料理はスタッフが全て作ると説明されています。特に「名古屋コーチンの水炊き」が一押しで、厳選した手羽先と香味野菜、名古屋コーチンのガラを加えて炊いた、旨味・コク・香りのバランスが取れた鶏白湯スープが自慢とされています。
+  3. [名古屋駅直結で完全個室を完備していること、観光や出張、接待など多様なシーンに最適であること、熟練スタッフによるフルサービスであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM5DmO-F0aUW8fAtbLYlbc262nvoh2GAt5sb1tkp8B2aOhLqlFlfu-cm6evPF0-mJKcFzBsfSLPZxbq5rlNMxDzWQ9MD6DEgFwUKGDJGDua1pgyFfcOALQ1FAofn8=)
+     > 名古屋駅直結で喧騒を忘れさせる静謐な完全個室を完備しており、観光や出張、仕事終わりの夜、家族での贅沢な食事、国内外の賓客をもてなす宴に最適であると紹介されています。熟練のスタッフが目の前で丁寧に鍋料理を仕上げる点や、有名銘柄から希少なものまで揃う二十種の日本酒も魅力として挙げられています。
+  4. [名古屋駅直結のモダンな個室空間であること、大切な方のおもてなしや記念日におすすめであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF33qW-0qVxv2bKNfQ4yy3_jrb2sg6qZ465VcVzhCuVKFq7OcclN176pNXgV31GR4nS4MClEjUEoxpPLQl_NnDfgmeCWKBKGgKBCu81o6gJYukYjwPwqGAp9ZNnhBQ1qrZtPK8=)
+     > 名古屋駅直結のモダンな個室空間で、極上地鶏で名古屋を贅沢に味わい尽くせる店として紹介されており、大切な方のおもてなしや記念日にもおすすめとされています。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_名古屋コーチン鶏料理清水名古屋店 -->
+
+---
+
+### 日々担々 守山店（名古屋市守山区 / 汁なし担々麺専門店・★4）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.9
+- **editorReason**: 「日々担々」は、本格的な旨辛担々麺を追求し、濃厚なごまだれや特製ミンチにこだわるブランドです。守山店では、麺とタレを事前に和え「一番美味しい状態」で提供する工夫が光ります。無料のご飯で「追い飯」を推奨するなど、顧客体験を重視。複数店舗展開やメディア露出も多く、地域での注目度が高い一軒です。
+- **insiderNote**: 「日々担々」は名古屋市内で複数店舗を連続オープンし、1号店は行列ができる人気ブランド。守山店では、麺とタレを事前に和えることで「一番美味しい状態」を提供するなど、顧客満足度を高める工夫が見られます。
+- **sources_used**:
+  1. [「日々担々」ブランドのコンセプト、素材へのこだわり、「米と担々麺」のキャッチコピーと食べ方提案](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3sNngLf_ntgEG3EimYagj06sSyj_Pb8ReW2Peoz55avidifCJl5Ju8fYyr1BflI86AUj6Ipi9p6S6HrTdwrY-B2Cj-oJPlfi7TfIVR82FBHkHalGQ1ljHWy5PhQ_CiXju_sQ1iT2_mE6oTvbdGdj6sF-K4sjLOnmMmQOy)
+     > 『旨さと辛さが欲しい人に、何度でも食べたくなる担々麺を届ける』ことをテーマに掲げ、本格的で愛される担々麺を徹底的に追求しています。濃厚なねりごま、唐辛子の刺激的な辛さが特徴のラー油、四川の芽菜（ヤーサイ）と自家製甜麺醤で仕上げた特製ミンチを使用している点が特徴です。また、『米と担々麺』をキャッチコピーとし、担々麺と熱々のご飯を一緒に楽しむスタイルを提案しています。
+  2. [「日々担々」ブランドのコンセプト、素材へのこだわり、「米と担々麺」のキャッチコピーと食べ方提案](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ3lBXWFe-Hc8ZNhce6AMDWB63XOF8BMYYlnz3SVXIOobYanffFuIbZA2chusabzDseFblm6yAzHBEu2tkbER5JaKEvjSCwAIXaoBXZ5aT5bSXPOgknSfF5SI5dOsTaMEaNkNWiqqdZ8cxL2iNaMjZB3Mtix4=)
+     > 『日々担々』は、『旨さと辛さが欲しい人に、何度でも食べたくなる担々麺を届ける』ことをテーマに掲げ、本格的で愛される担々麺を徹底的に追求しています。濃厚なねりごま、唐辛子の刺激的な辛さが特徴のラー油、四川の芽菜（ヤーサイ）と自家製甜麺醤で仕上げた特製ミンチを使用している点が特徴です。また、『米と担々麺』をキャッチコピーとし、担々麺と熱々のご飯を一緒に楽しむスタイルを提案しています。
+  3. [「日々担々」ブランドの複数店舗展開とコンセプト](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF34gBcJ543yEufqdx6moKc_3zsLmQiHX1UPu47gljjj70iAKuDAKhpdu4oWLmNkElMQqjfcsIG8g0rcTeITEjwaFpMlM4vRLdi8DBxEagtovDkG2gAJcqjUwyhA32Sy5V18bOJCCF_bl3RkqSKz0U=)
+     > 『日々担々』ブランドが名古屋市内に複数店舗を連続オープンしたことが報じられ、ブランドのコンセプトが紹介されています。
+  4. [守山店の提供スタイル（麺とタレが混ぜられた状態）、無料ご飯と「追い飯」推奨](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyxoFSq1SqAqR7nzbQGrPnMEBxqSooa-AczvoWkV5vMsnNVx0cpqnkbAcn6Ld_I-tx4PVLNNZqMHGroINpf-lAdL0iYsp0ekw91gHKNCeHNaVxCshaSGW6F0x3ncRDOKfUWN6ODTtujM4x1yMbZewCoOnGVFU=)
+     > 守山店では、担々麺は提供時にすでに麺とタレが混ぜられた状態で提供されます。全ての担々麺にはご飯（150gまたは200g）が無料で付いてきます。これは「米と担々麺」というコンセプトに基づき、残ったタレやミンチをご飯にかけて「追い飯」として楽しむことを推奨するものです。
+  5. [守山店の提供スタイル（麺とタレが混ぜられた状態）、無料ご飯と「追い飯」推奨](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhjxIX4Wh7t8-jiRzgGKLAKGOUqvV4s6UCRVG7_ux-JBtOEIm8pAhO43GfYPExwHgv965LL1VG4Xy8duZW1ENicGLPBa54iZYNkPFeU1m7IdDDahl1qH99zzpOU1zADzlUjKtKOrwA2L2dV1UvKQ==)
+     > 守山店では、担々麺は提供時にすでに麺とタレが混ぜられた状態で提供されます。全ての担々麺にはご飯（150gまたは200g）が無料で付いてきます。これは「米と担々麺」というコンセプトに基づき、残ったタレやミンチをご飯にかけて「追い飯」として楽しむことを推奨するものです。
+  6. [守山店の提供スタイル（麺とタレが混ぜられた状態）、無料ご飯と「追い飯」推奨](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMcTDjAJn6H0B4ihdQoKhmBKIFQCrZjMkvhur-Ye1IYVLahp8IK9XURVFUII_XsFGv_kjgLtrxGqjuD2lKC21SHrVZiUSN9DEVmj3zY_CN1wREP2XLn-Qa8bnYf9_2XbJ3B_u88YVwRLKkQr5Hng==)
+     > 守山店では、担々麺は提供時にすでに麺とタレが混ぜられた状態で提供されます。全ての担々麺にはご飯（150gまたは200g）が無料で付いてきます。これは「米と担々麺」というコンセプトに基づき、残ったタレやミンチをご飯にかけて「追い飯」として楽しむことを推奨するものです。
+  7. [地元メディアでの紹介（ケーブルテレビ、YouTube）](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBydOwV1eTQ04Tr6sXotj8JmxbPDYdrn3KxzXxEGsVruFpDO6aCS6Qq-yeedIO-hqgS6rvjjHR_-yPRDMvKaYk__ZipG5GCyZjsLQ04bwfZ-qzSnWqZ6wGLgJDWo8WtU_PzlJlLu4=)
+     > ケーブルテレビの地域情報番組「そらまめ通信」では、「エリアごはん『日々坦々 守山店』」として紹介され、YouTubeでも公開されています。
+  8. [地元グルメブログでの紹介](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvliSJ8OjwBxRUbvO17oVeukguYlTE_IZE5a_cwMNEsb6QCiqTkTHoIyNGX40Su4YCsEUCgKLtqejM318RBuZyzAvPo1Q17Ma5IwimeQXo7UbS1yiEgpSnE7x4W496Ei77CKs2Zv0oDgDAh2Jw)
+     > 「サリーの名古屋グルメ日記」では、「四川 日々担々」が本格的な痺れる辛さの担々麺を味わえる店として言及されています。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_日々担々守山店 -->
+
+---
+
+### The Living Room with SKY BAR（名古屋市中村区 / カフェ、バー、ダイニングバー・★4.1）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: 地上80mからの絶景と共に、東海食材を活かしたモダンオリエンタルな創作料理が楽しめるオールデイダイニング。朝食からバータイムまで、多様なシーンで非日常的な体験を提供し、顧客のニーズに応える柔軟なスタイルが魅力です。
+- **insiderNote**: 東海食材と世界スパイスを融合したモダンオリエンタル料理で「トリプリング」を提案。地上80mの「JAPANESE FUTURE」空間は、主要グルメサイトやSNSで広く紹介され、推し活需要も捉えています。
+- **sources_used**:
+  1. [地上80mからの絶景、東海食材を活かしたモダンオリエンタルな創作料理、非日常的な体験、トリプリングの提案、JAPANESE FUTURE空間](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHa0vSg0uXSgmdF2187i-jwFdxvXwG8uCh2gRE7zt38sMULXDT4pZ4KPemKNgQbfLguDenhLXYUSddSp1vTXHt0tlzeTclr-llAH00gHcJqBhjS7y0lRYt7yk2)
+     > 東海4県の食材を地中海料理へとアレンジし、非日常的な体験を提供することにこだわっています。特に、愛知県産の食材や調理法を取り入れつつ、世界各国のスパイスや調理法を融合させたモダンオリエンタルなメニューを提供しています。また、料理にスパイスとオリエントワインを組み合わせた「トリプリング」という新しいスタイルを提案しています。旬の食材を活かし、世界各国の調理法とスパイスを取り入れた、枠にとらわれないオ
+  2. [地上80mからの絶景、東海食材を活かしたモダンオリエンタルな創作料理、非日常的な体験、トリプリングの提案、JAPANESE FUTURE空間](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU6OH7lphM5M9NRpihJ-T05srJtAsf067ScgXOdC27UTQ3Hj464fTmNxZC_lSE96YtoVAdpn-N_Asz8ebLi915l94Q742ZYDUhajpNrFqN_b7WQgewPa6MbojYPJo=)
+     > 東海4県の食材を地中海料理へとアレンジし、非日常的な体験を提供することにこだわっています。特に、愛知県産の食材や調理法を取り入れつつ、世界各国のスパイスや調理法を融合させたモダンオリエンタルなメニューを提供しています。また、料理にスパイスとオリエントワインを組み合わせた「トリプリング」という新しいスタイルを提案しています。旬の食材を活かし、世界各国の調理法とスパイスを取り入れた、枠にとらわれないオ
+  3. [オールデイダイニング、多様な利用シーン](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnAnRiuTk70eygViKjjYlwWqNn_DTlKIgi5YgR1-QWAHvF26bo9RebiVoOpF5rsxwxfKpFe3_UkEPlx2mDJpaSC87svxTu0qRW1x68_dek5HPUPDSilAp9iuxrSl07v9LhWaFl7zDawRSv6w==)
+     > 「The Living Room with SKY BAR」は、朝食からバータイムまで利用できるオールデイダイニングとして運営されています。提供される料理は、東地中海の中東料理をモチーフに、東海4県の食材を使用したモダンオリエンタル料理が特徴です。提供スタイルとしては、季節ごとにテーマが変わるアフタヌーンティーが人気です。ランチでは、サラダ・前菜・デザートブッフェ・ドリンクバーが付くプランがありま
+  4. [推し活カフェとしての紹介](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFotwUMRPksMoP2IJ4FvCxs_xYTIt4IP10xXWpkqFIn7uqF5-X6_oeZ3JzTMxgBu4g6uQ9Da4ewvlEhkU-LWcJla9Eww4rxrsjjwVOSR4BvXFIA7Zqw8sai6W0AlOOhDBNUOGksIWhtiGJUAeo7cR4edRsQIhsFUXfGRyRu7D6eOtIKFEU=)
+     > 「imako推し活カフェ」という推し活カフェに特化したウェブサイトでも、推し活に優しいカフェとして紹介されています。
+- **warnings**: 2件のURLが実際の検索結果に無いため除外（要確認）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_thelivingroomwithskybar -->
+
+---
+
+### 山本屋総本家 本家（名古屋市中区 / 味噌煮込みうどん・★4）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: 創業大正14年の老舗として伝統の味噌煮込みうどんを守りつつ、新メニュー開発やイベント出店で進化を続ける。こだわりの味噌だしと「生きたうどん」は、名古屋めしを代表する名品として広く認知されている。
+- **insiderNote**: 創業100年近い老舗として伝統の味を守りつつ、新メニュー開発やイベント出店など積極的な挑戦を続ける経営姿勢は注目に値する。家庭料理を名品に昇華させた探求心も評価される。
+- **sources_used**:
+  1. [創業年と伝統を守っていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQt3WuT2E63wdJZPuNljYYLR6pC3qejXE1Tvu0G7wZ_MklIFw6NsZJY19kilGvYYrAEcqMq4vSWXjtw38h2HOK0HyZP0YaK1ANu5OV03N0bEZaw8xL8mqhjHM=)
+     > 大正14年（1925年）の創業以来、伝統の味を守り続けています。
+  2. [創業年と伝統を守っていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2TDhaz4hkErNBTcDQy2XRnKhqGLonu08PRasqrWK4LMYNtFjDdC2HFKY_yw6udhNb58l3FPlEmfdjmlmZlwBCUs_NwlexPfcd3od5NQ1YrLpZ7jg=)
+     > 大正14年（1925年）の創業以来、伝統の味を守り続けています。
+  3. [新メニュー開発やイベント出店による進化](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQt3WuT2E63wdJZPuNljYYLR6pC3qejXE1Tvu0G7wZ_MklIFw6NsZJY19kilGvYYrAEcqMq4vSWXjtw38h2HOK0HyZP0YaK1ANu5OV03N0bEZaw8xL8mqhjHM=)
+     > 名古屋めしイベントへの出店、新メニューの開発、ギフト商品の販売など、新しいことにも積極的に挑戦し、進化を続けています。
+  4. [新メニュー開発やイベント出店による進化](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2TDhaz4hkErNBTcDQy2XRnKhqGLonu08PRasqrWK4LMYNtFjDdC2HFKY_yw6udhNb58l3FPlEmfdjmlmZlwBCUs_NwlexPfcd3od5NQ1YrLpZ7jg=)
+     > 名古屋めしイベントへの出店、新メニューの開発、ギフト商品の販売など、新しいことにも積極的に挑戦し、進化を続けています。
+  5. [味噌だしと「生きたうどん」のこだわり](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQt3WuT2E63wdJZPuNljYYLR6pC3qejXE1Tvu0G7wZ_MklIFw6NsZJY19kilGvYYrAEcqMq4vSWXjtw38h2HOK0HyZP0YaK1ANu5OV03N0bEZaw8xL8mqhjHM=)
+     > 愛知県岡崎産のカクキュー八丁味噌と地元銘産の白味噌をブレンドしたコクのある味噌だしを使用し、国内産小麦粉100％で塩を一切使わずに打たれた、歯ごたえのある硬い麺が特徴です。この麺は「生きたうどん」と称され、粉と水だけで作られているため、生のまま直接煮込むことができます。
+  6. [名古屋の味噌煮込みうどんの有名店として認知されていること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcD9HxpaEX_YDqjwMMdBLAwKp3IpAUmRyuUIKZsij6Tp2qQihhicnZpQvYYBm1DTvPc48u70q_I-Jqo8zerQxmpuHSsyX0KoNIX0MkDcrJpq43iV-6C7cxUcUvbYPCUK6G_q0EqKA=)
+     > 名古屋の味噌煮込みうどんの「テッパン」として「山本屋総本家」と「山本屋本店」の二大有名店が挙げられています。
+  7. [名古屋のご当地グルメとして人気店であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUgQI2C3uPoTLiclD6Vh4ffGTFWGVwFTAQ9l9GFg8yKosjLN3afqO3zbtc7nlVCN7h3rPy9rdk4tLKZF0h49OPYtqBcRVRBP_N1V0mZytyMXs5EfUny-qB5GJWM2-uUJJiJJtQT3rFtWU=)
+     > 名古屋の絶品ご当地グルメが楽しめる人気店の一つとして掲載されています。
+  8. [家庭料理を名品に育て上げた探求心](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQt3WuT2E63wdJZPuNljYYLR6pC3qejXE1Tvu0G7wZ_MklIFw6NsZJY19kilGvYYrAEcqMq4vSWXjtw38h2HOK0HyZP0YaK1ANu5OV03N0bEZaw8xL8mqhjHM=)
+     > 家庭料理であった味噌煮込みうどんを「名品」に育て上げた味づくりの探求と、細部にわたるこだわりが、代々の経営者の努力によって支えられてきたとされています。
+- **warnings**: 3件のURLが実際の検索結果に無いため除外（要確認）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_山本屋総本家本家 -->
+
+---
+
+### イル アオヤマ（名古屋市東区 / イタリア料理・イノベーティブ・★4.5）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: 伝統的なトスカーナ料理の技法をベースに、日本料理の出汁や旬の食材を取り入れた独自の和製イタリアンを構築。完全予約制のカウンター席で、極上の料理とワインペアリングを提供する超人気店。
+- **insiderNote**: ミシュラン1つ星やゴ・エ・ミヨの高評価を獲得。半年先まで予約が埋まる名古屋屈指の予約困難店として知られる。
+- **sources_used**:
+  1. [トスカーナ料理店での修行経験](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnbAxAiYCMiQ_ywS7YVt3XHwWwRe78Qz9wLSU9j_GBpK9QLQDBwACBc5dwp50OT_1ey9c2e3N-WNm82bFx7ZnVwAkhuSwTFoxyPaWYEscmA9yjOHIUzxdKNg==)
+     > トスカーナ料理店で10年以上研鑽を積んだ後
+  2. [和製イタリアンの構築について](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHflC_FxVK3UO2TAaMHs_4hJb9ZYJBK4LxlQJRcSy5eI-oW0cwN4BU5fuP7eQfbZP7hZWZ3zVYw8VRQq9IIX3U8Z3D6ej3lk_IblU4rpktVA5Z7Ly747ZevKQ==)
+     > 日本料理の奥深さや出汁の旨味、旬の日本の食材を巧みに取り入れ、日本人の舌に合う「和製イタリアン」
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_イルアオヤマ -->
+
+---
+
+### 尾張 粋 稲葉（名古屋市西区 / 日本料理（割烹、天ぷら）・★4.3）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.9
+- **editorReason**: 国内外で高く評価される料理長が手掛け、名古屋城を望むラグジュアリーホテル内で和食の枠にとらわれない革新的な割烹料理や天ぷらを提供しています。
+- **insiderNote**: 外資系ホテルを歴任した稲葉正信氏が監修し、銀座の予約困難店の初出店として名古屋城周辺の注目を集めるラグジュアリーホテル内にオープン。8席のカウンターでのライブ感や、世界で認められた朝食、深夜24時までの営業など多彩なスタイルを展開しています。
+- **sources_used**:
+  1. [世界で活躍する料理人が手掛け、和食の枠にとらわれない発想の割烹、天ぷら、朝食を提供していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF7NwQGLdg0FCuDUyNGoLs9x4gSWH5qenTqLVANxVxRiQbcEaIIAAMcxJoEwntjxDd959W31-X8YpPCQ59BzdaDaFPEPqcrMKmOGB7fuwuqPk3Mcn1WVP0D7Dj_dJqGimCNezEprwSZ2TcwJ8=)
+     > 「世界で活躍する料理人が手がける日本料理店」として、和食の枠にとらわれない発想の割烹や、初挑戦の天ぷら、世界で認められた朝食を提供する店として紹介されている。
+  2. [名古屋城を望むラグジュアリーホテル内に位置していること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1MFltaI8YmdoiR2kDOLlctyaVsf_lmkX3dWMoQDSd1BjP_p26rbJTlFT9L4l3upXAC9ymBvU8Q0nOKnoW4T24tFd3zQj6-uA5RIrHo7HJUi_f8YtKLEFhyNjj9wijys_AqJYaO7I2zYqTgeldj5uo)
+     > 名古屋城を望むラグジュアリーホテル「エスパシオ ナゴヤキャッスル」内に位置する。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_尾張粋稲葉 -->
+
+---
+
+### Pizzeria mimi (ピッツェリア ミミ)（名古屋市東区筒井 / ピッツェリア / イタリアン・★4.3）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: 菓子店Lyckaから誕生したPizzeria mimiは、パン職人とパティシエが協業する独自の生地が特徴。2人で1枚を創り上げるスタイルと、クラウドファンディングで実現した開業背景も注目される新店だ。
+- **insiderNote**: 菓子店Lyckaの新ブランドとして、パン職人とパティシエが「2人で1枚」を創る独自のピザスタイルが魅力。クラウドファンディングで実現した開業も注目される。
+- **sources_used**:
+  1. [菓子店Lyckaの新ブランドであること、パン職人とパティシエが協力した生地が特徴であること、クラウドファンディングで開店資金を調達したこと](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWC3p-mUiBl-MxnUe5wJKz8ougCU-M11ws7t7TCemgW9OrheHM7t29uACa6uYy102FhejSwgElLb-Rhd8hVsQnSHAndUwPQRnwCvXzdkVM9k__w8xw3niRs9M-GwnEQQ==)
+     > スコーンと焼き菓子で評判の「Lycka」から生まれたこと、パン職人とパティシエが協力した生地が特徴であることなどが報じられています。また、クラウドファンディングを通じて開店資金を調達していたことも伝えられており
+  2. [菓子店Lyckaの新ブランドであること、パン職人とパティシエが協力した生地が特徴であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXbNSoX6gaazz674adFzPeSXa9krAXKPTl0hNysw__z4iEFLMCx9rsP86GELZKpTxDjHmZGnzaWKOpL-9BOGM1XIZKS5TQTsMgyUlVTMrmn84ntNptnCQkwLNgnC3yFh5FP46kd_Q=)
+     > スコーンと焼き菓子で評判の「Lycka」から生まれたこと、パン職人とパティシエが協力した生地が特徴であることなどが報じられています。
+  3. [菓子店Lyckaの新ブランドであること、パン職人とパティシエが協力した生地が特徴であること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8dS458v6j-dhmpaSpdQLEE2Ttp9yQusWiSMZngbsSu_WllJo2sPpH9IR-BxlJe5aH2wvTTwfLtQIXyjvstS5-VDiuaXFj40GBV_XBY3g8Qyvh9RmLwd-8Ytx_-QzlNlcWTbT76tyTBW7zu5UHm_q3kpA=)
+     > スコーンと焼き菓子で評判の「Lycka」から生まれたこと、パン職人とパティシエが協力した生地が特徴であることなどが報じられています。
+  4. [「2人で1枚を作る」という独自の提供スタイル](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYIuRILyjePWaKE3jI4pvMZQGLAfHOgx51edTNCrnXMBemURSM8PdqTK2Yr573cwa8KAAhRKgb-3IM11_u_ez0-NAj6EkdCOoefwl_AWEEiesXbtJpvyHHoV7upVKJuOFjcHQV)
+     > 2人で1枚を作るという考え方
+- **warnings**: 3件のURLが実際の検索結果に無いため除外（要確認）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_pizzeriamimi(ピッツェリアミミ) -->
+
+---
+
+### BEUTEA -PINK- 鶴舞公園店（名古屋市昭和区 / ティースタンド・中国茶カフェ・★）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.95
+- **editorReason**: マレーシア発プレミアム中国茶ブランドの日本初コンセプトショップ。北海道牛乳や3連ストローを採用するなど徹底した品質設計と、桜をテーマにした鮮やかな空間づくりが特徴です。
+- **insiderNote**: マレーシア発ブランドの日本初コンセプトショップとしてツルマガーデンに出店。北海道牛乳の選定や特殊形状の3連ストロー導入など、品質へのこだわりが際立ちます。
+- **sources_used**:
+  1. [ブランドの背景と日本国内初のコンセプトショップであること](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNKFp_wrX2bgYuWBWxYBUOKakQcZfxJmsA6aFnFk2Q43gpUAagkGP8ViMmQV8B1xQ8uMq2Dz9tuLGWp5HEMvKRGlaqSenHzaDhB9id8TooX8eFW6gmuko48eabWSjBGjWoVayvXjKDzKyJ95l49Nc=)
+     > マレーシアで創業し、シンガポールやオーストラリアなどにも展開するプレミアム中国茶ブランド「BEUTEA（茶仙子／ビューティー）」の日本国内初のコンセプトショップ。
+  2. [ブランドの背景と日本国内初のコンセプトショップであることの裏付け](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9eME5wk37Le0rLHEEYjOKqatn6NFT8XQfCD7yc5YErCwa1e51EzWr8t7WZtjbPwcyTaqBnyaOdduyKNr_1fnrIJtE7ZDoHjZK1AJdZJ6i35VoR2b74GY=)
+     > マレーシア発のプレミアム中国茶ブランド「BEUTEA」の日本国内初となるコンセプトショップ
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_beutea-pink-鶴舞公園店 -->
+
+---
+
+### オステリア ラマンテ（名古屋市中区 / イタリアン・★4.3）
+
+- **status**: OK 🟡 review-required
+- **confidence**: 0.6
+- **editorReason**: アットホームな雰囲気で本格イタリアンを提供する人気店。厳選された旬の素材を活かした炭火焼き肉や豊富なアラカルトが魅力。食べログ百名店選出実績や主要グルメサイトでの高評価が、その実力を裏付けています。
+- **insiderNote**: 各地で研鑽を積んだシェフが旬の厳選素材を使い、本格的ながら肩ひじ張らないイタリアンを提供。子連れに優しいグローバルゲート店など、多様なニーズに応える展開も注目です。
+- **sources_used**:
+  1. [アットホームな雰囲気で本格イタリアンを提供する点、厳選素材と炭火焼き肉、旬の食材へのこだわり、豊富なアラカルト、各地で研鑽を積んだシェフについて裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0gX3hOFOggv1gBZ2JxMwnVQERpBG-GXZ5p_geF2YKIVa-T2TzzHgQtBQaXy1d-I0v-87D-qG7p5KEnQaFZm8a1lmUrWF8m7vn7zL5DVbFxuqXkjF)
+     > 「アットホームの中に本物を」をテーマに掲げ、肩ひじ張らないカジュアルな店内で、人懐こく温かい接客を心がけています。提供される料理は、高級店に引けを取らない手の込んだ本格的なイタリア料理です。仕入れにこだわった厳選素材を使用しており、特に炭火焼きの肉（牛、豚、仔羊など）は名物とされています。旬の食材や体に優しい食材を一番に提供したいという思いがあり、各地で研鑽を積んだシェフたちが厳選を行っています。
+  2. [食べログ百名店選出実績と主要グルメサイトでの高評価について裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC2o-b5ZTtQYCz2ZC1kZSwJiWy362te_zANQoRvSfqc4At_UZtHK67uHltpNu-05mkBmGRYFRjB1jZco0MY8RewIRh1-oVsmpw0jumpa25dKoVwZBCEqXS5ImmvzU5SE5DiKDk6CJqfQ==)
+     > 本店は「食べログ百名店」に選出された実績があります。主要なグルメサイトである食べログ、ホットペッパーグルメ、一休.com、AutoReserve、Retty、じゃらんnet、楽天ぐるなび、ヒトサラなどに掲載されており、高い評価を受けています。
+  3. [主要グルメサイトでの高評価について裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq7z-SicA3pDIk0KXCuMrgMT-f-CkEbE9OqtF53c1QsUBh8B0XobPghrbYDRfSfhNXmQqC1_P4j6ncFGRCcaY0Mmj6hyXh3t4JVxnHPTr-iRI7_vD74SyW5FCL-u2vfGt-GQ==)
+     > 主要なグルメサイトである食べログ、ホットペッパーグルメ、一休.com、AutoReserve、Retty、じゃらんnet、楽天ぐるなび、ヒトサラなどに掲載されており、高い評価を受けています。
+  4. [地元グルメメディアでの紹介と人気店であることについて裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFQuRtJFbKQx5yj-e_Y9Ni9Wwk7d7rDwJ8QKWxj7dNi-R1VgAbrkDPI_FnPIlr_OHWv0Gb0hVzqPBjZJh9F9jUjQ9d_wYgAfDGGecnQnmhGN9nOZoIIsFiGaNmjCL-N3lt)
+     > 「名古屋情報通」や「ナゴレコ」といった地元のグルメメディアでも、本格的なイタリアンが楽しめる人気店として紹介されています。
+  5. [食べログ百名店選出実績について裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7GQdyPLxCYj8Nn9Gz4ExVuOr8RgljjlIWbLwUN86qz_ao4Hh7IP6BhfZTmtYCJCxLf7hJGEO41ztYPEQ9iZixTJaqFtnI2JY45YCaNHeRMsTXRodcILoeSxFzBRI7iv8vvA88P2x-C0wooII=)
+     > 本店は「食べログ百名店」に選出された実績があります。
+  6. [地元グルメメディアでの紹介と人気店であることについて裏付けています。](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjQl8UeQekCIThqRruOZys_2tSHdRS_X_Gn4y4rlQ9tDVy7h4i9YbFvgs6pZKjYDSUkffvKak68-2SxdYx5dDGlpEMikRLZt0lVDsqlCVZ7kXJde07T6Gh_ND1bv1UupfvsTllrW3bKtJU3P2B)
+     > 「名古屋情報通」や「ナゴレコ」といった地元のグルメメディアでも、本格的なイタリアンが楽しめる人気店として紹介されています。
+- **warnings**: 4件のURLが実際の検索結果に無いため除外（要確認）
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_オステリアラマンテ -->
+
+---
+
+### lamian（名古屋市東区 / エスニック和中居酒屋、創作ラーメン・★4.4）
+
+- **status**: OK 🟢 high-conf (自動マージ候補)
+- **confidence**: 0.9
+- **editorReason**: 多彩な技法を持つ料理人が手掛ける、高級食材の小皿料理とナチュラルワインが魅力。シメの本格的な蘭州ラーメンも評判。
+- **insiderNote**: 唐墨やトリュフなどを使ったリーズナブルな小皿料理とエスニックなエッセンスが特徴で、ワインと共に楽しむ客層や女性から高く評価されている。
+- **sources_used**:
+  1. [高級食材の小皿料理の提供について](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvtAM8F98VWA4gMm40fj6BaRPYIZXEPvxp-tpSiOFYVoYkunw7146wUnA_kQwsf-32g-w8jWRI8IWPghGHIDq48L9y-B_CcdCHSG0vF6cZGUKbxaZueJ9KP2PYfSJPVnVbYg==)
+     > 唐墨やトリュフなどの高級食材を、少しずつリーズナブルな小皿料理として提供している。
+  2. [季節の食材とエスニック料理、ワインの組み合わせについて](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYCPcaESfEzTqTBHiDnSwVsNXGp53YiQvZNhfWDASYfHKtjhPbGsLMWeXum7XZ3I1zcpMMYrXGgTSh4jAzrkb5_t4f17qB2bQvKWkODeiDJNPp1-JWduyjtkmtcRU4LKvJMieXlhwenErexn9g)
+     > 「季節の食材にエスニックを加えたお料理とワインを美味しく飲ませてくれるお店」として紹介されている。
+
+<!-- review: pending  ← "pending" を "approved" または "reject" に書き換えてください。store_id: manual_lamian -->
 
 ---

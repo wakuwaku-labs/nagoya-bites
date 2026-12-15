@@ -1,0 +1,68 @@
+{
+  "status": "OK",
+  "editorReason": "鶴舞公園内の店舗限定メニューとして、ジャスミン茶をベースにピンクのチーズフォーム等を合わせたティーマキアートロゼを提供している点や、お茶の香りを広げる3連ストローを採用している点が業界視点で特徴的です。",
+  "insiderNote": "素材の選定において40種類以上の牛乳を取り寄せて北海道牛乳を選定するなど、品質へのこだわりが光る国内初のコンセプトショップ。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZON6dOPWAxuMIAXUG1Prk3GUQmlijZT8dSR-p7sa5PxdXzYiEscpuAK_gSiIuH34nSSfKIroYKU4KjzOIYytZxc_c-P2-FvKYdtc5sDz1aDrb7z0XpHMp",
+      "snippet_quote": "鶴舞公園の店舗限定ドリンクとして、ジャスミン茶をベースにいちごを混ぜ込んだピンクのチーズフォームやフリーズドライストロベリーを合わせた「ティーマキアートロゼ プレミアム」が提供されています",
+      "supports": "鶴舞公園の店舗限定ドリンクについての事実を裏付けています。"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEujiP8BqLTTymWLBqW24k-wOUgR_byetzGr1iFQEj2vNHUrLXQQARvaKSwp52-r_DGkCDyQ65rwKg2ZKdcMP7DMCx_FO5plj2kK2GWXScmltDrkbEj75YKBNpmEECvIv_VjI0V990glCFlPA==",
+      "snippet_quote": "香りを口内にダイレクトに広げるため、極細のストローが横に3本並んだ特殊形状の「3連ストロー」を採用しています。",
+      "supports": "特殊形状の3連ストローを採用している点を裏付けています。"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索の結果に基づき、名古屋市昭和区（鶴舞公園内）にあるティースタンド・中国茶カフェ「BEUTEA -PINK-（ビューティー ピンク）」に関する業界視点の情報をまとめます。\n\n### 店主およびブランドのこだわり\n* **素材の選定:** マレーシア発のプレミアム中国茶ブランド「BEUTEA（茶仙子）」の国内展開において、お茶本来の繊細な花の香りを殺さず、奥行きのあるコクを生み出すために、日本の牛乳メーカー約40種類以上を取り寄せて試飲を重ね「北海道牛乳」を選定しています。\n* **品質設計・抽出:** 雲南省や福建省の武夷茶山で手摘みされた高品質な茶葉を使用し、秒単位の抽出プロセスにこだわっています。\n\n### 提供スタイルの特徴\n* **店舗コンセプトと空間デザイン:** 鶴舞公園（ツルマガーデン Area1）に出店している国内初のコンセプトショップであり、「さくら名所100選」である同園の風景から着想を得ています。店内は鮮やかなピンクで装飾され、足元には満開の桜が散りばめられており、季節を少し先取りしたお花見気分を演出する空間づくりがなされています。\n* **専用の飲み口・ツール:** 香りを口内にダイレクトに広げるため、極細のストローが横に3本並んだ特殊形状の「3連ストロー」を採用しています。\n* **メニュー・提供方法:** テイクアウトおよびデリバリー専門店として運営されており、レジに並ばず受け取れるモバイルオーダーも導入されています。また、鶴舞公園の店舗限定ドリンクとして、ジャスミン茶をベースにいちごを混ぜ込んだピンクのチーズフォームやフリーズドライストロベリーを合わせた「ティーマキアートロゼ プレミアム」が提供されています。\n\n### 地元グルメメディア等での紹介\n* 「名古屋情報通」や「ナゴヤトコトン」などの地元・グルメ関連メディアにおいて、栄や名駅に続く新店・行列のできるティースタンドとして紹介されています。\n* 20代〜30代の女性を中心に人気を集めるブランドのコンセプトショップとして、ビジュアルのこだわりや限定メニューの展開が取り上げられています。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZON6dOPWAxuMIAXUG1Prk3GUQmlijZT8dSR-p7sa5PxdXzYiEscpuAK_gSiIuH34nSSfKIroYKU4KjzOIYytZxc_c-P2-FvKYdtc5sDz1aDrb7z0XpHMp",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEujiP8BqLTTymWLBqW24k-wOUgR_byetzGr1iFQEj2vNHUrLXQQARvaKSwp52-r_DGkCDyQ65rwKg2ZKdcMP7DMCx_FO5plj2kK2GWXScmltDrkbEj75YKBNpmEECvIv_VjI0V990glCFlPA==",
+        "title": "shachihoko.news"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH3SECHlGtrSKQqU-PXLNHyc5asPx0D9aQhi42lmxyOWkTNzBisZzaPmLzYvlLtmu077PT3fRqiymTC0Msv1239H7Nw3JdghbxONw1b37c",
+        "title": "predge.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKTbZSeXs3wxtg_fo3OCHN2m_dHDTWNhqcTZuBa26EZoPb7yRSnvur0Rw_20QXkvpeiz9zzAf9Ero79UNzKLIRF1z61dQAkaGZ5-6HSZC1pYxQlYYAvc-softHJ6a8BZdujHzgNfwvSGChH_AwAAdajY5Trd3ywyvj",
+        "title": "excite.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK8WL27tqaPjtNUdPWGOFo5CHzkyjWkngmiDhYLg4VgThYhoDgaN2sYUK_xbSHBD4cN5YqsAMD-oSAs3ipVEXEqnlkhpMos84=",
+        "title": "beutea.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9C8p_J0csvGdjfpfRme9hcJ1LLQXbCWKKPEQTzx82yf6JRSxW4d5JfllkLVWJrTZ1-uG-K3L2Xok2MOa1_0hI1N2NHxW2z9q2FTdHTJtnOFiNE4D5u7X6CuicQqx3Hk15qJl78X4tkiah5W5tBU3l",
+        "title": "prtimes.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2u14vgsxsRdv_UCf-U9DDm9KG2-aiOptKeWv-5N2ZXf0fgzAyxW9FoIO1xLKuGndmHZMAQI6NLCRxVwt3vbnbbs3h4lFFcStW7Ixs6SPUTOsRIiDquCRdM9VJCits10XREx4VyEZ0SVDac0U2joej",
+        "title": "prtimes.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9nblCgjoPSEQ25eWfcnrQJ3BWZIS_mVuTHbt2bED386cXniJlstmg5uGLHdzjFJ92uantsX4zE9SwTSdPe1gIisNT-wqKupKF6Emc4NlO3Qc6MdOK-6LAUuBCpfJZUezaM-L60I-FhgX_Uz8J4yxR",
+        "title": "ekimaemap.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTpX5A_MGwVPRUUkmoie7q0Fy3IWk68-x3eEfSWRXEOJGwLXd1DB0u43ln9fHaLkFOA1g6q0qYRd_eFAG89FR5yN_h5OInZbprUxNweMuoAIsc8-OgGw==",
+        "title": "nagoyato.com"
+      }
+    ]
+  },
+  "store_id": "manual_beutea-pink-",
+  "store_name": "BEUTEA -PINK-",
+  "area": "名古屋市昭和区",
+  "genre": "ティースタンド・中国茶カフェ",
+  "rating": "4",
+  "generated_at": "2026-12-15T13:45:05.777Z"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "OK",
+  "editorReason": "多彩な技法を持つ料理人が手掛ける、高級食材の小皿料理とナチュラルワインが魅力。シメの本格的な蘭州ラーメンも評判。",
+  "insiderNote": "唐墨やトリュフなどを使ったリーズナブルな小皿料理とエスニックなエッセンスが特徴で、ワインと共に楽しむ客層や女性から高く評価されている。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvtAM8F98VWA4gMm40fj6BaRPYIZXEPvxp-tpSiOFYVoYkunw7146wUnA_kQwsf-32g-w8jWRI8IWPghGHIDq48L9y-B_CcdCHSG0vF6cZGUKbxaZueJ9KP2PYfSJPVnVbYg==",
+      "snippet_quote": "唐墨やトリュフなどの高級食材を、少しずつリーズナブルな小皿料理として提供している。",
+      "supports": "高級食材の小皿料理の提供について"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYCPcaESfEzTqTBHiDnSwVsNXGp53YiQvZNhfWDASYfHKtjhPbGsLMWeXum7XZ3I1zcpMMYrXGgTSh4jAzrkb5_t4f17qB2bQvKWkODeiDJNPp1-JWduyjtkmtcRU4LKvJMieXlhwenErexn9g",
+      "snippet_quote": "「季節の食材にエスニックを加えたお料理とワインを美味しく飲ませてくれるお店」として紹介されている。",
+      "supports": "季節の食材とエスニック料理、ワインの組み合わせについて"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で見つかった情報に基づく、名古屋市東区の飲食店「lamian」に関する業界視点の情報は以下の通りです。\n\n* **店主・料理人のこだわり・特徴**\n  * 炭火焼や低温調理などあらゆる技法に精通した、多ジャンルのプロである料理人が手掛けている。\n  * 素材の旨味を最大限に引き出すため、調理素材はすべて丁寧に手仕込みしている。\n  * 唐墨やトリュフなどの高級食材を、少しずつリーズナブルな小皿料理として提供している。\n  * 季節の食材を使用した小気味いい料理に、エスニッキーなエッセンスをプラスしたメニューを展開している。\n\n* **提供スタイルの特徴**\n  * デイリーでユースフルに使えるオープンエアーな居酒屋スタイルで、木の温もりのある落ち着いた雰囲気が特徴。\n  * 「少なめで金額が押さえてある」ため、少人数でも色々な料理を楽しめる小皿料理の構成になっている。\n  * ナチュラルワイン（少しいいワイン）をはじめ、カクテル、ウイスキー、ビール、クラフトジンなどのお酒と共に楽しむスタイルが特徴。\n  * 締めの看板メニューとして、店名でもある特製「lamian（別名：蘭州ラーメン）」を提供している。\n  * 看板のラーメンは、牛骨・牛テール・和牛スジを10時間ジャストで煮込んでスープを取り、スープが絡むコシのある岩手平打ち麺を使用。「飲んだ後のシメとして罪悪感なくヘルシーに召し上がっていただける」ようにスープから真面目に作っている。\n\n* **地元グルメメディア・ユーザーによる紹介や評価**\n  * グルメサイトや口コミにおいて、「季節の食材にエスニックを加えたお料理とワインを美味しく飲ませてくれるお店」として紹介されている。\n  * 一品一品が気の利いた創作料理であり、ワイン片手に食事を楽しむ客層が多く、女性客の比率も高いと評されている。\n  * 不動の名物として「満月ウフマヨ ハーブソース」などが挙げられている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvtAM8F98VWA4gMm40fj6BaRPYIZXEPvxp-tpSiOFYVoYkunw7146wUnA_kQwsf-32g-w8jWRI8IWPghGHIDq48L9y-B_CcdCHSG0vF6cZGUKbxaZueJ9KP2PYfSJPVnVbYg==",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXPSEjNrGCYiEazoYpJo-RUCepl1n2GPqJOZ3u4sJ1BHUwtV8SJBGHXK3MChcYqO07-rhQa0zPJYvgODERQ0sEJiEirVaGXLAxLCZZA7XHGw==",
+        "title": "lamian-nagoya.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYCPcaESfEzTqTBHiDnSwVsNXGp53YiQvZNhfWDASYfHKtjhPbGsLMWeXum7XZ3I1zcpMMYrXGgTSh4jAzrkb5_t4f17qB2bQvKWkODeiDJNPp1-JWduyjtkmtcRU4LKvJMieXlhwenErexn9g",
+        "title": "retty.me"
+      }
+    ]
+  },
+  "store_id": "manual_lamian",
+  "store_name": "lamian",
+  "area": "名古屋市東区",
+  "genre": "エスニック和中居酒屋、創作ラーメン",
+  "rating": "4.4",
+  "generated_at": "2026-12-15T13:45:30.533Z"
+}
