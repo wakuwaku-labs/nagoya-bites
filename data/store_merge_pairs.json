@@ -1,7 +1,7 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 83,
-  "absorbedCount": 92,
+  "mergedCount": 86,
+  "absorbedCount": 95,
   "skippedCount": 1,
   "merged": [
     {
@@ -509,7 +509,7 @@
         "店名": "居酒屋 結う ゆう 金山駅前店",
         "エリア": "金山",
         "ホットペッパーID": "J003324866",
-        "placeId": "ChIJ_yKqJdxxA2ARll0lpDJW0SI",
+        "placeId": "",
         "slug": "J003324866"
       },
       "absorbed": [
@@ -644,115 +644,6 @@
         "name_exact"
       ],
       "kept": {
-        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅東口本店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004026742",
-        "placeId": "ChIJW42pcAB3A2AR89zDL1dQ4Dk",
-        "slug": "J004026742"
-      },
-      "absorbed": [
-        {
-          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅東口本店",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004026737",
-          "placeId": "ChIJW42pcAB3A2AR89zDL1dQ4Dk",
-          "slug": "J004026737"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "owner_confirmed"
-      ],
-      "kept": {
-        "店名": "居酒屋 権兵衛 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J003649512",
-        "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
-        "slug": "J003649512"
-      },
-      "absorbed": [
-        {
-          "店名": "権兵衛 名駅南店",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004403777",
-          "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
-          "slug": "J004403777"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "那古野 しば福や 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J003671888",
-        "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
-        "slug": "J003671888"
-      },
-      "absorbed": [
-        {
-          "店名": "那古野 しば福や 名駅店 (なごの しばふくや めいえきてん)",
-          "エリア": "名古屋市中村区",
-          "ホットペッパーID": "",
-          "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
-          "slug": "store-e982a3e58fa4e987"
-        }
-      ],
-      "filledFields": [
-        "Instagram",
-        "おすすめシーン",
-        "おすすめポイント",
-        "キュレーター",
-        "トレンド情報源",
-        "価格帯目安",
-        "編集部推薦",
-        "話題スコア",
-        "話題フラグ",
-        "追加日",
-        "選定理由",
-        "食べログURL"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "炊き肉屋 しじみ倶楽部 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004723438",
-        "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
-        "slug": "J004723438"
-      },
-      "absorbed": [
-        {
-          "店名": "炊き肉屋 しじみ倶楽部",
-          "エリア": "名古屋駅西",
-          "ホットペッパーID": "",
-          "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
-          "slug": "store-e7828ae3818de882"
-        }
-      ],
-      "filledFields": [
-        "mediaFeatures",
-        "おすすめポイント",
-        "データソース",
-        "備考",
-        "営業状況",
-        "情報源URL",
-        "追加日"
-      ]
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
         "店名": "裏の山の木の子 名古屋",
         "エリア": "名古屋市中村区",
         "ホットペッパーID": "",
@@ -794,6 +685,80 @@
     },
     {
       "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004026741",
+        "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
+        "slug": "J004026741"
+      },
+      "absorbed": [
+        {
+          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004026739",
+          "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
+          "slug": "J004026739"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "炊き肉屋 しじみ倶楽部 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004723438",
+        "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
+        "slug": "J004723438"
+      },
+      "absorbed": [
+        {
+          "店名": "炊き肉屋 しじみ倶楽部",
+          "エリア": "名古屋駅西",
+          "ホットペッパーID": "",
+          "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
+          "slug": "store-e7828ae3818de882"
+        }
+      ],
+      "filledFields": [
+        "mediaFeatures",
+        "おすすめポイント",
+        "データソース",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "追加日"
+      ]
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "居酒屋 権兵衛 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J003649512",
+        "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
+        "slug": "J003649512"
+      },
+      "absorbed": [
+        {
+          "店名": "権兵衛 名駅南店",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004403777",
+          "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
+          "slug": "J004403777"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
         "owner_confirmed"
       ],
       "kept": {
@@ -819,19 +784,19 @@
         "name_exact"
       ],
       "kept": {
-        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅東口本店",
         "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004026741",
-        "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
-        "slug": "J004026741"
+        "ホットペッパーID": "J004026742",
+        "placeId": "ChIJW42pcAB3A2AR89zDL1dQ4Dk",
+        "slug": "J004026742"
       },
       "absorbed": [
         {
-          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅東口本店",
           "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004026739",
-          "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
-          "slug": "J004026739"
+          "ホットペッパーID": "J004026737",
+          "placeId": "ChIJW42pcAB3A2AR89zDL1dQ4Dk",
+          "slug": "J004026737"
         }
       ],
       "filledFields": []
@@ -867,6 +832,41 @@
         "話題フラグ",
         "追加日",
         "選定理由"
+      ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "那古野 しば福や 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J003671888",
+        "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
+        "slug": "J003671888"
+      },
+      "absorbed": [
+        {
+          "店名": "那古野 しば福や 名駅店 (なごの しばふくや めいえきてん)",
+          "エリア": "名古屋市中村区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
+          "slug": "store-e982a3e58fa4e987"
+        }
+      ],
+      "filledFields": [
+        "Instagram",
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由",
+        "食べログURL"
       ]
     },
     {
@@ -958,22 +958,22 @@
     },
     {
       "reasons": [
-        "name_exact"
+        "placeid_match"
       ],
       "kept": {
-        "店名": "しら河 浄心本店",
+        "店名": "仙石すし",
         "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J000107620",
-        "placeId": "ChIJh8FpXrp2A2AR_OXafePl90Q",
-        "slug": "J000107620"
+        "ホットペッパーID": "J004402044",
+        "placeId": "ChIJUZRTBOR2A2AR6nGlbS30Iu0",
+        "slug": "J004402044"
       },
       "absorbed": [
         {
-          "店名": "しら河 浄心本店",
-          "エリア": "名古屋市西区",
+          "店名": "仙石すし 本店",
+          "エリア": "名古屋市中村区",
           "ホットペッパーID": "",
-          "placeId": "ChIJh8FpXrp2A2AR_OXafePl90Q",
-          "slug": "store-e38197e38289e6b2"
+          "placeId": "ChIJUZRTBOR2A2AR6nGlbS30Iu0",
+          "slug": "store-e4bb99e79fb3e381"
         }
       ],
       "filledFields": [
@@ -984,10 +984,10 @@
         "価格帯目安",
         "編集部推薦",
         "話題スコア",
-        "話題フラグ",
         "追加日",
         "選定理由",
-        "食べログURL"
+        "食べログURL",
+        "食べログ評価"
       ]
     },
     {
@@ -1035,6 +1035,40 @@
       "filledFields": [
         "お子様連れ",
         "キャッチ"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "しら河 浄心本店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J000107620",
+        "placeId": "ChIJh8FpXrp2A2AR_OXafePl90Q",
+        "slug": "J000107620"
+      },
+      "absorbed": [
+        {
+          "店名": "しら河 浄心本店",
+          "エリア": "名古屋市西区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJh8FpXrp2A2AR_OXafePl90Q",
+          "slug": "store-e38197e38289e6b2"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由",
+        "食べログURL"
       ]
     },
     {
@@ -1408,43 +1442,6 @@
     },
     {
       "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "コンパル 大須本店",
-        "エリア": "名古屋市中区大須",
-        "ホットペッパーID": "",
-        "placeId": "ChIJh2A8fctwA2ARLFVqblDns64",
-        "slug": "store-e382b3e383b3e383"
-      },
-      "absorbed": [
-        {
-          "店名": "コンパル 大須本店",
-          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-          "ホットペッパーID": "J000430215",
-          "placeId": "ChIJh2A8fctwA2ARLFVqblDns64",
-          "slug": "J000430215"
-        }
-      ],
-      "filledFields": [
-        "お子様連れ",
-        "ホットペッパーID",
-        "ランチ",
-        "価格帯",
-        "営業時間",
-        "定休日",
-        "市区町村",
-        "席数",
-        "最寄駅",
-        "条件取得日",
-        "禁煙",
-        "経度",
-        "緯度",
-        "駐車場"
-      ]
-    },
-    {
-      "reasons": [
         "owner_confirmed"
       ],
       "kept": {
@@ -1526,6 +1523,43 @@
         "営業状況",
         "情報源URL",
         "追加日"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "コンパル 大須本店",
+        "エリア": "名古屋市中区大須",
+        "ホットペッパーID": "",
+        "placeId": "ChIJh2A8fctwA2ARLFVqblDns64",
+        "slug": "store-e382b3e383b3e383"
+      },
+      "absorbed": [
+        {
+          "店名": "コンパル 大須本店",
+          "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+          "ホットペッパーID": "J000430215",
+          "placeId": "ChIJh2A8fctwA2ARLFVqblDns64",
+          "slug": "J000430215"
+        }
+      ],
+      "filledFields": [
+        "お子様連れ",
+        "ホットペッパーID",
+        "ランチ",
+        "価格帯",
+        "営業時間",
+        "定休日",
+        "市区町村",
+        "席数",
+        "最寄駅",
+        "条件取得日",
+        "禁煙",
+        "経度",
+        "緯度",
+        "駐車場"
       ]
     },
     {
@@ -2432,6 +2466,56 @@
           "ホットペッパーID": "",
           "placeId": "ChIJ69kxUaBxA2AR88ey_scsvrw",
           "slug": "le-lotus"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "トレンド情報源"
+      ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "大甚 本店",
+        "エリア": "愛知県名古屋市中区",
+        "ホットペッパーID": "",
+        "placeId": "ChIJgwZSlyl3A2AR-qNtVSr6tTo",
+        "slug": "store-e5a4a7e7949a20e6"
+      },
+      "absorbed": [
+        {
+          "店名": "大甚本店",
+          "エリア": "名古屋市中区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJgwZSlyl3A2AR-qNtVSr6tTo",
+          "slug": "store-e5a4a7e7949ae69c"
+        }
+      ],
+      "filledFields": [
+        "Instagram",
+        "おすすめシーン"
+      ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "BEUTEA -PINK-",
+        "エリア": "名古屋市昭和区",
+        "ホットペッパーID": "",
+        "placeId": "ChIJA0EnOJlxA2AR7zrL5z45oeE",
+        "slug": "beutea-pink"
+      },
+      "absorbed": [
+        {
+          "店名": "BEUTEA -PINK- 鶴舞公園店",
+          "エリア": "名古屋市昭和区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJA0EnOJlxA2AR7zrL5z45oeE",
+          "slug": "beutea-pink"
         }
       ],
       "filledFields": [
