@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-15",
+  "slug": "2026-12-15-meieki-kishimen-tamon-dainagoya",
+  "recorded_at": "2026-12-15T00:19:24.289Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "5540b4844230b09d",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ004558989/",
+      "lines": 13
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ004558989/lunch/",
+      "lines": 5
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ004558989/course/",
+      "lines": 8
+    },
+    {
+      "id": "E4",
+      "url": "https://dainagoyabuilding.com/article/lunch/12553/",
+      "lines": 6
+    },
+    {
+      "id": "E5",
+      "url": "https://dainagoyabuilding.com/floor/restaurant/12361/",
+      "lines": 3
+    },
+    {
+      "id": "E6",
+      "url": "https://dainagoyabuilding.com/article/event/12387/",
+      "lines": 8
+    },
+    {
+      "id": "E7",
+      "url": "https://travel.watch.impress.co.jp/docs/news/2164229.html",
+      "lines": 13
+    },
+    {
+      "id": "E8",
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+      "lines": 13
+    },
+    {
+      "id": "E9",
+      "url": "https://news.nissyoku.co.jp/today/594527",
+      "lines": 4
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 16,
+  "findings": [
+    {
+      "sentence": "店には、 ひとりごはん向きのカウンター席 があります。",
+      "kind": "other",
+      "quote": "個室 なし 座敷 なし 掘りごたつ なし カウンター なし ソファー なし",
+      "reason": "抜粋ではカウンター席は「なし」なのに、記事は「ある」と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "カウンター席あり、全席禁煙。",
+      "kind": "other",
+      "quote": "個室 なし 座敷 なし 掘りごたつ なし カウンター なし ソファー なし",
+      "reason": "抜粋ではカウンター席は「なし」なのに、記事は「あり」と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "初めてなら、きしめんに小さなたまご飯と天ぷら1品が付く「たもんセット」が、店の一番人気と紹介されています。",
+      "kind": "unsupported_cause",
+      "quote": "お好きなきしめんに、たまご飯と天ぷら1品が付きます。",
+      "reason": "抜粋はセットの中身を説明するだけで、「一番人気」とはどこにも書いていない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

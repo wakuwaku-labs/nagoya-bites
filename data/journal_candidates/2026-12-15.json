@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-15",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅できしめん、カウンターでひとりの昼も｜天婦羅きしめんたもん 大名古屋ビルヂング店",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 89,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "一人飲み",
+          "feature": "features/nagoya-solo-dining.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 5件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 7件 (雰囲気,看板,名物,ランチ,初めて,気軽,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 142字 +4",
+          "title 44字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「カウンター」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "89点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / recency -3",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "栄・中日ビルのきしめん、天婦羅きしめん たもん 中日ビル店",
+      "verdict": "HOLD",
+      "total": 57,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 17,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 19日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 46字 +2",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "久屋大通駅直結のきしめん、星が丘製麺所 久屋大通店で寒い日の昼",
+      "verdict": "HOLD",
+      "total": 53,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 17,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 19日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 44字 +2",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "矢場町できしめんと名古屋めし、きしめんズズズ 栄三丁目店",
+      "verdict": "HOLD",
+      "total": 53,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 19日前 → 12"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (看板) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 40字 +2",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅で温かい麺の昼、きしめんと期間限定のうどん",
+      "verdict": "HOLD",
+      "total": 52,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 18日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 74字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W51",
+    "slot": 1,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "89点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / recency -3",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "名古屋駅できしめん、カウンターでひとりの昼も｜天婦羅きしめんたもん 大名古屋ビルヂング店",
+      "lead_draft": "寒い日の昼は、温かいきしめんが食べたくなりますよね。名古屋駅の4番出口を出てすぐ、大名古屋ビルヂングの地下1階に、4月に開いたきしめんの店があります。巾の広い麺と、各席で揚げたてが届く天ぷらが名物です。昼の値段の目安や席の様子、夜の顔、年末年始に行く前に確かめたいことをまとめました。",
+      "angle": "名古屋駅直結のきしめん専門店1軒を、看板の巾広きしめんと名物の揚げたて天ぷら、筆文字の品書きが並ぶ気軽な雰囲気、ひとり向けカウンターで紹介する。ランチの目安（昼1,430円）と、昼はきしめん・夜は天ぷら酒場という昼夜の使い分け、初めてでも選びやすい定食を示し、年末年始の営業は未確認と明記する",
+      "main_store": {
+        "name": "天婦羅きしめんたもん 大名古屋ビルヂング店",
+        "id": "J004558989",
+        "area": "名古屋駅",
+        "genre": "きしめん・天ぷら"
+      },
+      "sources": [
+        {
+          "label": "天婦羅きしめんたもん 大名古屋ビルヂング店（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004558989/",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "たもん ランチ（ホットペッパーグルメ）",
+          "url": "https://www.hotpepper.jp/strJ004558989/lunch/",
+          "date": "2026-03-14"
+        },
+        {
+          "label": "巾広麺がクセになる【天婦羅きしめんたもん】（大名古屋ビルヂング公式）",
+          "url": "https://dainagoyabuilding.com/article/lunch/12553/",
+          "date": "2026-04-30",
+          "kind": "公式"
+        },
+        {
+          "label": "天婦羅きしめんたもん 大名古屋ビル店 店舗情報（大名古屋ビルヂング公式）",
+          "url": "https://dainagoyabuilding.com/floor/restaurant/12361/",
+          "kind": "公式"
+        },
+        {
+          "label": "大名古屋ビルヂング10年目の春の新店（大名古屋ビルヂング公式）",
+          "url": "https://dainagoyabuilding.com/article/event/12387/",
+          "date": "2026-05-13",
+          "kind": "公式"
+        },
+        {
+          "label": "資さんうどん、JR名古屋駅1番線に10日間限定で出店（グルメ Watch）",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+          "date": "2026-11-26",
+          "kind": "報道"
+        },
+        {
+          "label": "資さんうどん、JR名古屋駅1番線ホームに限定出店（トラベル Watch）",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2164229.html",
+          "date": "2026-12-11",
+          "kind": "報道"
+        },
+        {
+          "label": "今日はきしめんの日（日本食糧新聞）",
+          "url": "https://news.nissyoku.co.jp/today/594527"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "名古屋駅で温かい麺の昼、きしめんと期間限定のうどん",
+      "lead_draft": "名古屋駅の1番線ホームには12月20日まで北九州のうどん店が出ています。駅の近くでは、きしめんの店も選べます。寒い日の昼の麺の選び方をまとめました。",
+      "angle": "期間限定のホーム出店と駅直結のきしめん店を、入場券の要否と昼の値段で比べる",
+      "main_store": {
+        "name": "天婦羅きしめんたもん 大名古屋ビルヂング店",
+        "id": "J004558989",
+        "area": "名古屋駅",
+        "genre": "きしめん"
+      },
+      "sources": [
+        {
+          "label": "グルメ Watch",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ004558989/",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "大名古屋ビルヂング公式",
+          "url": "https://dainagoyabuilding.com/article/lunch/12553/",
+          "date": "2026-04-30"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "久屋大通駅直結のきしめん、星が丘製麺所 久屋大通店で寒い日の昼",
+      "lead_draft": "久屋大通駅に直結した、きしめんの店です。34席で全席禁煙。寒い日の昼に寄りやすい店です。",
+      "angle": "駅直結のきしめん店1軒を、昼の使いやすさで紹介する",
+      "main_store": {
+        "name": "星が丘製麺所 久屋大通店",
+        "id": "J003323588",
+        "area": "久屋大通",
+        "genre": "きしめん"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ003323588/"
+        },
+        {
+          "label": "グルメ Watch",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "公式Instagram",
+          "url": "https://www.instagram.com/hoshigaokaseimenjo/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "栄・中日ビルのきしめん、天婦羅きしめん たもん 中日ビル店",
+      "lead_draft": "中日ビルの地下にある、天ぷらときしめんの店です。21席で全席禁煙。栄で寒い日の昼に寄れます。",
+      "angle": "栄の中日ビル直結のきしめん店1軒を、昼の使い方で紹介する",
+      "main_store": {
+        "name": "天婦羅きしめん たもん 中日ビル店",
+        "id": "J003762359",
+        "area": "栄",
+        "genre": "きしめん"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ003762359/"
+        },
+        {
+          "label": "公式Instagram",
+          "url": "https://www.instagram.com/tamon_dainagoya/"
+        },
+        {
+          "label": "グルメ Watch",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "矢場町できしめんと名古屋めし、きしめんズズズ 栄三丁目店",
+      "lead_draft": "矢場町駅から歩いて6分ほどの、きしめんと名古屋めしの居酒屋です。寒い夜の一杯に。",
+      "angle": "きしめんを看板にした名古屋めし居酒屋1軒を、夜の使い方で紹介する",
+      "main_store": {
+        "name": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
+        "id": "J004558969",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパーグルメ",
+          "url": "https://www.hotpepper.jp/strJ004558969/"
+        },
+        {
+          "label": "グルメ Watch",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "名古屋コンシェルジュ",
+          "url": "https://www.nagoya-info.jp/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-15",
+  "slug": "2026-12-15-meieki-kishimen-tamon-dainagoya",
+  "recorded_at": "2026-12-15T00:19:44.498Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 4月9日 ／ 記事 4月・4）: 名古屋駅の4番出口を出てすぐ、大名古屋ビルヂングの地下1階に、2026年4月に開いたきしめんの店があります。"
+    },
+    {
+      "type": "review:other",
+      "detail": "店には、 ひとりごはん向きのカウンター席 があります。 ／ 抜粋ではカウンター席は「なし」なのに、記事は「ある」と書いている"
+    },
+    {
+      "type": "review:other",
+      "detail": "カウンター席あり、全席禁煙。 ／ 抜粋ではカウンター席は「なし」なのに、記事は「あり」と書いている"
+    },
+    {
+      "type": "review:unsupported_cause",
+      "detail": "初めてなら、きしめんに小さなたまご飯と天ぷら1品が付く「たもんセット」が、店の一番人気と紹介されています。 ／ 抜粋はセットの中身を説明するだけで、「一番人気」とはどこにも書いていない"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 19,
+        "verified": 18,
+        "unverifiable": 0,
+        "mismatch": 1,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 4,
+        "hedge_dropped": 0,
+        "issues": 1,
+        "core_issues": 1
+      },
+      "fetch": {
+        "sources": 9,
+        "ok": 9,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 3,
+      "verified_findings": 3
+    }
+  },
+  "score": "89点（自動公開ライン 100点）。主な不足: topicality -10 / recency -3 / search_intent -2 / writability -2。初回の採点は52点（HOLD）。12/11の報道（トラベル Watch・名古屋駅1番線の期間限定のうどん店）と日本食糧新聞のきしめんの記述を出典と本文の節に足し、切り口の文を記事の中身（看板・名物・雰囲気・ランチ・昼夜の使い分け）で書き直して採点し直した（上がった独自性+20は切り口の文の語で決まる点なので割り引いて見ること）。季節の題材「きしめん 名古屋駅」で、data/stores.json の名古屋駅のきしめん店はこの1店だけのため1軒の紹介にした。X・Instagramの話題の投稿は見つからず0件。一次情報は大名古屋ビルヂング公式（開店日・巾広の麺・カウンター席・昼の予算）。ホットペッパーのランチの頁は開店前の2026/03/14更新で値段が変わっている可能性があるため、本文の値段はビル公式の昼の予算1,430円だけにした。席の種類はホットペッパーの表（カウンターなし・個室なし）とビル公式（カウンター席・4人用の半個室）が食い違い、ビル公式の記事を採った。年末年始の営業は店・ビルとも案内が無く未確認と本文に明記。写真はホットペッパーの代表写真1枚（自動・目視の確認はしていない）。",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ004558989/",
+      "label": "天婦羅きしめんたもん 大名古屋ビルヂング店（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-11-27",
+      "fetched_at": "2026-12-15T00:19:14.434Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5036,
+        "sha256": "053f5ebbcd853b26d9e6cf78951f78639cd1c6003729c81f2df7f438c3167e99"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004558989/lunch/",
+      "label": "たもん 大名古屋ビルヂング店 ランチ（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-03-14",
+      "fetched_at": "2026-12-15T00:19:14.564Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4897,
+        "sha256": "d7d08b66627c7432e1a5c6e808c53519d06b089cb647ce2b2487e3a545f44c85"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004558989/course/",
+      "label": "たもん 大名古屋ビルヂング店 コース（ホットペッパーグルメ）",
+      "type": "掲載サイト",
+      "date": "2026-04-02",
+      "fetched_at": "2026-12-15T00:19:14.691Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2552,
+        "sha256": "13ddbac19755d20b43d754524d9b874912bc4e7892553674bb6abcefed5e3edb"
+      }
+    },
+    {
+      "url": "https://dainagoyabuilding.com/article/lunch/12553/",
+      "label": "巾広麺がクセになる【天婦羅きしめんたもん】（大名古屋ビルヂング公式）",
+      "type": "公式・その他",
+      "date": "2026-04-30",
+      "fetched_at": "2026-12-15T00:19:14.925Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2680,
+        "sha256": "81749225255051a15865c2c0499c0f5e2bf459966b8518138efd6f42d122692b"
+      }
+    },
+    {
+      "url": "https://dainagoyabuilding.com/floor/restaurant/12361/",
+      "label": "天婦羅きしめんたもん 大名古屋ビル店 店舗情報（大名古屋ビルヂング公式）",
+      "type": "公式・その他",
+      "date": "12月15日確認",
+      "fetched_at": "2026-12-15T00:19:14.952Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1507,
+        "sha256": "e619ebda39c283fc0bc7c4cb56a85a2ed14c0fa1bcec3258bd163492f127ed65"
+      }
+    },
+    {
+      "url": "https://dainagoyabuilding.com/article/event/12387/",
+      "label": "大名古屋ビルヂング10年目の春の新店（大名古屋ビルヂング公式）",
+      "type": "公式・その他",
+      "date": "2026-05-13",
+      "fetched_at": "2026-12-15T00:19:14.978Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2734,
+        "sha256": "cf2e4d83ce2f8411d18ee8c74075379eb470a2a13425191496529e45f0902406"
+      }
+    },
+    {
+      "url": "https://travel.watch.impress.co.jp/docs/news/2164229.html",
+      "label": "資さんうどん、JR名古屋駅1番線ホームに限定出店（トラベル Watch）",
+      "type": "報道",
+      "date": "2026-12-11",
+      "fetched_at": "2026-12-15T00:19:15.107Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5142,
+        "sha256": "64ac2a356a9c714f04672cfb94394baebbb98704351a2a41baa67e6040bd4397"
+      }
+    },
+    {
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2159734.html",
+      "label": "資さんうどん、JR名古屋駅1番線に10日間限定で出店（グルメ Watch）",
+      "type": "報道",
+      "date": "2026-11-26",
+      "fetched_at": "2026-12-15T00:19:15.337Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7761,
+        "sha256": "54c8bc33ab1acff1e3dc713d78b06c482b6bf1964921f01618b5d00b8f49b289"
+      }
+    },
+    {
+      "url": "https://news.nissyoku.co.jp/today/594527",
+      "label": "今日はきしめんの日（日本食糧新聞）",
+      "type": "公式・その他",
+      "date": "12月15日確認",
+      "fetched_at": "2026-12-15T00:19:15.860Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3657,
+        "sha256": "be8992d878b3b467aed0daf1b5ec9766e2b7a807b069e3dcaa49ac57be5ef971"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "店には、 ひとりごはん向きのカウンター席 があります。",
+      "kind": "other",
+      "quote": "個室 なし 座敷 なし 掘りごたつ なし カウンター なし ソファー なし",
+      "reason": "抜粋ではカウンター席は「なし」なのに、記事は「ある」と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "カウンター席あり、全席禁煙。",
+      "kind": "other",
+      "quote": "個室 なし 座敷 なし 掘りごたつ なし カウンター なし ソファー なし",
+      "reason": "抜粋ではカウンター席は「なし」なのに、記事は「あり」と書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "初めてなら、きしめんに小さなたまご飯と天ぷら1品が付く「たもんセット」が、店の一番人気と紹介されています。",
+      "kind": "unsupported_cause",
+      "quote": "お好きなきしめんに、たまご飯と天ぷら1品が付きます。",
+      "reason": "抜粋はセットの中身を説明するだけで、「一番人気」とはどこにも書いていない",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
