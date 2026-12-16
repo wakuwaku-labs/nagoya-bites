@@ -30,7 +30,7 @@
 
 ### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: in_progress
 - **detected**: 2026-12-13
 - **category**: SEO
 - **owner**: Editor
