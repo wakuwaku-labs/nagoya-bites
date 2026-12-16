@@ -1,10 +1,10 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-16T18:11:54.663Z",
+  "generatedAt": "2026-12-16T18:33:57.636Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 4168,
+  "total_sessions": 4170,
   "engines": [
     {
       "key": "google",
@@ -73,18 +73,18 @@
     {
       "key": "direct",
       "label": "直接/不明",
-      "sessions": 283,
+      "sessions": 285,
       "pct": 6.8,
       "sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 275
+          "sessions": 276
         },
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 8
+          "sessions": 9
         }
       ]
     },
@@ -260,12 +260,12 @@
     "from": "2026-12-15",
     "to": "2026-12-16",
     "delta": {
-      "google": -11,
-      "bing": 4,
-      "yahoo": -2,
-      "direct": 4,
-      "ai_assistant": 1,
-      "other": 2,
+      "google": -4,
+      "bing": 6,
+      "yahoo": -1,
+      "direct": 7,
+      "ai_assistant": 2,
+      "other": 3,
       "social": -1,
       "duckduckgo": -3
     }
