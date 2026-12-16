@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "slug": "2026-12-16-meieki-misokatsu-kisei-lunch-3",
+  "recorded_at": "2026-12-16T00:21:14.957Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "d00230787bb24cbc",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+      "lines": 3
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ004492059/",
+      "lines": 10
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ000022402/",
+      "lines": 14
+    },
+    {
+      "id": "E4",
+      "url": "https://www.yabaton.com/stores/nagoyaeki-esca",
+      "lines": 1
+    },
+    {
+      "id": "E5",
+      "url": "https://www.hotpepper.jp/strJ000759304/",
+      "lines": 14
+    },
+    {
+      "id": "E7",
+      "url": "https://www.walkerplus.com/spot/ar0623s397476/",
+      "lines": 8
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 12,
+  "findings": [
+    {
+      "sentence": "名古屋めしをまとめて頼める、130席の食堂です。",
+      "kind": "number_mismatch",
+      "quote": "広々の店内は120名収容可能!",
+      "reason": "記事は130席だが、抜粋では店内の収容人数は120名",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "ルーセントタワー地下1階の130席の食堂。",
+      "kind": "number_mismatch",
+      "quote": "テーブル 120名様 名古屋ルーセントタワーの地下1階。",
+      "reason": "記事は130席だが、抜粋では120名",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

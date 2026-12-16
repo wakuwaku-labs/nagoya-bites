@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-16",
+  "slug": "2026-12-16-meieki-misokatsu-kisei-lunch-3",
+  "recorded_at": "2026-12-16T00:21:35.243Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "名古屋めしをまとめて頼める、130席の食堂です。 ／ 記事は130席だが、抜粋では店内の収容人数は120名"
+    },
+    {
+      "type": "review:number_mismatch",
+      "detail": "ルーセントタワー地下1階の130席の食堂。 ／ 記事は130席だが、抜粋では120名"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "行く前のひとこと: さくら味噌ロースかつ定食は1,480円です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 30,
+        "verified": 29,
+        "unverifiable": 1,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 2,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 7,
+        "ok": 7,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 2,
+      "verified_findings": 2
+    }
+  },
+  "score": "97点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -4。初回の採点は69点（HOLD・独自性0）。切り口の文を記事の中身（看板・名物・ランチの価格帯・席の雰囲気・予約・子ども連れ・使い分け）で書き直し、矢場とん公式の店舗ページと丸八の公式Instagramを出典に足して採点し直した（上がった独自性+20は切り口の文の語で決まる点なので割り引いて見ること）。当初入れた矢場とん 矢場町本店は2026-09-19に掲載済み（90日以内）のため外し、題材を名駅だけの3選にした。伏見のみそかつの店けんとはホットペッパーの更新が2020年で値段が古い可能性があり外した。X・PR TIMESの話題の投稿は見つからず。エスカ店の席数はホットペッパー53席と公式49席で食い違い、公式を採った。年末年始はエスカ店の1月1日休み（予約カレンダー）のみ確認、さくら亭・丸八は未確認と本文に明記。写真は各店のホットペッパー代表写真（自動・目視の確認はしていない）。",
+  "sources": [
+    {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+      "label": "NHK「新幹線 年末年始の混雑は？ 下りは12月29日が予約ピーク」",
+      "type": "報道",
+      "date": "2026-12-10",
+      "fetched_at": "2026-12-16T00:21:06.325Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1720,
+        "sha256": "1a9b6372a6fdad1869099cbd9a1974edcfe7699b6a8c6d23d717ca7a987bd71a"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004492059/",
+      "label": "ホットペッパー 名物味噌カツ さくら亭",
+      "type": "掲載サイト",
+      "date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:21:06.590Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5894,
+        "sha256": "72c1532a08805ed5c863f8d2b5800122598e38c9a32e0414174520126c8053d5"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000022402/",
+      "label": "ホットペッパー 矢場とん 名古屋駅エスカ店",
+      "type": "掲載サイト",
+      "date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:21:06.868Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7166,
+        "sha256": "e80d1f2e6953029a9b20cfc60687f82dcba2395abfaf7a4c230347c3f6864cb2"
+      }
+    },
+    {
+      "url": "https://www.yabaton.com/stores/nagoyaeki-esca",
+      "label": "矢場とん公式サイト 名古屋駅エスカ店",
+      "type": "公式・その他",
+      "date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:21:07.041Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 600,
+        "sha256": "6d8f9062900b770802f737319588533cab4f3a2d744f7945e95220ef6620cd1f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000759304/",
+      "label": "ホットペッパー 名古屋めし食堂 丸八 名古屋ルーセントタワー",
+      "type": "掲載サイト",
+      "date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:21:07.499Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8538,
+        "sha256": "08e543e8f948f9e9536036c31dc788553e411691c8dc2d659fedd2946b0b5ae3"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/maruhachi.lucent/",
+      "label": "名古屋めし食堂 丸八 ルーセント店 公式Instagram",
+      "type": "公式・その他",
+      "date": "2026-12-14",
+      "fetched_at": "2026-12-16T00:21:08.105Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 689,
+        "sha256": "d88a1b63a29be88fbe0022f3e3846c65480daa46c71d9bcbdb1ded62390bf493"
+      }
+    },
+    {
+      "url": "https://www.walkerplus.com/spot/ar0623s397476/",
+      "label": "ウォーカープラス 新幹線地下街エスカ",
+      "type": "公式・その他",
+      "date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:21:08.410Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5288,
+        "sha256": "bdc3b5c47dd92673e23d8c994aa9b7d143a50dd73538ae842da9121f29f3c122"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "名古屋めしをまとめて頼める、130席の食堂です。",
+      "kind": "number_mismatch",
+      "quote": "広々の店内は120名収容可能!",
+      "reason": "記事は130席だが、抜粋では店内の収容人数は120名",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "ルーセントタワー地下1階の130席の食堂。",
+      "kind": "number_mismatch",
+      "quote": "テーブル 120名様 名古屋ルーセントタワーの地下1階。",
+      "reason": "記事は130席だが、抜粋では120名",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

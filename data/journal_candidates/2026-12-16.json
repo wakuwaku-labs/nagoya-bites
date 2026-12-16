@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-16",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名駅で味噌かつ、帰省の昼ごはんに寄れる3選",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 97,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 20,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "とんかつ",
+          "feature": "features/nagoya-tonkatsu.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 5件 → 15",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 9件 (比較,エリア,予約,価格帯,雰囲気,看板,名物,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 130字 +4",
+          "title 21字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌かつ」+2"
+        ]
+      },
+      "gate_note": "97点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名駅で味噌かつ、新幹線に乗る前の昼に寄れる2選",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 85,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "とんかつ",
+          "feature": "features/nagoya-tonkatsu.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 4件 (比較,予約,価格帯,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 91字 +4",
+          "title 23字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌かつ」+2"
+        ]
+      },
+      "gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -17 / brand_fit -4 / search_intent -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "矢場とん 名古屋駅エスカ店（名駅）新幹線口の地下街で味噌かつの昼",
+      "verdict": "HOLD",
+      "total": 74,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "とんかつ",
+          "feature": "features/nagoya-tonkatsu.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 1件 (予約) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 96字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌かつ」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名物味噌カツ さくら亭（名駅）さくらポークの味噌かつ定食と子ども連れの昼",
+      "verdict": "HOLD",
+      "total": 73,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "とんかつ",
+          "feature": "features/nagoya-tonkatsu.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 2件 (席,看板) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 111字 +4",
+          "title 36字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌かつ」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "名古屋めし食堂 丸八 ルーセントタワー（名駅）味噌かつも手羽先も家族の昼に",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 17,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 2,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "手羽先",
+          "feature": "features/nagoya-tebasaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 99字 +4",
+          "title 37字 +1"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「手羽先」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W51",
+    "slot": 2,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "97点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名駅で味噌かつ、帰省の昼ごはんに寄れる3選",
+      "lead_draft": "年末の帰省で名古屋駅に着いたら、まず味噌かつで昼ごはん、という人もいるはずです。新幹線口の地下街、桜通口の近く、地下道でつながるルーセントタワーから、味噌かつを食べられる3店を集めました。子ども連れで入れるか、1人いくらくらいか、年末年始の休みも書いています。",
+      "angle": "名駅エリアの味噌かつ3店を、看板の名物・ランチの価格帯・席の雰囲気・予約と子ども連れの入りやすさで比較し、帰省の昼に家族で使い分けられるようにする",
+      "main_store": {
+        "name": "名物味噌カツ さくら亭",
+        "id": "J004492059",
+        "area": "名古屋駅",
+        "genre": "とんかつ・味噌かつ"
+      },
+      "sources": [
+        {
+          "label": "NHK 新幹線 年末年始の混雑は？ 下りは12月29日が予約ピーク",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "ホットペッパー 名物味噌カツ さくら亭",
+          "url": "https://www.hotpepper.jp/strJ004492059/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "ホットペッパー 矢場とん 名古屋駅エスカ店",
+          "url": "https://www.hotpepper.jp/strJ000022402/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "ホットペッパー 名古屋めし食堂 丸八 名古屋ルーセントタワー",
+          "url": "https://www.hotpepper.jp/strJ000759304/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "矢場とん公式 名古屋駅エスカ店",
+          "url": "https://www.yabaton.com/stores/nagoyaeki-esca",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "名古屋めし食堂 丸八 ルーセント店 公式Instagram",
+          "url": "https://www.instagram.com/maruhachi.lucent/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "ウォーカープラス 新幹線地下街エスカ",
+          "url": "https://www.walkerplus.com/spot/ar0623s397476/",
+          "date": "2026-12-16"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名駅で味噌かつ、新幹線に乗る前の昼に寄れる2選",
+      "lead_draft": "帰省の帰り道、新幹線に乗る前に名古屋駅で味噌かつを食べたい人へ。新幹線口の地下街と桜通口の近くから2店を集めました。席の数、子ども連れの入りやすさ、1人いくらくらいかを並べています。",
+      "angle": "名古屋駅の新幹線口と桜通口に絞り、ランチの価格帯と席・予約を比較する",
+      "main_store": {
+        "name": "矢場とん 名古屋駅エスカ店",
+        "id": "J000022402",
+        "area": "名古屋駅",
+        "genre": "味噌かつ"
+      },
+      "sources": [
+        {
+          "label": "NHK 新幹線 年末年始の混雑は？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "ホットペッパー 矢場とん 名古屋駅エスカ店",
+          "url": "https://www.hotpepper.jp/strJ000022402/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "ホットペッパー 名物味噌カツ さくら亭",
+          "url": "https://www.hotpepper.jp/strJ004492059/",
+          "date": "2026-12-16"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "today_one",
+      "title_draft": "名物味噌カツ さくら亭（名駅）さくらポークの味噌かつ定食と子ども連れの昼",
+      "lead_draft": "名古屋駅の地下鉄出口から歩いて2分ほどの、27席の味噌かつの店です。三重県のさくらポークを使ったロースかつ定食が看板で、子ども向けのメニューもあると案内しています。帰省の昼に家族で寄る前に知っておきたいことをまとめました。",
+      "angle": "名駅の独立系の味噌かつ店1軒を、看板・席・子ども連れの入りやすさで紹介する",
+      "main_store": {
+        "name": "名物味噌カツ さくら亭",
+        "id": "J004492059",
+        "area": "名古屋駅",
+        "genre": "味噌かつ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 名物味噌カツ さくら亭",
+          "url": "https://www.hotpepper.jp/strJ004492059/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "ホットペッパー 名物味噌カツ さくら亭 料理",
+          "url": "https://www.hotpepper.jp/strJ004492059/food/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "NHK 新幹線 年末年始の混雑は？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+          "date": "2026-12-10"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "矢場とん 名古屋駅エスカ店（名駅）新幹線口の地下街で味噌かつの昼",
+      "lead_draft": "新幹線口の地下街エスカにある、矢場とんの店です。11時から22時まで開いていて、わらじとんかつ定食はみそとソースを半分ずつにできます。帰省の行き帰りに寄る前に知っておきたいことをまとめました。",
+      "angle": "新幹線口からの近さと、予約・子ども連れの入りやすさを伝える",
+      "main_store": {
+        "name": "矢場とん 名古屋駅エスカ店",
+        "id": "J000022402",
+        "area": "名古屋駅",
+        "genre": "味噌かつ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 矢場とん 名古屋駅エスカ店",
+          "url": "https://www.hotpepper.jp/strJ000022402/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "矢場とん公式 名古屋駅エスカ店",
+          "url": "https://www.yabaton.com/stores/nagoyaeki-esca",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "NHK 新幹線 年末年始の混雑は？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+          "date": "2026-12-10"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "today_one",
+      "title_draft": "名古屋めし食堂 丸八 ルーセントタワー（名駅）味噌かつも手羽先も家族の昼に",
+      "lead_draft": "名古屋駅から地下道でつながるルーセントタワーの地下にある、130席の名古屋めしの食堂です。矢場とんの味噌かつ、手羽先、きしめんを1軒で頼めます。お通し代はなく、子ども用の椅子もあると案内しています。",
+      "angle": "家族で好みが分かれても1軒で名古屋めしをそろえられる食堂として紹介する",
+      "main_store": {
+        "name": "名古屋めし食堂 丸八 名古屋ルーセントタワー",
+        "id": "J000759304",
+        "area": "名古屋駅",
+        "genre": "名古屋めし"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 名古屋めし食堂 丸八 名古屋ルーセントタワー",
+          "url": "https://www.hotpepper.jp/strJ000759304/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "NHK 新幹線 年末年始の混雑は？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89431",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "名古屋めし食堂 丸八 ルーセント店 公式Instagram",
+          "url": "https://www.instagram.com/maruhachi.lucent/",
+          "date": "2026-12-14"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}
