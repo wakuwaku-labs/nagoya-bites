@@ -8,8 +8,9 @@
 
 ### [SEO-159] シーンや条件で店を探す検索のクリックが3週間で約3割減った原因を、検索語とページごとに特定する
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-14
+- **resolved**: 2026-12-16
 - **category**: SEO
 - **owner**: Marketer
 - **assignee**: ai:claude-code
@@ -9262,7 +9263,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
-| 2026-12-16 | Orchestrator(routine) | SEO-157 done化 — 「圧釜うどん もちり 栄店」記事を開店後事実に更新（未来形→過去形・終了済みキャンペーン表記修正）。journal_correct.js で訂正ログ記録。SEO-156 実装 — features/nagoya-solo-dining.html と journal/_template.html に `.nb-btn--secondary` ボタン「他のシーンで店を探す →」を追加（#scene-index 誘導）。QA全通過。 | ✅ 本コミット |
+| 2026-12-16 | Orchestrator(routine) | SEO-157 done化 — 「圧釜うどん もちり 栄店」記事を開店後事実に更新（未来形→過去形・終了済みキャンペーン表記修正）。journal_correct.js で訂正ログ記録。SEO-156 実装 — features/nagoya-solo-dining.html と journal/_template.html に `.nb-btn--secondary` ボタン「他のシーンで店を探す →」を追加（#scene-index 誘導）。SEO-159 分析 — 発見型クリック-30%の原因を特定（主因: 低CTRクエリの表示急増による見かけCTR低下・主要クエリ順位は変化なし）。T1・T2の優先対象を明確化。docs/kpi-weekly.md と docs/seo-strategy-2027-q1.md に記録。QA全通過。 | ✅ 本コミット |
 | 2026-12-15 | Builder(routine) | ISSUE-196 done化 — Build & Deploy CI が2026-12-14以降緑復帰（revive_dead_photo_urls.js の CI 組み込み済みを確認）。写真なし比率0.75%（基準3.1%以下）。SEO-158 実装 — gen-store-pages.js の accessSummary（隅付き括弧除去）・buildDescription（60字超ポイントは句点文のみ採用）を修正。tests/store_description.test.js 追加・6件全通過。 | ✅ 本コミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |
