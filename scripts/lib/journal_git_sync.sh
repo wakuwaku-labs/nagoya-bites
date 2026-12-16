@@ -40,6 +40,20 @@ journal_sync_origin_main() {
   fi
   log "merge でも取り込めませんでした。衝突の中身:"
   git diff --name-only --diff-filter=U 2>/dev/null | head -20 | tee -a "$LOG"
+  # 衝突が「記事一覧と購読フィード（build_journal_index.js が journal_published.json から作り直す生成物）」だけなら、
+  # 自分側を取って作り直せば正しい中身になる（2026-12-16: feed.xml の lastBuildDate の衝突で push できず、
+  # 12-16 の記事が公開されず X も出なかった・Ondine #3755）。それ以外のファイルが衝突していれば従来どおり止める。
+  local conflicted other
+  conflicted="$(git diff --name-only --diff-filter=U 2>/dev/null)"
+  other="$(printf '%s\n' "$conflicted" | grep -vE '^journal/(feed\.xml|feed\.atom|index\.html)$' | grep -v '^$' || true)"
+  if [ -n "$conflicted" ] && [ -z "$other" ] \
+     && git checkout --ours -- journal/feed.xml journal/feed.atom journal/index.html >>"$LOG" 2>&1 \
+     && node scripts/build_journal_index.js >>"$LOG" 2>&1 \
+     && git add journal/feed.xml journal/feed.atom journal/index.html >>"$LOG" 2>&1 \
+     && git -c core.editor=true commit --no-edit >>"$LOG" 2>&1; then
+    log "衝突は生成物（feed.xml・feed.atom・index.html）だけだったので、作り直して取り込みました。"
+    return 0
+  fi
   journal_abort_inprogress_git
   return 1
 }
