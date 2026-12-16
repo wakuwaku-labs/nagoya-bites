@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:39:19.258Z",
+  "generatedAt": "2026-12-16T15:33:27.445Z",
   "run": {
     "tabelog": {
       "attempted": 5,
@@ -14,16 +14,16 @@
   },
   "health": {
     "tabelog": {
-      "links": 2671,
+      "links": 2673,
       "neverChecked": 0,
-      "unfetched": 230,
+      "unfetched": 232,
       "lastFetchedAt": "2026-09-20T15:34:53.838Z"
     },
     "hotpepper": {
       "links": 4868,
       "neverChecked": 0,
       "unfetched": 0,
-      "lastFetchedAt": "2026-12-16T08:39:19.217Z"
+      "lastFetchedAt": "2026-12-16T15:33:27.407Z"
     }
   },
   "closures": {
@@ -1788,6 +1788,26 @@
       "検出タイトル": null,
       "エラー": "HTTP 403",
       "検証日": "2026-11-12T23:26:13.730Z"
+    },
+    {
+      "店名": "kitchen俊貴",
+      "エリア": "名古屋市東区",
+      "種別": "tabelog",
+      "url": "https://tabelog.com/aichi/A2301/A230106/23067648/",
+      "理由": "fetch-error",
+      "検出タイトル": null,
+      "エラー": "HTTP 403",
+      "検証日": "2026-12-16T15:27:20.666Z"
+    },
+    {
+      "店名": "ラホンバンマーラータン 名古屋栄店",
+      "エリア": "名古屋市中区",
+      "種別": "tabelog",
+      "url": "https://tabelog.com/aichi/A2301/A230103/23097123/",
+      "理由": "fetch-error",
+      "検出タイトル": null,
+      "エラー": "HTTP 403",
+      "検証日": "2026-12-16T15:27:26.087Z"
     },
     {
       "店名": "大銀杏 名古屋西店",
