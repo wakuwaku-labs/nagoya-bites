@@ -1372,23 +1372,74 @@
    },
    "findings": [],
    "next_due": "2026-12-30"
+  },
+  "journal/2026-06-18-yoyaku-jikan-doori-ka.html": {
+   "last_checked": "2026-12-16",
+   "last_checked_at": "2026-12-16T09:30:42.961Z",
+   "outcome": "ok",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 13,
+   "verified": 11,
+   "unverifiable": 2,
+   "mismatch": 0,
+   "sources": {
+    "ok": 3,
+    "total": 3
+   },
+   "findings": [],
+   "next_due": "2027-03-15"
+  },
+  "features/nagoya-meieki-business-dinner.html": {
+   "last_checked": "2026-12-16",
+   "last_checked_at": "2026-12-16T09:30:42.961Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 23,
+   "verified": 0,
+   "unverifiable": 23,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-30"
+  },
+  "journal/2026-05-14-last-order-timing-guide.html": {
+   "last_checked": "2026-12-16",
+   "last_checked_at": "2026-12-16T09:30:42.961Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 9,
+   "verified": 0,
+   "unverifiable": 9,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-30"
   }
  },
  "summary": {
-  "overdue": 164,
+  "overdue": 161,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 164,
+  "overdue_legacy": 161,
   "oldest_overdue_legacy_days": 223,
-  "due_total": 167,
+  "due_total": 164,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
   "date": "2026-12-16",
-  "at": "2026-12-15T15:23:44.692Z",
+  "at": "2026-12-16T09:30:42.961Z",
   "mode": "record",
-  "due": 167,
+  "due": 164,
   "processed": 3,
   "alerts": 0,
   "applied": 0
