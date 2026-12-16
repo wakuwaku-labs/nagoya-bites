@@ -1,21 +1,21 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-16T15:16:49.179Z",
+  "generatedAt": "2026-12-16T18:11:54.663Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 4153,
+  "total_sessions": 4168,
   "engines": [
     {
       "key": "google",
       "label": "Google",
-      "sessions": 1698,
+      "sessions": 1705,
       "pct": 40.9,
       "sources": [
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1697
+          "sessions": 1704
         },
         {
           "source": "search.google.com",
@@ -27,13 +27,13 @@
     {
       "key": "bing",
       "label": "Bing",
-      "sessions": 1081,
+      "sessions": 1083,
       "pct": 26,
       "sources": [
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 1077
+          "sessions": 1079
         },
         {
           "source": "cn.bing.com",
@@ -45,13 +45,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 826,
-      "pct": 19.9,
+      "sessions": 827,
+      "pct": 19.8,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 822
+          "sessions": 823
         },
         {
           "source": "hk.search.yahoo.com",
@@ -73,13 +73,13 @@
     {
       "key": "direct",
       "label": "直接/不明",
-      "sessions": 280,
-      "pct": 6.7,
+      "sessions": 283,
+      "pct": 6.8,
       "sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 272
+          "sessions": 275
         },
         {
           "source": "(not set)",
@@ -91,7 +91,7 @@
     {
       "key": "ai_assistant",
       "label": "生成AI（ChatGPT/Perplexity/Claude/Gemini/Copilot）",
-      "sessions": 144,
+      "sessions": 145,
       "pct": 3.5,
       "sources": [
         {
@@ -102,7 +102,7 @@
         {
           "source": "openai",
           "medium": "organic",
-          "sessions": 60
+          "sessions": 61
         },
         {
           "source": "gemini.google.com",
@@ -119,7 +119,7 @@
     {
       "key": "other",
       "label": "その他",
-      "sessions": 75,
+      "sessions": 76,
       "pct": 1.8,
       "sources": [
         {
@@ -130,7 +130,7 @@
         {
           "source": "service.smt.docomo.ne.jp",
           "medium": "referral",
-          "sessions": 23
+          "sessions": 24
         },
         {
           "source": "ecosia.org",
@@ -222,30 +222,30 @@
     }
   ],
   "search_only": {
-    "total": 3766,
+    "total": 3777,
     "share": [
       {
         "key": "google",
         "label": "Google",
-        "sessions": 1698,
+        "sessions": 1705,
         "pct_of_search": 45.1
       },
       {
         "key": "bing",
         "label": "Bing",
-        "sessions": 1081,
+        "sessions": 1083,
         "pct_of_search": 28.7
       },
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 826,
+        "sessions": 827,
         "pct_of_search": 21.9
       },
       {
         "key": "ai_assistant",
         "label": "生成AI（ChatGPT/Perplexity/Claude/Gemini/Copilot）",
-        "sessions": 144,
+        "sessions": 145,
         "pct_of_search": 3.8
       },
       {
@@ -260,20 +260,20 @@
     "from": "2026-12-15",
     "to": "2026-12-16",
     "delta": {
-      "google": 13,
-      "bing": 22,
-      "yahoo": 11,
-      "direct": 3,
-      "ai_assistant": 0,
+      "google": -11,
+      "bing": 4,
+      "yahoo": -2,
+      "direct": 4,
+      "ai_assistant": 1,
       "other": 2,
-      "social": 0,
-      "duckduckgo": 0
+      "social": -1,
+      "duckduckgo": -3
     }
   },
   "blind_spots": [
     {
       "issue": "gsc_only_covers_google",
-      "detail": "GSC が見えるのは Google の 1698 セッションのみ。Bing(1081) + 生成AI(144) の 1225 セッションは既存の改善ループの外側にある。",
+      "detail": "GSC が見えるのは Google の 1705 セッションのみ。Bing(1083) + 生成AI(145) の 1228 セッションは既存の改善ループの外側にある。",
       "action": "Bing Webmaster Tools の登録（要オーナー操作）と IndexNow 送信の有効化、AI引用面は llms.txt の維持で対応する"
     }
   ],

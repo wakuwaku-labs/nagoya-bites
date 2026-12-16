@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T15:16:43.741Z",
+  "generatedAt": "2026-12-16T18:11:49.282Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3681,
-    "pageViews": 5312,
-    "sessions": 4141,
-    "avgSessionDuration": 121.9,
-    "bounceRate": 0.277,
-    "pagesPerSession": 1.28
+    "activeUsers": 3695,
+    "pageViews": 5338,
+    "sessions": 4151,
+    "avgSessionDuration": 122.1,
+    "bounceRate": 0.278,
+    "pagesPerSession": 1.29
   },
   "dailyReference": {
     "date": "2026-12-15",
@@ -284,17 +284,17 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3627,
-      "direct": 308,
+      "organic": 3637,
+      "direct": 311,
       "social": 32,
-      "ai_assistant": 144,
-      "referral": 42,
+      "ai_assistant": 145,
+      "referral": 43,
       "paid": 0,
       "other": 0
     },
     "pct": {
       "organic": 87.3,
-      "direct": 7.4,
+      "direct": 7.5,
       "social": 0.8,
       "ai_assistant": 3.5,
       "referral": 1,
@@ -306,22 +306,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1697
+      "sessions": 1704
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1077
+      "sessions": 1079
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 822
+      "sessions": 823
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 272
+      "sessions": 275
     },
     {
       "source": "chatgpt.com",
@@ -331,7 +331,7 @@
     {
       "source": "openai",
       "medium": "organic",
-      "sessions": 60
+      "sessions": 61
     },
     {
       "source": "trend_today",
@@ -341,7 +341,7 @@
     {
       "source": "service.smt.docomo.ne.jp",
       "medium": "referral",
-      "sessions": 23
+      "sessions": 24
     },
     {
       "source": "duckduckgo",
@@ -457,23 +457,23 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 385,
-      "sessions": 353
+      "pageViews": 386,
+      "sessions": 354
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 306,
-      "sessions": 300
+      "pageViews": 311,
+      "sessions": 304
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 126,
-      "sessions": 122
+      "pageViews": 127,
+      "sessions": 123
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 116,
-      "sessions": 114
+      "pageViews": 117,
+      "sessions": 115
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -482,12 +482,12 @@
     }
   ],
   "cta": {
-    "outboundClicks": 441,
+    "outboundClicks": 442,
     "ctaClickRate": 10.6,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 207
+        "clicks": 208
       },
       {
         "domain": "www.google.com",
@@ -548,7 +548,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 334,
+      "organic": 335,
       "direct": 53,
       "social": 7,
       "ai_assistant": 44,
@@ -557,7 +557,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.2,
-    "ctaClickRate_direct": 17.2,
+    "ctaClickRate_direct": 17,
     "ctaClickRate_social": 21.9,
     "byPage": [
       {
@@ -665,6 +665,10 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J003671888.html",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J004025110.html",
         "clicks": 3
       },
@@ -674,10 +678,6 @@
       },
       {
         "path": "/stores/J004445406.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004536740.html",
         "clicks": 3
       }
     ],
@@ -1420,17 +1420,17 @@
     "reservationClicks": 153,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 51,
-      "reservationOutbound": 51,
-      "naiveSum": 102,
-      "deduped": 51,
-      "overlap": 51,
+      "ctaEvents": 52,
+      "reservationOutbound": 52,
+      "naiveSum": 104,
+      "deduped": 52,
+      "overlap": 52,
       "bySite": [
         {
           "site": "hotpepper.jp",
-          "cta": 46,
-          "outbound": 46,
-          "deduped": 46
+          "cta": 47,
+          "outbound": 47,
+          "deduped": 47
         },
         {
           "site": "tabelog.com",
@@ -1443,7 +1443,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3681,
+    "value": 3695,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
