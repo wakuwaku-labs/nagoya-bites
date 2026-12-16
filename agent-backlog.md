@@ -30,12 +30,14 @@
 
 ### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する
 
-- **priority**: P1 → **status**: in_progress
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
 - **due**: 2026-12-20
+- **resolved**: 2026-12-16
+- **resolved_by**: 92b6f6c8
 - **source**: SEOアドバイス(LINE) レポート 2026-12-05 原文「伸びしろKWの『圧釜うどん もちり 栄店 名古屋市 レビュー』や『もちり』を狙い、stores/にある該当店舗ページの導入文にAI分析による選定根拠を追記」の振替採用（助言が該当店とした J004745007 は別の店＝ローウェルスイーツ 藤が丘店。検索語の詰め込みはしない）
 - **brand-filter**: ✅ 適合 — 掲載中の古い情報を直し、更新鮮度（信頼の指標）を上げる。検索語を足すのではなく、調べている人に今の事実を返す。順位操作ではない
 - **背景**: journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html は 11-08 公開で、11-10 の開店から1か月たった今も、説明文・リード・本文が「開店する」と未来形のまま。11-10・11-11 の500円の告知と、11-24 で終わった食事券の企画も今の案内のように残る（data/article_recheck_log.json が 11-29 に period_ended・core と記録し、未対応）。検索では GSC 2026-11-15〜12-12 に記事が表示2,169・クリック16・平均8.9位、店舗ページ（stores/store-e59ca7e9879ce381.html）が表示1,384・クリック15・平均8.3位。検索語は「圧釜うどん もちり 栄店 名古屋市 レビュー」表示598・クリック1、「同 メニュー」表示279・クリック1
@@ -83,8 +85,9 @@
 
 ### [SEO-156] 特集・日次記事の下部に「他のシーンで店を探す」ボタンを置き、検索フィルターへ誘導する
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-04
+- **resolved**: 2026-12-16
 - **category**: SEO
 - **owner**: Marketer
 - **assignee**: ai:claude-code
@@ -9259,6 +9262,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-16 | Orchestrator(routine) | SEO-157 done化 — 「圧釜うどん もちり 栄店」記事を開店後事実に更新（未来形→過去形・終了済みキャンペーン表記修正）。journal_correct.js で訂正ログ記録。SEO-156 実装 — features/nagoya-solo-dining.html と journal/_template.html に `.nb-btn--secondary` ボタン「他のシーンで店を探す →」を追加（#scene-index 誘導）。QA全通過。 | ✅ 本コミット |
 | 2026-12-15 | Builder(routine) | ISSUE-196 done化 — Build & Deploy CI が2026-12-14以降緑復帰（revive_dead_photo_urls.js の CI 組み込み済みを確認）。写真なし比率0.75%（基準3.1%以下）。SEO-158 実装 — gen-store-pages.js の accessSummary（隅付き括弧除去）・buildDescription（60字超ポイントは句点文のみ採用）を修正。tests/store_description.test.js 追加・6件全通過。 | ✅ 本コミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |
