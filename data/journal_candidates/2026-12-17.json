@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-17",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋・栄ですき焼きとしゃぶしゃぶ、年末に家族で行ける4選｜太閤・山笑ふ・スギモト・丸小",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 96,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 20,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 7
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "すき焼き",
+          "feature": "features/nagoya-sukiyaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 8件 (時期,予約,シーン,価格帯,雰囲気,看板,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 119字 +4",
+          "title 44字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「個室」+1",
+          "タイトルにジャンル語「すき焼き」+2"
+        ]
+      },
+      "gate_note": "96点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -3",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "栄の老舗のすき焼き、丸小とスギモトで年末の家族の食事",
+      "verdict": "HOLD",
+      "total": 71,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 13,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 7
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "すき焼き",
+          "feature": "features/nagoya-sukiyaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 114字 +4",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「個室」+1",
+          "タイトルにジャンル語「すき焼き」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "栄のHAERAの和牛スギモト燦、年末の家族ですき焼き御膳",
+      "verdict": "HOLD",
+      "total": 70,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 7
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "焼肉",
+          "feature": "features/nagoya-yakiniku.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 116字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「個室」+1",
+          "タイトルにジャンル語「和牛」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "栄・ラシックの山笑ふ、一人一鍋のしゃぶしゃぶを年末の買い物帰りに",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "すき焼き",
+          "feature": "features/nagoya-sukiyaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 106字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「しゃぶしゃぶ」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "伏見のしゃぶしゃぶ、太閤本店で年末の家族の集まり",
+      "verdict": "HOLD",
+      "total": 66,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "すき焼き",
+          "feature": "features/nagoya-sukiyaki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 121字 +4",
+          "title 24字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語がリードのみ「個室」+1",
+          "タイトルにジャンル語「しゃぶしゃぶ」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W51",
+    "slot": 3,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "96点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -3",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "名古屋・栄ですき焼きとしゃぶしゃぶ、年末に家族で行ける4選｜太閤・山笑ふ・スギモト・丸小",
+      "lead_draft": "年末に家族で集まって、すき焼きやしゃぶしゃぶを囲みたい人へ。栄・伏見・新栄町の駅から歩いて3分以内で、全席禁煙、子ども連れで入れると案内している4店を集めました。個室の有無と1人いくらくらいか、年末年始の休みで分かったことも書いています。",
+      "angle": "年末の時期に栄で家族の食事をするシーンで、すき焼き・しゃぶしゃぶ4店を、看板の料理・個室や席の雰囲気・1人あたりの価格帯・ランチの有無・予約と年末年始の休みで使い分ける4選",
+      "main_store": {
+        "name": "しゃぶしゃぶ会席 太閤本店 伏見店",
+        "id": "J000015458",
+        "area": "栄",
+        "genre": "しゃぶしゃぶ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー しゃぶしゃぶ会席 太閤本店 伏見店",
+          "url": "https://www.hotpepper.jp/strJ000015458/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ホットペッパー 和牛 スギモト 燦",
+          "url": "https://www.hotpepper.jp/strJ004612901/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "肉の丸小 公式Instagram",
+          "url": "https://www.instagram.com/maruko_since1895/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "名古屋市中区 地下鉄と栄地下街",
+          "url": "https://www.city.nagoya.jp/naka/miryoku/1021146/1033230/1054880/1042573.html",
+          "date": "2025-11-04"
+        },
+        {
+          "label": "流通ニュース HAERA 6月11日オープン",
+          "url": "https://www.ryutsuu.biz/store/s052075.html",
+          "date": "2026-05-20"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "栄の老舗のすき焼き、丸小とスギモトで年末の家族の食事",
+      "lead_draft": "名古屋の栄には、明治から続く肉屋が営むすき焼きの店があります。明治28年創業の丸小と、明治33年創業のスギモトが手がける燦です。年末に家族で行くときの個室や予算の目安、休みの日をホットペッパーの掲載と公式の発信からまとめました。",
+      "angle": "明治創業の肉屋が営む2店のすき焼きを、家族の年末の食事で比べる。個室・予算・定休日・サービス料",
+      "main_store": {
+        "name": "本格肉料理 丸小",
+        "id": "J000049384",
+        "area": "新栄町",
+        "genre": "すき焼き"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 本格肉料理 丸小",
+          "url": "https://www.hotpepper.jp/strJ000049384/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ホットペッパー 和牛 スギモト 燦",
+          "url": "https://www.hotpepper.jp/strJ004612901/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "肉の丸小 公式Instagram",
+          "url": "https://www.instagram.com/maruko_since1895/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "伏見のしゃぶしゃぶ、太閤本店で年末の家族の集まり",
+      "lead_draft": "伏見駅から歩いて3分の「しゃぶしゃぶ会席 太閤本店 伏見店」は、2人から100人まで使える座敷の個室がある店です。子ども用のメニューや椅子もあります。12月31日と1月1日は休みと案内されています。年末に家族で使うときの注意点をまとめました。",
+      "angle": "伏見のしゃぶしゃぶ会席を、家族の年末の集まりで使うときの個室・子ども用の用意・年末の休み・個室の追加料金で読む",
+      "main_store": {
+        "name": "しゃぶしゃぶ会席 太閤本店 伏見店",
+        "id": "J000015458",
+        "area": "伏見",
+        "genre": "しゃぶしゃぶ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー しゃぶしゃぶ会席 太閤本店 伏見店",
+          "url": "https://www.hotpepper.jp/strJ000015458/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "名古屋市中区 地下鉄と栄地下街",
+          "url": "https://www.city.nagoya.jp/naka/miryoku/1021146/1033230/1054880/1042573.html",
+          "date": "2025-11-04"
+        },
+        {
+          "label": "All About 栄の地下街",
+          "url": "https://allabout.co.jp/gm/gc/5037/",
+          "date": "2009-09-16"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "栄・ラシックの山笑ふ、一人一鍋のしゃぶしゃぶを年末の買い物帰りに",
+      "lead_draft": "栄のラシック8階にある「しゃぶしゃぶ 山笑ふ」は、1人に1つずつ鍋が出るしゃぶしゃぶの店です。子ども連れ歓迎、全席禁煙。年末の買い物の帰りに家族で寄るときの予算の目安と、休みがラシックに合わせる点をまとめました。",
+      "angle": "一人一鍋のしゃぶしゃぶを、年末の買い物帰りの家族の食事で使うときの予算・席・休み・子ども連れで読む",
+      "main_store": {
+        "name": "しゃぶしゃぶ 山笑ふ 名古屋ラシック店",
+        "id": "J001234598",
+        "area": "栄",
+        "genre": "しゃぶしゃぶ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー しゃぶしゃぶ 山笑ふ 名古屋ラシック店",
+          "url": "https://www.hotpepper.jp/strJ001234598/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "All About 栄の地下街",
+          "url": "https://allabout.co.jp/gm/gc/5037/",
+          "date": "2009-09-16"
+        },
+        {
+          "label": "名古屋市中区 地下鉄と栄地下街",
+          "url": "https://www.city.nagoya.jp/naka/miryoku/1021146/1033230/1054880/1042573.html",
+          "date": "2025-11-04"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "栄のHAERAの和牛スギモト燦、年末の家族ですき焼き御膳",
+      "lead_draft": "2026年6月に開業した栄のHAERA4階に、明治33年創業のスギモトが手がける「和牛 スギモト 燦」があります。完全個室が4名用と6名用。年末に家族で行くときの昼と夜の違い、夜のサービス料、1月1日・2日の休みの印をまとめました。",
+      "angle": "新しい商業施設の肉割烹を、家族の年末の食事で使うときの個室・昼と夜の予算の差・サービス料・正月の休みで読む",
+      "main_store": {
+        "name": "和牛 スギモト 燦",
+        "id": "J004612901",
+        "area": "栄",
+        "genre": "すき焼き・しゃぶしゃぶ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 和牛 スギモト 燦",
+          "url": "https://www.hotpepper.jp/strJ004612901/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "流通ニュース HAERA 6月11日オープン",
+          "url": "https://www.ryutsuu.biz/store/s052075.html",
+          "date": "2026-05-20"
+        },
+        {
+          "label": "名古屋市中区 地下鉄と栄地下街",
+          "url": "https://www.city.nagoya.jp/naka/miryoku/1021146/1033230/1054880/1042573.html",
+          "date": "2025-11-04"
+        }
+      ]
+    }
+  ]
+}

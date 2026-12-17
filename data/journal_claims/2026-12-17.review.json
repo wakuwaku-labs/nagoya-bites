@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-17",
+  "slug": "2026-12-17-sakae-sukiyaki-shabushabu-nenmatsu-family-4",
+  "recorded_at": "2026-12-17T00:32:31.777Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "f461d1db1626fdf2",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ000015458/",
+      "lines": 14
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ001234598/",
+      "lines": 17
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ004612901/",
+      "lines": 20
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ000049384/",
+      "lines": 19
+    },
+    {
+      "id": "E6",
+      "url": "https://www.ryutsuu.biz/store/s052075.html",
+      "lines": 6
+    },
+    {
+      "id": "E7",
+      "url": "https://www.city.nagoya.jp/naka/miryoku/1021146/1033230/1054880/1042573.html",
+      "lines": 22
+    },
+    {
+      "id": "E8",
+      "url": "https://allabout.co.jp/gm/gc/5037/",
+      "lines": 3
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 19,
+  "findings": [
+    {
+      "sentence": "2人用から100人用まで、人数に合わせた 座敷の個室 があります。",
+      "kind": "other",
+      "quote": "お座敷個室 20名様 20名様までのお座敷個室 個室 30名様 30名様までの個室をご用意しております テーブル 50名様 お座敷が苦手な方にぴったりのテーブル席もご用意いたしております 座敷 100名様 最大100名様まで利用頂けるお座敷です",
+      "reason": "抜粋のお座敷個室は20名までで、100名は個室ではない座敷（大広間）として別に書かれている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "2〜100人用の座敷の個室、子ども用のメニュー・椅子あり。",
+      "kind": "other",
+      "quote": "お座敷個室 20名様 20名様までのお座敷個室 個室 30名様 30名様までの個室をご用意しております テーブル 50名様 お座敷が苦手な方にぴったりのテーブル席もご用意いたしております 座敷 100名様 最大100名様まで利用頂けるお座敷です",
+      "reason": "100名用は個室ではない座敷。抜粋にあるお座敷個室は最大20名まで",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
