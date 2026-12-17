@@ -1,16 +1,16 @@
 {
  "_README": "S7-1 信頼の指標（scripts/trust_metrics.js が毎日作る。週のレポート GAS が読む）。設定は data/trust_metrics_policy.json。history は7日ごとの記録（悪化の見張りが前の週と比べるのに使う）。",
- "date": "2026-12-16",
- "generated_at": "2026-12-16T09:37:38.158Z",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T01:55:38.129Z",
  "policy_version": 1,
  "indicators": {
   "evidence_rate": {
-   "value": 0.7948,
-   "numerator": 1852,
-   "denominator": 2330,
-   "measured_articles": 85,
-   "public_articles": 295,
-   "article_mean": 0.6991,
+   "value": 0.7857,
+   "numerator": 2002,
+   "denominator": 2548,
+   "measured_articles": 93,
+   "public_articles": 297,
+   "article_mean": 0.6895,
    "mismatch_facts": 11,
    "facts_per_article": 27.4,
    "note": "台帳のある記事だけ。台帳の無い記事は数えていない（measured_articles が数えた本数）"
@@ -18,43 +18,43 @@
   "unconfirmed_disclosure_rate": {
    "value": 0.0034,
    "numerator": 1,
-   "denominator": 295,
-   "measured_articles": 295,
-   "public_articles": 295,
+   "denominator": 297,
+   "measured_articles": 297,
+   "public_articles": 297,
    "recent": {
     "days": 30,
     "numerator": 0,
-    "denominator": 31,
+    "denominator": 32,
     "value": 0
    },
    "note": "「確認できなかったこと」の札または見出しがある記事。全項目を確認できた記事も「なし」になる（計画 1-7 の数え方のまま）"
   },
   "misinformation_rate": {
-   "value": 0.011,
+   "value": 0.0109,
    "numerator": 1,
-   "denominator": 91,
-   "measured_articles": 91,
-   "public_articles": 215,
+   "denominator": 92,
+   "measured_articles": 92,
+   "public_articles": 217,
    "window_days": 90,
    "events_in_window": 1,
    "note": "公開から90日以内のジャーナル記事のうち、訂正・取り下げの記録がある記事。events_in_window は直近90日に訂正・取り下げの記録がついた記事の本数（古い記事の見直しで見つけたものも入る）。特集は訂正の台帳が無く対象外"
   },
   "freshness_rate": {
-   "value": 0.1773,
+   "value": 0.1791,
    "numerator": 36,
-   "denominator": 203,
-   "measured_articles": 203,
-   "public_articles": 293,
+   "denominator": 201,
+   "measured_articles": 201,
+   "public_articles": 295,
    "window_days": 90,
-   "no_confirm_date": 167,
+   "no_confirm_date": 165,
    "note": "検索に出ている記事のうち、本文の確認日が90日以内の割合。確認日の無い記事は鮮度なしとして数える（棚卸し台帳 S5-1 と同じ読み方）"
   },
   "analysis_rate": {
-   "value": 0.3966,
+   "value": 0.3939,
    "numerator": 117,
-   "denominator": 295,
-   "measured_articles": 295,
-   "public_articles": 295,
+   "denominator": 297,
+   "measured_articles": 297,
+   "public_articles": 297,
    "breakdown": {
     "calculation": 4,
     "comparison": 104,
@@ -64,11 +64,11 @@
   }
  },
  "fact_sentences": {
-  "articles": 295,
-  "total": 9537,
-  "per_article_avg": 32.3,
-  "ledger_facts": 2330,
-  "ledger_articles": 85,
+  "articles": 297,
+  "total": 9633,
+  "per_article_avg": 32.4,
+  "ledger_facts": 2548,
+  "ledger_articles": 93,
   "note": "数字・日付・価格を含む文の数（記事の本文から機械で取り出す。台帳の事実の文とは別の数え方で、記事ごとの増減を見る）"
  },
  "reader_voice": {
@@ -80,21 +80,21 @@
  },
  "recheck": {
   "last_run": {
-   "date": "2026-12-16",
-   "at": "2026-12-16T09:30:42.961Z",
+   "date": "2026-12-17",
+   "at": "2026-12-17T01:49:36.522Z",
    "mode": "record",
-   "due": 164,
+   "due": 159,
    "processed": 3,
-   "alerts": 0,
+   "alerts": 2,
    "applied": 0
   },
   "summary": {
-   "overdue": 161,
+   "overdue": 156,
    "overdue_ledger": 0,
    "oldest_overdue_ledger_days": 0,
-   "overdue_legacy": 161,
-   "oldest_overdue_legacy_days": 223,
-   "due_total": 164,
+   "overdue_legacy": 156,
+   "oldest_overdue_legacy_days": 224,
+   "due_total": 159,
    "no_base_date": 3,
    "pending_findings": 0
   }
