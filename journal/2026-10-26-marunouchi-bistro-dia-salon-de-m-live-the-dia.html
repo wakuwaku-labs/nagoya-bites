@@ -221,6 +221,19 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&
 
 <!-- 関連記事ブロック: scripts/refresh_journal_related.js が自動更新する。
      ビルド後のHTMLでは直近3本の他journalへの内部リンクが自動で挿入される。 -->
+<!-- NB-SCENE-NAV:START -->
+<div style="text-align:center;margin:0 0 1rem;padding:1.5rem 1rem 1rem;border-top:1px solid var(--border);">
+  <p style="font-size:var(--fs-xs);color:var(--muted);margin:0 0 .75rem;">他のシーンで名古屋の店を探す</p>
+  <div style="display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;">
+    <a href="../index.html#q=一人飲み" class="nb-btn nb-btn--ghost" onclick="trackEvent('scene_nav_click',{scene:'一人飲み',from:location.pathname})">一人飲み</a>
+    <a href="../index.html#q=デート" class="nb-btn nb-btn--ghost" onclick="trackEvent('scene_nav_click',{scene:'デート',from:location.pathname})">デート</a>
+    <a href="../index.html#q=宴会" class="nb-btn nb-btn--ghost" onclick="trackEvent('scene_nav_click',{scene:'宴会',from:location.pathname})">宴会</a>
+    <a href="../index.html#q=個室" class="nb-btn nb-btn--ghost" onclick="trackEvent('scene_nav_click',{scene:'個室',from:location.pathname})">個室</a>
+    <a href="../index.html#q=接待" class="nb-btn nb-btn--ghost" onclick="trackEvent('scene_nav_click',{scene:'接待',from:location.pathname})">接待</a>
+    <a href="../index.html" class="nb-btn nb-btn--secondary" onclick="trackEvent('scene_nav_click',{scene:'all',from:location.pathname})">全シーンを探す</a>
+  </div>
+</div>
+<!-- NB-SCENE-NAV:END -->
 <!-- NB-READER-VOICE:START -->
 <section class="nb-reader-voice" id="nb-reader-voice" aria-labelledby="nb-rv-title">
   <h2 class="nb-rv-title" id="nb-rv-title">この記事は店選びの役に立ちましたか？</h2>
