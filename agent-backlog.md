@@ -49,10 +49,12 @@
   3. 11-05 とみられる店舗ページのクリック急増（約400件）がどのページ・検索語かを記録し、人の検索か異常値かを事実で書く
   4. 結果を `docs/kpi-weekly.md` に記録し、`docs/seo-strategy-2027-q1.md` の T1・T2 の対象を、減った検索語・ページに合わせるか、変えないかを理由つきで決める。この課題では題・説明文を変えない
 
-### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する
+### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する ✅
 
-- **priority**: P1 → **status**: in_progress
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
+- **resolved**: 2026-12-16
+- **resolved_by**: 77912053 (PR #916)
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
@@ -104,8 +106,10 @@
 
 ### [SEO-156] 特集・日次記事の下部に「他のシーンで店を探す」ボタンを置き、検索フィルターへ誘導する
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-04
+- **resolved**: 2026-12-17
+- **resolved_by**: pending
 - **category**: SEO
 - **owner**: Marketer
 - **assignee**: ai:claude-code
