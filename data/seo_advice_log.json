@@ -5740,6 +5740,36 @@
       "brand_reason": "Moat「店ごとの根拠を残す構造化データ層（editorReason）」を伸ばす。features/nagoya-yakitori.html は表示1,712・平均9.8位、「名古屋 焼き鳥」は表示379・平均9.8位で1ページ目の下端。掲載店カードはホットペッパーの売り文句のままで選んだ理由が無い。検索語の詰め込みではなく根拠を足す",
       "category": "SEO",
       "fingerprint": "90abfd5db601b2f8"
+    },
+    {
+      "id": null,
+      "date": "2026-12-18",
+      "source": "line-daily",
+      "advice": "[レポート12-16] 1訪問1.2ページ。店舗詳細モーダルや特集内に「山本屋本店 総本家 違い」を解説した記事や他店への回遊リンクを設置",
+      "verdict": "duplicate",
+      "brand_reason": "重複（違いの解説は SEO-155 で 2026-11-30 に実装済み・効果の比較は 12-28 以降。回遊の導線は SEO-156 が 12-17 に完了し、翌週の週次で1訪問あたり閲覧数を比べる）。12-16 の値は SEO-156 の完了前なので、効果の判断には使えない",
+      "category": null,
+      "fingerprint": "59ba6a97af06b360"
+    },
+    {
+      "id": null,
+      "date": "2026-12-18",
+      "source": "line-daily",
+      "advice": "[レポート12-16] 味噌煮込み特集（23回閲覧）に「山本屋総本家 山本屋本店 違い」の見出しや比較表を追記し検索順位を押し上げる",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で実装済み・ファイルで確認）。features/nagoya-miso-nikomi-udon.html には違いの見出し（h2）と比較表が既にある。効果の比較は 12-28 以降で、評価の前に同じ節を重ねて触らない",
+      "category": null,
+      "fingerprint": "a6dc5506b3914783"
+    },
+    {
+      "id": null,
+      "date": "2026-12-18",
+      "source": "line-daily",
+      "advice": "[レポート12-16] 予約クリック2回（1.8%）。features/ のトップやランキング部分に、選定根拠（editorReason）を活かした予約導線を明示",
+      "verdict": "rejected",
+      "brand_reason": "却下（12-07・12-10・12-11 分と同型）。この日の閲覧1位の味噌煮込み特集には、冒頭の3店と本文の掲載4店それぞれに予約リンクが既にある（ファイルで確認）。根拠の文を予約を増やす目的で使うと編集独立と相反する（制約7）。113人中2回は単日値で、使いにくさの証拠にならない（制約10）",
+      "category": null,
+      "fingerprint": "d58a4b35a6f294b5"
     }
   ]
 }
