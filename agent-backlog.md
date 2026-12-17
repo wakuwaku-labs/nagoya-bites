@@ -11,6 +11,7 @@
 - **priority**: P2 → **status**: done
 - **detected**: 2026-12-17
 - **resolved**: 2026-12-17
+- **resolved_by**: 0f55e06c
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
