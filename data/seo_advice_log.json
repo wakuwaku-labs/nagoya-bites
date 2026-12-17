@@ -5710,6 +5710,36 @@
       "brand_reason": "却下（実装済み・コードで確認）。index.html は既に新しい記事の欄とジャーナルの欄の2か所でこの記事へリンクし（最新を出す決まり・ADR 0079）、シーン別特集への導線（.scene-nav）も上部にある。季節の1記事を大きく常設すると年明けに古くなる。直帰率29%は助言自身が良好としており、変える根拠が無い（制約10）",
       "category": null,
       "fingerprint": "87433b90bdb69aee"
+    },
+    {
+      "id": null,
+      "date": "2026-12-17",
+      "source": "line-daily",
+      "advice": "[レポート12-15] 1訪問1.8ページ。味噌煮込み特集に「山本屋本店 総本家 違い」の見出しと詳細テキストを追加し回遊を促す",
+      "verdict": "duplicate",
+      "brand_reason": "重複（SEO-155 で 2026-11-30 に違いの節と掲載店への導線を実装済み・効果の比較は 12-28 以降）。評価の前に同じ節を重ねて触らない",
+      "category": null,
+      "fingerprint": "5e15efc3ffa5b804"
+    },
+    {
+      "id": null,
+      "date": "2026-12-17",
+      "source": "line-daily",
+      "advice": "[レポート12-15] 味噌煮込み特集（18回閲覧）から掲載店の店舗詳細・マップへ直接飛べるリンクを増やす",
+      "verdict": "rejected",
+      "brand_reason": "却下（実装済み・実地確認）。features/nagoya-miso-nikomi-udon.html は既に店舗ページへのリンクを8本持つ（11-29 の同趣旨の助言も同じ理由で却下）。店舗詳細25回はサイト全体・138人の単日値で、特集からの遷移数ではない（制約10）。回遊の追加余地は SEO-099 が扱う",
+      "category": null,
+      "fingerprint": "188a2d1d282ea5f0"
+    },
+    {
+      "id": "SEO-160",
+      "date": "2026-12-17",
+      "source": "line-daily",
+      "advice": "[レポート12-15] 「名古屋 焼き鳥」の表示が多い。焼き鳥特集に editorReason を追記して順位の底上げを狙う",
+      "verdict": "adopted",
+      "brand_reason": "Moat「店ごとの根拠を残す構造化データ層（editorReason）」を伸ばす。features/nagoya-yakitori.html は表示1,712・平均9.8位、「名古屋 焼き鳥」は表示379・平均9.8位で1ページ目の下端。掲載店カードはホットペッパーの売り文句のままで選んだ理由が無い。検索語の詰め込みではなく根拠を足す",
+      "category": "SEO",
+      "fingerprint": "90abfd5db601b2f8"
     }
   ]
 }
