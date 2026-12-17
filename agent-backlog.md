@@ -110,6 +110,7 @@
 - **detected**: 2026-12-04
 - **resolved**: 2026-12-17
 - **resolved_by**: 12a0794a (PR #920)
+- **resolved_by**: pending
 - **category**: SEO
 - **owner**: Marketer
 - **assignee**: ai:claude-code
