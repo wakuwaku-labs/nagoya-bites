@@ -1461,25 +1461,97 @@
    },
    "findings": [],
    "next_due": "2026-12-31"
+  },
+  "journal/2026-08-19-sakae-solo-last-order-signs.html": {
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T01:49:36.522Z",
+   "outcome": "findings",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 40,
+   "verified": 34,
+   "unverifiable": 5,
+   "mismatch": 1,
+   "sources": {
+    "ok": 6,
+    "total": 8
+   },
+   "findings": [
+    {
+     "type": "number_mismatch_ambiguous",
+     "severity": "core",
+     "detail": "出典と数字が違うが、直し方が1つに決まらない（ラーメン: 記事 56 ／ 出典 500・8600）: ラーメンは56パーセントが猶予15分以下に入る。",
+     "claim": "ラーメンは56パーセントが猶予15分以下に入る。",
+     "reported_at": "2026-12-17"
+    }
+   ],
+   "next_due": "2026-12-31"
+  },
+  "features/birthday.html": {
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T01:49:36.522Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 14,
+   "verified": 0,
+   "unverifiable": 14,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-31"
+  },
+  "journal/2026-05-31-grill-tsubaki-meiekimae.html": {
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T01:49:36.522Z",
+   "outcome": "findings",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 25,
+   "verified": 25,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 2,
+    "total": 3
+   },
+   "findings": [
+    {
+     "type": "hedge_dropped",
+     "severity": "core",
+     "detail": "出典は予定・見込みの書き方なのに記事は言い切り: 昼の¥9,000は「ちょっとしたビジネスランチ」ではなく、半日仕事を終えた2〜3人の小さな会食に向いた価格。",
+     "reported_at": "2026-12-17"
+    },
+    {
+     "type": "hedge_dropped",
+     "severity": "core",
+     "detail": "出典は予定・見込みの書き方なのに記事は言い切り: ¥19,800/¥27,500のコース二本立て＋ランチ¥9,000は、接待・記念日・ビジネスランチの三層を明確に狙い分け",
+     "reported_at": "2026-12-17"
+    }
+   ],
+   "next_due": "2026-12-31"
   }
  },
  "summary": {
-  "overdue": 159,
+  "overdue": 156,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 159,
+  "overdue_legacy": 156,
   "oldest_overdue_legacy_days": 224,
-  "due_total": 162,
+  "due_total": 159,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
   "date": "2026-12-17",
-  "at": "2026-12-17T00:04:46.722Z",
+  "at": "2026-12-17T01:49:36.522Z",
   "mode": "record",
-  "due": 162,
+  "due": 159,
   "processed": 3,
-  "alerts": 0,
+  "alerts": 2,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
