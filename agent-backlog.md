@@ -8,8 +8,10 @@
 
 ### [SEO-160] 焼き鳥特集の掲載店カードを、売り文句ではなく店ごとの根拠つきの選んだ理由に書き換える
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-17
+- **resolved**: 2026-12-17
+- **resolved_by**: 0f55e06c
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
@@ -49,10 +51,12 @@
   3. 11-05 とみられる店舗ページのクリック急増（約400件）がどのページ・検索語かを記録し、人の検索か異常値かを事実で書く
   4. 結果を `docs/kpi-weekly.md` に記録し、`docs/seo-strategy-2027-q1.md` の T1・T2 の対象を、減った検索語・ページに合わせるか、変えないかを理由つきで決める。この課題では題・説明文を変えない
 
-### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する
+### [SEO-157] 「圧釜うどん もちり 栄店」の記事を、開店後に確かめた事実で更新する ✅
 
-- **priority**: P1 → **status**: in_progress
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-13
+- **resolved**: 2026-12-16
+- **resolved_by**: 77912053 (PR #916)
 - **category**: SEO
 - **owner**: Editor
 - **assignee**: ai:claude-code
@@ -104,8 +108,11 @@
 
 ### [SEO-156] 特集・日次記事の下部に「他のシーンで店を探す」ボタンを置き、検索フィルターへ誘導する
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: done
 - **detected**: 2026-12-04
+- **resolved**: 2026-12-17
+- **resolved_by**: 12a0794a (PR #920)
+- **resolved_by**: pending
 - **category**: SEO
 - **owner**: Marketer
 - **assignee**: ai:claude-code
@@ -9280,6 +9287,8 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-17 | Orchestrator(routine) | SEO-160 実装・デプロイ — 焼き鳥特集 features/nagoya-yakitori.html の全10店カード説明文を、事実ベースのeditorReasonに書き換え。data/stores.jsonに24店のeditorReason追加（炭種・席数・Google評価＋件数・時点・予算）。refresh_feature_rosters.js --only=nagoya-yakitorで再生成。audit_design_system.js --check / apply_site_chrome.js --check 通過。 | ✅ 本コミット |
+| 2026-12-17 | Orchestrator(routine) | SEO-157 done化（PR #916 2026-12-16マージ済み・もちり記事開店後更新）。SEO-156 実装・デプロイ — features/nagoya-solo-dining.html と journal 上位3記事にシーン絞り込みボタン追加（他のシーンで名古屋の店を探す）。.nb-btn--ghost/.nb-btn--secondary 使用・新規CSSなし・apply_site_chrome.js --check 通過。PR #920 | ✅ commit 12a0794a |
 | 2026-12-15 | Builder(routine) | ISSUE-196 done化 — Build & Deploy CI が2026-12-14以降緑復帰（revive_dead_photo_urls.js の CI 組み込み済みを確認）。写真なし比率0.75%（基準3.1%以下）。SEO-158 実装 — gen-store-pages.js の accessSummary（隅付き括弧除去）・buildDescription（60字超ポイントは句点文のみ採用）を修正。tests/store_description.test.js 追加・6件全通過。 | ✅ 本コミット |
 | 2026-12-13 | Orchestrator(routine) | SEO-116 done化 — 12-15チェックポイント（2日前倒し）実施。北極星4指標: 表示3,022/クリック170/ハブ126本/生成AI160（✅目標150達成）。4of5目標未達につき「2027-Q1計画に作り直し」実施。docs/kpi-weekly.md に12-15最終チェックポイント記録、docs/seo-strategy-2027-q1.md 新規作成。ベースライン比: 表示+97%・ハブ4倍・Bing+169%・生成AI+55%。 | ✅ 本コミット |
 | 2026-12-10 | Orchestrator(routine) | SEO-155 done化 — PR #839（味噌煮込み特集「山本屋の違い」節書き直し）が2026-11-30にマージ済みと確認（merge commit eabe768a98bb1964347c8f05d1d986e274bc9d16）。backlog status を in_progress → done に更新。効果計測（acceptance #4）は2026-12-28以降に実施済みになる。ready 全11件は既にowner=片桐（前回ラン以前にエスカレーション済み）。 | ✅ 本コミット |

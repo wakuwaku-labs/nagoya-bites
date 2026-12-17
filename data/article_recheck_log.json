@@ -2,33 +2,20 @@
  "version": 1,
  "articles": {
   "journal/2026-10-10-shinsakae-chihiro-kashiten-nagoya-first.html": {
-   "last_checked": "2026-12-03",
-   "last_checked_at": "2026-12-02T16:43:52.563Z",
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T00:04:10.508Z",
    "outcome": "findings",
    "reason": "pre_open",
    "basis": "machine",
    "facts": 24,
    "verified": 21,
-   "unverifiable": 2,
-   "mismatch": 1,
+   "unverifiable": 3,
+   "mismatch": 0,
    "sources": {
-    "ok": 4,
+    "ok": 3,
     "total": 5
    },
    "findings": [
-    {
-     "type": "number_light",
-     "severity": "light",
-     "detail": "出典の「個BOX」が 2,100円 → 3,630円",
-     "proposal": {
-      "slug": "2026-10-10-shinsakae-chihiro-kashiten-nagoya-first",
-      "summary": "公開後の再確認で、出典の「個BOX」が3,630円に変わっていたため、2,100円から修正",
-      "find": "個BOXが2,100円",
-      "replace": "個BOXが3,630円",
-      "source_url": "https://chihirosweets.myshopify.com/"
-     },
-     "reported_at": "2026-12-03"
-    },
     {
      "type": "period_ended",
      "severity": "core",
@@ -37,11 +24,11 @@
      "reported_at": "2026-11-18"
     }
    ],
-   "next_due": "2026-12-17"
+   "next_due": "2026-12-31"
   },
   "features/hard-to-book.html": {
-   "last_checked": "2026-12-03",
-   "last_checked_at": "2026-12-02T16:43:52.563Z",
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T00:04:10.508Z",
    "outcome": "no_sources",
    "reason": "pre_open",
    "basis": "machine",
@@ -54,7 +41,7 @@
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-17"
+   "next_due": "2026-12-31"
   },
   "journal/2026-07-23-ushinohi-shibafukuya.html": {
    "last_checked": "2026-11-18",
@@ -74,21 +61,21 @@
    "next_due": "2027-02-15"
   },
   "features/nagoya-kakuozan.html": {
-   "last_checked": "2026-12-03",
-   "last_checked_at": "2026-12-02T16:43:52.563Z",
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T00:04:10.508Z",
    "outcome": "no_sources",
    "reason": "pre_open",
    "basis": "machine",
-   "facts": 21,
+   "facts": 19,
    "verified": 0,
-   "unverifiable": 21,
+   "unverifiable": 19,
    "mismatch": 0,
    "sources": {
     "ok": 0,
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-17"
+   "next_due": "2026-12-31"
   },
   "journal/2026-06-01-weekly-digest-sakae-meiki-trending.html": {
    "last_checked": "2026-11-19",
@@ -1423,23 +1410,74 @@
    },
    "findings": [],
    "next_due": "2026-12-30"
+  },
+  "journal/2026-09-19-kiyosu-yabaton-boochan-house.html": {
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T00:04:46.722Z",
+   "outcome": "ok",
+   "reason": "pre_open",
+   "basis": "machine",
+   "facts": 25,
+   "verified": 22,
+   "unverifiable": 3,
+   "mismatch": 0,
+   "sources": {
+    "ok": 7,
+    "total": 7
+   },
+   "findings": [],
+   "next_due": "2027-03-16"
+  },
+  "features/nagoya-bar-guide.html": {
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T00:04:46.722Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 26,
+   "verified": 0,
+   "unverifiable": 26,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-31"
+  },
+  "features/nagoya-kaiseki-guide.html": {
+   "last_checked": "2026-12-17",
+   "last_checked_at": "2026-12-17T00:04:46.722Z",
+   "outcome": "no_sources",
+   "reason": "due",
+   "basis": "machine",
+   "facts": 20,
+   "verified": 0,
+   "unverifiable": 20,
+   "mismatch": 0,
+   "sources": {
+    "ok": 0,
+    "total": 0
+   },
+   "findings": [],
+   "next_due": "2026-12-31"
   }
  },
  "summary": {
-  "overdue": 161,
+  "overdue": 159,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 161,
-  "oldest_overdue_legacy_days": 223,
-  "due_total": 164,
+  "overdue_legacy": 159,
+  "oldest_overdue_legacy_days": 224,
+  "due_total": 162,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-16",
-  "at": "2026-12-16T09:30:42.961Z",
+  "date": "2026-12-17",
+  "at": "2026-12-17T00:04:46.722Z",
   "mode": "record",
-  "due": 164,
+  "due": 162,
   "processed": 3,
   "alerts": 0,
   "applied": 0

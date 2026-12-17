@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T19:13:10.928Z",
+  "generatedAt": "2026-12-16T23:47:30.828Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3699,
-    "pageViews": 5342,
-    "sessions": 4157,
-    "avgSessionDuration": 122,
-    "bounceRate": 0.278,
-    "pagesPerSession": 1.29
+    "activeUsers": 3711,
+    "pageViews": 5357,
+    "sessions": 4177,
+    "avgSessionDuration": 121.4,
+    "bounceRate": 0.279,
+    "pagesPerSession": 1.28
   },
   "dailyReference": {
     "date": "2026-12-15",
@@ -284,10 +284,10 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3639,
+      "organic": 3653,
       "direct": 314,
       "social": 32,
-      "ai_assistant": 145,
+      "ai_assistant": 146,
       "referral": 43,
       "paid": 0,
       "other": 0
@@ -306,17 +306,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1705
+      "sessions": 1709
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1080
+      "sessions": 1084
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 823
+      "sessions": 829
     },
     {
       "source": "(direct)",
@@ -429,6 +429,11 @@
       "sessions": 1
     },
     {
+      "source": "openai",
+      "medium": "",
+      "sessions": 1
+    },
+    {
       "source": "safe.menlosecurity.com",
       "medium": "referral",
       "sessions": 1
@@ -457,13 +462,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 386,
-      "sessions": 354
+      "pageViews": 388,
+      "sessions": 356
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 312,
-      "sessions": 305
+      "pageViews": 314,
+      "sessions": 307
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -482,7 +487,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 442,
+    "outboundClicks": 443,
     "ctaClickRate": 10.6,
     "byDomain": [
       {
@@ -491,7 +496,7 @@
       },
       {
         "domain": "www.google.com",
-        "clicks": 112
+        "clicks": 113
       },
       {
         "domain": "tabelog.com",
@@ -548,7 +553,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 335,
+      "organic": 336,
       "direct": 53,
       "social": 7,
       "ai_assistant": 44,
@@ -562,7 +567,7 @@
     "byPage": [
       {
         "path": "/stores/J004090251.html",
-        "clicks": 24
+        "clicks": 25
       },
       {
         "path": "/features/nagoya-miso-nikomi-udon.html",
@@ -685,7 +690,7 @@
       {
         "path": "/stores/J004090251.html",
         "domain": "www.google.com",
-        "clicks": 24
+        "clicks": 25
       },
       {
         "path": "/features/nagoya-hitsumabushi.html",
@@ -1443,7 +1448,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3699,
+    "value": 3711,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
