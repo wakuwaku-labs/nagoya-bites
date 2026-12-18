@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T19:12:55.402Z",
+  "generatedAt": "2026-12-18T21:39:08.932Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3684,
-    "pageViews": 5315,
-    "sessions": 4123,
+    "activeUsers": 3689,
+    "pageViews": 5323,
+    "sessions": 4128,
     "avgSessionDuration": 126.9,
-    "bounceRate": 0.284,
+    "bounceRate": 0.285,
     "pagesPerSession": 1.29
   },
   "dailyReference": {
@@ -294,9 +294,9 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3638,
-      "direct": 293,
-      "social": 31,
+      "organic": 3643,
+      "direct": 294,
+      "social": 32,
       "ai_assistant": 151,
       "referral": 34,
       "paid": 0,
@@ -305,7 +305,7 @@
     "pct": {
       "organic": 87.7,
       "direct": 7.1,
-      "social": 0.7,
+      "social": 0.8,
       "ai_assistant": 3.6,
       "referral": 0.8,
       "paid": 0,
@@ -316,17 +316,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1696
+      "sessions": 1698
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1086
+      "sessions": 1087
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 825
+      "sessions": 827
     },
     {
       "source": "(direct)",
@@ -359,19 +359,19 @@
       "sessions": 17
     },
     {
-      "source": "ecosia.org",
-      "medium": "organic",
-      "sessions": 14
-    },
-    {
       "source": "note",
       "medium": "social",
-      "sessions": 13
+      "sessions": 14
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 13
+      "sessions": 14
+    },
+    {
+      "source": "ecosia.org",
+      "medium": "organic",
+      "sessions": 14
     },
     {
       "source": "gemini.google.com",
@@ -472,8 +472,8 @@
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 325,
-      "sessions": 317
+      "pageViews": 327,
+      "sessions": 319
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -487,12 +487,12 @@
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-      "pageViews": 94,
-      "sessions": 92
+      "pageViews": 95,
+      "sessions": 93
     }
   ],
   "cta": {
-    "outboundClicks": 424,
+    "outboundClicks": 425,
     "ctaClickRate": 10.3,
     "byDomain": [
       {
@@ -509,7 +509,7 @@
       },
       {
         "domain": "prtimes.jp",
-        "clicks": 24
+        "clicks": 25
       },
       {
         "domain": "www.instagram.com",
@@ -562,7 +562,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 336,
+      "organic": 337,
       "direct": 46,
       "social": 7,
       "ai_assistant": 31,
@@ -570,9 +570,9 @@
       "paid": 0,
       "other": 1
     },
-    "ctaClickRate_organic": 9.2,
-    "ctaClickRate_direct": 15.7,
-    "ctaClickRate_social": 22.6,
+    "ctaClickRate_organic": 9.3,
+    "ctaClickRate_direct": 15.6,
+    "ctaClickRate_social": 21.9,
     "byPage": [
       {
         "path": "/stores/J004090251.html",
@@ -584,7 +584,7 @@
       },
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-        "clicks": 21
+        "clicks": 22
       },
       {
         "path": "/features/nagoya-hitsumabushi.html",
@@ -704,7 +704,7 @@
       {
         "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
         "domain": "prtimes.jp",
-        "clicks": 19
+        "clicks": 20
       },
       {
         "path": "/features/nagoya-hitsumabushi.html",
@@ -1445,7 +1445,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3684,
+    "value": 3689,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
