@@ -1,18 +1,18 @@
 {
   "places": {
-    "date": "2026-12-18",
-    "status": "quota_reached",
-    "quota_reached_streak": 1,
-    "reason": "OVER_QUERY_LIMIT — You have exceeded your daily request quota for this API. If you did not set a custom daily request quota, verify your project has an active billing account: http://g.co/dev/maps-no-account",
-    "api_calls": 16,
-    "quota_day": "2026-12-17",
-    "api_calls_day": 20,
+    "date": "2026-12-19",
+    "status": "ok",
+    "quota_reached_streak": 0,
+    "reason": "",
+    "api_calls": 49,
+    "quota_day": "2026-12-18",
+    "api_calls_day": 49,
     "daily_budget": 200,
     "sku_month": "2026-12",
     "sku_calls_month": {
-      "textsearch": 163,
-      "details": 158,
-      "photo": 150
+      "textsearch": 175,
+      "details": 195,
+      "photo": 187
     },
     "sku_monthly_budget": {
       "textsearch": 4000,
@@ -21,11 +21,11 @@
     },
     "sku_exhausted": "",
     "skipped_by_daily_budget": false,
-    "responded": 13,
-    "failed": 3,
-    "attempted": 14,
-    "adopted": 13,
-    "recorded_at": "2026-12-18T00:46:47.559Z"
+    "responded": 49,
+    "failed": 0,
+    "attempted": 42,
+    "adopted": 37,
+    "recorded_at": "2026-12-18T19:13:29.194Z"
   },
   "hotpepper": {
     "date": "2026-12-18",
