@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-18",
+  "slug": "2026-12-18-kanayama-bonenkai-same-day-reservation-4",
+  "recorded_at": "2026-12-18T00:39:13.103Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:other",
+      "detail": "ピリ辛のイイダコと豚バラ肉を一緒に焼くコースもあります。 ／ 抜粋は「激辛ソースで炒めた」イイダコだが、記事は「ピリ辛」と辛さを弱めて書いている"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 39,
+        "verified": 37,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 9,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "94点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / writability -2。PR TIMES・報道の一次発表と X の話題の投稿は見つからず加点なし。4店の予約の締め切り・コース・年末年始の休みは2026-12-18にホットペッパーの掲載で確認（でーもんは公式サイトも確認）。締め切りは曜日で変わる場合があるとの注記と、空席しだいである点を本文に明記。取り消し料の決まりは4店とも見つからず、予約時に確かめるよう本文に記載。とんぺら屋の写真は stores.json の画像が価格の文字入りバナーだったため、同店のホットペッパー掲載の料理写真に差し替え（目視済み・検証では所有店を逆引きできない警告が出る）。写真3枚はすべて目視済み。",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ004612005/",
+      "label": "ホットペッパー 魚錠 金山店",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:43.012Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7760,
+        "sha256": "6c79c7ff49dd8ee08adb3ccb63f6df28f0ef392e7a659768280166d1646d55cf"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004612005/course/",
+      "label": "ホットペッパー 魚錠 金山店 コース",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:43.321Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4279,
+        "sha256": "ebaa4bbb92dada2ac8fac913bebac266a285c1631d20c2ddefbb229892e7478b"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001144829/",
+      "label": "ホットペッパー とんぺら屋 金山店",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:43.813Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8050,
+        "sha256": "ffb7949a8991539c51e27cddee14e8d768bc7ee2b30da48eb723cbfeb362daa5"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001144829/course/",
+      "label": "ホットペッパー とんぺら屋 金山店 コース",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:44.155Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3978,
+        "sha256": "d3ef5e04359f27db63a9e17cc7c3097f8a0b29617a99eea33a2eb7af340b44e7"
+      }
+    },
+    {
+      "url": "https://demon.jproject-shop.jp/",
+      "label": "金山おでん でーもん 公式サイト",
+      "type": "公式・その他",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-18T00:38:44.606Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2054,
+        "sha256": "0768f137316174b96e2dd650f4acbfc6e8fd749c1cee12d3a96f7987caa8e9ac"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001185047/",
+      "label": "ホットペッパー 金山おでん 串揚げ でーもん",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:44.993Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8262,
+        "sha256": "40e0c86a5cd317459c7e4d60ddda210ddcbc31db2fbb31596a09cafbd0c76d70"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001185047/course/",
+      "label": "ホットペッパー 金山おでん 串揚げ でーもん コース",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:45.368Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4570,
+        "sha256": "6d26ed48fcc03882afb99713f319c17fb77e8e950ef8a2c0aabe1329150e892d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001029480/",
+      "label": "ホットペッパー 豊味韓 金山店",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:45.598Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8157,
+        "sha256": "c09163c70220fbd9c84f56145f8a5cb571166cc74a2e84304e413d535873fc38"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001029480/course/",
+      "label": "ホットペッパー 豊味韓 金山店 コース",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T00:38:45.920Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4783,
+        "sha256": "b2325d686806d46ad50b2925d4ca3e57281db576e1b3afc1ac50458b5c65aee3"
+      }
+    },
+    {
+      "url": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1009928/1009929/1009930/1032463.html",
+      "label": "名古屋市 金山地区の開発経緯",
+      "type": "公式・その他",
+      "date": "2025-10-17",
+      "fetched_at": "2026-12-18T00:38:46.141Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4383,
+        "sha256": "e84613419988235a19489a7b16dfabb8586cc03bfa1021518cbbf470834a7f4d"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "ピリ辛のイイダコと豚バラ肉を一緒に焼くコースもあります。",
+      "kind": "other",
+      "quote": "イイダコを激辛ソースで炒めた”チュクミ”とサムギョプサルが一緒に楽しめます。",
+      "reason": "抜粋は「激辛ソースで炒めた」イイダコだが、記事は「ピリ辛」と辛さを弱めて書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

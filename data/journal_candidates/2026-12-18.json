@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-18",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "金山で忘年会を当日予約、居酒屋・韓国料理の4選｜魚錠・とんぺら屋・でーもん・豊味韓",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 94,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 7件 (時期,予約,シーン,価格帯,雰囲気,看板,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 105字 +4",
+          "title 41字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "94点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / writability -2",
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c2",
+      "title_draft": "金山『魚錠』、魚屋の居酒屋で年末の忘年会を当日に",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 93,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 5件 (予約,シーン,価格帯,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 116字 +4",
+          "title 24字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「忘年会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "93点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4",
+      "plan_topic_bonus": 2,
+      "plan_topic_note": "週の予定の題材「宴会・忘年会」に一致 +2（並べ替えのみ・採点と判定は不変）"
+    },
+    {
+      "id": "c3",
+      "title_draft": "金山『でーもん』のおでん、冬の仕事帰りと年末の集まりに",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 88,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 5件 (予約,シーン,価格帯,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 117字 +4",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "シーン語がリードのみ「個室」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "88点（自動公開ライン 100点）。主な不足: topicality -13 / search_intent -5 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "金山『豊味韓』の韓国料理で年末の女子会、当日の予約は料理だけ",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 88,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "女子会",
+          "feature": "features/girls-party.html"
+        },
+        {
+          "kw": "韓国料理",
+          "feature": "features/nagoya-korean.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 3件 (予約,シーン,価格帯) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 108字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "タイトルにシーン語「女子会」+4",
+          "タイトルにジャンル語「韓国料理」+2"
+        ]
+      },
+      "gate_note": "88点（自動公開ライン 100点）。主な不足: topicality -13 / uniqueness -5 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "金山『とんぺら屋』の豚と鴨、年末の二次会を当日に予約",
+      "verdict": "HOLD",
+      "total": 82,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 3件 (予約,シーン,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 114字 +4",
+          "title 26字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W51",
+    "slot": 4,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "94点（自動公開ライン 100点）。主な不足: topicality -10 / brand_fit -4 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "金山で忘年会を当日予約、居酒屋・韓国料理の4選｜魚錠・とんぺら屋・でーもん・豊味韓",
+      "lead_draft": "今日の夜に急に決まった忘年会で、金山の店を探している人へ。金山駅の近くで全席禁煙、当日でもネットで予約を受け付けている4店を集めました。何時まで予約できるか、飲み放題も当日に頼めるか、どんな店かを書いています。",
+      "angle": "年末の時期に金山で急に決まった忘年会のシーンで、魚・豚と鴨・おでん・韓国料理の4店を、看板の料理・席の雰囲気・1人あたりの価格帯・当日の予約の締め切り・年末年始の休みで使い分ける4選",
+      "main_store": {
+        "name": "魚錠 金山店",
+        "id": "J004612005",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 魚錠 金山店 コース",
+          "url": "https://www.hotpepper.jp/strJ004612005/course/",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "ホットペッパー とんぺら屋 金山店 コース",
+          "url": "https://www.hotpepper.jp/strJ001144829/course/",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "金山おでん でーもん 公式サイト",
+          "url": "https://demon.jproject-shop.jp/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "名古屋市 金山地区の開発経緯",
+          "url": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1009928/1009929/1009930/1032463.html",
+          "date": "2025-10-17"
+        },
+        {
+          "label": "東洋経済オンライン 金山総合駅",
+          "url": "https://toyokeizai.net/articles/-/627611?display=b",
+          "date": "2022-11-01"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "金山『魚錠』、魚屋の居酒屋で年末の忘年会を当日に",
+      "lead_draft": "金山駅から歩いて4分の「魚錠 金山店」は、魚屋が手がける居酒屋です。看板は厚切りの刺身の盛り合わせ。飲み放題つきの冬のコースは、当日の21時までネットで予約を受け付けています。年末に使うときの席と予算、休みの確かめ方をまとめました。",
+      "angle": "魚屋の居酒屋の看板の刺身と席の雰囲気を、年末の忘年会のシーンで、当日の予約の締め切りと価格帯から見る",
+      "main_store": {
+        "name": "魚錠 金山店",
+        "id": "J004612005",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 魚錠 金山店",
+          "url": "https://www.hotpepper.jp/strJ004612005/",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "名古屋市 金山地区の開発経緯",
+          "url": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1009928/1009929/1009930/1032463.html",
+          "date": "2025-10-17"
+        },
+        {
+          "label": "東洋経済オンライン 金山総合駅",
+          "url": "https://toyokeizai.net/articles/-/627611?display=b",
+          "date": "2022-11-01"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "金山『でーもん』のおでん、冬の仕事帰りと年末の集まりに",
+      "lead_draft": "金山駅から歩いて1分の「金山おでん 串揚げ でーもん」は、あさりの出汁のおでんと味噌おでんの2種類を出す店です。カウンターでひとりでも、掘りごたつの個室で集まりでも使えます。単品の飲み放題は当日でも頼めると公式サイトで案内しています。",
+      "angle": "あさり出汁と味噌のおでんが看板の店を、冬の仕事帰りと年末の集まりのシーンで、席の雰囲気・予約・価格帯から見る",
+      "main_store": {
+        "name": "金山おでん 串揚げ でーもん",
+        "id": "J001185047",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "金山おでん でーもん 公式サイト",
+          "url": "https://demon.jproject-shop.jp/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ホットペッパー でーもん",
+          "url": "https://www.hotpepper.jp/strJ001185047/",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "東洋経済オンライン 金山総合駅",
+          "url": "https://toyokeizai.net/articles/-/627611?display=b",
+          "date": "2022-11-01"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "金山『豊味韓』の韓国料理で年末の女子会、当日の予約は料理だけ",
+      "lead_draft": "金山駅の南口にある「豊味韓 金山店」は、サムギョプサルや鍋を出す韓国料理の店です。飲み放題つきのコースは前日まで、料理だけのコースは当日の22時までネットで予約を受け付けています。12月31日から1月2日は休みです。",
+      "angle": "韓国料理の店を年末の女子会のシーンで、当日と前日の予約の違い・半個室の席・価格帯から見る",
+      "main_store": {
+        "name": "豊味韓 プンミカン 金山店",
+        "id": "J001029480",
+        "area": "金山",
+        "genre": "韓国料理"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 豊味韓 金山店",
+          "url": "https://www.hotpepper.jp/strJ001029480/",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "名古屋市 金山地区の開発経緯",
+          "url": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1009928/1009929/1009930/1032463.html",
+          "date": "2025-10-17"
+        },
+        {
+          "label": "東洋経済オンライン 金山総合駅",
+          "url": "https://toyokeizai.net/articles/-/627611?display=b",
+          "date": "2022-11-01"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "金山『とんぺら屋』の豚と鴨、年末の二次会を当日に予約",
+      "lead_draft": "金山駅の北口から歩いて2分の「とんぺら屋 金山店」は、肉問屋の酒場を名乗る164席の店です。名物は串に刺した「とんぺら焼き」。飲み放題つきの当日OKのコースがあり、3人から使えます。年末年始に会計へ上乗せされるお金も書きました。",
+      "angle": "肉問屋の酒場の看板の串を、年末の二次会のシーンで、当日の予約・席数・年末年始の会計の決まりから見る",
+      "main_store": {
+        "name": "とんぺら屋 金山店",
+        "id": "J001144829",
+        "area": "金山",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー とんぺら屋 金山店",
+          "url": "https://www.hotpepper.jp/strJ001144829/",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "名古屋市 金山地区の開発経緯",
+          "url": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1009928/1009929/1009930/1032463.html",
+          "date": "2025-10-17"
+        },
+        {
+          "label": "東洋経済オンライン 金山総合駅",
+          "url": "https://toyokeizai.net/articles/-/627611?display=b",
+          "date": "2022-11-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-18",
+  "slug": "2026-12-18-kanayama-bonenkai-same-day-reservation-4",
+  "recorded_at": "2026-12-18T00:38:52.815Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "144d8cc8086e0514",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "https://www.hotpepper.jp/strJ004612005/",
+      "lines": 26
+    },
+    {
+      "id": "E2",
+      "url": "https://www.hotpepper.jp/strJ004612005/course/",
+      "lines": 14
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ001144829/",
+      "lines": 15
+    },
+    {
+      "id": "E4",
+      "url": "https://www.hotpepper.jp/strJ001144829/course/",
+      "lines": 14
+    },
+    {
+      "id": "E5",
+      "url": "https://demon.jproject-shop.jp/",
+      "lines": 10
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hotpepper.jp/strJ001185047/",
+      "lines": 15
+    },
+    {
+      "id": "E7",
+      "url": "https://www.hotpepper.jp/strJ001185047/course/",
+      "lines": 8
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ001029480/",
+      "lines": 12
+    },
+    {
+      "id": "E9",
+      "url": "https://www.hotpepper.jp/strJ001029480/course/",
+      "lines": 12
+    },
+    {
+      "id": "E10",
+      "url": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1009928/1009929/1009930/1032463.html",
+      "lines": 9
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 15,
+  "findings": [
+    {
+      "sentence": "ピリ辛のイイダコと豚バラ肉を一緒に焼くコースもあります。",
+      "kind": "other",
+      "quote": "イイダコを激辛ソースで炒めた”チュクミ”とサムギョプサルが一緒に楽しめます。",
+      "reason": "抜粋は「激辛ソースで炒めた」イイダコだが、記事は「ピリ辛」と辛さを弱めて書いている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}
