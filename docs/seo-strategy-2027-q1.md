@@ -87,8 +87,8 @@
 
 | # | 施策 | 担当 | 期限 |
 |---|---|---|---|
-| T1 | `gsc_opportunities.json` から CTR 低下ページを抽出し、メタディスクリプションを書き直す | Marketer | 2027-01-31 |
-| T2 | ハブのタイトルと description を検索語に合わせる（表示上位20本から） | Builder + Editor | 2027-01-31 |
+| T1 | `gsc_opportunities.json` から CTR 低下ページを抽出し、メタディスクリプションを書き直す。**対象は SEO-159（2026-12-18・`docs/kpi-weekly.md`）の結果に合わせ、まず一人飲み系（nagoya-solo-dining・meieki-hitori-nomi）とデート系（features/date）の3本に絞る** | Marketer | 2027-01-31 |
+| T2 | ハブのタイトルと description を検索語に合わせる（表示上位20本から）。**SEO-159 の結果、T1 の3本の検証が先。20本への展開は保留** | Builder + Editor | 2027-01-31 |
 | T3 | SEO-128（店舗ページ本文強化）の着手（オーナー判断待ち） | オーナー + Editor | — |
 | T4 | 一人飲み特集のサブページ展開（「スタンドバー 名古屋」「角打ち 名古屋」等 新需要面） | Editor | 2027-02-28 |
 | CP | 2027-02-15 中間チェックポイントで北極星指標を記録 | Marketer | 2027-02-15 |

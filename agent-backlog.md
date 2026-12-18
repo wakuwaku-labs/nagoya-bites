@@ -29,9 +29,26 @@
   - 「名古屋 焼き鳥」を不自然に繰り返さない（title・h1・冒頭は変えない）。JSON-LD の ItemList/FAQ と可視本文の不整合を作らない
   - 効果は実装日から28日後に GSC の同ページ・上の3語の順位と CTR を実装前と比べて記録する
 
-### [SEO-159] シーンや条件で店を探す検索のクリックが3週間で約3割減った原因を、検索語とページごとに特定する
+### [SEO-161] 発見型の全検索語を日次で残す計測を足し、次回の原因調査で上位30語の外も見られるようにする
 
 - **priority**: P2 → **status**: ready
+- **detected**: 2026-12-18
+- **category**: SEO
+- **owner**: Builder
+- **assignee**: ai:claude-code
+- **due**: 2027-01-15
+- **source**: SEO-159 の結果（`docs/kpi-weekly.md`）。`data/gsc_metrics.json` は上位300語しか保存せず、発見型の集計は取得時に5,000語から作って語別の中身を捨てるため、減った語の約 -26 クリック分が「消えた」のか「上位30から落ちただけ」か区別できなかった
+- **背景**: 検索語別の原因調査が、保存された上位30語の範囲に限られる
+- **acceptance**:
+  1. 発見型に分類された全検索語（語・表示・クリック・順位）を日付つきで別ファイルに残す（既存の `gsc_metrics.json` の形は変えない）
+  2. `node scripts/fetch_gsc_metrics.js` の後に自動で書かれ、ファイルが肥大化しない上限（例: 直近8週）を持つ
+  3. 既存のテストと `node build.js` が通る
+
+### [SEO-159] シーンや条件で店を探す検索のクリックが3週間で約3割減った原因を、検索語とページごとに特定する ✅
+
+- **priority**: P2 → **status**: done
+- **resolved**: 2026-12-18
+- **resolved_by**: 結果は `docs/kpi-weekly.md` の「SEO-159」節。題・説明文は未変更
 - **detected**: 2026-12-14
 - **category**: SEO
 - **owner**: Marketer
@@ -9287,6 +9304,7 @@ GitHub Secret への登録が必要で、これはクレデンシャル操作に
 
 | 日付 | エージェント | 実行内容 | 結果 |
 |------|------------|---------|------|
+| 2026-12-18 | Marketer(routine) | SEO-159 原因特定 — 発見型クリック 221→162 の内訳（一人飲み・デート系に集中／クリック率低下が主因／11-05 の店舗クリック約400は外れ値）を docs/kpi-weekly.md に記録、T1・T2 の対象を3本に絞った（題・説明文は未変更）。SEO-161 を起票 | ✅ |
 | 2026-12-17 | Orchestrator(routine) | SEO-160 実装・デプロイ — 焼き鳥特集 features/nagoya-yakitori.html の全10店カード説明文を、事実ベースのeditorReasonに書き換え。data/stores.jsonに24店のeditorReason追加（炭種・席数・Google評価＋件数・時点・予算）。refresh_feature_rosters.js --only=nagoya-yakitorで再生成。audit_design_system.js --check / apply_site_chrome.js --check 通過。 | ✅ 本コミット |
 | 2026-12-17 | Orchestrator(routine) | SEO-157 done化（PR #916 2026-12-16マージ済み・もちり記事開店後更新）。SEO-156 実装・デプロイ — features/nagoya-solo-dining.html と journal 上位3記事にシーン絞り込みボタン追加（他のシーンで名古屋の店を探す）。.nb-btn--ghost/.nb-btn--secondary 使用・新規CSSなし・apply_site_chrome.js --check 通過。PR #920 | ✅ commit 12a0794a |
 | 2026-12-15 | Builder(routine) | ISSUE-196 done化 — Build & Deploy CI が2026-12-14以降緑復帰（revive_dead_photo_urls.js の CI 組み込み済みを確認）。写真なし比率0.75%（基準3.1%以下）。SEO-158 実装 — gen-store-pages.js の accessSummary（隅付き括弧除去）・buildDescription（60字超ポイントは句点文のみ採用）を修正。tests/store_description.test.js 追加・6件全通過。 | ✅ 本コミット |
