@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:15:01.811Z",
+  "generatedAt": "2026-12-19T00:34:33.143Z",
   "source": "data/gsc_metrics.json",
   "ready": true,
   "note": null,
@@ -18,21 +18,30 @@
     "ctrFixGeoless": [
       {
         "query": "山本屋本店 総本家 違い",
-        "impressions": 1700,
+        "impressions": 1738,
         "clicks": 27,
-        "position": 9,
-        "ctr": 1.59,
+        "position": 8.9,
+        "ctr": 1.55,
         "expectedCtr": 2.8,
-        "missedClicks": 20.6
+        "missedClicks": 22.4
       },
       {
         "query": "山本屋総本家 山本屋本店 違い",
-        "impressions": 910,
+        "impressions": 944,
         "clicks": 12,
-        "position": 9.3,
-        "ctr": 1.32,
+        "position": 9.2,
+        "ctr": 1.27,
         "expectedCtr": 2.7,
-        "missedClicks": 12.6
+        "missedClicks": 13.9
+      },
+      {
+        "query": "山本屋総本家 本店 違い",
+        "impressions": 658,
+        "clicks": 9,
+        "position": 8.9,
+        "ctr": 1.37,
+        "expectedCtr": 2.8,
+        "missedClicks": 9.7
       },
       {
         "query": "チャーシューメンススル",
@@ -44,20 +53,11 @@
         "missedClicks": 9.2
       },
       {
-        "query": "山本屋総本家 本店 違い",
-        "impressions": 644,
-        "clicks": 9,
-        "position": 9,
-        "ctr": 1.4,
-        "expectedCtr": 2.8,
-        "missedClicks": 9
-      },
-      {
         "query": "en aragi",
-        "impressions": 176,
+        "impressions": 178,
         "clicks": 4,
         "position": 7.9,
-        "ctr": 2.27,
+        "ctr": 2.25,
         "expectedCtr": 3.3,
         "missedClicks": 1.8
       }
@@ -68,34 +68,34 @@
     "ctrFix": [
       {
         "page": "/features/nagoya-tebasaki.html",
-        "impressions": 2209,
-        "clicks": 31,
-        "position": 5.4,
-        "ctr": 1.4,
-        "expectedCtr": 5.6,
-        "missedClicks": 92.8
+        "impressions": 2253,
+        "clicks": 32,
+        "position": 5.5,
+        "ctr": 1.42,
+        "expectedCtr": 5.5,
+        "missedClicks": 91.9
       },
       {
         "page": "/features/nagoya-miso-nikomi-udon.html",
-        "impressions": 6571,
-        "clicks": 118,
-        "position": 8.7,
+        "impressions": 6739,
+        "clicks": 121,
+        "position": 8.6,
         "ctr": 1.8,
-        "expectedCtr": 2.9,
-        "missedClicks": 73.6
+        "expectedCtr": 3,
+        "missedClicks": 78.2
       },
       {
         "page": "/stores/salt-bakery.html",
-        "impressions": 1732,
+        "impressions": 1782,
         "clicks": 27,
         "position": 7.1,
-        "ctr": 1.56,
+        "ctr": 1.52,
         "expectedCtr": 3.9,
-        "missedClicks": 40.9
+        "missedClicks": 42.8
       },
       {
         "page": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
-        "impressions": 2285,
+        "impressions": 2289,
         "clicks": 30,
         "position": 8.8,
         "ctr": 1.31,
@@ -104,30 +104,21 @@
       },
       {
         "page": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
-        "impressions": 999,
-        "clicks": 19,
-        "position": 7.2,
-        "ctr": 1.9,
+        "impressions": 1028,
+        "clicks": 20,
+        "position": 7.3,
+        "ctr": 1.95,
         "expectedCtr": 3.8,
-        "missedClicks": 19.4
+        "missedClicks": 18.6
       },
       {
         "page": "/journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html",
-        "impressions": 610,
+        "impressions": 617,
         "clicks": 17,
         "position": 6.9,
-        "ctr": 2.79,
+        "ctr": 2.76,
         "expectedCtr": 4.1,
-        "missedClicks": 8
-      },
-      {
-        "page": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
-        "impressions": 697,
-        "clicks": 37,
-        "position": 4.8,
-        "ctr": 5.31,
-        "expectedCtr": 6.4,
-        "missedClicks": 7.6
+        "missedClicks": 8.3
       }
     ],
     "ctrFixGeoless": [],
@@ -138,7 +129,7 @@
     "queryCtrFix": 1,
     "queryCtrFixGeoless": 5,
     "queryRankPush": 0,
-    "pageCtrFix": 7,
+    "pageCtrFix": 6,
     "pageRankPush": 0,
     "topPageCtrFix": [
       "/features/nagoya-tebasaki.html",
