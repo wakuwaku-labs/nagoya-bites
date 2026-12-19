@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T21:39:08.932Z",
+  "generatedAt": "2026-12-19T00:10:23.391Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3689,
-    "pageViews": 5323,
-    "sessions": 4128,
+    "activeUsers": 3692,
+    "pageViews": 5328,
+    "sessions": 4130,
     "avgSessionDuration": 126.9,
     "bounceRate": 0.285,
     "pagesPerSession": 1.29
@@ -294,19 +294,19 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3643,
+      "organic": 3646,
       "direct": 294,
       "social": 32,
-      "ai_assistant": 151,
+      "ai_assistant": 152,
       "referral": 34,
       "paid": 0,
       "other": 2
     },
     "pct": {
-      "organic": 87.7,
+      "organic": 87.6,
       "direct": 7.1,
       "social": 0.8,
-      "ai_assistant": 3.6,
+      "ai_assistant": 3.7,
       "referral": 0.8,
       "paid": 0,
       "other": 0
@@ -316,7 +316,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1698
+      "sessions": 1700
     },
     {
       "source": "bing",
@@ -326,7 +326,7 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 827
+      "sessions": 828
     },
     {
       "source": "(direct)",
@@ -336,7 +336,7 @@
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 74
+      "sessions": 75
     },
     {
       "source": "openai",
@@ -467,13 +467,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 378,
-      "sessions": 349
+      "pageViews": 379,
+      "sessions": 350
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 327,
-      "sessions": 319
+      "pageViews": 328,
+      "sessions": 320
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -492,7 +492,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 425,
+    "outboundClicks": 426,
     "ctaClickRate": 10.3,
     "byDomain": [
       {
@@ -501,7 +501,7 @@
       },
       {
         "domain": "www.google.com",
-        "clicks": 115
+        "clicks": 116
       },
       {
         "domain": "tabelog.com",
@@ -565,12 +565,12 @@
       "organic": 337,
       "direct": 46,
       "social": 7,
-      "ai_assistant": 31,
+      "ai_assistant": 32,
       "referral": 3,
       "paid": 0,
       "other": 1
     },
-    "ctaClickRate_organic": 9.3,
+    "ctaClickRate_organic": 9.2,
     "ctaClickRate_direct": 15.6,
     "ctaClickRate_social": 21.9,
     "byPage": [
@@ -1107,6 +1107,11 @@
         "clicks": 1
       },
       {
+        "path": "/stores/J000107401.html",
+        "domain": "www.google.com",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000397154.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
@@ -1189,11 +1194,6 @@
       {
         "path": "/stores/J001018984.html",
         "domain": "www.google.com",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J001038523.html",
-        "domain": "www.hotpepper.jp",
         "clicks": 1
       }
     ],
@@ -1413,13 +1413,9 @@
       {
         "path": "/stores/J000981715.html",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J001038523.html",
-        "clicks": 1
       }
     ],
-    "reservationClicks": 137,
+    "reservationClicks": 136,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 57,
@@ -1445,7 +1441,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3689,
+    "value": 3692,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
