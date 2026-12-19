@@ -323,6 +323,19 @@ async function main() {
     console.log(`検索意図の集計に失敗（スキップ）: ${e.message}`);
   }
 
+  // 6) SEO-161: 発見型の全検索語を日付つきで別ファイルに残す（上位30語の外も後から調べられるように）
+  try {
+    const { discoveryRows } = require('./gsc_query_intent');
+    const { appendSnapshot, LOG_PATH } = require('./lib/gsc_discovery_log');
+    let prev = null;
+    try { prev = JSON.parse(fs.readFileSync(LOG_PATH, 'utf8')); } catch (_) {}
+    const next = appendSnapshot(prev, dateRange, discoveryRows(allQueries));
+    fs.writeFileSync(LOG_PATH, JSON.stringify(next));
+    console.log(`gsc_discovery_queries.json 更新: 発見型 ${next.snapshots[next.snapshots.length - 1].rows.length} 語 / 保持 ${next.snapshots.length} 週分`);
+  } catch (e) {
+    console.log(`発見型の全語ログに失敗（スキップ）: ${e.message}`);
+  }
+
   const out = {
     generatedAt: new Date().toISOString(),
     siteUrl,

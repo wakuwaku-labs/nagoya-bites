@@ -244,4 +244,14 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { classifyQueries, classifyOne };
+/** 発見型に分類された全語を返す（語・表示・クリック・順位）。SEO-161: 日次ログ用 */
+function discoveryRows(rows) {
+  const kw = loadKeywords();
+  const storeNames = loadStoreNames();
+  return (rows || [])
+    .filter(r => classifyOne(r.query, kw, storeNames).intent === 'discovery')
+    .map(r => ({ query: r.query, impressions: r.impressions || 0, clicks: r.clicks || 0, position: r.position || 0 }))
+    .sort((a, b) => b.impressions - a.impressions);
+}
+
+module.exports = { classifyQueries, classifyOne, discoveryRows };
