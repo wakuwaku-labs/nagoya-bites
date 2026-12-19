@@ -180,14 +180,14 @@
    "next_due": "2026-12-21"
   },
   "journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html": {
-   "last_checked": "2026-12-05",
-   "last_checked_at": "2026-12-05T02:55:02.958Z",
+   "last_checked": "2026-12-19",
+   "last_checked_at": "2026-12-19T00:17:49.515Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
    "facts": 34,
-   "verified": 27,
-   "unverifiable": 7,
+   "verified": 26,
+   "unverifiable": 8,
    "mismatch": 0,
    "sources": {
     "ok": 8,
@@ -244,11 +244,11 @@
      "reported_at": "2026-12-05"
     }
    ],
-   "next_due": "2026-12-19"
+   "next_due": "2027-01-02"
   },
   "journal/2026-10-30-hisaya-taichung-yeshi-osu-sarikaka.html": {
-   "last_checked": "2026-12-05",
-   "last_checked_at": "2026-12-05T02:55:02.958Z",
+   "last_checked": "2026-12-19",
+   "last_checked_at": "2026-12-19T00:17:49.515Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -276,7 +276,7 @@
      "reported_at": "2026-11-21"
     }
    ],
-   "next_due": "2026-12-19"
+   "next_due": "2027-01-02"
   },
   "journal/2026-11-01-meito-nishiyama-pizzeria-belo-solo-lunch.html": {
    "last_checked": "2026-11-22",
@@ -1533,23 +1533,40 @@
     }
    ],
    "next_due": "2026-12-31"
+  },
+  "journal/2026-09-21-meieki-dote-daikoku-bel-butter-waffle.html": {
+   "last_checked": "2026-12-19",
+   "last_checked_at": "2026-12-19T00:17:49.515Z",
+   "outcome": "ok",
+   "reason": "pre_open",
+   "basis": "machine",
+   "facts": 46,
+   "verified": 44,
+   "unverifiable": 2,
+   "mismatch": 0,
+   "sources": {
+    "ok": 4,
+    "total": 5
+   },
+   "findings": [],
+   "next_due": "2027-03-18"
   }
  },
  "summary": {
-  "overdue": 157,
-  "overdue_ledger": 0,
+  "overdue": 159,
+  "overdue_ledger": 1,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 157,
-  "oldest_overdue_legacy_days": 225,
-  "due_total": 160,
+  "overdue_legacy": 158,
+  "oldest_overdue_legacy_days": 226,
+  "due_total": 162,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-18",
-  "at": "2026-12-18T00:26:27.388Z",
+  "date": "2026-12-19",
+  "at": "2026-12-19T00:17:49.515Z",
   "mode": "record",
-  "due": 160,
+  "due": 162,
   "processed": 3,
   "alerts": 0,
   "applied": 0
