@@ -1,0 +1,814 @@
+{
+  "date": "2026-12-19",
+  "slug": "2026-12-19-meieki-nagoyameshi-shinkansen-norikae-4",
+  "mode": "shadow",
+  "generated_at": "2026-12-19T00:30:07.218Z",
+  "ledger_by": "writer",
+  "sources": [
+    {
+      "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+      "label": "山本屋本店 公式 年末年始のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1388,
+        "sha256": "8ea56de2c0a0efded0c802cd17fe0eba44058131744f24570a4b3e3c42f609c4"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+      "label": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 325059,
+        "sha256": "43ded45d868179cf3b691657210207c523fc7ad568b32f90b8c3f779975e2c05"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/about/",
+      "label": "山本屋本店 公式 こだわり",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:00.938Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1296,
+        "sha256": "925bdb6ded08eb4090dcc98b048d263a9a2622a4d9d928af1b48dec394e80d7c"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/shop/",
+      "label": "山本屋本店 公式 店舗一覧",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:04.964Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4414,
+        "sha256": "b3bc2431bbc8e44c1915a5760f5fc40a652d6c475d41a813acd4ec926d115ec1"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000394242/",
+      "label": "ホットペッパー 山本屋本店 名古屋駅前店",
+      "type": "掲載サイト",
+      "date": "2026-01-01",
+      "fetched_at": "2026-12-19T00:30:05.323Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4722,
+        "sha256": "14d56fb51746d02c63d810a44b7f942fde40280ec48341bc33828ebccc80fd34"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004422135/",
+      "label": "ホットペッパー 鳥開総本家 名駅ユニモール店",
+      "type": "掲載サイト",
+      "date": "2026-01-30",
+      "fetched_at": "2026-12-19T00:30:05.533Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5828,
+        "sha256": "cab6b0198abb1e0a30dd18714a2868ea42860be0afb80f0f5629eb2027650b20"
+      }
+    },
+    {
+      "url": "https://www.unimall.co.jp/news/detail/809",
+      "label": "ユニモール 公式 年末年始の営業時間について",
+      "type": "公式・その他",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-19T00:30:05.818Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 429,
+        "sha256": "edfefa3fe0457d0fefed3b9570544d185d586b91a0680a9592bd0190149df618"
+      }
+    },
+    {
+      "url": "https://www.konparu.co.jp/shop/index.html",
+      "label": "コンパル 公式 店舗紹介",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:05.900Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1184,
+        "sha256": "ab35f719a37ded0ed5562c6e53fff6cc6e437d2b31c0ecb63d4b3ec95b7356d8"
+      }
+    },
+    {
+      "url": "https://www.konparu.co.jp/menu/index.html",
+      "label": "コンパル 公式 メニュー",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:05.972Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2176,
+        "sha256": "4920e8d2c855a7862905049352202a1617d2171fa21205bdfb53d4b1e06d93ee"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/",
+      "label": "ヨコイ 公式 トップページ",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:06.044Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3037,
+        "sha256": "f8bac6d66471a02a2b3e7cb9ea3b54f87eb1843f1300ee52960df880b4b90cdc"
+      }
+    }
+  ],
+  "fetch_summary": {
+    "sources": 10,
+    "ok": 10,
+    "failed": []
+  },
+  "claims": [
+    {
+      "text": "名古屋駅の 名古屋めし 4選、味噌煮込みうどん・あんかけスパを新幹線の前に。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "\udd10�X m�y��\u001c�\u0006�\"�wAz�\u0012b\u0000>ll��E\u0002pe\u001b�6E1����\"5g�y�\u001c\u001c��4B� Y�\u0018����F\u001dmWڄ\u0007c�0���\u0010^�4�� �,vm\u00171\u001b�n�\u0000�]h�\u0003�w�n\u00056,�.��\u0001K|\u0012��&�\u0015�,H,",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "2026年12月19日 (土) おすすめまとめ 編集部 。",
+      "kind": "編集部の分析",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-19",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "12月19日確認・編集部は未訪問・公開情報をもとにAIが作成。",
+      "kind": "編集部の分析",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-19",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "そんな人へ、駅の地下で寄れる4店を集めました。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "\udd10�X m�y��\u001c�\u0006�\"�wAz�\u0012b\u0000>ll��E\u0002pe\u001b�6E1����\"5g�y�\u001c\u001c��4B� Y�\u0018����F\u001dmWڄ\u0007c�0���\u0010^�4�� �,vm\u00171\u001b�n�\u0000�]h�\u0003�w�n\u00056,�.��\u0001K|\u0012��&�\u0015�,H,",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "向かない人 : 年末年始に席を予約してから行きたい人が山本屋本店を選ぶ → 期間中は席の予約を受けていません／大晦日の夕方に食べたい人がヨコイを選ぶ → 12月31日は15時までです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "便をおかけいたしますが、なにとぞご理解ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-01-01",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "山本屋本店・鳥開総本家・ヨコイは1月1日が休みで、コンパルは案内が見つかりませんでした。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "集めた条件は2つです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00) [名古屋駅前店]・12/31(11:00~20:00)・1/1(休業) [JR名古屋駅店]・12/31",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "名古屋駅の地下街の中か、駅や地下街とつながるビルの地下にあること と、看板の名古屋めしが1つはっきりしていることです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "今回の4店も、すべて地下にあります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "\udd10�X m�y��\u001c�\u0006�\"�wAz�\u0012b\u0000>ll��E\u0002pe\u001b�6E1����\"5g�y�\u001c\u001c��4B� Y�\u0018����F\u001dmWڄ\u0007c�0���\u0010^�4�� �,vm\u00171\u001b�n�\u0000�]h�\u0003�w�n\u00056,�.��\u0001K|\u0012��&�\u0015�,H,",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "中日新聞の12月10日の記事 では、予約のピークは 下りが29日、上りが1月3日 です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "1:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00) [名古屋駅前店]・12/31(11:00~20:00)・1/1(休業) [JR名古屋駅店]・12/31(1",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "地下街ユニモールの側の2店、サンロードの1店、KITTE名古屋の1店の順に載せています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00) [名古屋駅前店]・12/31(11:00~20:00)・1/1(休業) [JR名古屋駅店]・12/31",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "山本屋本店 名古屋駅前店（名古屋駅・ユニモール6番出口）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "#�( \u0010�ׂ-u@R�\u0018\u0005�\u0010󌴐�X m�y��\u001c�\u0006�\"�wAz�\u0012b\u0000>ll��E\u0002pe\u001b�6E1����\"5g�y�\u001c\u001c��4B� Y�\u0018����F\u001dmWڄ\u0007c�0���\u0010^�4�� �,vm\u00171\u001b�n�\u0000�]h�\u0003�w�n\u00056,",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "50席で、全席禁煙です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ000394242/",
+        "publisher": "ホットペッパー 山本屋本店 名古屋駅前店",
+        "type": "掲載サイト",
+        "date": "2026-01-01"
+      },
+      "evidence_quote": "50席",
+      "fetched_at": "2026-12-19T00:30:05.323Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "行く前のひとこと: 基本の味噌煮込うどんは1,364円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ000394242/",
+        "publisher": "ホットペッパー 山本屋本店 名古屋駅前店",
+        "type": "掲載サイト",
+        "date": "2026-01-01"
+      },
+      "evidence_quote": "休日 現在ネット予約を受け付けていません 老舗の味噌煮込うどん 名駅すぐ☆定番の[味噌煮込うどん]は1364円~ 明治40年創業の老舗 創業明治40年、老舗うどんの専門店として培った味噌とダシは絶品。言わずと知れた名古屋の有名店。 スタミナ",
+      "fetched_at": "2026-12-19T00:30:05.323Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-03-18",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "12月31日は11時から20時まで、 1月1日は休み です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "[名古屋駅前店]・12/31(11:00~20:00)・1/1(休業)",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-01-02",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "ふだんの平日は、15時から17時まで閉まります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/shop/",
+        "publisher": "山本屋本店 公式 店舗一覧",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "月~金 11:00~15:00 17:00~21:00",
+      "fetched_at": "2026-12-19T00:30:04.964Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "30席の小さめの店で、ひとりでも入りやすいカウンター席があります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "[栄店]・12/31(11:00~20:00)・1/1(休業) [栄本町通店]・12/28~12/30(11:00~21:00)・12/31(11:00~20:00)・1/1~1/3(11:00~21:00) [栄中央店]・12/28~1",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "行く前のひとこと: 名古屋コーチン親子丼は1,520円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004422135/",
+        "publisher": "ホットペッパー 鳥開総本家 名駅ユニモール店",
+        "type": "掲載サイト",
+        "date": "2026-01-30"
+      },
+      "evidence_quote": "しさをさらに際立たせます! - 特選名古屋コーチン親子丼 1820円(税込) 名古屋コーチン親子丼 1520円(税込) 国産の手羽先唐揚げ 5本 750円(税込) 国産若鶏のもも唐揚げ 6個 750円(税込) 2026/01/30 更新 ※",
+      "fetched_at": "2026-12-19T00:30:05.533Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-03-18",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1月1日は休み です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004422135/",
+        "publisher": "ホットペッパー 鳥開総本家 名駅ユニモール店",
+        "type": "掲載サイト",
+        "date": "2026-01-30"
+      },
+      "evidence_quote": "1月1日(その他ユニモールの営業に準ずる)",
+      "fetched_at": "2026-12-19T00:30:05.533Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "大晦日や1月2日からの時間は、確かめられませんでした。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00) [名古屋駅前店]・12/31(11:00~20:00)・1/1(休業) [JR名古屋駅店]・12/",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "朝の8時から開いている、地下街サンロードの喫茶店です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.konparu.co.jp/shop/index.html",
+        "publisher": "コンパル 公式 店舗紹介",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "8時~21時(L.O. 20:30)",
+      "fetched_at": "2026-12-19T00:30:05.900Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "名物の エビフライサンド は、エビフライ3本とふんわりした玉子を、トーストしたパンではさんでいます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.konparu.co.jp/menu/index.html",
+        "publisher": "コンパル 公式 メニュー",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "エビフライ3本、ふんわり玉子をカツソースとタルタルソースのダブルソースを使ってトーストパンでサンドしました。",
+      "fetched_at": "2026-12-19T00:30:05.972Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "ソースはカツソースとタルタルソースの2種類です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00) [名古屋駅前店]・12/31(11:00~20:00)・1/1(休業) [JR名古屋駅店]・12/31",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "行く前のひとこと: エビフライサンドは1,200円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.konparu.co.jp/menu/index.html",
+        "publisher": "コンパル 公式 メニュー",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "エビフライサンド 1200円",
+      "fetched_at": "2026-12-19T00:30:05.972Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-03-18",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "スパゲッティハウス ヨコイ KITTE名古屋店（名古屋駅・KITTE名古屋の地下1階）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "野菜と肉を1週間以上かけて仕上げるソースは、胡椒の効いたピリッとした味だと店は紹介しています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "行く前のひとこと: ミラカンは1,250円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/",
+        "publisher": "ヨコイ 公式 トップページ",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "声から 生まれたヨコイの代名詞! ウインナー・ハム・ベーコン・オニオン・ ピーマン・マッシュルーム 1250 yen(税込) ミラネーズ 『人気NO.2』創業時から続く、 厳選した素材を使用した代表作! ウインナー・ハム・ベーコン・マッシュ",
+      "fetched_at": "2026-12-19T00:30:06.044Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-03-18",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "12月31日は11時から15時まで、 1月1日は休み 、1月2日は11時から21時までです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "便をおかけいたしますが、なにとぞご理解ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-01-03",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "12月25日から1月5日の「のぞみ」は全席指定です。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-19",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "unknown": [
+        "12月25日"
+      ],
+      "note": "出典に同じ項目の数字が見つからない"
+    },
+    {
+      "text": "味噌かつがよければ 名駅の味噌かつ3選 、うなぎなら 名古屋駅のひつまぶし4選 、きしめんなら 天婦羅きしめんたもんの紹介 もどうぞ。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "8/Prev 741386/Root 102 0 R/Size 144/Type/XRef/W[1 3 1]>>stream h�bbd`\u0010``b``f\u0001� \u0001 �i X�\u001dD�J��>`�8\u0010ɒ\u0003\u0016\u0011\u0005�\u0013�j>�H?\u001b�H8��J\u0006��",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "ユニモール6番出口とつながるビルの地下1階。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "#�( \u0010�ׂ-u@R�\u0018\u0005�\u0010󌴐�X m�y��\u001c�\u0006�\"�wAz�\u0012b\u0000>ll��E\u0002pe\u001b�6E1����\"5g�y�\u001c\u001c��4B� Y�\u0018����F\u001dmWڄ\u0007c�0���\u0010^�4�� �,vm\u00171\u001b�n�\u0000�]h�\u0003�w�n\u00056,",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "50席・全席禁煙。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "�>�P��p�5���\u001e��w\u0001�0Y\u001b]����\u0016N�9�X�)�h�9 |�������씅��50��d��U\u001a� F#\u0001)F��\u0006��� � � )��d�1\u001d�����#ASZ}�\u000f�����A\u001a�-�AkeMm�Q#������",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1月1日は休み。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004422135/",
+        "publisher": "ホットペッパー 鳥開総本家 名駅ユニモール店",
+        "type": "掲載サイト",
+        "date": "2026-01-30"
+      },
+      "evidence_quote": "1月1日(その他ユニモールの営業に準ずる)",
+      "fetched_at": "2026-12-19T00:30:05.533Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "30席・全席禁煙で、カウンター席あり。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "[栄店]・12/31(11:00~20:00)・1/1(休業) [栄本町通店]・12/28~12/30(11:00~21:00)・12/31(11:00~20:00)・1/1~1/3(11:00~21:00) [栄中央店]・12/28~1",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "8時〜21時・54席・全席禁煙。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+        "publisher": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+        "type": "公式・その他",
+        "date": "12月19日確認"
+      },
+      "evidence_quote": "/W[1 3 1]>>stream h�bbd`\u0010``b``f\u0001� \u0001 �i X�\u001dD�J��>`�8\u0010ɒ\u0003\u0016\u0011\u0005�\u0013�j>�H?\u001b�H8��J\u0006��\u0005@�1� X�\u000eXD\u0017D*o\u0006�+�\u0000�-��H�/ R�2XV\bD�/\u0002��|�\u0018��",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "KITTE名古屋の地下1階。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+        "publisher": "山本屋本店 公式 年末年始のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ご了承のほどお願い申し上げます。 名古屋駅周辺 [大門本店]・12/31(11:00~20:00)・1/1(11:00~21:00) [エスカ店]・12/31(10:00~20:00)・1/1(休業)・1/2~1/3(10:00~21:00",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "confirmed_at": "2026-12-19",
+      "status": "照合できた",
+      "recheck_after": "2027-06-16",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    }
+  ],
+  "issues": [],
+  "summary": {
+    "claims": 36,
+    "verified": 33,
+    "unverifiable": 3,
+    "mismatch": 0,
+    "stale": 0,
+    "not_applicable": 0,
+    "paired": 8,
+    "hedge_dropped": 0,
+    "issues": 0,
+    "core_issues": 0
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "slug": "2026-12-19-meieki-nagoyameshi-shinkansen-norikae-4",
+  "recorded_at": "2026-12-19T00:30:27.698Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_fix",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "unverifiable",
+      "detail": "12月25日から1月5日の「のぞみ」は全席指定です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 36,
+        "verified": 33,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 8,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "94点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -4 / writability -2。4店を扱う直近のXの投稿は見つからず。年末年始は山本屋本店・ヨコイを公式で確認、鳥開総本家は1月1日休みのみ（ホットペッパー）、コンパルは案内なしと本文に明記。ユニモールの年末年始の時間は画像のため読めず。コンパルの価格は公式に税込の表記なし。写真は各店のホットペッパー代表写真で、中身の目視確認はしていない（画像の取得が許可されず）。ヨコイは掲載写真が客の投稿のため使っていない。",
+  "sources": [
+    {
+      "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+      "label": "山本屋本店 公式 年末年始のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2026-12-19T00:29:57.446Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1388,
+        "sha256": "8ea56de2c0a0efded0c802cd17fe0eba44058131744f24570a4b3e3c42f609c4"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+      "label": "山本屋本店 公式 名古屋駅前店のメニュー（2026年12月版）",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:29:57.775Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 325059,
+        "sha256": "43ded45d868179cf3b691657210207c523fc7ad568b32f90b8c3f779975e2c05"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/about/",
+      "label": "山本屋本店 公式 こだわり",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:00.938Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1296,
+        "sha256": "925bdb6ded08eb4090dcc98b048d263a9a2622a4d9d928af1b48dec394e80d7c"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/shop/",
+      "label": "山本屋本店 公式 店舗一覧",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:04.964Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4414,
+        "sha256": "b3bc2431bbc8e44c1915a5760f5fc40a652d6c475d41a813acd4ec926d115ec1"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000394242/",
+      "label": "ホットペッパー 山本屋本店 名古屋駅前店",
+      "type": "掲載サイト",
+      "date": "2026-01-01",
+      "fetched_at": "2026-12-19T00:30:05.323Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4722,
+        "sha256": "14d56fb51746d02c63d810a44b7f942fde40280ec48341bc33828ebccc80fd34"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004422135/",
+      "label": "ホットペッパー 鳥開総本家 名駅ユニモール店",
+      "type": "掲載サイト",
+      "date": "2026-01-30",
+      "fetched_at": "2026-12-19T00:30:05.533Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5828,
+        "sha256": "cab6b0198abb1e0a30dd18714a2868ea42860be0afb80f0f5629eb2027650b20"
+      }
+    },
+    {
+      "url": "https://www.unimall.co.jp/news/detail/809",
+      "label": "ユニモール 公式 年末年始の営業時間について",
+      "type": "公式・その他",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-19T00:30:05.818Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 429,
+        "sha256": "edfefa3fe0457d0fefed3b9570544d185d586b91a0680a9592bd0190149df618"
+      }
+    },
+    {
+      "url": "https://www.konparu.co.jp/shop/index.html",
+      "label": "コンパル 公式 店舗紹介",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:05.900Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1184,
+        "sha256": "ab35f719a37ded0ed5562c6e53fff6cc6e437d2b31c0ecb63d4b3ec95b7356d8"
+      }
+    },
+    {
+      "url": "https://www.konparu.co.jp/menu/index.html",
+      "label": "コンパル 公式 メニュー",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:05.972Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2176,
+        "sha256": "4920e8d2c855a7862905049352202a1617d2171fa21205bdfb53d4b1e06d93ee"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/",
+      "label": "ヨコイ 公式 トップページ",
+      "type": "公式・その他",
+      "date": "12月19日確認",
+      "fetched_at": "2026-12-19T00:30:06.044Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3037,
+        "sha256": "f8bac6d66471a02a2b3e7cb9ea3b54f87eb1843f1300ee52960df880b4b90cdc"
+      }
+    }
+  ],
+  "findings": []
+}

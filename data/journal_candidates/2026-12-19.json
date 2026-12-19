@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-19",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅の名古屋めし4選、味噌煮込みうどん・あんかけスパを新幹線の乗り換えに",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 94,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 7件 (比較,エリア,予約,価格帯,看板,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 144字 +4",
+          "title 38字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "gate_note": "94点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -4 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名駅の地下街で名古屋めしランチ、ユニモールとサンロードの3選",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 87,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 4件 (比較,価格帯,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 108字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "87点（自動公開ライン 100点）。主な不足: topicality -13 / search_intent -6 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "山本屋本店 名古屋駅前店の味噌煮込みうどん、寒い日のひとりの昼に",
+      "verdict": "HOLD",
+      "total": 72,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 29日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (価格帯,席,予約,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 123字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "スパゲッティハウス ヨコイ KITTE名古屋店（名古屋駅）あんかけスパを新幹線の前に",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 4,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 15日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 3件 (価格帯,看板,気軽) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 119字 +4",
+          "title 42字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "コンパル サンロード店（名古屋駅）エビフライサンドの朝ごはんをひとりで",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1906日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (席,シーン,雰囲気,名物,気軽) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 114字 +4",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語がリードのみ「モーニング」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W51",
+    "slot": 5,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "94点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -4 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅の名古屋めし4選、味噌煮込みうどん・あんかけスパを新幹線の乗り換えに",
+      "lead_draft": "帰省の乗り換えで名古屋駅に降りたら、短い時間でも名古屋めしを食べたい。そんな人へ、駅の地下街か駅そばのビルの地下にある4店を集めました。味噌煮込みうどん、親子丼、エビフライサンド、あんかけスパと、食べるものはどれも違います。年末年始に開いている時間も、公式で確かめられた分を書いています。",
+      "angle": "新幹線の乗り換えで寄れる名古屋めしを、看板の料理・1人の価格帯・席の数・予約の可否・年末年始の営業で比較し、名古屋駅エリアの地下でランチや朝に使い分けられるよう紹介する",
+      "main_store": {
+        "name": "山本屋本店 名古屋駅前店",
+        "id": "J000394242",
+        "area": "名古屋駅",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "中日新聞 年末年始の新幹線予約状況",
+          "url": "https://www.chunichi.co.jp/article/1351740",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "ヨコイ公式 年末年始 営業時間のお知らせ",
+          "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "山本屋本店公式 年末年始のお知らせ",
+          "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "ユニモール公式 年末年始の営業時間について",
+          "url": "https://www.unimall.co.jp/news/detail/809",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "コンパル公式 店舗紹介",
+          "url": "https://www.konparu.co.jp/shop/index.html"
+        },
+        {
+          "label": "ホットペッパー 鳥開総本家 名駅ユニモール店",
+          "url": "https://www.hotpepper.jp/strJ004422135/",
+          "date": "2026-01-30"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名駅の地下街で名古屋めしランチ、ユニモールとサンロードの3選",
+      "lead_draft": "寒い日に外を長く歩かず、名駅の地下街で名古屋めしの昼ごはんを食べたい人へ。ユニモールの親子丼、サンロードのエビフライサンド、ユニモールの出口のそばの味噌煮込みうどんを紹介します。どれも看板の料理がはっきりした店です。",
+      "angle": "名駅の地下街で食べるランチを看板の料理と価格帯、席の数で比較する",
+      "main_store": {
+        "name": "コンパル サンロード店",
+        "id": "J001281517",
+        "area": "名古屋駅",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "コンパル公式 店舗紹介",
+          "url": "https://www.konparu.co.jp/shop/index.html"
+        },
+        {
+          "label": "ユニモール公式 お知らせ",
+          "url": "https://www.unimall.co.jp/news/detail/809",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "山本屋本店公式 年末年始のお知らせ",
+          "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "today_one",
+      "title_draft": "スパゲッティハウス ヨコイ KITTE名古屋店（名古屋駅）あんかけスパを新幹線の前に",
+      "lead_draft": "名古屋めしのあんかけスパを、名古屋駅で新幹線の前に食べたい人へ。KITTE名古屋の地下1階にあるヨコイを紹介します。胡椒の効いたソースが特徴で、一番人気はウインナーと野菜がのるミラカンです。大晦日と1月2日の時間も公式で案内が出ています。",
+      "angle": "あんかけスパの看板メニューと価格帯、年末年始に気軽に寄れる時間を紹介する",
+      "main_store": {
+        "name": "スパゲッティハウス ヨコイ KITTE名古屋店",
+        "id": "Ed7a868a65b",
+        "area": "名古屋駅",
+        "genre": "あんかけスパゲッティ"
+      },
+      "sources": [
+        {
+          "label": "ヨコイ公式 トップ",
+          "url": "https://yokoi-anspa.jp/"
+        },
+        {
+          "label": "ヨコイ公式 KITTE名古屋店",
+          "url": "https://yokoi-anspa.jp/restaurant/kittenagoya/"
+        },
+        {
+          "label": "ヨコイ公式 年末年始のお知らせ",
+          "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "コンパル サンロード店（名古屋駅）エビフライサンドの朝ごはんをひとりで",
+      "lead_draft": "朝の8時から開いている、名古屋駅の地下街サンロードの喫茶店です。名物はエビフライが3本入るエビフライサンド。アイスコーヒーは、熱いコーヒーを自分で氷のグラスに注いで作ります。ひとりの朝や、電車の前のひと休みに合う店を紹介します。",
+      "angle": "喫茶店の名物サンドと店の雰囲気、席の数、ひとりで気軽に使えるシーンを紹介する",
+      "main_store": {
+        "name": "コンパル サンロード店",
+        "id": "J001281517",
+        "area": "名古屋駅",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "コンパル公式 トップ",
+          "url": "https://www.konparu.co.jp/"
+        },
+        {
+          "label": "コンパル公式 メニュー",
+          "url": "https://www.konparu.co.jp/menu/index.html"
+        },
+        {
+          "label": "ホットペッパー コンパル サンロード店",
+          "url": "https://www.hotpepper.jp/strJ001281517/",
+          "date": "2021-09-30"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "today_one",
+      "title_draft": "山本屋本店 名古屋駅前店の味噌煮込みうどん、寒い日のひとりの昼に",
+      "lead_draft": "寒い日に、名古屋駅の近くで熱い味噌煮込みうどんを食べたい人へ。ユニモールの6番出口を上がって目の前のビルの地下にある、山本屋本店 名古屋駅前店を紹介します。麺は独特の歯応えが特徴で、頼めば柔らかくもしてもらえます。大晦日の時間も公式に出ています。",
+      "angle": "味噌煮込みうどんの看板と価格帯、席の数、平日ランチの特徴、予約の可否を紹介する",
+      "main_store": {
+        "name": "山本屋本店 名古屋駅前店",
+        "id": "J000394242",
+        "area": "名古屋駅",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "山本屋本店公式 店舗一覧",
+          "url": "https://yamamotoyahonten.co.jp/shop/"
+        },
+        {
+          "label": "山本屋本店公式 年末年始のお知らせ",
+          "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "ホットペッパー 山本屋本店 名古屋駅前店",
+          "url": "https://www.hotpepper.jp/strJ000394242/",
+          "date": "2026-01-01"
+        }
+      ]
+    }
+  ]
+}
