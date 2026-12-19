@@ -146,21 +146,21 @@
    "next_due": "2027-02-17"
   },
   "journal/2026-10-08-sakae-mitsukoshi-miyakishimen-ihyoe.html": {
-   "last_checked": "2026-11-20",
-   "last_checked_at": "2026-11-20T02:14:54.541Z",
+   "last_checked": "2026-12-20",
+   "last_checked_at": "2026-12-19T23:52:46.531Z",
    "outcome": "ok",
    "reason": "pre_open",
    "basis": "machine",
-   "facts": 26,
-   "verified": 26,
-   "unverifiable": 0,
+   "facts": 24,
+   "verified": 23,
+   "unverifiable": 1,
    "mismatch": 0,
    "sources": {
     "ok": 5,
     "total": 5
    },
    "findings": [],
-   "next_due": "2026-12-20"
+   "next_due": "2027-03-19"
   },
   "journal/2026-11-09-sakae-mitsukoshi-sushi-no-midori-alain-ducasse.html": {
    "last_checked": "2026-11-21",
@@ -313,8 +313,8 @@
    "next_due": "2026-12-22"
   },
   "features/gw-2026.html": {
-   "last_checked": "2026-12-06",
-   "last_checked_at": "2026-12-06T02:17:35.491Z",
+   "last_checked": "2026-12-20",
+   "last_checked_at": "2026-12-19T23:52:46.531Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -363,7 +363,7 @@
      "reported_at": "2026-12-06"
     }
    ],
-   "next_due": "2026-12-20"
+   "next_due": "2027-01-03"
   },
   "journal/2026-07-17-nagoya-kakigori-shime.html": {
    "last_checked": "2026-12-07",
@@ -1550,23 +1550,40 @@
    },
    "findings": [],
    "next_due": "2027-03-18"
+  },
+  "journal/2026-11-18-nagoya-bonenkai-cancel-fee-izakaya-4.html": {
+   "last_checked": "2026-12-20",
+   "last_checked_at": "2026-12-19T23:52:46.531Z",
+   "outcome": "ok",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 43,
+   "verified": 43,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 7,
+    "total": 8
+   },
+   "findings": [],
+   "next_due": "2027-01-19"
   }
  },
  "summary": {
-  "overdue": 159,
-  "overdue_ledger": 1,
+  "overdue": 161,
+  "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 158,
-  "oldest_overdue_legacy_days": 226,
-  "due_total": 162,
+  "overdue_legacy": 161,
+  "oldest_overdue_legacy_days": 227,
+  "due_total": 164,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-19",
-  "at": "2026-12-19T00:17:49.515Z",
+  "date": "2026-12-20",
+  "at": "2026-12-19T23:52:46.531Z",
   "mode": "record",
-  "due": 162,
+  "due": 164,
   "processed": 3,
   "alerts": 0,
   "applied": 0
