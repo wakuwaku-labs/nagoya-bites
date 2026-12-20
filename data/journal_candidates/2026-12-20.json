@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-20",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c4",
+      "title_draft": "栄のクリスマスディナー4選、デートの席と予約の締め切り｜アルコバ・ガウーショほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 89,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "デート",
+          "feature": "features/date.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 3日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 6件 (比較,エリア,予約,シーン,価格帯,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 128字 +4",
+          "title 40字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「デート」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "89点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "ガウーショ 栄錦店（栄）クリスマスにステーキ、デートの席は4つの時間から",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 87,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "デート",
+          "feature": "features/date.html"
+        },
+        {
+          "kw": "ステーキ",
+          "feature": "features/nagoya-steak.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 3日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 4件 (コース,席,予約,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 114字 +4",
+          "title 36字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「デート」+4",
+          "タイトルにジャンル語「ステーキ」+2"
+        ]
+      },
+      "gate_note": "87点（自動公開ライン 100点）。主な不足: topicality -17 / brand_fit -4 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "Arcoba アルコバ（栄・久屋大通）クリスマスのデートに薪焼きと個室",
+      "verdict": "HOLD",
+      "total": 74,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 19日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 4件 (価格帯,席,予約,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 118字 +4",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「個室」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c1",
+      "title_draft": "栄のクリスマスディナー、デートの席と予約の確かめ方｜アルコバ・ガウーショ・ロワールほか",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "デート",
+          "feature": "features/date.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 3日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 122字 +4",
+          "title 43字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「デート」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "Rob dining Vearth 栄店（栄）クリスマスのデートに飲み放題つきのコース",
+      "verdict": "HOLD",
+      "total": 67,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "デート",
+          "feature": "features/date.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 25日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 3件 (コース,席,予約) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 111字 +4",
+          "title 43字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「デート」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c4",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W51",
+    "slot": 6,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "89点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "industry_insider",
+      "title_draft": "栄のクリスマスディナー、デートの席と予約の確かめ方｜アルコバ・ガウーショ・ロワールほか",
+      "lead_draft": "栄でクリスマスディナーの店を探している人へ。12月24日と25日は、いつもと席の使い方や予約の決まりが変わる店があります。何時まで座れるか、席を選べるか、予約はいつまでか。栄の4店が出している案内を例に、予約の前に確かめたいことをまとめました。",
+      "angle": "クリスマスの2日間だけ変わる席の時間と予約の締め切り、コースの価格を栄の4店の案内で比べ、予約の前に何を確かめるかを読者の手順にする",
+      "main_store": {
+        "name": "Arcoba アルコバ",
+        "id": "J001268799",
+        "area": "栄",
+        "genre": "イタリアン"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー ガウーショ 栄錦店 クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ004004548/course_cnod17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "名古屋東急ホテル 公式 クリスマス2026",
+          "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159136/index.html",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー Arcoba クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ001268799/course_cnod30/",
+          "date": "2026-11-15"
+        },
+        {
+          "label": "ホットペッパー Rob dining Vearth 栄店 クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ004470290/course_cnod01/",
+          "date": "2026-11-25"
+        },
+        {
+          "label": "ベストカレンダー 名古屋クリスマスマーケット2026",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "Arcoba アルコバ（栄・久屋大通）クリスマスのデートに薪焼きと個室",
+      "lead_draft": "久屋大通公園の中にある一軒家の店、Arcobaを紹介します。看板は、薪の火で焼く国産牛です。クリスマスの2日間は1時間45分の入れ替え制で、個室を約束するコースもあります。予約の締め切りが早いので、先に知っておきたいことをまとめました。",
+      "angle": "薪焼きの看板と個室の席、クリスマスの予約の締め切りと価格帯を紹介する",
+      "main_store": {
+        "name": "Arcoba アルコバ",
+        "id": "J001268799",
+        "area": "栄",
+        "genre": "イタリアン"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー Arcoba",
+          "url": "https://www.hotpepper.jp/strJ001268799/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "ホットペッパー Arcoba 個室のコース",
+          "url": "https://www.hotpepper.jp/strJ001268799/course_cnod12/",
+          "date": "2026-11-15"
+        },
+        {
+          "label": "ベストカレンダー 名古屋クリスマスマーケット2026",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "today_one",
+      "title_draft": "ガウーショ 栄錦店（栄）クリスマスにステーキ、デートの席は4つの時間から",
+      "lead_draft": "栄駅から歩いて1分ほどのステーキの店、ガウーショ 栄錦店を紹介します。看板はTボーンステーキ。12月23日から26日は、開始の時間が4つに分かれたクリスマスのコースがあります。行く前に知っておきたい席と予約のことをまとめました。",
+      "angle": "ステーキの看板と席、クリスマスのコースの価格と予約の時間を紹介する",
+      "main_store": {
+        "name": "Gaucho ガウーショ 栄錦店",
+        "id": "J004004548",
+        "area": "栄",
+        "genre": "ステーキ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー ガウーショ 栄錦店",
+          "url": "https://www.hotpepper.jp/strJ004004548/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "ホットペッパー ガウーショ クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ004004548/course_cnod17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ベストカレンダー 名古屋クリスマスマーケット2026",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "weekly_digest",
+      "title_draft": "栄のクリスマスディナー4選、デートの席と予約の締め切り｜アルコバ・ガウーショほか",
+      "lead_draft": "栄でクリスマスディナーの店をこれから決める人へ。12月24日と25日にコースがある4店を集めました。薪で焼く牛肉、ステーキ、飲み放題つきの洋食、ホテルのフレンチと、食べるものはどれも違います。何時まで座れるか、予約はいつまでかも、店の案内から書いています。",
+      "angle": "栄のエリアでクリスマスのデートというシーンをそろえ、看板の料理と価格帯、席の時間と予約の締め切りで4店を比較する",
+      "main_store": {
+        "name": "Gaucho ガウーショ 栄錦店",
+        "id": "J004004548",
+        "area": "栄",
+        "genre": "ステーキ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー ガウーショ 栄錦店 クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ004004548/course_cnod17/",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ホットペッパー Arcoba クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ001268799/course_cnod30/",
+          "date": "2026-11-15"
+        },
+        {
+          "label": "ホットペッパー Rob dining Vearth 栄店 クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ004470290/course_cnod01/",
+          "date": "2026-11-25"
+        },
+        {
+          "label": "ベストカレンダー 名古屋クリスマスマーケット2026",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "名古屋東急ホテル 公式 クリスマス2026",
+          "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159136/index.html",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "ホットペッパー ロワール",
+          "url": "https://www.hotpepper.jp/strJ003916519/"
+        },
+        {
+          "label": "ホットペッパー Rob dining Vearth 栄店",
+          "url": "https://www.hotpepper.jp/strJ004470290/",
+          "date": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "today_one",
+      "title_draft": "Rob dining Vearth 栄店（栄）クリスマスのデートに飲み放題つきのコース",
+      "lead_draft": "栄駅から歩いて1分の洋食の店、Rob dining Vearthを紹介します。12月24日と25日は、骨付きチキンやビーフシチューが入る10組限定のコースがあります。たばこの扱いと、予約のしかたを先に知っておくと安心です。",
+      "angle": "飲み放題つきコースの価格と席、予約のしかたを紹介する",
+      "main_store": {
+        "name": "Rob dining Vearth ロブダイニング バース 栄店",
+        "id": "J004470290",
+        "area": "栄",
+        "genre": "洋食"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー Rob dining Vearth 栄店",
+          "url": "https://www.hotpepper.jp/strJ004470290/",
+          "date": "2026-10-09"
+        },
+        {
+          "label": "ホットペッパー Rob dining クリスマスコース",
+          "url": "https://www.hotpepper.jp/strJ004470290/course_cnod01/",
+          "date": "2026-11-25"
+        },
+        {
+          "label": "ベストカレンダー 名古屋クリスマスマーケット2026",
+          "url": "https://bestcalendar.jp/press/166030",
+          "date": "2026-11-13"
+        }
+      ]
+    }
+  ]
+}

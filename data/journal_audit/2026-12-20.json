@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-20",
+  "slug": "2026-12-20-sakae-christmas-dinner-date-4",
+  "recorded_at": "2026-12-20T00:49:18.326Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_publish",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 44,
+        "verified": 42,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 6,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "89点（自動公開ライン 100点）。主な不足: topicality -13 / brand_fit -4 / writability -2。日曜の店選びのコツの枠の題材（クリスマスの店選び）を、栄の4店を席・予約・予算で比べる比較型（weekly_digest）で書いた。コツ型の候補は独自性の語が業界語だけのため69点で、語は足さず、比較型の候補に実際に使った出典（12/17更新のコースなど4件）を書き足して74点から89点になった。X・Instagramの話題の投稿は見つからず0件。本文の事実23件は出典の文字と機械で照合済み。写真3枚は目視済み（ヒーローはアルコバのホットペッパー掲載の料理写真で、代表写真とは別の画像のため帰属の機械照合は警告）。Rob diningの飲み放題の時間は掲載の中で90分と120分が食い違い、ロワールの締め切りと取り消しの決まりは見つからないため、本文に店への確認を明記。",
+  "sources": [
+    {
+      "url": "https://www.hotpepper.jp/strJ001268799/",
+      "label": "ホットペッパー Arcoba アルコバ",
+      "type": "掲載サイト",
+      "date": "2026-12-01",
+      "fetched_at": "2026-12-20T00:48:58.490Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8858,
+        "sha256": "1c978a355c564b1452eb7445ef29e4c6dc4c3edd813b9ff9c0b09613bb5520df"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001268799/course_cnod30/",
+      "label": "ホットペッパー Arcoba クリスマスのコース",
+      "type": "掲載サイト",
+      "date": "2026-11-15",
+      "fetched_at": "2026-12-20T00:48:58.775Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4769,
+        "sha256": "1c1758d9b8c37d432e1767ea143bbd626dd01501d336da0e48d61da3acd47ccb"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001268799/course_cnod12/",
+      "label": "ホットペッパー Arcoba クリスマスの個室のコース",
+      "type": "掲載サイト",
+      "date": "2026-11-15",
+      "fetched_at": "2026-12-20T00:48:59.146Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3904,
+        "sha256": "bcd018f67a53431fcb350b9064dbebcf139cc98b0349987379bcfdc625da8fa8"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004004548/",
+      "label": "ホットペッパー ガウーショ 栄錦店",
+      "type": "掲載サイト",
+      "date": "2026-12-04",
+      "fetched_at": "2026-12-20T00:48:59.410Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7270,
+        "sha256": "8221b1fe89431dd46842eb219df98ebb4f4537e40bbbc15291a154a73089da6b"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004004548/course/",
+      "label": "ホットペッパー ガウーショ 栄錦店 コース一覧",
+      "type": "掲載サイト",
+      "date": "12月20日確認",
+      "fetched_at": "2026-12-20T00:48:59.798Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5152,
+        "sha256": "502707a42ec8d0f8d81eb49b2e7313b3435dcb8e9a093089eb54c8121305e184"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004004548/course_cnod17/",
+      "label": "ホットペッパー ガウーショ 栄錦店 クリスマスコース",
+      "type": "掲載サイト",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-20T00:49:00.208Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5219,
+        "sha256": "c9b8c252b746a860abf7a7efaacdf1fdf001d7328ecbb58e217fb57bb545a5c3"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004470290/",
+      "label": "ホットペッパー Rob dining Vearth 栄店",
+      "type": "掲載サイト",
+      "date": "2026-10-09",
+      "fetched_at": "2026-12-20T00:49:00.515Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8205,
+        "sha256": "533d67c8d34114c5ec7c3151fb5781be3661eddf214a55f680a4814c136a0458"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004470290/course_cnod01/",
+      "label": "ホットペッパー Rob dining Vearth 栄店 クリスマスコース",
+      "type": "掲載サイト",
+      "date": "2026-11-25",
+      "fetched_at": "2026-12-20T00:49:00.736Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3619,
+        "sha256": "82b220c7a7e0cc825265f19c62f10eed34c2dbc65c103ea1d1ef1520aa9e4661"
+      }
+    },
+    {
+      "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159136/index.html",
+      "label": "名古屋東急ホテル 公式 クリスマス2026",
+      "type": "公式・その他",
+      "date": "2026-11-30",
+      "fetched_at": "2026-12-20T00:49:01.014Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3845,
+        "sha256": "769cf843940f685697be62b9bde46ce9cfbda53fb1db701b4386cfc20290676f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ003916519/",
+      "label": "ホットペッパー レストラン ロワール",
+      "type": "掲載サイト",
+      "date": "12月20日確認",
+      "fetched_at": "2026-12-20T00:49:01.194Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7856,
+        "sha256": "33f18adcc2ef9fc4dd8ebb1b8140bd4bb0a52ba50280b3521c954019abc1bbfa"
+      }
+    }
+  ],
+  "findings": []
+}
