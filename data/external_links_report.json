@@ -1,9 +1,9 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62360,
- "unique": 23161,
+ "links": 62273,
+ "unique": 23123,
  "kinds": {
-  "fetch": 8553,
+  "fetch": 8515,
   "manual": 7885,
   "search": 6690,
   "x-post": 33
@@ -282,7 +282,7 @@
    ]
   },
   "hotpepper:3": {
-   "at": "2026-12-20T10:43:47.133Z",
+   "at": "2026-12-20T11:43:31.901Z",
    "checked": 700,
    "ok": 685,
    "notOk": [
@@ -736,14 +736,44 @@
    ]
   },
   "other:3": {
-   "at": "2026-12-20T10:59:56.543Z",
-   "checked": 7,
-   "ok": 6,
+   "at": "2026-12-20T11:21:44.865Z",
+   "checked": 104,
+   "ok": 97,
    "notOk": [
     {
      "url": "https://cookbiz.jp/soken/career/how-about-owner-chef/",
      "verdict": "error",
      "reason": "http-503"
+    },
+    {
+     "url": "https://hitosara.com/0031414927/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/chikusan/mikawaushi.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/eisei/keikaikikan.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.yamamotoyahonten.co.jp/shop/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://yamamotoyahonten.co.jp/shop/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
     }
    ]
   },
