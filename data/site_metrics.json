@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T06:20:57.754Z",
+  "generatedAt": "2026-12-20T07:08:37.149Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3676,
-    "pageViews": 5288,
-    "sessions": 4115,
-    "avgSessionDuration": 132.4,
-    "bounceRate": 0.279,
-    "pagesPerSession": 1.29
+    "activeUsers": 3684,
+    "pageViews": 5298,
+    "sessions": 4131,
+    "avgSessionDuration": 132.1,
+    "bounceRate": 0.278,
+    "pagesPerSession": 1.28
   },
   "dailyReference": {
     "date": "2026-12-18",
@@ -299,8 +299,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3630,
-      "direct": 281,
+      "organic": 3638,
+      "direct": 282,
       "social": 34,
       "ai_assistant": 148,
       "referral": 37,
@@ -321,22 +321,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1692
+      "sessions": 1696
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1065
+      "sessions": 1067
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 842
+      "sessions": 844
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 251
+      "sessions": 252
     },
     {
       "source": "chatgpt.com",
@@ -472,13 +472,13 @@
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 362,
-      "sessions": 353
+      "pageViews": 368,
+      "sessions": 359
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 121,
-      "sessions": 117
+      "pageViews": 122,
+      "sessions": 118
     },
     {
       "path": "/features/nagoya-tebasaki.html",
@@ -493,7 +493,7 @@
   ],
   "cta": {
     "outboundClicks": 419,
-    "ctaClickRate": 10.2,
+    "ctaClickRate": 10.1,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
@@ -1437,7 +1437,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3676,
+    "value": 3684,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
