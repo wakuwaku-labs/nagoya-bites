@@ -1,16 +1,16 @@
 {
  "_README": "S7-1 信頼の指標（scripts/trust_metrics.js が毎日作る。週のレポート GAS が読む）。設定は data/trust_metrics_policy.json。history は7日ごとの記録（悪化の見張りが前の週と比べるのに使う）。",
- "date": "2026-12-19",
- "generated_at": "2026-12-19T00:54:01.823Z",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T00:00:47.749Z",
  "policy_version": 1,
  "indicators": {
   "evidence_rate": {
-   "value": 0.7933,
-   "numerator": 2111,
-   "denominator": 2661,
+   "value": 0.7925,
+   "numerator": 2104,
+   "denominator": 2655,
    "measured_articles": 96,
    "public_articles": 299,
-   "article_mean": 0.6981,
+   "article_mean": 0.6977,
    "mismatch_facts": 11,
    "facts_per_article": 27.7,
    "note": "台帳のある記事だけ。台帳の無い記事は数えていない（measured_articles が数えた本数）"
@@ -24,16 +24,16 @@
    "recent": {
     "days": 30,
     "numerator": 0,
-    "denominator": 32,
+    "denominator": 31,
     "value": 0
    },
    "note": "「確認できなかったこと」の札または見出しがある記事。全項目を確認できた記事も「なし」になる（計画 1-7 の数え方のまま）"
   },
   "misinformation_rate": {
-   "value": 0.0109,
+   "value": 0.011,
    "numerator": 1,
-   "denominator": 92,
-   "measured_articles": 92,
+   "denominator": 91,
+   "measured_articles": 91,
    "public_articles": 219,
    "window_days": 90,
    "events_in_window": 1,
@@ -67,7 +67,7 @@
   "articles": 299,
   "total": 9706,
   "per_article_avg": 32.5,
-  "ledger_facts": 2661,
+  "ledger_facts": 2655,
   "ledger_articles": 96,
   "note": "数字・日付・価格を含む文の数（記事の本文から機械で取り出す。台帳の事実の文とは別の数え方で、記事ごとの増減を見る）"
  },
@@ -80,21 +80,21 @@
  },
  "recheck": {
   "last_run": {
-   "date": "2026-12-19",
-   "at": "2026-12-19T00:17:49.515Z",
+   "date": "2026-12-20",
+   "at": "2026-12-19T23:52:46.531Z",
    "mode": "record",
-   "due": 162,
+   "due": 164,
    "processed": 3,
    "alerts": 0,
    "applied": 0
   },
   "summary": {
-   "overdue": 159,
-   "overdue_ledger": 1,
+   "overdue": 161,
+   "overdue_ledger": 0,
    "oldest_overdue_ledger_days": 0,
-   "overdue_legacy": 158,
-   "oldest_overdue_legacy_days": 226,
-   "due_total": 162,
+   "overdue_legacy": 161,
+   "oldest_overdue_legacy_days": 227,
+   "due_total": 164,
    "no_base_date": 3,
    "pending_findings": 0
   }
