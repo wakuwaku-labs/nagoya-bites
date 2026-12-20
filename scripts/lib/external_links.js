@@ -21,6 +21,7 @@
  */
 
 const fs = require('fs');
+const { Resolver } = require('dns').promises;
 const { extractHrefs, classifyHref } = require('./internal_links');
 
 const USER_AGENT = 'Mozilla/5.0 (compatible; linkcheck/1.0)';
@@ -168,14 +169,26 @@ async function fetchOne(url, { timeoutMs = 25000, maxBytes = 300000, fetchImpl =
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/** こちらの回線がつながっているか。どれか1つの有名なドメインが引ければ、つながっている */
+async function isOnline() {
+  for (const name of ['nagoya-bites.com', 'www.google.com', 'github.com']) {
+    const resolver = new Resolver({ timeout: 4000, tries: 1 });
+    try { await resolver.resolve4(name); return true; } catch (e) { /* 次を試す */ }
+  }
+  return false;
+}
+
 /**
  * 複数の URL を開く。同じサイトへは1件ずつ・間を空けて、別々のサイトは同時に開く。
  * 同じサイトから refused が stopAfterRefused 回続いたら、そのサイトの残りはその回はやめる（回避しない）。
  * broken は recheckDelayMs 空けてもう1回開き、2回とも broken のときだけ broken にする。
+ * ドメインが無い・通信の失敗は、こちらの回線が切れているせいかもしれない（2026-12-20、Mac のスリープ中に生きている 60件が
+ * 「ドメイン無し」に見えた）。回線が戻るのを offlineWaits 回まで待ってから開き直し、戻らなければ error offline にする。
  * ページが 404 でも、そのサイトのトップが「メンテナンス中」なら切れと言わない（2026-12-20 のキハチ。全ページが 404 だった）。
  */
 async function checkAll(urls, {
   hostDelayMs = 1500, parallelHosts = 12, stopAfterRefused = 5, recheckDelayMs = 20000, fetcher = fetchOne, onResult = null,
+  online = isOnline, offlineWaits = 20, offlineWaitMs = 30000,
 } = {}) {
   const byHost = new Map();
   for (const u of urls) {
@@ -184,6 +197,14 @@ async function checkAll(urls, {
     byHost.get(h).push(u);
   }
   const results = new Map();
+  async function waitOnline() {
+    for (let i = 0; ; i++) {
+      if (await online()) return true;
+      if (i >= offlineWaits) return false;
+      await sleep(offlineWaitMs);
+    }
+  }
+  const OFFLINE = { verdict: 'error', reason: 'offline' };
   const queue = [...byHost.values()].sort((a, b) => b.length - a.length);
   async function runHost(list) {
     let refused = 0;
@@ -195,16 +216,20 @@ async function checkAll(urls, {
       let v = judge(url, r);
       if (v.verdict === 'broken' && v.reason !== 'invalid-url') {
         await sleep(recheckDelayMs);
-        const r2 = await fetcher(url);
-        const v2 = judge(url, r2);
+        const back = v.reason !== 'domain-gone' || await waitOnline();
+        const r2 = back ? await fetcher(url) : {};
+        let v2 = back ? judge(url, r2) : OFFLINE;
+        if (v2.reason === 'domain-gone' && !(await online())) v2 = OFFLINE;
         if (v2.verdict !== 'broken') { r = r2; v = v2; } else if (/^http-/.test(v.reason) && kindOf(url) !== 'x-post') {
           if (siteDown === null) { await sleep(hostDelayMs); siteDown = !!(await fetcher(new URL('/', url).href)).maintenance; }
           if (siteDown) v = { verdict: 'error', reason: 'site-maintenance' };
         }
       } else if (v.verdict === 'error') {
         await sleep(Math.min(recheckDelayMs, 5000));
-        r = await fetcher(url);
-        v = judge(url, r);
+        const back = r.status || await waitOnline(); // 相手から返事があった（5xx）なら、回線はつながっている
+        r = back ? await fetcher(url) : {};
+        v = back ? judge(url, r) : OFFLINE;
+        if (v.reason === 'domain-gone') v = { verdict: 'error', reason: (await online()) ? 'domain-gone-once' : 'offline' };
       }
       const out = { url, ...v, status: r.status || null, finalUrl: r.finalUrl || null, title: r.title || '', checkedAt: new Date().toISOString() };
       results.set(url, out);

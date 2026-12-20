@@ -78,6 +78,23 @@ test('checkAll: 404 でもサイト全体がメンテナンス中なら切れと
   assert.equal(calls['https://m.example/'], 1);
 });
 
+test('checkAll: こちらの回線が切れている間は「ドメインが無い」と言わない。戻ったら開き直す', async () => {
+  const opt = { hostDelayMs: 0, recheckDelayMs: 0, offlineWaitMs: 0, offlineWaits: 3 };
+  const gone = async () => ({ errorCode: 'ENOTFOUND' });
+  const u = 'https://a.example/x';
+  assert.equal((await L.checkAll([u], { ...opt, fetcher: gone, online: async () => true })).get(u).reason, 'domain-gone');
+  assert.deepEqual([(await L.checkAll([u], { ...opt, fetcher: gone, online: async () => false })).get(u)].map((x) => [x.verdict, x.reason]), [['error', 'offline']]);
+  for (const code of ['ENOTFOUND', 'ECONNRESET']) {
+    let up = 0;
+    const r = await L.checkAll([u], { ...opt, online: async () => ++up > 2, fetcher: async () => (up > 2 ? { status: 200, finalUrl: u } : { errorCode: code }) });
+    assert.equal(r.get(u).verdict, 'ok', code);
+  }
+  // 途中で切れた（1回目は時間切れ、2回目はドメインが引けない）時も切れとは言わない
+  let n = 0;
+  const r = await L.checkAll([u], { ...opt, online: async () => true, fetcher: async () => ({ errorCode: n++ ? 'ENOTFOUND' : 'timeout' }) });
+  assert.equal(r.get(u).verdict, 'error');
+});
+
 test('readBody・judge: 中身の無いページから別のサイトへ飛ばす物は要確認。同じサイトの中の引っ越しと普通の記事は問題なし', () => {
   const u = 'https://a.example.co.jp/time/';
   const jump = L.readBody('<html><script>window.location.href="https://ads.example.site/x"</script></html>');
