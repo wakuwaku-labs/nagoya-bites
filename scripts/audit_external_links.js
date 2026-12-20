@@ -270,7 +270,7 @@ function summarize(report, links, isDead = (u) => D.isDeadUrl(u)) {
 }
 
 /**
- * 人に知らせること。検査が止まっている（1周は7日。14日より古い組がある）か、自動で外せずに残っている切れだけ。
+ * 人に知らせること。検査が止まっている（1周は7日。14日より古い組がある）・自動で外せずに残っている切れ・行き先が変わった疑いだけ。
  * 店のページ・トップは次の build.yml で消えるので、確定から3日たっても残っているときだけ知らせる。
  */
 function healthProblems(report, sum, left, ledger, now = new Date()) {
@@ -288,6 +288,10 @@ function healthProblems(report, sum, left, ledger, now = new Date()) {
     const since = e && (e.confirmedAt || e.lastChecked);
     if (since && now - Date.parse(since) > LEFT_DAYS * 86400000) problems.push(`切れたリンクが ${LEFT_DAYS}日より長く残っている: ${x.url}（${x.pages.slice(0, 3).join('・')}）`);
   }
+  // 行き先が変わった・乗っ取られた疑い。自動では外さない（正しい行き先を人か AI が調べて直す）
+  const odd = (sum.notOk || []).filter((x) => x.verdict === 'suspect' || /CERT|ISSUER|SELF_SIGNED/.test(x.reason || ''));
+  for (const x of odd.slice(0, 10)) problems.push(`行き先が変わったか、安全に開けない疑い（${x.reason}）: ${x.url}`);
+  if (odd.length > 10) problems.push(`行き先が変わったか、安全に開けない疑いが、ほかに ${odd.length - 10}件`);
   for (const h of report.massHosts || []) problems.push(`${h.host} で ${h.checked}件中 ${h.broken}件が一度に切れに見えた。相手のサイトの不調か、URL の作りの変更の疑い（台帳には書いていない）`);
   return problems;
 }

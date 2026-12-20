@@ -1,86 +1,114 @@
 {
  "_comment": "外部サイトのうち「ページが無い」と確かめたリンク。scripts/audit_external_links.js が書く（手で書かない）。dead=別の日に2回確かめた物（画面に出さない）／candidates=1回だけ見つけた物（次の回に確かめ直す）。docs/decisions/0092",
- "dead": {},
- "candidates": {
+ "dead": {
   "https://kinshachi-yokocho.com/news-topics/autumn-limited-menu-2025/": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:51:38.117Z"
+   "firstSeen": "2026-12-20T05:51:38.117Z",
+   "confirmedAt": "2026-12-20T06:56:31.897Z",
+   "lastChecked": "2026-12-20T06:56:31.897Z"
   },
   "https://nagoya-noritake-garden.aeonmall.jp/news/ee800da7-cd38-433a-87d0-8b0a45b7c30c": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:26.909Z"
+   "firstSeen": "2026-12-20T05:52:26.909Z",
+   "confirmedAt": "2026-12-20T06:56:55.560Z",
+   "lastChecked": "2026-12-20T06:56:55.560Z"
   },
   "https://news.yahoo.co.jp/articles/9115d9165097cedae8f86209a92b267463f9a598": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:51:50.259Z"
+   "firstSeen": "2026-12-20T05:51:50.259Z",
+   "confirmedAt": "2026-12-20T06:57:59.846Z",
+   "lastChecked": "2026-12-20T06:57:59.846Z"
   },
   "https://news.yahoo.co.jp/articles/9608dfc96d0dead0bd2436c15604c0e7ed1f8c4e": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:35.399Z"
+   "firstSeen": "2026-12-20T05:52:35.399Z",
+   "confirmedAt": "2026-12-20T06:58:46.398Z",
+   "lastChecked": "2026-12-20T06:58:46.398Z"
   },
   "https://news.yahoo.co.jp/expert/articles/37511e3df1ae1657933bfbfd0a63dd6cf99d4587": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:50:44.959Z"
+   "firstSeen": "2026-12-20T05:50:44.959Z",
+   "confirmedAt": "2026-12-20T06:56:49.404Z",
+   "lastChecked": "2026-12-20T06:56:49.404Z"
   },
   "https://news.yahoo.co.jp/expert/articles/613a1ebefa1a98a5073fc3118c56211edf0a7bb2": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:11.972Z"
+   "firstSeen": "2026-12-20T05:52:11.972Z",
+   "confirmedAt": "2026-12-20T06:58:23.098Z",
+   "lastChecked": "2026-12-20T06:58:23.098Z"
   },
   "https://news.yahoo.co.jp/expert/articles/68d6fa61f9b44366c1bfbe5005468b53db437a0d": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:53:00.628Z"
+   "firstSeen": "2026-12-20T05:53:00.628Z",
+   "confirmedAt": "2026-12-20T06:59:09.717Z",
+   "lastChecked": "2026-12-20T06:59:09.717Z"
   },
   "https://note.com/cozy_ram9690/n/n9893c665bdbd": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:50:30.487Z"
+   "firstSeen": "2026-12-20T05:50:30.487Z",
+   "confirmedAt": "2026-12-20T06:56:26.129Z",
+   "lastChecked": "2026-12-20T06:56:26.129Z"
   },
   "https://note.com/yamato1215/n/nbe1c1540656b": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:51:06.369Z"
+   "firstSeen": "2026-12-20T05:51:06.369Z",
+   "confirmedAt": "2026-12-20T06:56:49.609Z",
+   "lastChecked": "2026-12-20T06:56:49.609Z"
   },
   "https://www.centralpark.co.jp/event/%e5%9c%9f%e9%8d%8b%e3%81%94%e3%81%af%e3%82%93x%e3%81%a8%e3%82%93%e3%81%8b%e3%81%a4%e3%80%80chitaka%e3%80%8010%e6%9c%88%e4%b8%8b%e6%97%acopen%ef%bc%81/": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:43.217Z"
+   "firstSeen": "2026-12-20T05:52:43.217Z",
+   "confirmedAt": "2026-12-20T06:57:10.336Z",
+   "lastChecked": "2026-12-20T06:57:10.336Z"
   },
   "https://www.city.nagoya.jp/kurashi/boshu/1017843/1050354.html": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:50:23.022Z"
+   "firstSeen": "2026-12-20T05:50:23.022Z",
+   "confirmedAt": "2026-12-20T06:56:26.043Z",
+   "lastChecked": "2026-12-20T06:56:26.043Z"
   },
   "https://www.hatalike.jp/viewjob/6f46e77c26613e0f/": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:39.981Z"
+   "firstSeen": "2026-12-20T05:52:39.981Z",
+   "confirmedAt": "2026-12-20T06:57:09.136Z",
+   "lastChecked": "2026-12-20T06:57:09.136Z"
   },
   "https://www.jgroup.jp/business/jproject/shop/80": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:51:32.131Z"
+   "firstSeen": "2026-12-20T05:51:32.131Z",
+   "confirmedAt": "2026-12-20T06:56:30.124Z",
+   "lastChecked": "2026-12-20T06:56:30.124Z"
   },
   "https://www.kab.co.jp/news/article/17104212": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:47.458Z"
-  },
-  "https://www.kihachi.jp/news/restaurant-cafe/restaurant-cafe_1425.html": {
-   "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:32.378Z"
-  },
-  "https://www.kihachi.jp/restaurant-cafe/shoplist/sakae/": {
-   "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:10.791Z"
+   "firstSeen": "2026-12-20T05:52:47.458Z",
+   "confirmedAt": "2026-12-20T06:57:09.820Z",
+   "lastChecked": "2026-12-20T06:57:09.820Z"
   },
   "https://www.nippon.com/ja/news/yjj2026091500791/": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:52:12.764Z"
+   "firstSeen": "2026-12-20T05:52:12.764Z",
+   "confirmedAt": "2026-12-20T06:56:52.633Z",
+   "lastChecked": "2026-12-20T06:56:52.633Z"
   },
   "https://x.com/CityNagoyajo/status/1954383348790681727": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:51:25.532Z"
+   "firstSeen": "2026-12-20T05:51:25.532Z",
+   "confirmedAt": "2026-12-20T06:57:13.294Z",
+   "lastChecked": "2026-12-20T06:57:13.294Z"
   },
   "https://x.com/nagoya_foods/status/2039540193347383775": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:50:50.053Z"
+   "firstSeen": "2026-12-20T05:50:50.053Z",
+   "confirmedAt": "2026-12-20T06:56:49.630Z",
+   "lastChecked": "2026-12-20T06:56:49.630Z"
   },
   "https://x.com/nagoya_foods/status/2045085229317263452": {
    "reason": "http-404",
-   "firstSeen": "2026-12-20T05:50:23.162Z"
+   "firstSeen": "2026-12-20T05:50:23.162Z",
+   "confirmedAt": "2026-12-20T06:56:26.231Z",
+   "lastChecked": "2026-12-20T06:56:26.231Z"
   }
- }
+ },
+ "candidates": {}
 }
