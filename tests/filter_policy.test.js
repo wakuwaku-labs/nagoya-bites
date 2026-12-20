@@ -91,13 +91,13 @@ const readIndex = (dir) => fs.readFileSync(path.join(dir, 'index.html'), 'utf8')
 test('buildFilterPolicy: 実物のポリシーから、ページが使う欄だけの表を作る（案内文・特集のリンクは入れない）', () => {
   const frozen = (function deepFreeze(o) { if (o && typeof o === 'object') { Object.values(o).forEach(deepFreeze); Object.freeze(o); } return o; })(clone(POLICY));
   const out = FP.buildFilterPolicy(frozen);                     // 凍らせた入力でも落ちない（入力を書き換えない）
-  assert.deepStrictEqual(Object.keys(out), ['areas', 'conds']);
+  assert.deepStrictEqual(Object.keys(out), ['areas', 'conds', 'addressReassign', 'storeAddresses']); // 後ろの2つは群の範囲の判定（#3852）
   assert.strictEqual(out.areas.length, POLICY.areas.length, 'エリアの数はポリシーと同じ（数を固定しない）');
   assert.strictEqual(out.conds.length, POLICY.conditions.length, '条件の数はポリシーと同じ');
   assert.ok(out.areas.length > 0 && out.conds.length > 0, '空ではない');
   out.areas.forEach((a, i) => {
     const src = POLICY.areas[i];
-    assert.deepStrictEqual(Object.keys(a), ['slug', 'label', 'ward', 'match', 'addressMatch'], `エリア ${src.slug} の欄`);
+    assert.deepStrictEqual(Object.keys(a), ['slug', 'label', 'ward', 'match', 'addressMatch', 'addressScope'].concat(src.addressExclude ? ['addressExclude'] : []), `エリア ${src.slug} の欄`);
     assert.strictEqual(a.slug, src.slug, '並びはポリシーのまま');
     assert.strictEqual(a.label, src.label);
     assert.strictEqual(a.ward, src.ward || '', '区の無い群は空文字');

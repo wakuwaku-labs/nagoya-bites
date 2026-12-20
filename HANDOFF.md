@@ -1,26 +1,25 @@
 status: done
 
-# X の自動投稿を毎日 18:00 に出す（Ondine #3598 → 確認 #3603・PR #895）
+# 地域×料理の一覧の分類の誤りを直す（Ondine #3852・施策 #24）
 
 ## 目的
-本人の指示（2026-12-13「18:00代の投稿でいいです」）で、X の自動投稿を 11:30 から 18:00 に変える。
+地域の外の掲載が混じる誤りを直し、検索語と一覧の中身を一致させる。
 
 ## 完了条件
-PR #895 が main に入り、合流した後の最初の投稿が 18:00 台に出たことを data/x_post_log.json で確かめる。
+試験がすべて通り、main に合流して公開されている。
 
 ## できていること
-- PR #895 は main に合流（a1858ff9・docs/decisions/0088）
-- 12-14 の記事は 18:01:20 JST に posted（https://x.com/i/status/2132400533604536538）。公開の push で始まった実行 49184873697 の wait1（09:25〜14:25）→ wait2（14:25〜18:00）→ post（18:00〜18:01）がすべて成功。直しは不要
+- 判定を `scripts/lib/area_genre_pages.js` とトップの絞り込み（index.html）に入れた（docs/decisions/0093）
+- 直した店と対象ページ: docs/qa/area-scope-3852/
 
 ## 次にやること
-なし
+なし（効果の判定は 2027-01-18 に事業責任者）
 
 ## 試したが駄目だったこと
 なし
 
 ## 守るルール・判断メモ
-- 手で X に投稿しない（gh workflow run x-post.yml も使わない）
-- 18:00 は本人の判断
+- 効果は直した一覧ページだけのクリックも分けて見る
 
 ## 関連ファイル
-docs/decisions/0088-x-post-slot-1800.md / data/x_post_policy.json / .github/workflows/x-post.yml / scripts/x_post_wait.js / scripts/check_x_post_health.js
+data/area_genre_pages_policy.json / docs/decisions/0093-area-list-scope.md

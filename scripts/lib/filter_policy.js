@@ -11,19 +11,28 @@
 
 /** @param {{areas?:object[], conditions?:object[]}} policy */
 function buildFilterPolicy(policy) {
-  const areas = (policy.areas || []).map((a) => ({
-    slug: String(a.slug),
-    label: String(a.label),
-    ward: a.ward ? String(a.ward) : '',
-    match: (a.match || []).map(String),
-    addressMatch: (a.addressMatch || []).map(String),
-  }));
+  const areas = (policy.areas || []).map((a) => {
+    const o = {
+      slug: String(a.slug),
+      label: String(a.label),
+      ward: a.ward ? String(a.ward) : '',
+      match: (a.match || []).map(String),
+      addressMatch: (a.addressMatch || []).map(String),
+    };
+    // 群の範囲（#3852）。欄がある群だけに書く
+    if (a.addressScope) o.addressScope = a.addressScope.map(String);
+    if (a.addressExclude) o.addressExclude = a.addressExclude.map(String);
+    return o;
+  });
   const conds = (policy.conditions || []).map((c) => ({
     slug: String(c.slug),
     label: String(c.label),
     rule: String(c.rule),
   }));
-  return { areas, conds };
+  const out = { areas, conds };
+  if (policy.addressReassign) out.addressReassign = policy.addressReassign;
+  if (policy.storeAddresses) out.storeAddresses = policy.storeAddresses;
+  return out;
 }
 
 /** index.html の目印の間に入れる 1 行（`<` は < にして、`</script>` で閉じられないようにする） */

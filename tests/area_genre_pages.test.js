@@ -224,3 +224,32 @@ test('planPages: 住所が中区栄の店は、栄のハブにも数えられる
   assert.equal((byArea.get('sakae') || []).length, 12, '栄の群にも数える');
   assert.equal((byCell.get('sakae::izakaya') || []).length, 12);
 });
+
+// ── 群の範囲の外の店を載せない（#3852）──────────────────────────────────────
+test('areaSlugsOf: 住所が群の範囲の外なら外し、住所の区の群へ移す', () => {
+  const policy = loadPolicy();
+  const of = (area, address) => areaSlugsOf({ 'エリア': area, '住所': address }, policy);
+  assert.deepEqual(of('名古屋駅', '愛知県名古屋市中川区高畑１-１'), ['nakagawa-minato']);
+  assert.deepEqual(of('栄(ミナミ)/矢場町/大須/上前津', '愛知県名古屋市中区錦３丁目１-１'), ['nishiki-fushimi']);
+  assert.deepEqual(of('栄', '愛知県名古屋市中区大須４-１-３'), ['yabacho-osu']);
+  assert.deepEqual(of('栄', '愛知県名古屋市東区東桜１-２-４'), ['sakae'], '栄駅前の東桜1丁目は栄');
+  assert.deepEqual(of('緑区・南区・天白区・瑞穂区', '愛知県名古屋市昭和区桜山町５-９８'), ['tsurumai-yagoto']);
+});
+
+test('areaSlugsOf: 名古屋市外の店はどの群にも入れない。ビル名の「愛知県」は市外にしない', () => {
+  const policy = loadPolicy();
+  const of = (address) => areaSlugsOf({ 'エリア': '栄', '住所': address }, policy);
+  assert.deepEqual(of('愛知県一宮市栄３-１'), []);
+  assert.deepEqual(of('愛知県北名古屋市鹿田栄９９'), []);
+  assert.deepEqual(of('愛知県知多郡東浦町緒川１'), []);
+  assert.deepEqual(of('愛知県名古屋市中区栄４-４-３８ 愛知県産業労働センター'), ['sakae']);
+  assert.deepEqual(of('２丁目-４-25 栄 中区 名古屋市 愛知県 460-0008 日本'), ['sakae']);
+});
+
+test('areaSlugsOf: 住所が無い店は storeAddresses で判定する（空文字は名古屋市外）', () => {
+  const policy = loadPolicy();
+  const of = (id) => areaSlugsOf({ 'エリア': '栄', 'ホットペッパーID': id }, policy);
+  assert.deepEqual(of('J004558641'), [], '豊川市の店（国府駅）');
+  assert.deepEqual(of('J003717005'), []);
+  assert.deepEqual(of('J999999999'), ['sakae'], '確かめていない店は原文のまま');
+});

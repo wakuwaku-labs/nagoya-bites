@@ -41,22 +41,58 @@ function normalizeArea(rawArea, policy) {
 }
 
 /**
+ * 判定に使う住所（NFKC・空白なし）。データの住所が無い店は policy.storeAddresses（掲載ページで確かめた住所）。
+ * 分からなければ ''。名古屋市外と確かめた住所なしの店は null。
+ */
+function areaAddressOf(store, policy) {
+  let addr = typeof store['住所'] === 'string' ? store['住所'] : '';
+  const id = store['ホットペッパーID'];
+  const reviewed = policy.storeAddresses;
+  if (!addr && id && reviewed && Object.prototype.hasOwnProperty.call(reviewed, id)) {
+    if (reviewed[id] === '') return null;
+    addr = reviewed[id];
+  }
+  return addr.normalize('NFKC').replace(/\s/g, '');
+}
+
+/**
+ * areaAddressOf の戻り値が名古屋市外か。住所に「名古屋市」があれば市内（ビル名の「愛知県…」や書き順の違う住所を
+ * 市外にしない）。「北名古屋市」は市外。
+ */
+function isOutsideNagoya(addr) {
+  if (addr === null) return true;
+  return !/(^|[^北])名古屋市/.test(addr) && /愛知県[^0-9]{1,4}?[市郡]/.test(addr);
+}
+
+function inAreaScope(addr, area) {
+  const scope = area.addressScope || [];
+  if (scope.length && !scope.some(w => addr.indexOf(w) !== -1)) return false;
+  return !(area.addressExclude || []).some(w => addr.indexOf(w) !== -1);
+}
+
+/**
  * 店が所属するエリアの群（0 個以上）。原文で決まる群（normalizeArea）に加えて、policy の areas[].addressMatch の語を
- * 店の「住所」に含む群にも入る（P-430）。ハブの一覧とトップの絞り込みは、この判定を共有する。
+ * 店の「住所」に含む群にも入る（P-430）。住所が区の下まで分かる店は、群の範囲（addressScope / addressExclude）の外の群から
+ * 外し、どこにも残らなければ addressReassign の群へ入れる。名古屋市外の店はどの群にも入れない（#3852）。
+ * ハブの一覧とトップの絞り込みは、この判定を共有する。
  * 店ごとに 1 つの名前を出す場所（店舗ページのエリア表示など）は、これではなく normalizeArea を使う。
  */
 function areaSlugsOf(store, policy) {
+  const addr = areaAddressOf(store, policy);
+  if (isOutsideNagoya(addr)) return [];
   const out = [];
   const base = normalizeArea(store['エリア'], policy);
   if (base) out.push(base.slug);
-  const addr = typeof store['住所'] === 'string' ? store['住所'] : '';
-  if (addr) {
-    for (const a of policy.areas) {
-      if (out.indexOf(a.slug) !== -1) continue;
-      if ((a.addressMatch || []).some(w => w && addr.indexOf(w) !== -1)) out.push(a.slug);
-    }
+  if (!addr) return out;
+  for (const a of policy.areas) {
+    if (out.indexOf(a.slug) !== -1) continue;
+    if ((a.addressMatch || []).some(w => w && addr.indexOf(w) !== -1)) out.push(a.slug);
   }
-  return out;
+  if (!/名古屋市.{1,3}区./.test(addr)) return out;
+  const kept = out.filter(slug => inAreaScope(addr, policy.areas.find(a => a.slug === slug)));
+  if (kept.length || !out.length) return kept;
+  const to = (policy.addressReassign || []).find(r => addr.indexOf(r[0]) !== -1);
+  return to ? [to[1]] : [];
 }
 
 /** stores.json の「ジャンル」原文 → policy の genre エントリ（無ければ null） */
@@ -259,6 +295,8 @@ module.exports = {
   loadPolicy,
   normalizeArea,
   areaSlugsOf,
+  areaAddressOf,
+  isOutsideNagoya,
   normalizeGenre,
   storeMatchesCondition,
   CONDITION_RULES,

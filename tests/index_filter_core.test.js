@@ -170,7 +170,7 @@ test('生成区画 NB-FILTER-POLICY: 印は 1 組・中身は 1 行の var NB_FI
   vm.createContext(c);
   vm.runInContext(body, c);
   const P = plain(c.NB_FILTER_POLICY);
-  assert.deepStrictEqual(Object.keys(P).sort(), ['areas', 'conds'], 'areas と conds だけ（重い欄をページに入れない）');
+  assert.deepStrictEqual(Object.keys(P).sort(), ['addressReassign', 'areas', 'conds', 'storeAddresses'], '判定に使う欄だけ（重い欄をページに入れない）');
   assert.ok(P.areas.length > 0 && P.conds.length > 0, '空ではない');
   P.areas.forEach((x) => {
     assert.ok(/^[a-z0-9-]+$/.test(x.slug), `エリアの slug はハッシュにそのまま書ける文字: ${x.slug}`);
