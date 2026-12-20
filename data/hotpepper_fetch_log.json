@@ -2,132 +2,6 @@
   "_doc": "HotPepper グルメサーチの取得の記録（ISSUE-143）。build.js が回ごとに足す（直近30回）。available は API の件数（results_available）、fetched は取れた店の数、smallAreas は上限（1,000件）を超えたため小エリアごとに取り直した数。確認は node scripts/hotpepper_fetch_report.js",
   "runs": [
     {
-      "at": "2026-12-14T07:27:50.920Z",
-      "total": 5848,
-      "areas": [
-        {
-          "code": "Y200",
-          "name": "名古屋（名古屋駅/西区/中村区）",
-          "available": 1192,
-          "viaMiddleArea": 1000,
-          "smallAreas": 6,
-          "errors": [],
-          "fetched": 1192,
-          "missing": 0
-        },
-        {
-          "code": "Y205",
-          "name": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-          "available": 878,
-          "viaMiddleArea": 878,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 878,
-          "missing": 0
-        },
-        {
-          "code": "Y210",
-          "name": "栄(ミナミ)/矢場町/大須/上前津",
-          "available": 999,
-          "viaMiddleArea": 999,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 999,
-          "missing": 0
-        },
-        {
-          "code": "Y215",
-          "name": "金山・神宮前・熱田区",
-          "available": 324,
-          "viaMiddleArea": 324,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 324,
-          "missing": 0
-        },
-        {
-          "code": "Y216",
-          "name": "鶴舞・八事・御器所",
-          "available": 174,
-          "viaMiddleArea": 174,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 174,
-          "missing": 0
-        },
-        {
-          "code": "Y220",
-          "name": "大曽根･千種･今池･池下･守山区",
-          "available": 605,
-          "viaMiddleArea": 605,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 605,
-          "missing": 0
-        },
-        {
-          "code": "Y221",
-          "name": "緑区・南区・天白区・瑞穂区",
-          "available": 406,
-          "viaMiddleArea": 406,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 406,
-          "missing": 0
-        },
-        {
-          "code": "Y222",
-          "name": "本山・覚王山・藤が丘",
-          "available": 261,
-          "viaMiddleArea": 261,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 261,
-          "missing": 0
-        },
-        {
-          "code": "Y224",
-          "name": "中川区・港区",
-          "available": 243,
-          "viaMiddleArea": 243,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 243,
-          "missing": 0
-        },
-        {
-          "code": "Y225",
-          "name": "名古屋市その他",
-          "available": 5,
-          "viaMiddleArea": 5,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 5,
-          "missing": 0
-        },
-        {
-          "code": "Y271",
-          "name": "草津市・守山市",
-          "available": 222,
-          "viaMiddleArea": 222,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 222,
-          "missing": 0
-        },
-        {
-          "code": "Y437",
-          "name": "伏見桃山・伏見区・京都市郊外",
-          "available": 539,
-          "viaMiddleArea": 539,
-          "smallAreas": 0,
-          "errors": [],
-          "fetched": 539,
-          "missing": 0
-        }
-      ]
-    },
-    {
       "at": "2026-12-14T08:12:46.790Z",
       "total": 5848,
       "areas": [
@@ -3657,6 +3531,132 @@
     },
     {
       "at": "2026-12-20T19:18:12.582Z",
+      "total": 5847,
+      "areas": [
+        {
+          "code": "Y200",
+          "name": "名古屋（名古屋駅/西区/中村区）",
+          "available": 1191,
+          "viaMiddleArea": 1000,
+          "smallAreas": 6,
+          "errors": [],
+          "fetched": 1191,
+          "missing": 0
+        },
+        {
+          "code": "Y205",
+          "name": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+          "available": 879,
+          "viaMiddleArea": 879,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 879,
+          "missing": 0
+        },
+        {
+          "code": "Y210",
+          "name": "栄(ミナミ)/矢場町/大須/上前津",
+          "available": 998,
+          "viaMiddleArea": 998,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 998,
+          "missing": 0
+        },
+        {
+          "code": "Y215",
+          "name": "金山・神宮前・熱田区",
+          "available": 324,
+          "viaMiddleArea": 324,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 324,
+          "missing": 0
+        },
+        {
+          "code": "Y216",
+          "name": "鶴舞・八事・御器所",
+          "available": 174,
+          "viaMiddleArea": 174,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 174,
+          "missing": 0
+        },
+        {
+          "code": "Y220",
+          "name": "大曽根･千種･今池･池下･守山区",
+          "available": 605,
+          "viaMiddleArea": 605,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 605,
+          "missing": 0
+        },
+        {
+          "code": "Y221",
+          "name": "緑区・南区・天白区・瑞穂区",
+          "available": 406,
+          "viaMiddleArea": 406,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 406,
+          "missing": 0
+        },
+        {
+          "code": "Y222",
+          "name": "本山・覚王山・藤が丘",
+          "available": 261,
+          "viaMiddleArea": 261,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 261,
+          "missing": 0
+        },
+        {
+          "code": "Y224",
+          "name": "中川区・港区",
+          "available": 243,
+          "viaMiddleArea": 243,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 243,
+          "missing": 0
+        },
+        {
+          "code": "Y225",
+          "name": "名古屋市その他",
+          "available": 5,
+          "viaMiddleArea": 5,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 5,
+          "missing": 0
+        },
+        {
+          "code": "Y271",
+          "name": "草津市・守山市",
+          "available": 222,
+          "viaMiddleArea": 222,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 222,
+          "missing": 0
+        },
+        {
+          "code": "Y437",
+          "name": "伏見桃山・伏見区・京都市郊外",
+          "available": 539,
+          "viaMiddleArea": 539,
+          "smallAreas": 0,
+          "errors": [],
+          "fetched": 539,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T21:12:33.725Z",
       "total": 5847,
       "areas": [
         {
