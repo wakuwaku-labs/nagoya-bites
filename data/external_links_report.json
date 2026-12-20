@@ -1,9 +1,9 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62273,
- "unique": 23123,
+ "links": 62095,
+ "unique": 23033,
  "kinds": {
-  "fetch": 8515,
+  "fetch": 8425,
   "manual": 7885,
   "search": 6690,
   "x-post": 33
@@ -899,5 +899,13 @@
    "ok": 387,
    "notOk": []
   }
+ },
+ "opened": {
+  "https://hitosara.com/0031414927/": "2026-12-20T11:44:53.013Z",
+  "https://www.pref.aichi.jp/soshiki/chikusan/mikawaushi.html": "2026-12-20T11:44:52.830Z",
+  "https://www.pref.aichi.jp/soshiki/eisei/keikaikikan.html": "2026-12-20T11:44:55.889Z",
+  "https://www.yamamotoyahonten.co.jp/shop/": "2026-12-20T11:45:00.997Z",
+  "https://yamamotoyahonten.co.jp/shop/": "2026-12-20T11:45:07.939Z",
+  "https://yamamotoyahonten.co.jp/wp/wp-content/uploads/2026/11/menu_10902612.pdf": "2026-12-20T11:45:11.083Z"
  }
 }

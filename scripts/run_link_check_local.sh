@@ -14,6 +14,8 @@ log() { echo "[$(TZ=Asia/Tokyo date '+%F %T')] link-check: $*"; }
 
 git fetch -q origin main && git checkout -q --detach origin/main || { log "❌ 最新の main にできない"; exit 1; }
 node scripts/audit_external_links.js --slice auto --host tabelog.com --write || { log "❌ 検査が失敗"; exit 1; }
+# GitHub からは断られる・つながらないサイトのうち、Mac からは開ける物を確かめる（数字が日によって揺れないように）
+node scripts/audit_external_links.js --retry --write || log "開き直しは次の回にする"
 # 別の店を指していないかの照合も、CI では食べログを開けず止まっていたので、ここで少しずつ進める
 node scripts/audit_store_link_identity.js --scope all --kind tabelog --limit 60 || true
 node scripts/audit_external_links.js --sweep

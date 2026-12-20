@@ -21,6 +21,7 @@
  *   node scripts/audit_external_links.js --host tabelog.com     # 1つのサイトだけ
  *   node scripts/audit_external_links.js --exclude-host tabelog.com
  *   node scripts/audit_external_links.js --import a.jsonl,b.jsonl --write   # 別に測った結果（1行1件の JSON）を取り込む
+ *   node scripts/audit_external_links.js --retry --write        # 断られた・つながらなかった物だけを開き直す（Mac の定期実行。GitHub からだけ開けないサイトがある）
  *   node scripts/audit_external_links.js --sweep [--dry-run]    # 台帳に載ったリンクを記事・特集・旧店舗ページの HTML から外す（外部へは問い合わせない）
  *   node scripts/audit_external_links.js --health               # 検査が止まっていないか・外せずに残っていないか（あれば exit 1・外部へは問い合わせない）
  *   node scripts/audit_external_links.js --check                # 台帳に載ったリンクが公開ページに残っていれば exit 1（外部へは問い合わせない）
@@ -183,6 +184,11 @@ async function main() {
   if (argValue(args, '--import')) {
     const known = new Set(links.map((l) => l.url));
     results = readJsonl(argValue(args, '--import')).filter((r) => known.has(r.url) || ledger.dead[r.url]);
+  } else if (has('--retry')) {
+    plannedSlices = new Set(); // 一部だけを開くので、組の記録は書き換えない（開けた物は opened に控える）
+    const list = retryTargets(fs.existsSync(REPORT_PATH) ? JSON.parse(fs.readFileSync(REPORT_PATH, 'utf8')) : {}, links);
+    console.log(`開き直す: ${list.length}種類`);
+    results = [...(await L.checkAll(list, { hostDelayMs: Number(argValue(args, '--delay') || 3000) })).values()];
   } else {
     const slice = argValue(args, '--slice') || 'auto';
     const only = argValue(args, '--host');
@@ -221,9 +227,10 @@ async function main() {
       unique: links.length,
       kinds,
       // CI（食べログ以外）と Mac（食べログ）が別々に書くので、今回開かなかった種類の警告は残す
-      massHosts: [...(prev.massHosts || []).filter((h) => !results.some((x) => groupOf(x.url) === groupOf('https://' + h.host + '/'))), ...r.massHosts],
+      massHosts: [...(prev.massHosts || []).filter((h) => has('--retry') || !results.some((x) => groupOf(x.url) === groupOf('https://' + h.host + '/'))), ...r.massHosts],
       slices: recordSlices(prev.slices || {}, results, plannedSlices),
     };
+    report.opened = recordOpened(prev.opened, retryTargets(report, links), results);
     fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 1) + '\n');
     printSummary(report, links);
   }
@@ -259,8 +266,29 @@ function recordSlices(prev, results, planned) {
   return Object.fromEntries(Object.keys(next).sort().map((k) => [k, next[k]]));
 }
 
+/** 断られた・つながらなかった物のうち、今の公開ページに載っている物（開き直す対象） */
+function retryTargets(report, links) {
+  const live = new Set(links.map((l) => l.url));
+  return Object.values(report.slices || {}).flatMap((s) => s.notOk)
+    .filter((x) => (x.verdict === 'refused' || x.verdict === 'error') && live.has(x.url)).map((x) => x.url);
+}
+
+const isFresh = (at, now) => !!at && now - Date.parse(at) <= STALE_DAYS * 86400000;
+
+/**
+ * 断られた・つながらなかった物が、開き直したら開けた時刻の控え。GitHub からは断られ Mac からは開けるサイトがあり、
+ * 控えが無いと、同じページが「開けた」と「確かめられない」の間を行き来して数字が揺れる。14日たったら使わない。
+ */
+function recordOpened(prev, targets, results, now = new Date()) {
+  const want = new Set(targets);
+  const next = {};
+  for (const [u, at] of Object.entries(prev || {})) if (want.has(u) && isFresh(at, now)) next[u] = at;
+  for (const x of results) if (x.verdict === 'ok' && want.has(x.url)) next[x.url] = x.checkedAt;
+  return Object.fromEntries(Object.keys(next).sort().map((k) => [k, next[k]]));
+}
+
 /** 記録を足し上げる。今の公開ページに載っているリンクだけを数える */
-function summarize(report, links, isDead = (u) => D.isDeadUrl(u)) {
+function summarize(report, links, isDead = (u) => D.isDeadUrl(u), now = new Date()) {
   const live = new Set(links.map((l) => l.url));
   const sum = { checkable: 0, ok: 0, broken: 0, suspect: 0, refused: 0, error: 0, unchecked: 0, oldestAt: {}, notOk: [] };
   const bad = new Map();
@@ -274,6 +302,7 @@ function summarize(report, links, isDead = (u) => D.isDeadUrl(u)) {
     sum.checkable++;
     const x = bad.get(l.url);
     if (isDead(l.url)) { sum.broken++; sum.notOk.push({ url: l.url, verdict: 'broken', reason: 'ledger' }); continue; }
+    if (x && (x.verdict === 'refused' || x.verdict === 'error') && isFresh((report.opened || {})[l.url], now)) { sum.ok++; continue; }
     if (x) { sum[x.verdict]++; sum.notOk.push(x); continue; }
     if (!(report.slices || {})[groupOf(l.url) + ':' + sliceOf(l.url)]) { sum.unchecked++; continue; }
     sum.ok++;
@@ -316,6 +345,6 @@ function printSummary(report, links) {
   return s;
 }
 
-module.exports = { sweepTarget, sliceOf, sliceToday, applyResults, recordSlices, summarize, healthProblems, groupOf, SLICES };
+module.exports = { sweepTarget, retryTargets, recordOpened, sliceOf, sliceToday, applyResults, recordSlices, summarize, healthProblems, groupOf, SLICES };
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

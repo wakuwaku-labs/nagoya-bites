@@ -217,6 +217,24 @@ test('summarize: 今の公開ページに載っているリンクだけを、重
   assert.equal(s.broken, 1);
 });
 
+test('開き直して開けた物は、14日の間は「開けた」と数える。切れ・要確認は変えない', () => {
+  const now = new Date('2026-12-30T00:00:00.000Z');
+  const a = 'https://a.example/refused';
+  const b = 'https://a.example/down';
+  const c = 'https://a.example/odd';
+  const links = [a, b, c].map((url) => ({ url, kind: L.kindOf(url), pages: ['index.html'] }));
+  const slices = A.recordSlices({}, [res(a, 'refused'), res(b, 'error'), res(c, 'suspect'), ...Array.from({ length: 30 }, (_, i) => res('https://a.example/f' + i, 'ok'))]);
+  assert.deepEqual(A.retryTargets({ slices }, links).sort(), [b, a].sort());
+  assert.deepEqual(A.retryTargets({ slices }, links.slice(2)), []); // もう公開ページに無い物は開かない
+  const opened = A.recordOpened({}, [a, b], [res(a, 'ok', '2026-12-29T00:00:00.000Z'), res(b, 'error', '2026-12-29T00:00:00.000Z')], now);
+  assert.deepEqual(Object.keys(opened), [a]);
+  const sum = (at) => A.summarize({ slices, opened }, links, () => false, new Date(at));
+  assert.deepEqual([sum(now).ok, sum(now).refused, sum(now).error, sum(now).suspect], [1, 0, 1, 1]);
+  assert.equal(sum('2027-01-20T00:00:00.000Z').refused, 1); // 古い控えは使わない
+  assert.deepEqual(A.recordOpened(opened, [a], [], new Date('2027-01-20T00:00:00.000Z')), {});
+  assert.deepEqual(A.recordOpened(opened, [], [], now), {});
+});
+
 test('recordSlices: 1件も開けなかった回は、前の記録を消さない', () => {
   const u = 'https://a.example/ok';
   const prev = A.recordSlices({}, [res(u, 'ok')]);
