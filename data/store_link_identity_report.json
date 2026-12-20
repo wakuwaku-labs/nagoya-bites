@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:31:18.445Z",
+  "generatedAt": "2026-12-20T02:43:12.876Z",
   "run": {
     "tabelog": {
       "attempted": 5,
@@ -14,16 +14,16 @@
   },
   "health": {
     "tabelog": {
-      "links": 2674,
+      "links": 2675,
       "neverChecked": 0,
-      "unfetched": 233,
+      "unfetched": 234,
       "lastFetchedAt": "2026-09-20T15:34:53.838Z"
     },
     "hotpepper": {
       "links": 4867,
       "neverChecked": 0,
       "unfetched": 0,
-      "lastFetchedAt": "2026-12-19T19:31:18.407Z"
+      "lastFetchedAt": "2026-12-20T02:43:12.838Z"
     }
   },
   "closures": {
@@ -1735,6 +1735,16 @@
       "検出タイトル": null,
       "エラー": "HTTP 403",
       "検証日": "2026-11-12T23:26:03.095Z"
+    },
+    {
+      "店名": "名古屋メシとお酒 きしめんズズズ 栄三丁目店",
+      "エリア": "名古屋市中区栄3丁目",
+      "種別": "tabelog",
+      "url": "https://tabelog.com/aichi/A2301/A230103/23095482/",
+      "理由": "fetch-error",
+      "検出タイトル": null,
+      "エラー": "HTTP 403",
+      "検証日": "2026-12-13T09:51:15.630Z"
     },
     {
       "店名": "ウルフギャング・ステージハウス 名古屋店",
