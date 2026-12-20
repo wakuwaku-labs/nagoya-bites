@@ -21,7 +21,7 @@ node scripts/audit_internal_links.js --check && node scripts/audit_design_system
   || { log "❌ 記事の検査に通らないので、何も反映しない"; git checkout -q -f --detach origin/main; exit 1; }
 
 git add data/external_links_dead.json data/external_links_report.json \
-  data/store_link_identity_checked.json data/store_link_identity_report.json features journal
+  data/store_link_identity_checked.json data/store_link_identity_report.json features journal stores
 if git diff --staged --quiet; then log "変更なし"; echo "$TODAY" >"$STAMP"; exit 0; fi
 git commit -q -m "chore(links): 食べログのリンクの検査 $TODAY" || { log "❌ コミットできない"; exit 1; }
 for i in 1 2 3 4; do

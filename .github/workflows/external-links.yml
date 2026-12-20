@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "NAGOYA BITES Link Check"
           git config user.email "link-check@nagoya-bites"
-          git add data/external_links_dead.json data/external_links_report.json features journal
+          git add data/external_links_dead.json data/external_links_report.json features journal stores
           git diff --staged --quiet && exit 0
           git commit -m "chore(links): 外部リンク切れの検査 $(TZ=Asia/Tokyo date +%Y-%m-%d) [skip actions]"
           PUSHED=0
