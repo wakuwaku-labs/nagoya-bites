@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:08:30.382Z",
+  "generatedAt": "2026-12-20T11:00:26.019Z",
   "lookbackDays": 30,
   "definitions": {
     "exits": "予約送客: その店の予約導線（HotPepper・食べログの店舗ページ、電話）を押した回数。GA4 で検算できる事実",
@@ -2842,12 +2842,12 @@
       "other": 0
     },
     "tel": 2,
-    "map": 123
+    "map": 125
   },
   "map": {
-    "total": 123,
+    "total": 125,
     "unattributed": 1,
-    "stores": 69,
+    "stores": 70,
     "top": [
       {
         "store_name": "うな祥",
@@ -2878,27 +2878,27 @@
         "count": 3
       },
       {
+        "store_name": "BEL BUTTER WAFFLE 名古屋サンロード店",
+        "count": 2
+      },
+      {
         "store_name": "BISTRO DIA",
         "count": 2
       },
       {
         "store_name": "casarin's BAR キャサリンズ バー",
         "count": 2
-      },
-      {
-        "store_name": "en ARAGI エンアラギ",
-        "count": 2
       }
     ],
     "byLocation": {
-      "store_page": 89,
+      "store_page": 91,
       "store_page_bar": 18,
       "journal_store_card": 15,
       "(not set)": 1
     },
     "byLinkKind": {
-      "place_id": 65,
-      "search": 49,
+      "place_id": 66,
+      "search": 50,
       "(not set)": 9
     }
   },

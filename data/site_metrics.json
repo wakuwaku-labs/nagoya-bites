@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T07:08:37.149Z",
+  "generatedAt": "2026-12-20T11:01:00.935Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3684,
-    "pageViews": 5298,
-    "sessions": 4131,
-    "avgSessionDuration": 132.1,
-    "bounceRate": 0.278,
+    "activeUsers": 3706,
+    "pageViews": 5335,
+    "sessions": 4166,
+    "avgSessionDuration": 131.9,
+    "bounceRate": 0.279,
     "pagesPerSession": 1.28
   },
   "dailyReference": {
@@ -299,17 +299,17 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3638,
-      "direct": 282,
+      "organic": 3657,
+      "direct": 287,
       "social": 34,
       "ai_assistant": 148,
-      "referral": 37,
+      "referral": 38,
       "paid": 0,
       "other": 0
     },
     "pct": {
-      "organic": 87.9,
-      "direct": 6.8,
+      "organic": 87.8,
+      "direct": 6.9,
       "social": 0.8,
       "ai_assistant": 3.6,
       "referral": 0.9,
@@ -321,22 +321,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1696
+      "sessions": 1704
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1067
+      "sessions": 1073
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 844
+      "sessions": 849
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 252
+      "sessions": 255
     },
     {
       "source": "chatgpt.com",
@@ -356,7 +356,7 @@
     {
       "source": "service.smt.docomo.ne.jp",
       "medium": "referral",
-      "sessions": 21
+      "sessions": 22
     },
     {
       "source": "duckduckgo",
@@ -374,6 +374,11 @@
       "sessions": 14
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 8
+    },
+    {
       "source": "gemini.google.com",
       "medium": "ai-assistant",
       "sessions": 8
@@ -387,11 +392,6 @@
       "source": "openai",
       "medium": "(not set)",
       "sessions": 7
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 6
     },
     {
       "source": "websearch.rakuten.co.jp",
@@ -467,13 +467,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 371,
-      "sessions": 345
+      "pageViews": 372,
+      "sessions": 346
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 368,
-      "sessions": 359
+      "pageViews": 370,
+      "sessions": 361
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -482,8 +482,8 @@
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 113,
-      "sessions": 111
+      "pageViews": 114,
+      "sessions": 112
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -492,7 +492,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 419,
+    "outboundClicks": 421,
     "ctaClickRate": 10.1,
     "byDomain": [
       {
@@ -501,7 +501,7 @@
       },
       {
         "domain": "www.google.com",
-        "clicks": 115
+        "clicks": 117
       },
       {
         "domain": "tabelog.com",
@@ -558,8 +558,8 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 335,
-      "direct": 45,
+      "organic": 336,
+      "direct": 46,
       "social": 7,
       "ai_assistant": 29,
       "referral": 3,
@@ -973,6 +973,11 @@
         "clicks": 2
       },
       {
+        "path": "/stores/bel-butter-waffle.html",
+        "domain": "www.google.com",
+        "clicks": 2
+      },
+      {
         "path": "/stores/store-e697a5e5928ce8a3-2.html",
         "domain": "www.google.com",
         "clicks": 2
@@ -1185,11 +1190,6 @@
       {
         "path": "/stores/J001038523.html",
         "domain": "www.hotpepper.jp",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J001113941.html",
-        "domain": "www.google.com",
         "clicks": 1
       }
     ],
@@ -1437,7 +1437,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3684,
+    "value": 3706,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
