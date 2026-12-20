@@ -12,6 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const { isPlacesPhotoUrl } = require('./scripts/lib/places_photo_url');
+const { isDeadHotpepper } = require('./scripts/lib/dead_links');
 
 const HTML = path.join(__dirname, 'index.html');
 const FEATURES_DIR = path.join(__dirname, 'features');
@@ -471,7 +472,7 @@ function getInternalStoreUrl(store) {
 /** 外部予約URL（カード内の「予約」ボタン用） */
 function getStoreUrl(store) {
   const hpid = store['ホットペッパーID'];
-  if (hpid) return `https://www.hotpepper.jp/str${hpid}/`;
+  if (hpid && !isDeadHotpepper(hpid)) return `https://www.hotpepper.jp/str${hpid}/`; // 掲載終了の店は予約先にしない（#3756）
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(store['店名'] + ' 名古屋')}`;
 }
 
@@ -952,5 +953,5 @@ function main() {
 }
 
 // 試験から injectFAQ を呼べるように、直接実行したときだけ main() を走らせる
-module.exports = { injectFAQ };
+module.exports = { injectFAQ, getStoreUrl };
 if (require.main === module) main();

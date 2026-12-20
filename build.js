@@ -1953,6 +1953,20 @@ async function main() {
     }
   }
 
+  // ─── 外部リンク台帳（data/external_links_dead.json）の反映（Ondine #3756）───
+  // ホットペッパーの掲載終了は閉店とは限らないので、店は残して開けない予約ボタンだけ出さない。
+  // ホットペッパーID は店のページ名・重複排除・計測の鍵なので触らない。キャッシュの埋め戻しより後に置く。
+  {
+    const { isDeadHotpepper, isDeadUrl } = require('./scripts/lib/dead_links.js');
+    let hpDead = 0, tbDead = 0;
+    for (const s of slimStores) {
+      if (isDeadHotpepper(s['ホットペッパーID'])) { s['ホットペッパー掲載終了'] = '1'; hpDead++; }
+      else delete s['ホットペッパー掲載終了'];
+      if (s['食べログURL'] && isDeadUrl(s['食べログURL'])) { s['食べログURL'] = ''; tbDead++; }
+    }
+    console.log(`外部リンク台帳: ホットペッパー掲載終了 ${hpDead}件 / 食べログ切れ ${tbDead}件を非表示`);
+  }
+
   // Instagram 投稿URL キャッシュ（data/instagram_posts.json）をマージ
   // scripts/fetch_ig_posts_resolved.js が HP ID → postUrl を書き込む
   // Sheets S列（sanitize後も残る）を優先し、未設定の店舗にのみ補完する

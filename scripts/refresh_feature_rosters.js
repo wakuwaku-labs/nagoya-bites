@@ -35,6 +35,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadStores } = require('./lib/load_stores');
+const { isDeadHotpepper } = require('./lib/dead_links');
 const { staticPhotoUrl } = require('./lib/places_photo_url');
 const { withReserveAsk, featureStoreOnclick } = require('./lib/feature_tracking');
 
@@ -349,8 +350,7 @@ ${photo ? `        <div class="store-photo"><img src="${photo}" alt="${name}" lo
           <div class="store-tags">${tags}</div>
           <div class="store-actions">
             <a class="store-link store-link-internal" href="https://nagoya-bites.com/stores/${id}.html" ${track}>詳細ページを見る</a>
-            <a class="store-link" href="https://www.hotpepper.jp/str${id}/" target="_blank" rel="noopener" ${trackCta}>予約はこちら</a>
-          </div>
+${isDeadHotpepper(s['ホットペッパーID']) ? '' : `            <a class="store-link" href="https://www.hotpepper.jp/str${id}/" target="_blank" rel="noopener" ${trackCta}>予約はこちら</a>\n`}          </div>
         </div>
       </div>`;
 }
