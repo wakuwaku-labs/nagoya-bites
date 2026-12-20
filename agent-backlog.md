@@ -131,7 +131,6 @@
 - **detected**: 2026-12-04
 - **resolved**: 2026-12-17
 - **resolved_by**: 12a0794a (PR #920)
-- **resolved_by**: pending
 - **category**: SEO
 - **owner**: Marketer
 - **assignee**: ai:claude-code
@@ -139,6 +138,9 @@
 - **source**: SEOアドバイス(LINE) レポート 2026-12-02 原文「人気1位のjournal記事やfeatures/の特集ページ下部に、index.htmlの検索フィルターへ飛ぶ「他のシーンで店を探す」ボタンを追加」（1訪問あたり閲覧1.3ページ）
 - **brand-filter**: ✅ 適合 — シーン別（宴会・接待・デート等）の検索導線を強め、構造化DBの店を記事から辿れるようにする。順位操作ではなく回遊の改善。
 - **acceptance**: 人気記事（journal 上位・features/nagoya-solo-dining）の下部にボタンが出て、クリックで index.html のシーン絞り込みへ遷移する。既存の見た目はDSN-001のボタン部品を使い、新規CSSを足さない。npm test と audit_design_system.js --check が通る。翌週の週次で1訪問あたり閲覧数を前後比較する。
+- **verified**: 2026-12-20 本番のスマホ幅で4ページ・19ボタンをクリックし、index.html の `#q=<シーン>` に遷移して検索欄に入ることを確認。
+- **前後比較（未実施）**: 前 = 2026-12-03〜12-16 の 1.29（閲覧2,512÷訪問1,947・サイト全体・`data/site_metrics.json` dailySeries）。後 = 12-20〜12-26 の週次が届く 2026-12-28 以降に同じ式で比べる。ボタンの利用は GA4 の `scene_nav_click`。
+
 
 ### [SEO-155] 味噌煮込み特集の「山本屋 本店と総本家の違い」の節を出典つきの事実で書き直し、1ページ目に上げる
 
