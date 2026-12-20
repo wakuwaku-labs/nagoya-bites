@@ -55,5 +55,7 @@ git -C "$REPO" worktree add -q --detach "$WT" origin/main || { log "❌ 作業�
 cd "$WT" || exit 1
 caffeinate -i -s node scripts/run_triage_local.js "$@"
 RC=$?
+# 外部リンクの検査のうち、GitHub から開けない食べログの分（docs/decisions/0092）。失敗しても判定の結果（RC）は変えない
+if [ $# -eq 0 ]; then caffeinate -i -s bash scripts/run_link_check_local.sh || log "食べログのリンクの検査は次の枠でやり直す"; fi
 log "---- 終了（コード $RC）"
 exit "$RC"

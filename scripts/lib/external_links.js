@@ -24,7 +24,7 @@ const fs = require('fs');
 const { extractHrefs, classifyHref } = require('./internal_links');
 
 const USER_AGENT = 'Mozilla/5.0 (compatible; linkcheck/1.0)';
-const NOT_FOUND_TITLE = /(ページ|記事|お探しの|指定された)[^|｜]{0,20}(見つかりません|見つかりませんでした|存在しません|ありません)|not\s*found|^\s*404\b|404\s*(error|エラー)/i;
+const NOT_FOUND_TITLE = /(ページ|記事|お探しの|指定された)[^|｜]{0,20}(見つかりません|見つかりませんでした|存在しません|ありません)|not\s*found|^\s*404\s*($|[|｜:\-–—]|error|エラー|not)/i;
 const DNS_GONE = new Set(['ENOTFOUND']);
 
 function normalizeUrl(href) {

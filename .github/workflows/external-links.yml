@@ -1,0 +1,106 @@
+name: NAGOYA BITES — 外部リンク切れの検査
+
+# なぜ必要か（2026-12-20 / Ondine #3756・docs/decisions/0092）:
+#   サイト内のリンクは audit_internal_links.js が毎晩数えていたが、記事の出典や予約ボタンなど
+#   「外部サイトへのリンク」が消えていないかは誰も数えていなかった。2026-12-20 に、記事の出典 32種類が
+#   404 のまま公開されていたことが分かった。
+#
+# 何をするか（毎日 1/7 ずつ・1週間で1周）:
+#   1. 外部リンクを実際に開く（同じサイトへは1件ずつ・間を空ける）
+#   2. 別の日に2回「ページが無い」と確かめた物を data/external_links_dead.json に載せる
+#   3. 記事・特集からそのリンクを外す（出典は名前を残して「公開終了」と書く）。店のページ・トップの
+#      予約ボタンは、次の build.yml が台帳を見て出さなくなる
+#   4. 直せずに残った物・検査が止まった時・相手の不調の疑いの時だけ、Issue で1件だけ知らせる
+#
+# 食べログはここでは開かない（CI には 403 を返す。回避しない・docs/decisions/0013）。
+# Mac の定期実行（scripts/run_triage_local.sh）が同じ道具で食べログの分を受け持ち、止まったらここが知らせる。
+
+on:
+  schedule:
+    # 20:20 UTC = 05:20 JST（build.yml の 03:00 と夜間QA の間を避ける）
+    - cron: '20 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: external-links
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 今日の分の外部リンクを開く
+        run: node scripts/audit_external_links.js --slice auto --exclude-host tabelog.com --write
+
+      - name: 切れたリンクを記事・特集から外し、壊していないかを確かめる
+        run: |
+          node scripts/audit_external_links.js --sweep
+          node scripts/audit_internal_links.js --check
+          node scripts/audit_design_system.js --check
+
+      - name: コミット & プッシュ
+        run: |
+          git config user.name "NAGOYA BITES Link Check"
+          git config user.email "link-check@nagoya-bites"
+          git add data/external_links_dead.json data/external_links_report.json features journal
+          git diff --staged --quiet && exit 0
+          git commit -m "chore(links): 外部リンク切れの検査 $(TZ=Asia/Tokyo date +%Y-%m-%d) [skip actions]"
+          PUSHED=0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin main; then
+              if git push; then PUSHED=1; break; fi
+            else
+              git rebase --abort 2>/dev/null || true
+            fi
+            echo "push 失敗（試行 ${i}/5）"; sleep $((i * 5))
+          done
+          [ "$PUSHED" = "1" ] || { echo "::error::5回リトライしてもpushできませんでした"; exit 1; }
+
+      - name: 止まっていないか・直せない物が残っていないかを判定
+        if: always()
+        run: node scripts/audit_external_links.js --health --json /tmp/external-links-health.json || true
+
+      - name: 知らせることがあれば Issue を1件だけ開く・無ければ閉じる
+        if: always()
+        uses: actions/github-script@v7
+        env:
+          JOB_STATUS: ${{ job.status }}
+        with:
+          script: |
+            const fs = require('fs');
+            let h;
+            try { h = JSON.parse(fs.readFileSync('/tmp/external-links-health.json', 'utf8')); } catch (e) { h = { ok: false, problems: ['判定そのものが動かなかった: ' + e.message], totals: null }; }
+            if (process.env.JOB_STATUS !== 'success') h.problems.push('今日の検査が途中で失敗した（この実行のログを見る）');
+            const { owner, repo } = context.repo;
+            const label = 'external-links';
+            const { data: issues } = await github.rest.issues.listForRepo({ owner, repo, state: 'open', labels: label, per_page: 20 });
+            const existing = issues.find((i) => i.title.startsWith('🔴 外部リンクの検査'));
+            if (!h.problems.length) {
+              if (existing) {
+                await github.rest.issues.createComment({ owner, repo, issue_number: existing.number, body: '✅ 知らせることが無くなりました。自動で閉じます。' });
+                await github.rest.issues.update({ owner, repo, issue_number: existing.number, state: 'closed' });
+              }
+              return;
+            }
+            const title = `🔴 外部リンクの検査で、自動では直せないことが ${h.problems.length}件あります`;
+            const body = [
+              '外部サイトへのリンクの検査（external-links.yml）からの知らせです。切れたリンクの多くは自動で外れます。ここに出るのは残った物だけです。',
+              '', ...h.problems.map((p) => '- ' + p), '',
+              `実行: ${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`,
+              '', '判断の記録: `docs/decisions/0092-external-link-check.md`。続いている間はこの本文を書き換えるだけで、コメントは付けません。',
+            ].join('\n');
+            if (existing) await github.rest.issues.update({ owner, repo, issue_number: existing.number, title, body });
+            else await github.rest.issues.create({ owner, repo, title, body, labels: [label] });
