@@ -1,0 +1,233 @@
+{
+ "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
+ "links": 62390,
+ "unique": 23183,
+ "kinds": {
+  "fetch": 8573,
+  "manual": 7885,
+  "search": 6689,
+  "x-post": 36
+ },
+ "massHosts": [],
+ "slices": {
+  "other:0": {
+   "at": "2026-12-20T06:12:26.780Z",
+   "checked": 112,
+   "ok": 108,
+   "notOk": [
+    {
+     "url": "https://news.yahoo.co.jp/articles/9115d9165097cedae8f86209a92b267463f9a598",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.kab.co.jp/news/article/17104212",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.ozmall.co.jp/restaurant/7675/?PD=256",
+     "verdict": "error",
+     "reason": "http-503"
+    },
+    {
+     "url": "https://x.com/nagoya_foods/status/2045085229317263452",
+     "verdict": "broken",
+     "reason": "http-404"
+    }
+   ]
+  },
+  "other:1": {
+   "at": "2026-12-20T06:12:25.185Z",
+   "checked": 125,
+   "ok": 118,
+   "notOk": [
+    {
+     "url": "https://news.yahoo.co.jp/articles/9608dfc96d0dead0bd2436c15604c0e7ed1f8c4e",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://tetsudo-ch.com/13041098.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.centralpark.co.jp/event/%e5%9c%9f%e9%8d%8b%e3%81%94%e3%81%af%e3%82%93x%e3%81%a8%e3%82%93%e3%81%8b%e3%81%a4%e3%80%80chitaka%e3%80%8010%e6%9c%88%e4%b8%8b%e6%97%acopen%ef%bc%81/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.city.nagoya.jp/kurashi/boshu/1017843/1050354.html",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.nsk-eki.com/info/detail/?cd=000082",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.ozmall.co.jp/restaurant/8709/afternoontea/",
+     "verdict": "error",
+     "reason": "http-503"
+    },
+    {
+     "url": "https://x.com/nagoya_foods/status/2039540193347383775",
+     "verdict": "broken",
+     "reason": "http-404"
+    }
+   ]
+  },
+  "other:2": {
+   "at": "2026-12-20T06:12:26.554Z",
+   "checked": 119,
+   "ok": 115,
+   "notOk": [
+    {
+     "url": "https://kinshachi-yokocho.com/news-topics/autumn-limited-menu-2025/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://note.com/cozy_ram9690/n/n9893c665bdbd",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.gov-online.go.jp/article/201106/entry-9580.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.kihachi.jp/restaurant-cafe/shoplist/sakae/",
+     "verdict": "broken",
+     "reason": "http-404"
+    }
+   ]
+  },
+  "other:3": {
+   "at": "2026-12-20T06:12:28.075Z",
+   "checked": 105,
+   "ok": 103,
+   "notOk": [
+    {
+     "url": "https://cookbiz.jp/soken/career/how-about-owner-chef/",
+     "verdict": "error",
+     "reason": "http-503"
+    },
+    {
+     "url": "https://huueikyoka.com/time/",
+     "verdict": "error",
+     "reason": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY"
+    }
+   ]
+  },
+  "other:4": {
+   "at": "2026-12-20T06:12:24.138Z",
+   "checked": 122,
+   "ok": 114,
+   "notOk": [
+    {
+     "url": "https://nagoya-noritake-garden.aeonmall.jp/news/ee800da7-cd38-433a-87d0-8b0a45b7c30c",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://news.yahoo.co.jp/expert/articles/37511e3df1ae1657933bfbfd0a63dd6cf99d4587",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://news.yahoo.co.jp/expert/articles/68d6fa61f9b44366c1bfbe5005468b53db437a0d",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://tetsudo-ch.com/13037073.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.hatalike.jp/viewjob/6f46e77c26613e0f/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.kihachi.jp/news/restaurant-cafe/restaurant-cafe_1425.html",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.olympics.com/ja/news/asian-games-aichi-nagoya-2026-list-of-sports-venues-and-access-information",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.ozmall.co.jp/restaurant/7308/buffet/",
+     "verdict": "error",
+     "reason": "http-503"
+    }
+   ]
+  },
+  "other:5": {
+   "at": "2026-12-20T06:12:23.754Z",
+   "checked": 108,
+   "ok": 102,
+   "notOk": [
+    {
+     "url": "https://haera.parco.jp/shop/detail/?cd=000050",
+     "verdict": "error",
+     "reason": "http-504"
+    },
+    {
+     "url": "https://news.yahoo.co.jp/expert/articles/613a1ebefa1a98a5073fc3118c56211edf0a7bb2",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://note.com/yamato1215/n/nbe1c1540656b",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.froma.com/viewjob/7f04395f990b428b/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.nippon.com/ja/news/yjj2026091500791/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.ozmall.co.jp/restaurant/afternoontea/43475/",
+     "verdict": "error",
+     "reason": "http-503"
+    }
+   ]
+  },
+  "other:6": {
+   "at": "2026-12-20T06:12:26.355Z",
+   "checked": 120,
+   "ok": 117,
+   "notOk": [
+    {
+     "url": "https://www.isize.com/hotpepper/Z033/J004698214/",
+     "verdict": "suspect",
+     "reason": "redirected-to-top"
+    },
+    {
+     "url": "https://www.jgroup.jp/business/jproject/shop/80",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://x.com/CityNagoyajo/status/1954383348790681727",
+     "verdict": "broken",
+     "reason": "http-404"
+    }
+   ]
+  }
+ }
+}
