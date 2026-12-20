@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:33:07.858Z",
+  "generatedAt": "2026-12-20T19:13:57.201Z",
   "lookbackDays": 30,
   "definitions": {
     "exits": "予約送客: その店の予約導線（HotPepper・食べログの店舗ページ、電話）を押した回数。GA4 で検算できる事実",
@@ -8,11 +8,11 @@
   },
   "totals": {
     "exits": {
-      "hotpepper": 184,
+      "hotpepper": 186,
       "tabelog": 37,
       "tel": 2,
       "other": 0,
-      "total": 223
+      "total": 225
     },
     "reports": {
       "yes": 0,
@@ -24,11 +24,11 @@
     "start": "2026-12-01",
     "totals": {
       "exits": {
-        "hotpepper": 128,
+        "hotpepper": 130,
         "tabelog": 28,
         "tel": 1,
         "other": 0,
-        "total": 157
+        "total": 159
       },
       "reports": {
         "yes": 0,
@@ -1406,6 +1406,24 @@
       }
     },
     {
+      "store_name": "キッチンヒロシ 本店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "キラクニ 金山駅本店",
       "exits": {
         "hotpepper": 1,
@@ -1587,6 +1605,24 @@
     },
     {
       "store_name": "トロ壱 名古屋駅前店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 1,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "ハンバーグ家 Shigezo",
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
@@ -2817,9 +2853,9 @@
     "geoSearch": "現在地: トップの「現在地」ボタンを押した回数と結果（granted・denied・unsupported・error）。位置・エリア名は送っていない"
   },
   "actions": {
-    "reserve": 221,
+    "reserve": 223,
     "reserveBySite": {
-      "hotpepper": 184,
+      "hotpepper": 186,
       "tabelog": 37,
       "other": 0
     },
