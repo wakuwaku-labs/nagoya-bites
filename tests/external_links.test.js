@@ -65,6 +65,41 @@ test('checkAll: 2回とも 404 のときだけ切れ。5回続けて断られた
   assert.equal(r.size, 10);
 });
 
+test('checkAll: 404 でもサイト全体がメンテナンス中なら切れと言わない。トップを見るのは1回だけ', async () => {
+  const calls = {};
+  const fetcher = async (u) => {
+    calls[u] = (calls[u] || 0) + 1;
+    if (u === 'https://m.example/') return { status: 200, maintenance: true };
+    return { status: u.endsWith('.example/') ? 200 : 404 };
+  };
+  const r = await L.checkAll(['https://m.example/a', 'https://m.example/b', 'https://n.example/a'], { hostDelayMs: 0, recheckDelayMs: 0, fetcher });
+  assert.deepEqual([r.get('https://m.example/a').verdict, r.get('https://m.example/b').reason], ['error', 'site-maintenance']);
+  assert.equal(r.get('https://n.example/a').verdict, 'broken');
+  assert.equal(calls['https://m.example/'], 1);
+});
+
+test('readBody・judge: 中身の無いページから別のサイトへ飛ばす物は要確認。同じサイトの中の引っ越しと普通の記事は問題なし', () => {
+  const u = 'https://a.example.co.jp/time/';
+  const jump = L.readBody('<html><script>window.location.href="https://ads.example.site/x"</script></html>');
+  assert.equal(jump.jumpTo, 'https://ads.example.site/x');
+  assert.equal(L.judge(u, { status: 200, finalUrl: u, ...jump }).reason, 'jumps-elsewhere');
+  assert.equal(L.judge(u, { status: 200, finalUrl: u, ...L.readBody('<meta http-equiv="refresh" content="0;url=https://www.example.co.jp/new">') }).verdict, 'ok');
+  assert.equal(L.readBody('<p>' + '記事の本文。'.repeat(100) + '</p><script>location.href="https://b.example/"</script>').jumpTo, null);
+  assert.equal(L.readBody('<h1>システムメンテナンス中です</h1><p>再開をお待ちください</p>').maintenance, true);
+  assert.equal(L.readBody('<p>' + '長い記事。'.repeat(800) + 'メンテナンス中</p>').maintenance, false);
+});
+
+test('healthProblems: 行き先が変わった疑い・証明書の異常を知らせる。時間切れや 503 は知らせない', () => {
+  const now = new Date('2026-12-21T00:00:00.000Z');
+  const at = '2026-12-20T00:00:00Z';
+  const sum = { oldestAt: { other: at, hotpepper: at, tabelog: at }, notOk: [
+    { url: 'https://a.example/1', verdict: 'suspect', reason: 'jumps-elsewhere' }, { url: 'https://a.example/2', verdict: 'error', reason: 'ERR_TLS_CERT_ALTNAME_INVALID' },
+    { url: 'https://a.example/3', verdict: 'error', reason: 'http-503' }, { url: 'https://a.example/4', verdict: 'refused', reason: 'http-403' }] };
+  const p = A.healthProblems({}, sum, [], D.emptyLedger(), now);
+  assert.equal(p.length, 2);
+  assert.match(p[0], /a\.example\/1/);
+});
+
 test('applyResults: 1回目は候補、20時間以上あとにまだ無ければ確定、開けたら戻す', () => {
   const u = 'https://a.example/x';
   const one = A.applyResults(D.emptyLedger(), [res(u, 'broken', T0, 'http-404')]);

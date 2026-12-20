@@ -75,7 +75,30 @@ function judge(url, r) {
   if (to && from.pathname.replace(/\/+$/, '') && !to.pathname.replace(/\/+$/, '') && !to.search) {
     return { verdict: 'suspect', reason: 'redirected-to-top' };
   }
+  // 題名も本文も無いまま、別のサイトへ飛ばす（ドメインを手放した後に広告のサイトが使っている形）
+  if (r.jumpTo && siteOf(r.jumpTo) !== siteOf(r.finalUrl || url)) return { verdict: 'suspect', reason: 'jumps-elsewhere' };
   return { verdict: 'ok', reason: null };
+}
+
+/** www や sub. の違いを無視した、サイトの名前（a.example.co.jp → example.co.jp） */
+function siteOf(url) {
+  const p = hostOf(url).split('.');
+  const n = p.length >= 3 && p[p.length - 2].length <= 3 && p[p.length - 1].length === 2 ? 3 : 2;
+  return p.slice(-n).join('.');
+}
+
+/** HTML の中身から、(1) サイト全体のメンテナンス中の短いお知らせか (2) JavaScript・meta で飛ばす先 を読む */
+function readBody(text) {
+  const plain = text.replace(/<(script|style)\b[\s\S]*?<\/\1\s*>/gi, ' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  const maintenance = plain.length < 3000 && /メンテナンス中/.test(plain);
+  let jumpTo = null;
+  if (plain.length < 200) {
+    const m = /<meta[^>]+http-equiv=["']?refresh["']?[^>]*url=\s*['"]?(https?:\/\/[^"'\s>]+)/i.exec(text)
+      || /location(?:\.href)?\s*=\s*["'](https?:\/\/[^"']+)["']/i.exec(text)
+      || /location\.(?:replace|assign)\(\s*["'](https?:\/\/[^"']+)["']/i.exec(text);
+    if (m) jumpTo = m[1];
+  }
+  return { maintenance, jumpTo };
 }
 
 /** 公開ページの一覧 → 外部リンク（URL ごとに1件・載っているページつき） */
@@ -96,11 +119,13 @@ function collect(pages) {
   return { total, links: [...map.values()] };
 }
 
-function decodeTitle(buf, contentType) {
+function decodeText(buf, contentType) {
   const head = buf.toString('latin1');
   const m = /charset=["']?([\w-]+)/i.exec(contentType || '') || /<meta[^>]+charset=["']?([\w-]+)/i.exec(head);
-  let text;
-  try { text = new TextDecoder(m ? m[1] : 'utf-8').decode(buf); } catch (e) { text = buf.toString('utf8'); }
+  try { return new TextDecoder(m ? m[1] : 'utf-8').decode(buf); } catch (e) { return buf.toString('utf8'); }
+}
+
+function titleOf(text) {
   const t = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(text);
   return t ? t[1].replace(/\s+/g, ' ').trim().slice(0, 200) : '';
 }
@@ -120,16 +145,19 @@ async function fetchOne(url, { timeoutMs = 25000, maxBytes = 300000, fetchImpl =
       headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,*/*;q=0.8', 'accept-language': 'ja,en;q=0.8' },
     });
     let title = '';
+    let body = {};
     const type = res.headers.get('content-type') || '';
     if (/html/i.test(type) && res.body) {
       const chunks = [];
       let size = 0;
       for await (const c of res.body) { chunks.push(Buffer.from(c)); size += c.length; if (size >= maxBytes) break; }
-      title = decodeTitle(Buffer.concat(chunks), type);
+      const text = decodeText(Buffer.concat(chunks), type);
+      title = titleOf(text);
+      body = readBody(text);
     } else if (res.body) {
       await res.body.cancel().catch(() => {});
     }
-    return { status: res.status, finalUrl: target === url ? res.url : null, title };
+    return { status: res.status, finalUrl: target === url ? res.url : null, title, ...body };
   } catch (e) {
     const code = e.name === 'AbortError' ? 'timeout' : (e.cause && e.cause.code) || e.code || e.message || 'error';
     return { errorCode: String(code) };
@@ -144,6 +172,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  * 複数の URL を開く。同じサイトへは1件ずつ・間を空けて、別々のサイトは同時に開く。
  * 同じサイトから refused が stopAfterRefused 回続いたら、そのサイトの残りはその回はやめる（回避しない）。
  * broken は recheckDelayMs 空けてもう1回開き、2回とも broken のときだけ broken にする。
+ * ページが 404 でも、そのサイトのトップが「メンテナンス中」なら切れと言わない（2026-12-20 のキハチ。全ページが 404 だった）。
  */
 async function checkAll(urls, {
   hostDelayMs = 1500, parallelHosts = 12, stopAfterRefused = 5, recheckDelayMs = 20000, fetcher = fetchOne, onResult = null,
@@ -158,6 +187,7 @@ async function checkAll(urls, {
   const queue = [...byHost.values()].sort((a, b) => b.length - a.length);
   async function runHost(list) {
     let refused = 0;
+    let siteDown = null; // トップを見るのは、切れが出たサイトで1回だけ
     for (let i = 0; i < list.length; i++) {
       const url = list[i];
       if (i) await sleep(hostDelayMs);
@@ -167,7 +197,10 @@ async function checkAll(urls, {
         await sleep(recheckDelayMs);
         const r2 = await fetcher(url);
         const v2 = judge(url, r2);
-        if (v2.verdict !== 'broken') { r = r2; v = v2; }
+        if (v2.verdict !== 'broken') { r = r2; v = v2; } else if (/^http-/.test(v.reason) && kindOf(url) !== 'x-post') {
+          if (siteDown === null) { await sleep(hostDelayMs); siteDown = !!(await fetcher(new URL('/', url).href)).maintenance; }
+          if (siteDown) v = { verdict: 'error', reason: 'site-maintenance' };
+        }
       } else if (v.verdict === 'error') {
         await sleep(Math.min(recheckDelayMs, 5000));
         r = await fetcher(url);
@@ -194,4 +227,4 @@ async function checkAll(urls, {
   return results;
 }
 
-module.exports = { USER_AGENT, kindOf, hostOf, judge, collect, fetchOne, checkAll, normalizeUrl };
+module.exports = { USER_AGENT, kindOf, hostOf, siteOf, readBody, judge, collect, fetchOne, checkAll, normalizeUrl };
