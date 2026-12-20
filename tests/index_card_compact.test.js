@@ -202,6 +202,7 @@ function load(opts) {
     TRUST_POLICY: opts.noTrust ? undefined : TRUST,
     NB_IMG_FALLBACK: '/assets/fallback.svg',
     nbVerifiedReel: opts.reel ? () => ({ kind: 'reel', code: 'REELCODE' }) : () => null,
+    hpAlive: (r) => !!(r['ホットペッパーID'] && !r['ホットペッパー掲載終了']),
     hotpepperUrl: (r) => 'https://www.hotpepper.jp/str' + (r['ホットペッパーID'] || '') + '/',
     hasTabelogStorePage: () => !!opts.tabelogPage,
     tabelogSearchUrl: () => 'https://tabelog.com/search',

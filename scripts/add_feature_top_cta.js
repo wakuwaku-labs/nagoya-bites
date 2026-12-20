@@ -45,6 +45,7 @@ const fs = require('fs');
 const path = require('path');
 const { reserveExitOnclick, featureStoreOnclick, withReserveAsk, storeNameById } = require('./lib/feature_tracking');
 const { isRedirectStub } = require('./lib/store_orphans');
+const { isDeadHotpepper } = require('./lib/dead_links');
 
 const ROOT = path.join(__dirname, '..');
 const FEATURES_DIR = path.join(ROOT, 'features');
@@ -248,8 +249,7 @@ function buildCta(stores, slug) {
       <span class="topcta-name">${esc(s.name)}</span>
       <span class="topcta-actions">
         <a class="store-link" href="../stores/${s.jcode}.html" onclick="${featureStoreOnclick(s.jcode, slug)}">店舗詳細</a>
-        <a class="store-link" href="https://www.hotpepper.jp/str${s.jcode}/" target="_blank" rel="noopener" onclick="${reserveExitOnclick(storeNameById(s.jcode) || s.name, s.jcode, slug)}">今すぐ予約</a>
-      </span>
+${isDeadHotpepper(s.jcode) ? '' : `        <a class="store-link" href="https://www.hotpepper.jp/str${s.jcode}/" target="_blank" rel="noopener" onclick="${reserveExitOnclick(storeNameById(s.jcode) || s.name, s.jcode, slug)}">今すぐ予約</a>\n`}      </span>
     </li>`).join('');
 
   // DSN-003: 見た目は assets/css/nb.css の .topcta 一式が所有する。

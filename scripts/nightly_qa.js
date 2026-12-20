@@ -369,6 +369,18 @@ checks.push({
   cmd: ['node', ['scripts/audit_store_link_identity.js', '--scope', 'all', '--closures']],
 });
 
+// 12. 切れていると確かめた外部リンクが公開ページに残っていないか（Ondine #3756・SOFT）。外部へは問い合わせない。
+//     確かめるのは external-links.yml（毎日 1/7）と Mac の run_link_check_local.sh（食べログ）。店のページとトップの
+//     ボタンは台帳に載った次の build.yml で消えるので、その間の1日は赤くなることがある（docs/decisions/0092）。
+checks.push({
+  id: 'external-links',
+  title: '切れていると確かめた外部リンクが公開ページに残っていない（#3756）',
+  hard: false,
+  alwaysShow: true,
+  trigger: '常時',
+  cmd: ['node', ['scripts/audit_external_links.js', '--check']],
+});
+
 if (cat.buildCore.length) {
   checks.push({
     id: 'isnagoya-filter',

@@ -39,6 +39,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { isDeadHotpepper } = require('./lib/dead_links');
 
 const ROOT = path.join(__dirname, '..');
 const FEATURES_DIR = path.join(ROOT, 'features');
@@ -50,6 +51,7 @@ const closedRaw = fs.existsSync(CLOSED_PATH) ? fs.readFileSync(CLOSED_PATH, 'utf
 function isLinkable(jcode) {
   if (!fs.existsSync(path.join(STORES_DIR, jcode + '.html'))) return false;
   if (closedRaw.includes(jcode)) return false;
+  if (isDeadHotpepper(jcode)) return false; // 掲載終了（台帳 data/external_links_dead.json・#3756）
   return true;
 }
 

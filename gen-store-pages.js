@@ -26,6 +26,7 @@ const { renderPhotoCredit, PHOTO_CREDIT_CSS } = require('./scripts/lib/photo_cre
 const { isDeadPhotoUrl } = require('./scripts/lib/dead_photo_urls');
 const { canShowCallButton } = require('./scripts/lib/phone_link');
 const { nbMapUrl, nbMapLinkKind } = require('./scripts/lib/map_link');
+const { isDeadHotpepper, isDeadUrl } = require('./scripts/lib/dead_links');
 const { CALL_SCRIPT } = require('./scripts/lib/call_button_snippet');
 const IG_MAX_POSTS_PER_STORE = (loadIgPostPolicy().thresholds && loadIgPostPolicy().thresholds.maxPostsPerStore) || 1;
 
@@ -789,9 +790,11 @@ function renderStorePage(s, slug, relatedStores, listedFeatures, listedJournals)
   const ccKey    = s['店名'] ? placesKey(s) : '';
   const cc       = ccKey && CROSSCHECK[ccKey] ? CROSSCHECK[ccKey] : null;
   const trustBreakdownHtml = cc ? buildTrustBreakdown(cc, rt) : '';
-  const hpUrl    = hpId ? `https://www.hotpepper.jp/str${hpId}/` : '';
+  // 掲載が終わった店（台帳 data/external_links_dead.json・Ondine #3756）は予約ボタンを出さない。ID は店のページ名なので残す
+  const hpDead   = isDeadHotpepper(hpId);
+  const hpUrl    = (hpId && !hpDead) ? `https://www.hotpepper.jp/str${hpId}/` : '';
   const igUrl    = s['Instagram'] || '';
-  const tbUrl    = s['食べログURL'] || '';
+  const tbUrl    = isDeadUrl(s['食べログURL']) ? '' : (s['食べログURL'] || '');
   const tkUrl    = s['TikTok検索'] || '';
   const xUrl     = s['X検索'] || '';
   // 地図リンクはトップと同じ公式の形（api=1・店名＋住所。place_id は紐付けが確認済みの店だけ・MEO-005 の B2）
@@ -801,7 +804,7 @@ function renderStorePage(s, slug, relatedStores, listedFeatures, listedJournals)
   // 別の店の番号にかからないようにする（I-36）。行動バー（I-14b）は予約先のある店にも電話を並べる（計画 7.3 節）
   const callOk   = !!placeId && canShowCallButton(s);
   // 本文のリンク欄に電話を出すのは、これまでどおり予約先（ホットペッパー・食べログ）の無い店だけ
-  const bodyCallOk = callOk && !hpId && !tbUrl;
+  const bodyCallOk = callOk && !hpUrl && !tbUrl;
   const pageUrl  = `${BASE_URL}/stores/${slug}.html`;
   // タイトルのエリアは検索結果で切れないよう簡潔ラベルに正規化（ISSUE-072・データは不変）
   // SEO-095: エリア・ジャンルに加えて予算・Google評価・深夜営業の有無を事実ベースで添える。
@@ -1018,7 +1021,7 @@ ${igAllUrls.map((_, i) => `        <span class="ig-carousel-dot${i === 0 ? ' act
   const tagPills = tags.map(t => `<span class="tag">${t}</span>`).join('');
   const linksHtml = [
     hpUrl && `<a class="link-btn hp" href="${hpUrl}" target="_blank" rel="noopener noreferrer" onclick="${reserveExitAttr('cta_click', name, hpId, 'www.hotpepper.jp')}">ホットペッパーで予約</a>`,
-    !hpUrl && s['ホットペッパー掲載URL'] && `<a class="link-btn hp" href="${escapeHtml(s['ホットペッパー掲載URL'])}" target="_blank" rel="noopener noreferrer">ホットペッパー</a>`,
+    !hpUrl && !hpDead && s['ホットペッパー掲載URL'] && !isDeadUrl(s['ホットペッパー掲載URL']) && `<a class="link-btn hp" href="${escapeHtml(s['ホットペッパー掲載URL'])}" target="_blank" rel="noopener noreferrer">ホットペッパー</a>`,
     gmUrl && `<a class="link-btn gm" href="${escapeHtml(gmUrl)}" target="_blank" rel="noopener noreferrer" onclick="${mapClickAttr(name, slug, gmUrl)}">Googleマップ</a>`,
     igUrl && `<a class="link-btn ig" href="${igUrl}" target="_blank" rel="noopener noreferrer">Instagram</a>`,
     tbUrl && `<a class="link-btn tb" href="${tbUrl}" target="_blank" rel="noopener noreferrer" onclick="${reserveExitAttr('cta_click', name, hpId || placeId, 'tabelog.com')}">食べログ</a>`,

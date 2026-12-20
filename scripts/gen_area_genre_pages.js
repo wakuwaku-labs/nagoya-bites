@@ -20,6 +20,7 @@ const path = require('path');
 const crypto = require('crypto');
 const siteChrome = require('./lib/site_chrome');
 const { loadStores } = require('./lib/load_stores');
+const { isDeadHotpepper } = require('./lib/dead_links');
 const {
   loadPolicy, planPages, parsePriceBand, accessSummary, areaSlugsOf, openStores, normalizeGenre,
 } = require('./lib/area_genre_pages');
@@ -263,7 +264,7 @@ function storeCard(s, idx, depth, TRUST_POLICY, applicableConditions) {
   const price = s['価格帯'] || '';
   const summary = (s.editorReason || s['おすすめポイント'] || '').split(/[。\n]/)[0].slice(0, 80);
   const hpId = s['ホットペッパーID'];
-  const hpUrl = hpId ? `https://www.hotpepper.jp/str${hpId}/` : '';
+  const hpUrl = (hpId && !isDeadHotpepper(hpId)) ? `https://www.hotpepper.jp/str${hpId}/` : ''; // 掲載終了の店は出さない（#3756）
   const metaParts = [access, price].filter(Boolean);
   if (ratingText) metaParts.push(`<span class="score">${esc(ratingText)}</span>`);
   const condTags = applicableConditions

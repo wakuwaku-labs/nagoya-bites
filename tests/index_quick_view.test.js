@@ -408,8 +408,8 @@ test('マークアップ: 残すもの（口コミ信頼度の箱・基本情報
 });
 
 test('行動バー: 予約先あり＋電話可＝予約(塗り)・電話・地図／予約先ありのみ＝予約・地図／電話のみ＝電話(塗り)・地図／どちらも無し＝地図を開く(塗り)', () => {
-  assert.match(OPEN_M, /stickyEl\.innerHTML = \(hpId2 \? \(hpBtnHtml \+ callIconBtn \+ mapIconBtn\)\n\s+: nbCanCall\(r\) \? \(callBtnHtml \+ mapBtnHtml\)\n\s+: mapOnlyBtnHtml\) \+ callStatusHtml;/);
-  assert.match(OPEN_M, /stickyEl\.setAttribute\('data-primary', hpId2 \? 'hp' : nbCanCall\(r\) \? 'call' : 'map'\);/);
+  assert.match(OPEN_M, /stickyEl\.innerHTML = \(hpAlive\(r\) \? \(hpBtnHtml \+ callIconBtn \+ mapIconBtn\)\n\s+: nbCanCall\(r\) \? \(callBtnHtml \+ mapBtnHtml\)\n\s+: mapOnlyBtnHtml\) \+ callStatusHtml;/);
+  assert.match(OPEN_M, /stickyEl\.setAttribute\('data-primary', hpAlive\(r\) \? 'hp' : nbCanCall\(r\) \? 'call' : 'map'\);/);
   assert.match(OPEN_M, /mapBtnHtml\.replace\('<\/svg>地図<\/a>', '<\/svg>地図を開く<\/a>'\)/);
   assert.match(OPEN_M, /class="modal-cta-btn modal-cta-hp"[^`]*?>HotPepperで予約<\/a>/, '予約ボタンは行き先を書く');
   assert.ok(!/この店を予約する/.test(OPEN_M));

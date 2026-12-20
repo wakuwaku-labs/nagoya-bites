@@ -23,6 +23,7 @@
 const fs = require('fs');
 const path = require('path');
 const { nbMapUrl, nbMapLinkKind } = require('./lib/map_link');
+const { isDeadHotpepper } = require('./lib/dead_links');
 
 const ROOT = path.join(__dirname, '..');
 
@@ -69,7 +70,7 @@ function processHtml(html) {
     const existingLinkHtml = existingLinkMatch ? existingLinkMatch[0] : '';
 
     const rec = storeId ? hpMap.get(storeId) : null;
-    const reserveHtml = rec
+    const reserveHtml = (rec && !isDeadHotpepper(rec['ホットペッパーID']))
       ? `<a class="store-link store-link-reserve" href="https://www.hotpepper.jp/str${esc(rec['ホットペッパーID'])}/" target="_blank" rel="noopener noreferrer" onclick="trackEvent('cta_reserve',{store_name:'${jsEsc(name)}'})">この店を予約する</a>`
       : '';
     const mapUrl = gmapSearchUrl(name, '', rec);
