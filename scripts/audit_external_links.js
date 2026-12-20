@@ -21,7 +21,7 @@
  *   node scripts/audit_external_links.js --host tabelog.com     # 1つのサイトだけ
  *   node scripts/audit_external_links.js --exclude-host tabelog.com
  *   node scripts/audit_external_links.js --import a.jsonl,b.jsonl --write   # 別に測った結果（1行1件の JSON）を取り込む
- *   node scripts/audit_external_links.js --sweep [--dry-run]    # 台帳に載ったリンクを記事・特集の HTML から外す（外部へは問い合わせない）
+ *   node scripts/audit_external_links.js --sweep [--dry-run]    # 台帳に載ったリンクを記事・特集・旧店舗ページの HTML から外す（外部へは問い合わせない）
  *   node scripts/audit_external_links.js --health               # 検査が止まっていないか・外せずに残っていないか（あれば exit 1・外部へは問い合わせない）
  *   node scripts/audit_external_links.js --check                # 台帳に載ったリンクが公開ページに残っていれば exit 1（外部へは問い合わせない）
  */
@@ -39,6 +39,7 @@ const MASS_RATIO = 0.3;
 const STALE_DAYS = 14;
 const LEFT_DAYS = 3;
 const REPORT_PATH = path.join(DEFAULT_ROOT, 'data', 'external_links_report.json');
+const ORPHANS_PATH = path.join(DEFAULT_ROOT, 'data', 'store_page_orphans.json');
 
 function sliceOf(url, n = SLICES) {
   return parseInt(crypto.createHash('md5').update(D.linkKey(url)).digest('hex').slice(0, 8), 16) % n;
@@ -101,10 +102,22 @@ function remaining(links) {
   return links.filter((l) => D.isDeadUrl(l.url)).map((l) => ({ url: l.url, pages: l.pages }));
 }
 
+/** 掲載データから外れて、日次の生成で作り直されない旧店舗ページ（noindex で公開は続く）の名前 */
+function orphanSlugs(file = ORPHANS_PATH) {
+  return new Set(fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).orphanSlugs || [] : []);
+}
+
+/** HTML から直接リンクを外すページか。掲載中の店のページ・トップは次の生成で消える（後で開けたらボタンが戻る）ので触らない */
+function sweepTarget(page, orphans) {
+  if (page.section === 'journal' || page.section === 'features') return true;
+  return page.section === 'stores' && orphans.has(path.basename(page.rel, '.html'));
+}
+
 function sweep(pages, { dryRun }) {
   const changed = [];
+  const orphans = orphanSlugs();
   for (const p of pages) {
-    if (p.section !== 'journal' && p.section !== 'features') continue;
+    if (!sweepTarget(p, orphans)) continue;
     const html = fs.readFileSync(p.abs, 'utf8');
     const r = sweepHtml(html, (u) => D.isDeadUrl(u));
     if (!r.changes.length) continue;
@@ -141,7 +154,7 @@ async function main() {
 
   if (has('--check')) {
     left.forEach((x) => console.log(`  - ${x.url}（${x.pages.length}ページ: ${x.pages.slice(0, 3).join(', ')}）`));
-    console.log(left.length ? `❌ 切れていると確かめたリンクが公開ページに ${left.length}種類残っている（node scripts/audit_external_links.js --sweep／店のページは次の生成で消える）`
+    console.log(left.length ? `❌ 切れていると確かめたリンクが公開ページに ${left.length}種類残っている（node scripts/audit_external_links.js --sweep／掲載中の店のページは次の生成で消える）`
       : '✅ 切れていると確かめた外部リンクは、公開ページに残っていない');
     process.exit(left.length ? 1 : 0);
   }
@@ -303,6 +316,6 @@ function printSummary(report, links) {
   return s;
 }
 
-module.exports = { sliceOf, sliceToday, applyResults, recordSlices, summarize, healthProblems, groupOf, SLICES };
+module.exports = { sweepTarget, sliceOf, sliceToday, applyResults, recordSlices, summarize, healthProblems, groupOf, SLICES };
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

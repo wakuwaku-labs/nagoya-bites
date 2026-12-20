@@ -174,6 +174,36 @@ test('sweepHtml: 出典は名前を残して「公開終了」、ボタンは外
   assert.equal(sweepHtml(r.html, (u) => dead.has(u)).html, r.html);
 });
 
+test('sweepHtml: 店のページの帯から予約が消えたら、残った電話か地図を主役にする', () => {
+  const dead = 'https://www.hotpepper.jp/strJ1/';
+  const reserve = `<a class="nb-bar-btn nb-bar-primary nb-bar-reserve" href="${dead}">ホットペッパーで予約</a>`;
+  const tel = '<button type="button" class="nb-bar-btn nb-bar-sub nb-bar-tel"><span>電話する</span></button>';
+  const map = '<a class="nb-bar-btn nb-bar-sub nb-bar-map" href="https://ok.example/"><span>地図</span></a>';
+  const bar = (label, ...parts) => `<div class="nb-action-bar" role="region" aria-label="店の${label}">${parts.join('')}</div>`;
+  const run = (h) => sweepHtml(h, (u) => u === dead).html;
+  assert.equal(run(bar('予約・地図', reserve, map)), bar('地図', map.replace('nb-bar-sub', 'nb-bar-primary').replace('>地図<', '>地図を開く<')));
+  assert.equal(run(bar('予約・電話・地図', reserve, tel, map)), bar('電話・地図', tel.replace('nb-bar-sub', 'nb-bar-primary'), map));
+  const alive = bar('予約・地図', reserve.replace('strJ1', 'strJ2'), map);
+  assert.equal(run(alive), alive);
+});
+
+test('sweepTarget: 記事・特集と、作り直されない旧店舗ページだけを直接直す', () => {
+  const orphans = new Set(['J2']);
+  const t = (rel, section) => A.sweepTarget({ rel, section }, orphans);
+  assert.equal(t('journal/a.html', 'journal'), true);
+  assert.equal(t('features/a.html', 'features'), true);
+  assert.equal(t('stores/J2.html', 'stores'), true);
+  assert.equal(t('stores/J1.html', 'stores'), false);
+  assert.equal(t('stores/area/J2.html', 'area'), false);
+  assert.equal(t('index.html', 'root'), false);
+});
+
+test('外した旧店舗ページが反映される（2つの定期検査が stores もコミットに入れる）', () => {
+  for (const f of ['.github/workflows/external-links.yml', 'scripts/run_link_check_local.sh']) {
+    assert.match(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'), /features journal stores\n/, f);
+  }
+});
+
 test('summarize: 今の公開ページに載っているリンクだけを、重なりなく数える', () => {
   const mk = (url) => ({ url, kind: L.kindOf(url), pages: ['index.html'] });
   const ok = 'https://a.example/ok';
