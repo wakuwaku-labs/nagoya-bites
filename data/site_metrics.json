@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T08:05:59.505Z",
+  "generatedAt": "2026-12-21T08:30:52.727Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3652,
-    "pageViews": 5259,
+    "activeUsers": 3655,
+    "pageViews": 5263,
     "sessions": 4095,
     "avgSessionDuration": 137,
     "bounceRate": 0.279,
-    "pagesPerSession": 1.28
+    "pagesPerSession": 1.29
   },
   "dailyReference": {
     "date": "2026-12-19",
@@ -304,8 +304,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3606,
-      "direct": 290,
+      "organic": 3609,
+      "direct": 291,
       "social": 27,
       "ai_assistant": 143,
       "referral": 37,
@@ -326,12 +326,12 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1683
+      "sessions": 1685
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1051
+      "sessions": 1052
     },
     {
       "source": "yahoo",
@@ -394,14 +394,14 @@
       "sessions": 7
     },
     {
-      "source": "websearch.rakuten.co.jp",
-      "medium": "referral",
+      "source": "(not set)",
+      "medium": "(not set)",
       "sessions": 6
     },
     {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 5
+      "source": "websearch.rakuten.co.jp",
+      "medium": "referral",
+      "sessions": 6
     },
     {
       "source": "facebook.com",
@@ -457,8 +457,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 381,
-      "sessions": 371
+      "pageViews": 382,
+      "sessions": 372
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -467,13 +467,13 @@
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 114,
+      "pageViews": 115,
       "sessions": 111
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 113,
-      "sessions": 111
+      "pageViews": 114,
+      "sessions": 112
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -557,7 +557,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.3,
-    "ctaClickRate_direct": 16.6,
+    "ctaClickRate_direct": 16.5,
     "ctaClickRate_social": 14.8,
     "byPage": [
       {
@@ -1427,7 +1427,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3652,
+    "value": 3655,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
