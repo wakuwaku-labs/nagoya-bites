@@ -212,6 +212,8 @@ function record(root, { date, entry, result, reason, text, textMode, draftReason
       ...(plan && plan.cell_id ? { plan_cell: plan.cell_id } : {}),
       ...(plan && plan.experiment_id ? { plan_experiment: plan.experiment_id } : {}),
       ...(plan && typeof plan.followed === 'boolean' ? { plan_followed: plan.followed } : {}),
+      ...(plan && plan.followed_axes ? { plan_followed_axes: plan.followed_axes } : {}),
+      ...(plan && plan.actual_kind ? { plan_actual_kind: plan.actual_kind } : {}),
     };
     // 同じ記事の未完了の行（failed・blocked）は最新の1行に置き換える（台帳が失敗で膨らまないように）
     // ただし置き換える前の失敗は failures に残す（出し直して届いた日も、失敗があったことを後から数えられるように）
