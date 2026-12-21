@@ -212,3 +212,97 @@ test('x-video.yml: 手動だけ・試運転が既定・毎日の投稿と別の�
   assert.match(y, /"\$DRY_RUN" = "false"/);
   for (const block of y.split(/\n\s+run: \|/).slice(1)) assert.ok(!/\$\{\{/.test(block.split(/\n {6}- /)[0]));
 });
+
+// ---- Instagram と同じ形では出さない（docs/decisions/0096） ----
+const REWRITE_OK = '## X 向けの作り替え\n- 冒頭1〜2秒を、店の外観から「肉の断面」の寄りに変えた\n- 長さを30秒から18秒に縮め、画面の文字は大きく1行にした\n';
+
+test('作り替えの節: 無い・空・「なし」だけ・雛形のままは止め、中身があれば通す', () => {
+  assert.strictEqual(P.rewriteIssues('## X 投稿文\n本文\n').length, 1);
+  assert.match(P.rewriteIssues('## X 投稿文\n本文\n')[0], /X 向けの作り替え/);
+  assert.strictEqual(P.rewriteIssues('## X 向けの作り替え\n\n## X 投稿文\n本文').length, 1);
+  for (const w of ['なし', '同じ', '変更なし', '特になし', '- なし', 'TODO']) assert.strictEqual(P.rewriteIssues(`## X 向けの作り替え\n${w}\n`).length, 1, w);
+  assert.strictEqual(P.rewriteIssues('## X 向けの作り替え\n- 冒頭1〜2秒: ◯◯\n- 長さ: ◯◯\n- 画面の文字: ◯◯\n- 投稿文: ◯◯\n').length, 1);
+  assert.strictEqual(P.rewriteIssues('## X 向けの作り替え\n<!-- 冒頭・長さ・画面の文字・投稿文で何を変えたか書く -->\n').length, 1);
+  assert.strictEqual(P.rewriteIssues('## X 向けの作り替え\n変えた\n').length, 1, '短すぎる');
+  assert.deepStrictEqual(P.rewriteIssues(REWRITE_OK + '\n## X 投稿文\n本文'), []);
+  assert.deepStrictEqual(P.rewriteIssues('## X 向けの作り替え\nX だけに出す（Instagram には出さない）\n'), []);
+});
+
+const IG = '栄の老舗で食べる、とろける和牛寿司！\n1貫ずつ炙りたてで出てきます。\n営業時間 11:00-22:00 / 住所 名古屋市中区栄1-2-3\n#名古屋グルメ #栄ランチ https://example.com/a';
+
+test('X 投稿文: 記号・タグ・URL・全角半角の違いだけなら同じとみなして止める', () => {
+  assert.strictEqual(P.captionIssues(IG, IG).length, 1);
+  const noisy = '栄の老舗で食べる とろける和牛寿司 ！！ １貫ずつ炙りたてで出てきます\n営業時間　１１：００－２２：００／住所　名古屋市中区栄１‐２‐３ #別タグ';
+  assert.strictEqual(P.captionIssues(noisy, IG).length, 1);
+  assert.strictEqual(P.captionIssues(IG.replace('！', '。'), IG).length, 1);
+  assert.match(P.captionIssues(IG, IG)[0], /ほぼ同じ.*書き直して/);
+});
+
+test('X 投稿文: 書き出し（最初の1文）が同じなら、続きが違っても止める', () => {
+  const x = '栄の老舗で食べる、とろける和牛寿司。\n実は店の奥に、予約でしか出ない一皿があります。知らないと損です。\n#名古屋グルメ';
+  const r = P.captionIssues(x, IG);
+  assert.strictEqual(r.length, 1); assert.match(r[0], /書き出し/);
+});
+
+test('X 投稿文: 事実（住所・営業時間）が共通なだけの別の文、短い別の文は止めない', () => {
+  const facts = '平日の昼でも並ばず入れた、と先週よく聞きました。\n営業時間 11:00-22:00 / 住所 名古屋市中区栄1-2-3';
+  assert.deepStrictEqual(P.captionIssues(facts, IG), []);
+  assert.deepStrictEqual(P.captionIssues('肉が主役。', '寿司が主役。'), []);
+  assert.deepStrictEqual(P.captionIssues('栄のランチ', '栄の夜'), []);
+  assert.deepStrictEqual(P.captionIssues('本文', null), [], 'Instagram キャプションが無ければ比べない');
+  // 短い文でも、全く同じなら止める
+  assert.strictEqual(P.captionIssues('栄のランチ', '栄のランチ！ #a').length, 1);
+  assert.ok(P.similarity(P.normalizeForCompare(facts), P.normalizeForCompare(IG)) < 0.8);
+});
+
+test('post.md から Instagram キャプションを取り出す', () => {
+  assert.strictEqual(P.extractInstagramCaption('## Instagram キャプション\n本文A\n## X 投稿文\nB'), '本文A');
+  assert.strictEqual(P.extractInstagramCaption('## X 投稿文\nB'), null);
+  assert.strictEqual(P.extractRewrite(REWRITE_OK + '## X 投稿文\nB').startsWith('- 冒頭'), true);
+});
+
+function inboxOf(files) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'nb-igbox-'));
+  for (const [rel, buf] of Object.entries(files)) { const f = path.join(root, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, buf); }
+  return root;
+}
+function videoFile(buf) { const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'nb-vid-')), 'reel.mp4'); fs.writeFileSync(f, buf); return f; }
+
+test('受け箱: 本体・投稿済み・保留の動画と同じハッシュなら止め、大きさが違う・中身が違う物は通す', () => {
+  const a = Buffer.alloc(3000, 1); const same = Buffer.alloc(3000, 1); const diffSameSize = Buffer.alloc(3000, 2);
+  const video = videoFile(a);
+  for (const rel of ['x.mp4', '投稿済み/x.mp4', '保留/x.mov']) {
+    const box = inboxOf({ [rel]: same });
+    const r = P.inboxDuplicateCheck({ video, inboxDir: box });
+    assert.strictEqual(r.issues.length, 1, rel); assert.match(r.issues[0], /同じファイル/); assert.deepStrictEqual(r.warnings, []);
+  }
+  const other = inboxOf({ 'a.mp4': diffSameSize, '投稿済み/b.mp4': Buffer.alloc(10, 1), 'メモ.txt': a });
+  assert.deepStrictEqual(P.inboxDuplicateCheck({ video, inboxDir: other }), { issues: [], warnings: [] });
+});
+
+test('受け箱: 無い・iCloud 未ダウンロード・読めないときは黙って通さず警告し、止めはしない', () => {
+  const video = videoFile(Buffer.alloc(100, 1));
+  const none = P.inboxDuplicateCheck({ video, inboxDir: path.join(os.tmpdir(), 'nb-igbox-none-' + process.pid) });
+  assert.deepStrictEqual(none.issues, []); assert.strictEqual(none.warnings.length, 1); assert.match(none.warnings[0], /見つからない/);
+  const ic = inboxOf({ '.old.mp4.icloud': 'x' });
+  const r = P.inboxDuplicateCheck({ video, inboxDir: ic });
+  assert.deepStrictEqual(r.issues, []); assert.match(r.warnings.join(), /iCloud/);
+  const bad = inboxOf({ 'a.mp4': Buffer.alloc(100, 1), '保留/b.mp4': Buffer.alloc(100, 1) });
+  fs.chmodSync(path.join(bad, '保留'), 0o000);
+  try {
+    const r2 = P.inboxDuplicateCheck({ video, inboxDir: bad });
+    assert.strictEqual(r2.issues.length, 1, '読める方では同じ動画を見つける');
+    if (process.getuid && process.getuid() !== 0) assert.match(r2.warnings.join(), /読めず/);
+  } finally { fs.chmodSync(path.join(bad, '保留'), 0o755); }
+});
+
+test('受け箱の場所は引数 > 環境変数 > ホームから組んだ既定で、個人のパスを書かない', () => {
+  assert.strictEqual(P.defaultInboxDir('/a'), '/a');
+  const old = process.env.NB_IG_INBOX;
+  try {
+    process.env.NB_IG_INBOX = '/b'; assert.strictEqual(P.defaultInboxDir(), '/b');
+    delete process.env.NB_IG_INBOX; assert.ok(P.defaultInboxDir().startsWith(os.homedir()));
+    assert.ok(P.defaultInboxDir().endsWith(path.join('Instagram投稿', 'nagoya_bites')));
+  } finally { if (old === undefined) delete process.env.NB_IG_INBOX; else process.env.NB_IG_INBOX = old; }
+  assert.strictEqual(P.parseArgs(['--ig-inbox', '/c']).igInbox, '/c');
+});
