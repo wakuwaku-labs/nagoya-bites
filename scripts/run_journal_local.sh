@@ -936,6 +936,13 @@ log "X 用の文面を作成（write_x_draft.js）"
 run_with_timeout 660 caffeinate -s -i -d -u node scripts/write_x_draft.js --date "$TODAY_JST" --claude-bin "$CLAUDE_BIN" \
   || log "⚠️ write_x_draft.js 失敗（非ブロッキング・X は定型で投稿）"
 
+# ---- 5i2. X の昼の投稿（1日の2本目・リンクなし・docs/decisions/0095）の文面 ----
+# 5i の文面と別の切り口にするので、5i の後に書く。書けなくても公開は止めない（2本目が出ないだけ）。
+# 打ち切り 210秒 = secondPost.timeoutSec 90 × attempts 2 ＋余裕
+log "X の昼の投稿の文面を作成（write_x_second.js）"
+run_with_timeout 210 caffeinate -s -i -d -u node scripts/write_x_second.js --date "$TODAY_JST" --claude-bin "$CLAUDE_BIN" \
+  || log "⚠️ write_x_second.js 失敗（非ブロッキング・昼の投稿は休み）"
+
 # ---- 5j. X 用の画像カード（自前の PNG・policy の imageCard）----
 # 日付の偶奇（か SNS分析ツールの週の予定の media 指定）で付ける日だけ assets/x-cards/<date>.png を作る。
 # 付ける・付けないの記録 data/x_post_cards/<date>.json も下のコミットに同乗させる（GitHub Actions は日本語の字形が
@@ -971,6 +978,7 @@ for p in \
   "assets/journal-figures/${TODAY_JST}"-*.svg \
   "assets/journal-figures/${TODAY_JST}"-*.png \
   "data/x_post_drafts/${TODAY_JST}.json" \
+  "data/x_second_drafts/${TODAY_JST}.json" \
   "data/x_post_cards/${TODAY_JST}.json" \
   "data/journal_claims/${TODAY_JST}.json" \
   "data/journal_claims/${TODAY_JST}.review.json" \

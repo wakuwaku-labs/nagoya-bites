@@ -31,8 +31,11 @@ function build({ log, metrics, since = SINCE }) {
     const found = ids.map((id) => byId.get(id)).filter((p) => p && typeof p.impressions === 'number');
     return found.length ? found.reduce((n, p) => n + p.impressions, 0) : null;
   };
+  // 昼の2本目（kind: 'second'）は本編と分けて数える（docs/decisions/0095 の見直しに使う）
+  const second = (log.posts || []).filter((p) => p.kind === 'second' && p.status === 'posted' && p.date >= since);
+  const secondOf = (date) => { const r = second.find((p) => p.date === date); return r ? { second_impressions: impressionsOf(r) } : {}; };
   const days = [];
-  for (const row of (log.posts || []).filter((p) => !p.extra_long && p.kind !== 'video' && p.date >= since).sort((a, b) => a.date.localeCompare(b.date))) {
+  for (const row of (log.posts || []).filter((p) => !p.extra_long && !X.isSidePost(p) && p.date >= since).sort((a, b) => a.date.localeCompare(b.date))) {
     const sent = row.status === 'posted' || row.status === 'duplicate';
     const sentDay = sent ? jstDay(row.posted_at || row.attempted_at) : null;
     const failed = !sent || (row.failures || []).length > 0;
@@ -42,6 +45,7 @@ function build({ log, metrics, since = SINCE }) {
       date: row.date, outcome,
       ...(outcome !== 'posted' && errorClass ? { error_class: errorClass } : {}),
       impressions: outcome === 'posted' || outcome === 'recovered' ? impressionsOf(row) : null,
+      ...secondOf(row.date),
     });
   }
   const ok = days.filter((d) => d.outcome === 'posted' || d.outcome === 'recovered');
@@ -54,6 +58,7 @@ function build({ log, metrics, since = SINCE }) {
       recovered_days: days.filter((d) => d.outcome === 'recovered').length,
       missed_days: days.length - ok.length,
       impressions_avg_success_days: avg(ok.map((d) => d.impressions).filter((v) => v !== null)),
+      ...(second.length ? { second_days: second.length, second_impressions_avg: avg(second.map(impressionsOf).filter((v) => v !== null)) } : {}),
       success_days_without_impressions: ok.filter((d) => d.impressions === null).length,
     },
     days,

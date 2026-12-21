@@ -525,6 +525,9 @@ function writeJson(rel, data, root = ROOT) {
   fs.writeFileSync(path.join(root, rel), JSON.stringify(data, null, 2) + '\n');
 }
 
+/** 毎日 18:00 の1本に数えない行か（手動の動画・昼の2本目）。 */
+const isSidePost = (p) => p.kind === 'video' || p.kind === 'second';
+
 /** その記事が投稿済み（または X が重複として拒んだ＝届いている）か。 */
 function alreadyPosted(log, slug) {
   return (log.posts || []).some((p) => p.slug === slug && (p.status === 'posted' || p.status === 'duplicate'));
@@ -587,5 +590,5 @@ module.exports = {
   weightedLength, loadPolicy, articleUrl, utmUrl, areaHashtag, hashtagsFor, planWait, slotTime, rewriteTitle, buildTemplatePost,
   DRAFT_DIR, draftPath, loadDraft, checkDraft, maxDraftReplies, longPostText, layoutIssues, draftLayoutIssues, draftReplies, validateReplies, buildDraftPost, insiderPoints, buildPointPosts, postCandidates,
   urlVariantFor, stripUrl, htmlToText, normalizeDigits, numbersMissingFromArticle, wordingViolations, validatePost,
-  readLog, writeJson, alreadyPosted, recentTexts, oauthHeader, classifyError, pct,
+  readLog, writeJson, isSidePost, alreadyPosted, recentTexts, oauthHeader, classifyError, pct,
 };

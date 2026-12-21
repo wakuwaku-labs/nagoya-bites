@@ -172,6 +172,18 @@
     "errorClasses": ["payment", "rate"],
     "help": "Ondine #3697（事業責任者の施策 #23・docs/decisions/0091）。当日の投稿が利用上限（payment＝残高切れ・月の上限額／rate＝回数の上限）で失敗したとき、同じ日の times（JST）にもう一度送る。届いた時点で終わり（出る投稿は1回だけ）。その日にほかの投稿が1本でも出ていれば送らない（1日の本数は増やさない）。日付が変わった分は出し直さない（翌日に出すと2本になるため）。送るのは scripts/x_post_retry.js、記録は台帳の failures・retry と data/x_post_days.json。止めるときは enabled を false にする1行だけ"
   },
+  "secondPost": {
+    "enabled": true,
+    "since": "2026-12-22",
+    "slot": "12:00",
+    "until": "15:00",
+    "minChars": 51,
+    "maxChars": 80,
+    "attempts": 2,
+    "timeoutSec": 90,
+    "alertAfterDays": 3,
+    "help": "昼の投稿（1日の2本目・リンクなし・docs/decisions/0095）。2026-12-21 に本人が「リンクなしで1日1本足す（月約70円）」を承認。Mac 側（scripts/write_x_second.js）が今日の記事から短い問いかけを書き、x-second.yml が slot〜until（JST）の間に1回だけ送る（scripts/post_second_to_x.js）。過ぎた日・文面が無い日は出さない。リンクは付けない（付けると1本の料金が約13倍）。minChars〜maxChars は全角の字数。alertAfterDays 日続けて出ていなければ見張りが知らせる（0 で鳴らさない）。止めるときは enabled を false にする1行だけ"
+  },
   "maxWeightedLength": 280,
   "duplicateWindowDays": 30,
   "livePage": {

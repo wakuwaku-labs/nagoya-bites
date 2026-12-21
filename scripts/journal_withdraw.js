@@ -46,7 +46,7 @@ function restoreHtml(html) {
 function findXPosts(root, slug) {
   try {
     const log = JSON.parse(fs.readFileSync(path.join(root, 'data', 'x_post_log.json'), 'utf8'));
-    return (log.posts || []).filter((p) => p.slug === slug && p.tweet_id && !p.deleted_at).map((p) => p.tweet_id);
+    return (log.posts || []).filter((p) => (p.slug === slug || p.article_slug === slug) && p.tweet_id && !p.deleted_at).map((p) => p.tweet_id);
   } catch (_) { return []; }
 }
 

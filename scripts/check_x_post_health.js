@@ -63,7 +63,25 @@ function check({ root = X.ROOT, now = new Date() } = {}) {
   }
   const du = draftUnused(policy, log, liveSince);
   if (du) problems.push(du);
+  const su = secondUnsent(policy, pub, log, today);
+  if (su) problems.push(su);
   return { ok: problems.length === 0, status: problems.length ? 'problem' : 'ok', mode: policy.mode, today, last_run: health, problems };
+}
+
+/** 昼の2本目が、記事のあった日に直近 alertAfterDays 日続けて出ていなければ、その問題を返す（今日の分はまだ数えない）。 */
+function secondUnsent(policy, pub, log, today) {
+  const c = policy.secondPost || {};
+  const n = Number(c.alertAfterDays) || 0;
+  if (c.enabled !== true || n <= 0) return null;
+  const days = [...new Set((pub.entries || []).filter((e) => e.slug && e.status !== 'withdrawn' && e.date >= (c.since || '') && e.date < today).map((e) => e.date))].sort().slice(-n);
+  if (days.length < n) return null;
+  const rowOf = (d) => (log.posts || []).filter((p) => p.kind === 'second' && p.date === d).pop();
+  if (days.some((d) => { const r = rowOf(d); return r && (r.status === 'posted' || r.status === 'duplicate'); })) return null;
+  return {
+    kind: 'second_unsent', date: days[days.length - 1], slug: 'x-second',
+    title: `昼の2本目の投稿が ${n} 日続けて出ていない`,
+    reason: days.map((d) => { const r = rowOf(d); return `${d}: ${r ? `${r.status} ${r.reason || ''}`.trim() : '送った記録なし'}`; }).join(' / '),
+  };
 }
 
 /** 送った投稿が直近 alertAfterDays 回続けて保存した文面を使っていなければ、その問題を返す。 */
@@ -73,7 +91,7 @@ function draftUnused(policy, log, liveSince) {
   if (!d.generate || !d.useInPost || n <= 0) return null;
   const since = d.since || liveSince;
   const sent = (log.posts || [])
-    .filter((p) => p.kind !== 'video' && (p.status === 'posted' || p.status === 'duplicate') && p.date >= since)
+    .filter((p) => !X.isSidePost(p) && (p.status === 'posted' || p.status === 'duplicate') && p.date >= since)
     .sort((a, b) => String(a.date).localeCompare(String(b.date)));
   const lastN = sent.slice(-n);
   // 作り方を記録していない行（P-476 より前）は数えない
@@ -100,6 +118,7 @@ function issueBody(r) {
     if (p.error_class) lines.push(`- 失敗の分類: \`${p.error_class}\``);
     if (p.reason) lines.push(`- 理由: ${String(p.reason).slice(0, 300)}`);
     if (p.kind === 'draft_unused') lines.push('- 対処: 投稿は題名＋記事のポイントの定型で続いています。理由が draft_missing なら Mac 側で書けていません（~/nagoya-bites/.local-logs/ の「X 用の文面」の行を確認。Claude の認証切れ・利用上限・時間切れ・claude の --safe-mode / --tools の変更）。それ以外なら検査に落ちているので docs/x-post-prompt.md を直してください（docs/decisions/0047-x-post-drafts.md）。');
+    else if (p.kind === 'second_unsent') lines.push('- 対処: 18:00 の投稿とは別の、昼 12:00 の投稿の問題です。「送った記録なし」なら文面が書けていない（~/nagoya-bites/.local-logs/ の「X の昼の投稿の文面」の行）か、記事の公開が 15:00 より遅い日です。Actions の「X 昼の投稿」の要約も見てください。止めるなら data/x_post_policy.json の secondPost.enabled を false にします（docs/decisions/0095-x-second-post.md）。');
     else if (p.kind === 'blocked') lines.push('- 対処: 文面の検査に落ちたため送っていません。題名に使わない言い方（data/selection_wording_policy.json）が残っていないか確かめ、必要なら data/x_post_policy.json の titleRewrites に置き換えを足してください。');
     else if (FIX[p.error_class]) lines.push(`- 対処: ${FIX[p.error_class]}`);
     else lines.push('- 対処: Actions の「X 自動投稿」の最新の実行の要約を見てください。X 側の一時的な不調なら次の起動で自動で投稿されます。直したあと手動で実行する場合は Actions → X 自動投稿 → Run workflow。');
@@ -118,4 +137,4 @@ if (require.main === module) {
   process.exitCode = r.ok ? 0 : 1;
 }
 
-module.exports = { check, issueBody, draftUnused };
+module.exports = { check, issueBody, draftUnused, secondUnsent };

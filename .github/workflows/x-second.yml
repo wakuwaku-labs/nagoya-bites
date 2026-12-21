@@ -1,0 +1,75 @@
+name: NAGOYA BITES — X 昼の投稿（1日の2本目・リンクなし）
+
+# docs/decisions/0095。記事の公開（data/journal_published.json の push）で動き、12:00 JST まで待って1回だけ送る。
+# 定時実行は数時間遅れるので使わない。15:00 を過ぎた日は出さない。止めるのは data/x_post_policy.json の secondPost.enabled。
+# 同時実行の組は x-post と分ける（同じ組にすると、待っている毎日の投稿が取り消される）。
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/journal_published.json']
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'false のときだけ X に送る（12:00〜15:00 の間だけ）'
+        required: false
+        default: 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-second
+  cancel-in-progress: false
+
+jobs:
+  second:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 12:00 まで待って送る（試運転なら検査だけ）
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          EVENT: ${{ github.event_name }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          args=()
+          if [ "$EVENT" = "push" ] || [ "$DRY_RUN" = "false" ]; then args=(--live --wait --out "$RUNNER_TEMP/row.json"); fi
+          set +e
+          node scripts/post_second_to_x.js "${args[@]}" | tee "$RUNNER_TEMP/result.json"
+          code=${PIPESTATUS[0]}
+          set -e
+          { echo "## X 昼の投稿"; echo '```'; cat "$RUNNER_TEMP/result.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+
+      - name: 台帳をコミット
+        if: always()
+        run: |
+          row="$RUNNER_TEMP/row.json"
+          if [ ! -s "$row" ]; then echo "台帳に書く行はありません"; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git checkout -f -B main origin/main
+            node scripts/post_second_to_x.js --record "$row"
+            git add data/x_post_log.json
+            if git diff --cached --quiet; then echo "記録済みです"; exit 0; fi
+            git commit -m "chore: X 昼の投稿を台帳に記録 [skip actions]"
+            if git push origin main; then exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "::error::台帳を push できませんでした。X に出ている可能性があるので、もう一度実行しないでください"
+          exit 1
