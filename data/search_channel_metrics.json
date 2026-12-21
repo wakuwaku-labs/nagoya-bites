@@ -1,21 +1,21 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-20T21:08:37.744Z",
+  "generatedAt": "2026-12-20T23:57:36.108Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 4072,
+  "total_sessions": 4076,
   "engines": [
     {
       "key": "google",
       "label": "Google",
-      "sessions": 1674,
+      "sessions": 1675,
       "pct": 41.1,
       "sources": [
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1673
+          "sessions": 1674
         },
         {
           "source": "search.google.com",
@@ -45,13 +45,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 838,
+      "sessions": 839,
       "pct": 20.6,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 834
+          "sessions": 835
         },
         {
           "source": "hk.search.yahoo.com",
@@ -73,18 +73,18 @@
     {
       "key": "direct",
       "label": "直接/不明",
-      "sessions": 266,
-      "pct": 6.5,
+      "sessions": 268,
+      "pct": 6.6,
       "sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 256
+          "sessions": 257
         },
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 10
+          "sessions": 11
         }
       ]
     },
@@ -207,12 +207,12 @@
     }
   ],
   "search_only": {
-    "total": 3710,
+    "total": 3712,
     "share": [
       {
         "key": "google",
         "label": "Google",
-        "sessions": 1674,
+        "sessions": 1675,
         "pct_of_search": 45.1
       },
       {
@@ -224,7 +224,7 @@
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 838,
+        "sessions": 839,
         "pct_of_search": 22.6
       },
       {
@@ -258,7 +258,7 @@
   "blind_spots": [
     {
       "issue": "gsc_only_covers_google",
-      "detail": "GSC が見えるのは Google の 1674 セッションのみ。Bing(1039) + 生成AI(142) の 1181 セッションは既存の改善ループの外側にある。",
+      "detail": "GSC が見えるのは Google の 1675 セッションのみ。Bing(1039) + 生成AI(142) の 1181 セッションは既存の改善ループの外側にある。",
       "action": "Bing Webmaster Tools の登録（要オーナー操作）と IndexNow 送信の有効化、AI引用面は llms.txt の維持で対応する"
     }
   ],

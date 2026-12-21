@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:08:37.704Z",
+  "generatedAt": "2026-12-20T23:57:36.064Z",
   "source": "data/gsc_metrics.json",
   "ready": true,
   "note": null,
@@ -7,41 +7,41 @@
     "ctrFix": [
       {
         "query": "名古屋 1人飲み 男",
-        "impressions": 91,
+        "impressions": 100,
         "clicks": 6,
         "position": 3.1,
-        "ctr": 6.59,
+        "ctr": 6,
         "expectedCtr": 10.7,
-        "missedClicks": 3.7
+        "missedClicks": 4.7
       }
     ],
     "ctrFixGeoless": [
       {
         "query": "山本屋本店 総本家 違い",
-        "impressions": 1711,
+        "impressions": 1797,
         "clicks": 26,
-        "position": 8.8,
-        "ctr": 1.52,
+        "position": 8.7,
+        "ctr": 1.45,
         "expectedCtr": 2.9,
-        "missedClicks": 23.3
+        "missedClicks": 26.4
       },
       {
         "query": "山本屋総本家 山本屋本店 違い",
-        "impressions": 912,
-        "clicks": 12,
-        "position": 8.9,
-        "ctr": 1.32,
-        "expectedCtr": 2.8,
-        "missedClicks": 13.9
+        "impressions": 962,
+        "clicks": 15,
+        "position": 8.7,
+        "ctr": 1.56,
+        "expectedCtr": 2.9,
+        "missedClicks": 13.1
       },
       {
         "query": "山本屋総本家 本店 違い",
-        "impressions": 644,
+        "impressions": 687,
         "clicks": 9,
-        "position": 8.7,
-        "ctr": 1.4,
-        "expectedCtr": 2.9,
-        "missedClicks": 9.8
+        "position": 8.5,
+        "ctr": 1.31,
+        "expectedCtr": 3,
+        "missedClicks": 11.6
       },
       {
         "query": "チャーシューメンススル",
@@ -54,21 +54,12 @@
       },
       {
         "query": "ビストロダイア 閉店 理由",
-        "impressions": 123,
+        "impressions": 125,
         "clicks": 4,
-        "position": 5.6,
-        "ctr": 3.25,
-        "expectedCtr": 5.4,
+        "position": 5.7,
+        "ctr": 3.2,
+        "expectedCtr": 5.3,
         "missedClicks": 2.6
-      },
-      {
-        "query": "en aragi",
-        "impressions": 179,
-        "clicks": 4,
-        "position": 7.9,
-        "ctr": 2.23,
-        "expectedCtr": 3.3,
-        "missedClicks": 1.9
       }
     ],
     "rankPush": []
@@ -77,57 +68,57 @@
     "ctrFix": [
       {
         "page": "/features/nagoya-tebasaki.html",
-        "impressions": 2171,
-        "clicks": 33,
+        "impressions": 2253,
+        "clicks": 34,
         "position": 5.5,
-        "ctr": 1.52,
+        "ctr": 1.51,
         "expectedCtr": 5.5,
-        "missedClicks": 86.4
+        "missedClicks": 89.9
       },
       {
         "page": "/features/nagoya-miso-nikomi-udon.html",
-        "impressions": 6576,
-        "clicks": 119,
-        "position": 8.5,
-        "ctr": 1.81,
+        "impressions": 7034,
+        "clicks": 128,
+        "position": 8.4,
+        "ctr": 1.82,
         "expectedCtr": 3,
-        "missedClicks": 78.3
+        "missedClicks": 85.8
       },
       {
         "page": "/stores/salt-bakery.html",
-        "impressions": 1773,
+        "impressions": 1797,
         "clicks": 28,
         "position": 7.2,
-        "ctr": 1.58,
+        "ctr": 1.56,
         "expectedCtr": 3.8,
-        "missedClicks": 40.1
+        "missedClicks": 41
       },
       {
         "page": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
-        "impressions": 2267,
+        "impressions": 2274,
         "clicks": 27,
         "position": 8.8,
         "ctr": 1.19,
         "expectedCtr": 2.9,
-        "missedClicks": 38.3
+        "missedClicks": 38.4
       },
       {
         "page": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
-        "impressions": 982,
+        "impressions": 990,
         "clicks": 19,
         "position": 7.3,
-        "ctr": 1.93,
+        "ctr": 1.92,
         "expectedCtr": 3.8,
-        "missedClicks": 18
+        "missedClicks": 18.2
       },
       {
         "page": "/journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html",
-        "impressions": 606,
+        "impressions": 611,
         "clicks": 16,
         "position": 6.9,
-        "ctr": 2.64,
+        "ctr": 2.62,
         "expectedCtr": 4.1,
-        "missedClicks": 8.8
+        "missedClicks": 9
       }
     ],
     "ctrFixGeoless": [],
@@ -136,7 +127,7 @@
   "howto": "ctrFix=1ページ目・低CTR→タイトル/メタ改善 / ctrFixGeoless=地名なし全国クエリ(SEO-061)→検索者の大半が名古屋在住とは限らず低CTRが正常。追うなら要検証 / rankPush=2〜3ページ目・高需要→順位改善（内容/内部リンク）。採否は CLAUDE.md の Moat/Strategic Skip で triage。",
   "summary": {
     "queryCtrFix": 1,
-    "queryCtrFixGeoless": 6,
+    "queryCtrFixGeoless": 5,
     "queryRankPush": 0,
     "pageCtrFix": 6,
     "pageRankPush": 0,

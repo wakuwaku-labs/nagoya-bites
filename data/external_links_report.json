@@ -364,7 +364,7 @@
    ]
   },
   "hotpepper:4": {
-   "at": "2026-12-20T10:52:48.556Z",
+   "at": "2026-12-21T00:04:55.258Z",
    "checked": 748,
    "ok": 723,
    "notOk": [
@@ -778,10 +778,65 @@
    ]
   },
   "other:4": {
-   "at": "2026-12-20T07:02:58.393Z",
-   "checked": 118,
-   "ok": 115,
+   "at": "2026-12-20T23:37:25.576Z",
+   "checked": 122,
+   "ok": 107,
    "notOk": [
+    {
+     "url": "https://hitosara.com/0006128385/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://kh-service-88.jp/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://nagoya-noritake-garden.aeonmall.jp/news/ee800da7-cd38-433a-87d0-8b0a45b7c30c",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://news.yahoo.co.jp/expert/articles/37511e3df1ae1657933bfbfd0a63dd6cf99d4587",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://news.yahoo.co.jp/expert/articles/68d6fa61f9b44366c1bfbe5005468b53db437a0d",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://ooicho.com/access/sakae/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://spice.eplus.jp/articles/348547",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://tetsudo-ch.com/13037073.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://watobi.jp/iroha/2039.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.hatalike.jp/viewjob/6f46e77c26613e0f/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.jr-takashimaya.co.jp/topics/gourmet/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
     {
      "url": "https://www.kihachi.jp/news/restaurant-cafe/restaurant-cafe_1425.html",
      "verdict": "error",
@@ -789,13 +844,18 @@
     },
     {
      "url": "https://www.olympics.com/ja/news/asian-games-aichi-nagoya-2026-list-of-sports-venues-and-access-information",
-     "verdict": "refused",
-     "reason": "http-403"
+     "verdict": "error",
+     "reason": "timeout"
     },
     {
      "url": "https://www.ozmall.co.jp/restaurant/7308/buffet/",
      "verdict": "error",
      "reason": "http-503"
+    },
+    {
+     "url": "https://www.thekawabunnagoya.com/thekawabunnagoya/",
+     "verdict": "refused",
+     "reason": "http-403"
     }
    ]
   },

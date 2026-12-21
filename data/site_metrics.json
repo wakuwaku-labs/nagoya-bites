@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T21:08:31.471Z",
+  "generatedAt": "2026-12-20T23:57:29.902Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3622,
-    "pageViews": 5213,
+    "activeUsers": 3624,
+    "pageViews": 5216,
     "sessions": 4058,
     "avgSessionDuration": 132.8,
     "bounceRate": 0.279,
-    "pagesPerSession": 1.28
+    "pagesPerSession": 1.29
   },
   "dailyReference": {
     "date": "2026-12-19",
@@ -304,8 +304,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3576,
-      "direct": 289,
+      "organic": 3578,
+      "direct": 291,
       "social": 27,
       "ai_assistant": 142,
       "referral": 37,
@@ -326,7 +326,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1673
+      "sessions": 1674
     },
     {
       "source": "bing",
@@ -336,12 +336,12 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 834
+      "sessions": 835
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 256
+      "sessions": 257
     },
     {
       "source": "chatgpt.com",
@@ -381,7 +381,7 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 10
+      "sessions": 11
     },
     {
       "source": "gemini.google.com",
@@ -562,7 +562,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.3,
-    "ctaClickRate_direct": 16.6,
+    "ctaClickRate_direct": 16.5,
     "ctaClickRate_social": 14.8,
     "byPage": [
       {
@@ -1432,7 +1432,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3622,
+    "value": 3624,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,

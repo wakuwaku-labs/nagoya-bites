@@ -2,8 +2,8 @@
   "_comment": "X に投稿できた日と、その日の表示回数（scripts/x_post_days.js が x-metrics.yml の中で毎日書く）。late・failed はその日に出なかった日",
   "since": "2026-12-01",
   "summary": {
-    "days": 17,
-    "success_days": 12,
+    "days": 18,
+    "success_days": 13,
     "recovered_days": 0,
     "missed_days": 5,
     "impressions_avg_success_days": 55.5,
@@ -86,7 +86,7 @@
     {
       "date": "2026-12-17",
       "outcome": "posted",
-      "impressions": 29
+      "impressions": 42
     },
     {
       "date": "2026-12-18",
@@ -95,6 +95,11 @@
     },
     {
       "date": "2026-12-19",
+      "outcome": "posted",
+      "impressions": 43
+    },
+    {
+      "date": "2026-12-20",
       "outcome": "posted",
       "impressions": null
     }
