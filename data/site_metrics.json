@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T23:57:29.902Z",
+  "generatedAt": "2026-12-21T08:05:59.505Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3624,
-    "pageViews": 5216,
-    "sessions": 4058,
-    "avgSessionDuration": 132.8,
+    "activeUsers": 3652,
+    "pageViews": 5259,
+    "sessions": 4095,
+    "avgSessionDuration": 137,
     "bounceRate": 0.279,
-    "pagesPerSession": 1.29
+    "pagesPerSession": 1.28
   },
   "dailyReference": {
     "date": "2026-12-19",
@@ -304,16 +304,16 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3578,
-      "direct": 291,
+      "organic": 3606,
+      "direct": 290,
       "social": 27,
-      "ai_assistant": 142,
+      "ai_assistant": 143,
       "referral": 37,
       "paid": 0,
-      "other": 1
+      "other": 0
     },
     "pct": {
-      "organic": 87.8,
+      "organic": 87.9,
       "direct": 7.1,
       "social": 0.7,
       "ai_assistant": 3.5,
@@ -326,22 +326,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1674
+      "sessions": 1683
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1038
+      "sessions": 1051
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 835
+      "sessions": 841
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 257
+      "sessions": 261
     },
     {
       "source": "chatgpt.com",
@@ -351,12 +351,12 @@
     {
       "source": "openai",
       "medium": "organic",
-      "sessions": 53
+      "sessions": 54
     },
     {
       "source": "trend_today",
       "medium": "(not set)",
-      "sessions": 23
+      "sessions": 24
     },
     {
       "source": "service.smt.docomo.ne.jp",
@@ -379,11 +379,6 @@
       "sessions": 14
     },
     {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 11
-    },
-    {
       "source": "gemini.google.com",
       "medium": "ai-assistant",
       "sessions": 8
@@ -402,6 +397,11 @@
       "source": "websearch.rakuten.co.jp",
       "medium": "referral",
       "sessions": 6
+    },
+    {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 5
     },
     {
       "source": "facebook.com",
@@ -449,11 +449,6 @@
       "sessions": 1
     },
     {
-      "source": "trend_today",
-      "medium": "",
-      "sessions": 1
-    },
-    {
       "source": "tw.search.yahoo.com",
       "medium": "referral",
       "sessions": 1
@@ -462,37 +457,37 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 378,
-      "sessions": 368
+      "pageViews": 381,
+      "sessions": 371
     },
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 360,
-      "sessions": 333
+      "pageViews": 362,
+      "sessions": 335
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 113,
-      "sessions": 110
+      "pageViews": 114,
+      "sessions": 111
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 112,
-      "sessions": 110
+      "pageViews": 113,
+      "sessions": 111
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-      "pageViews": 92,
-      "sessions": 90
+      "pageViews": 93,
+      "sessions": 91
     }
   ],
   "cta": {
-    "outboundClicks": 418,
-    "ctaClickRate": 10.3,
+    "outboundClicks": 419,
+    "ctaClickRate": 10.2,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 185
+        "clicks": 186
       },
       {
         "domain": "www.google.com",
@@ -553,7 +548,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 334,
+      "organic": 335,
       "direct": 48,
       "social": 4,
       "ai_assistant": 29,
@@ -562,7 +557,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.3,
-    "ctaClickRate_direct": 16.5,
+    "ctaClickRate_direct": 16.6,
     "ctaClickRate_social": 14.8,
     "byPage": [
       {
@@ -1073,6 +1068,11 @@
         "clicks": 1
       },
       {
+        "path": "/journal/2026-12-20-sakae-christmas-dinner-date-4.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000016259.html",
         "domain": "tabelog.com",
         "clicks": 1
@@ -1180,11 +1180,6 @@
       {
         "path": "/stores/J001018984.html",
         "domain": "www.google.com",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J001038523.html",
-        "domain": "www.hotpepper.jp",
         "clicks": 1
       }
     ],
@@ -1354,6 +1349,10 @@
         "clicks": 1
       },
       {
+        "path": "/journal/2026-12-20-sakae-christmas-dinner-date-4.html",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000016259.html",
         "clicks": 1
       },
@@ -1400,10 +1399,6 @@
       {
         "path": "/stores/J000981715.html",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J001038523.html",
-        "clicks": 1
       }
     ],
     "reservationClicks": 132,
@@ -1432,7 +1427,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3624,
+    "value": 3652,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
