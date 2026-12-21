@@ -11,7 +11,7 @@
  * 使い方: node scripts/fetch_x_metrics.js [--dry-run] [--force]
  *   --dry-run … 通信せず、今日取る投稿・見積と今月の使用額だけ出す
  *   --probe-nonpublic … 一回限りの試し。自分の投稿1件に non_public_metrics 等を1回だけ頼み、項目名・値の有無・HTTP 状態を出す（通常の取得はしない・約 $0.005）
- *   --force   … 同じ UTC 日のスナップショットがあっても取り直して上書きする
+ *   --force   … 前の取得から 12 時間以内でも取り直して（同じ UTC 日なら）上書きする
  *
  * 鍵（GitHub Secrets・OAuth 1.0a）: X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_TOKEN_SECRET
  * 鍵の値・トークンはログにも JSON にも出さない。
@@ -35,6 +35,7 @@ const DAY_MS = 86400000;
 const CAP_USD = 1.0;           // 月の上限（150円 ÷ 1ドル150円）
 const JPY_PER_USD = 150;
 const MAX_SNAPSHOTS = 180;
+const MIN_GAP_H = 12;          // 前の取得からこの時間以内なら飛ばす（旧: 同じ UTC 日。12/19 に23時間空いても飛ばした）
 
 const API = 'https://api.x.com/2';
 const REL = 'data/x_metrics.json';
@@ -292,9 +293,12 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
   }
 
   const last = data.snapshots[data.snapshots.length - 1];
-  if (!force && last && String(last.at).slice(0, 10) === today) {
-    log(`同じ UTC 日（${today}）のスナップショットがあるので呼びません`);
-    return finish('skipped', `同じ UTC 日（${today}）は取得済み`);
+  // 2026-12-21: 「同じ UTC 日」で飛ばすと、00:53Z の次が GitHub の遅れで 23:59Z になった日（12/19）に
+  // 23 時間たっているのに飛ばし、数字が約 48 時間空いた。前の取得から MIN_GAP_H 時間以内のときだけ飛ばす
+  const lastMs = last ? Date.parse(last.at) : NaN;
+  if (!force && Number.isFinite(lastMs) && now.getTime() - lastMs < MIN_GAP_H * 3600000 && now.getTime() >= lastMs) {
+    log(`前の取得（${last.at}）から ${MIN_GAP_H} 時間たっていないので呼びません`);
+    return finish('skipped', `前の取得（${last.at}）から ${MIN_GAP_H} 時間以内は取得済み`);
   }
 
   if (round3(data.budget.spent_usd + est) > CAP_USD + 1e-9) {
@@ -374,7 +378,18 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
     posts,
     posts_fetch: postsFetch,
   };
-  // --force は同じ UTC 日のスナップショットを置き換える
+  // 日ごとに 1 件を保つ（読む側が前提にしている）: 同じ UTC 日の前のスナップショットは置き換える。
+  // 置き換える前の「実際に取った」投稿（節目の取得済みの印）は、新しい方に無ければ引き継ぐ（取り直して課金しないため）
+  const sameDay = data.snapshots.filter((s) => String(s.at).slice(0, 10) === today);
+  const haveIds = new Set(snap.posts.filter((p) => !p.carried).map((p) => String(p.id)));
+  for (const s of sameDay) {
+    for (const p of (Array.isArray(s.posts) ? s.posts : [])) {
+      if (!p || p.carried || haveIds.has(String(p.id))) continue;
+      snap.posts = snap.posts.filter((q) => String(q.id) !== String(p.id));
+      snap.posts.push(p); haveIds.add(String(p.id));
+    }
+  }
+  snap.posts.sort((a, b) => String(b.created_at || '').localeCompare(String(a.created_at || '')));
   data.snapshots = data.snapshots.filter((s) => String(s.at).slice(0, 10) !== today);
   data.snapshots.push(snap);
   data.snapshots.sort((a, b) => String(a.at).localeCompare(String(b.at)));
@@ -390,4 +405,4 @@ if (require.main === module) {
     .catch((e) => { console.error('予期しない失敗:', e && e.message ? e.message : 'error'); process.exit(1); });
 }
 
-module.exports = { run, probeNonpublic, xGet, credentials, errReason, estimate, estimateFor, duePosts, milestonesFor, ledgerHeads, plan, fetchMode, load, TWEETS_READ_USD, MILESTONE_DAYS, USER_READ_USD, OWNED_READ_USD, CAP_USD, MAX_RESULTS, MAX_SNAPSHOTS };
+module.exports = { MIN_GAP_H, run, probeNonpublic, xGet, credentials, errReason, estimate, estimateFor, duePosts, milestonesFor, ledgerHeads, plan, fetchMode, load, TWEETS_READ_USD, MILESTONE_DAYS, USER_READ_USD, OWNED_READ_USD, CAP_USD, MAX_RESULTS, MAX_SNAPSHOTS };

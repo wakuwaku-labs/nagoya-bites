@@ -40,19 +40,37 @@ journal_sync_origin_main() {
   fi
   log "merge でも取り込めませんでした。衝突の中身:"
   git diff --name-only --diff-filter=U 2>/dev/null | head -20 | tee -a "$LOG"
-  # 衝突が「記事一覧と購読フィード（build_journal_index.js が journal_published.json から作り直す生成物）」だけなら、
-  # 自分側を取って作り直せば正しい中身になる（2026-12-16: feed.xml の lastBuildDate の衝突で push できず、
-  # 12-16 の記事が公開されず X も出なかった・Ondine #3755）。それ以外のファイルが衝突していれば従来どおり止める。
-  local conflicted other
+  # 衝突が「生成物」だけなら、自分側を取って作り直せば正しい中身になる。生成物は2組:
+  #   ① 記事一覧と購読フィード（journal/feed.xml・feed.atom・index.html）… build_journal_index.js が journal_published.json から作る
+  #      2026-12-16: feed.xml の lastBuildDate の衝突で push できず、12-16 の記事が公開されず X も出なかった（Ondine #3755）
+  #   ② 記事の棚卸し台帳（data/article_review_ledger.json）… build_article_review_ledger.js が全記事から作る
+  #      2026-12-21: 台帳だけの衝突で 9:30 に push できず、17:04 に手で直すまで記事・X・note が止まった（Ondine #3872）
+  # ②は記事ファイルと①を読むので、他のファイルが合ってから最後に作り直す。①②以外が衝突していれば従来どおり止める。
+  local conflicted other feeds=0 ledger=0 f
   conflicted="$(git diff --name-only --diff-filter=U 2>/dev/null)"
-  other="$(printf '%s\n' "$conflicted" | grep -vE '^journal/(feed\.xml|feed\.atom|index\.html)$' | grep -v '^$' || true)"
-  if [ -n "$conflicted" ] && [ -z "$other" ] \
-     && git checkout --ours -- journal/feed.xml journal/feed.atom journal/index.html >>"$LOG" 2>&1 \
-     && node scripts/build_journal_index.js >>"$LOG" 2>&1 \
-     && git add journal/feed.xml journal/feed.atom journal/index.html >>"$LOG" 2>&1 \
-     && git -c core.editor=true commit --no-edit >>"$LOG" 2>&1; then
-    log "衝突は生成物（feed.xml・feed.atom・index.html）だけだったので、作り直して取り込みました。"
-    return 0
+  other="$(printf '%s\n' "$conflicted" | grep -vE '^(journal/(feed\.xml|feed\.atom|index\.html)|data/article_review_ledger\.json)$' | grep -v '^$' || true)"
+  if [ -n "$conflicted" ] && [ -z "$other" ]; then
+    local ok=1
+    while IFS= read -r f; do
+      [ -z "$f" ] && continue
+      case "$f" in
+        data/article_review_ledger.json) ledger=1 ;;
+        *) feeds=1 ;;
+      esac
+      git checkout --ours -- "$f" >>"$LOG" 2>&1 || ok=0
+    done <<<"$conflicted"
+    if [ "$ok" = "1" ] && [ "$feeds" = "1" ]; then
+      node scripts/build_journal_index.js >>"$LOG" 2>&1 || ok=0
+      git add journal/feed.xml journal/feed.atom journal/index.html >>"$LOG" 2>&1 || ok=0
+    fi
+    if [ "$ok" = "1" ] && [ "$ledger" = "1" ]; then
+      node scripts/build_article_review_ledger.js >>"$LOG" 2>&1 || ok=0
+      git add data/article_review_ledger.json >>"$LOG" 2>&1 || ok=0
+    fi
+    if [ "$ok" = "1" ] && git -c core.editor=true commit --no-edit >>"$LOG" 2>&1; then
+      log "衝突は生成物（フィード・index.html・記事台帳）だけだったので、作り直して取り込みました。"
+      return 0
+    fi
   fi
   journal_abort_inprogress_git
   return 1
@@ -149,4 +167,34 @@ journal_quarantine_foreign_commits() {
   done
   log "origin に無いよそのコミット ${#foreign[@]} 件を ${branch} に退避し、main を origin/main に合わせました（ジャーナル自身のコミット ${#own[@]} 件は積み直し）。"
   return 0
+}
+
+# ---- 同じ日のうちの自動復旧: 記事は検査に通って commit 済みなのに push だけ失敗した日（Ondine #3872）----
+# 2026-12-21 は台帳の衝突で push できず、記事は手元の main に commit されたまま 17:04 に人が直すまで未公開だった。
+# 午前の再実行は data/journal_published.json に今日が載っているため「既公開」と見て何もせずに終わる（push されない）ので、
+# 数時間後に「取り込み → push」だけをもう一度試す。記事の生成・検査・note・X には触れない（作り直さない・二重投稿しない）。
+# 戻り値: 0=push して origin に載った / 2=やることが無い（origin に既にある・手元にも無い）/ 1=試したが失敗
+# 引数: 今日の日付（YYYY-MM-DD・JST）
+journal_recover_unpushed_today() {
+  local today="$1"
+  git fetch -q origin main >>"$LOG" 2>&1 || { log "復旧: origin の取得に失敗"; return 1; }
+  local spec=":(glob)journal/${today}-*.html"
+  if [ -n "$(git log origin/main --oneline -- "$spec" 2>/dev/null)" ]; then
+    log "復旧: origin/main に今日(${today})の記事が既にあります。何もしません。"
+    return 2
+  fi
+  if [ -z "$(git log origin/main..HEAD --oneline -- "$spec" 2>/dev/null)" ]; then
+    log "復旧: 手元にも今日(${today})の記事の commit がありません（検査に落ちた・生成されていない）。作り直しはしません。"
+    return 2
+  fi
+  log "復旧: 今日(${today})の記事が commit 済みで未 push です。取り込みと push をやり直します。"
+  journal_sync_origin_main || { log "復旧: 取り込みに失敗"; return 1; }
+  git push origin main >>"$LOG" 2>&1 || { log "復旧: push に失敗"; return 1; }
+  git fetch -q origin main >>"$LOG" 2>&1 || true
+  if [ -n "$(git log origin/main --oneline -- "$spec" 2>/dev/null)" ]; then
+    log "復旧: push 完了。origin/main に今日(${today})の記事を確認しました。"
+    return 0
+  fi
+  log "復旧: push 後も origin/main に今日の記事が見えません"
+  return 1
 }
