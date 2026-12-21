@@ -1,21 +1,21 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-21T08:30:57.674Z",
+  "generatedAt": "2026-12-21T09:22:47.021Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 4107,
+  "total_sessions": 4114,
   "engines": [
     {
       "key": "google",
       "label": "Google",
-      "sessions": 1686,
-      "pct": 41.1,
+      "sessions": 1688,
+      "pct": 41,
       "sources": [
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1685
+          "sessions": 1687
         },
         {
           "source": "search.google.com",
@@ -27,13 +27,13 @@
     {
       "key": "bing",
       "label": "Bing",
-      "sessions": 1053,
-      "pct": 25.6,
+      "sessions": 1056,
+      "pct": 25.7,
       "sources": [
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 1052
+          "sessions": 1055
         },
         {
           "source": "cn.bing.com",
@@ -45,13 +45,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 845,
+      "sessions": 846,
       "pct": 20.6,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 841
+          "sessions": 842
         },
         {
           "source": "hk.search.yahoo.com",
@@ -73,7 +73,7 @@
     {
       "key": "direct",
       "label": "直接/不明",
-      "sessions": 267,
+      "sessions": 268,
       "pct": 6.5,
       "sources": [
         {
@@ -84,7 +84,7 @@
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 6
+          "sessions": 7
         }
       ]
     },
@@ -202,24 +202,24 @@
     }
   ],
   "search_only": {
-    "total": 3744,
+    "total": 3750,
     "share": [
       {
         "key": "google",
         "label": "Google",
-        "sessions": 1686,
+        "sessions": 1688,
         "pct_of_search": 45
       },
       {
         "key": "bing",
         "label": "Bing",
-        "sessions": 1053,
-        "pct_of_search": 28.1
+        "sessions": 1056,
+        "pct_of_search": 28.2
       },
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 845,
+        "sessions": 846,
         "pct_of_search": 22.6
       },
       {
@@ -240,10 +240,10 @@
     "from": "2026-12-20",
     "to": "2026-12-21",
     "delta": {
-      "google": 10,
-      "bing": 13,
+      "google": 12,
+      "bing": 14,
       "yahoo": 7,
-      "direct": 0,
+      "direct": 1,
       "ai_assistant": 1,
       "other": 0,
       "social": 0,
@@ -253,7 +253,7 @@
   "blind_spots": [
     {
       "issue": "gsc_only_covers_google",
-      "detail": "GSC が見えるのは Google の 1686 セッションのみ。Bing(1053) + 生成AI(143) の 1196 セッションは既存の改善ループの外側にある。",
+      "detail": "GSC が見えるのは Google の 1688 セッションのみ。Bing(1056) + 生成AI(143) の 1199 セッションは既存の改善ループの外側にある。",
       "action": "Bing Webmaster Tools の登録（要オーナー操作）と IndexNow 送信の有効化、AI引用面は llms.txt の維持で対応する"
     }
   ],
