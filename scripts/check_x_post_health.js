@@ -73,7 +73,7 @@ function draftUnused(policy, log, liveSince) {
   if (!d.generate || !d.useInPost || n <= 0) return null;
   const since = d.since || liveSince;
   const sent = (log.posts || [])
-    .filter((p) => (p.status === 'posted' || p.status === 'duplicate') && p.date >= since)
+    .filter((p) => p.kind !== 'video' && (p.status === 'posted' || p.status === 'duplicate') && p.date >= since)
     .sort((a, b) => String(a.date).localeCompare(String(b.date)));
   const lastN = sent.slice(-n);
   // 作り方を記録していない行（P-476 より前）は数えない

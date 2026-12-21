@@ -32,7 +32,7 @@ function build({ log, metrics, since = SINCE }) {
     return found.length ? found.reduce((n, p) => n + p.impressions, 0) : null;
   };
   const days = [];
-  for (const row of (log.posts || []).filter((p) => !p.extra_long && p.date >= since).sort((a, b) => a.date.localeCompare(b.date))) {
+  for (const row of (log.posts || []).filter((p) => !p.extra_long && p.kind !== 'video' && p.date >= since).sort((a, b) => a.date.localeCompare(b.date))) {
     const sent = row.status === 'posted' || row.status === 'duplicate';
     const sentDay = sent ? jstDay(row.posted_at || row.attempted_at) : null;
     const failed = !sent || (row.failures || []).length > 0;

@@ -1,0 +1,98 @@
+name: NAGOYA BITES — X 動画の投稿（手動のみ）
+
+# 本人が承認した動画を X に1本出すための手動実行（Ondine #3874・docs/decisions/0094）。既定は試運転（X に何も送らない）。
+# 荷物（動画・文面）は Mac の scripts/x_video_package.js が下書きリリース x-video-<slug> に置く。
+# リポジトリも実行ログも公開なので、文面・動画の中身は出さない。
+# 同時実行の組は x-post と分ける（同じ組にすると、待っている毎日の投稿が取り消される）。
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: '荷物の名前（x_video_package.js の --slug）'
+        required: true
+      package:
+        description: '荷物のハッシュ（x_video_package.js が出す package）'
+        required: true
+      dry_run:
+        description: 'false のときだけ X に送る'
+        required: false
+        default: 'true'
+      approval:
+        description: '本人が承認したカードの番号（X に送るときは必須）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-video
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 荷物を取り出す
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ github.event.inputs.slug }}
+        run: |
+          case "$SLUG" in *[!a-z0-9-]*|'') echo "::error::slug は英小文字・数字・ハイフンだけです"; exit 1;; esac
+          mkdir -p "$RUNNER_TEMP/pkg"
+          gh release download "x-video-$SLUG" -R "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/pkg"
+
+      - name: 検査して送る（試運転なら検査だけ）
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          SLUG: ${{ github.event.inputs.slug }}
+          PACKAGE: ${{ github.event.inputs.package }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          APPROVAL: ${{ github.event.inputs.approval }}
+        run: |
+          live=()
+          if [ "$DRY_RUN" = "false" ]; then live=(--live --approval "$APPROVAL"); fi
+          set +e
+          node scripts/post_video_to_x.js --dir "$RUNNER_TEMP/pkg" --slug "$SLUG" --package "$PACKAGE" --out "$RUNNER_TEMP/row.json" "${live[@]}" | tee "$RUNNER_TEMP/result.json"
+          code=${PIPESTATUS[0]}
+          set -e
+          {
+            if [ "$DRY_RUN" = "false" ]; then echo "## X 動画の投稿（本番）"; else echo "## X 動画の投稿（試運転・X には送っていません）"; fi
+            echo '```'
+            cat "$RUNNER_TEMP/result.json"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+
+      - name: 台帳をコミット
+        if: always()
+        run: |
+          row="$RUNNER_TEMP/row.json"
+          if [ ! -s "$row" ]; then echo "台帳に書く行はありません"; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git checkout -f -B main origin/main
+            node scripts/post_video_to_x.js --record "$row"
+            git add data/x_post_log.json
+            git commit -m "chore: X 動画の投稿を台帳に記録 [skip actions]"
+            if git push origin main; then exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "::error::台帳を push できませんでした。X に出ている可能性があるので、もう一度実行しないでください"
+          exit 1

@@ -39,7 +39,8 @@ function eligibility({ policy, log, entry, date }) {
   if (!entry) return { ok: false, reason: 'no_journal' };
   if (X.alreadyPosted(log, entry.slug)) return { ok: false, reason: 'already_posted' };
   const jstDay = (iso) => todayJst(new Date(iso));
-  if ((log.posts || []).some((p) => (p.status === 'posted' || p.status === 'duplicate') && !p.extra_long && jstDay(p.posted_at || p.attempted_at) === date)) {
+  // 手動で出した動画（kind: 'video'）は、毎日の1本に数えない
+  if ((log.posts || []).some((p) => p.kind !== 'video' && (p.status === 'posted' || p.status === 'duplicate') && !p.extra_long && jstDay(p.posted_at || p.attempted_at) === date)) {
     return { ok: false, reason: 'daily_limit' };
   }
   const row = (log.posts || []).filter((p) => p.slug === entry.slug && p.status === 'failed').pop();
