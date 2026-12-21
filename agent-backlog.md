@@ -6,6 +6,21 @@
 
 ---
 
+### [ISSUE-197] 宮きしめん伊兵衛 栄店の店舗ページの住所・階・評価を、栄三越9階の店のものに直す
+
+- **priority**: P0 → **status**: ready
+- **detected**: 2026-12-21
+- **category**: data
+- **owner**: DataKeeper
+- **assignee**: ai:claude-code
+- **due**: 2026-12-22
+- **背景**: 2026-12-21 の日次記事を作るときに見つけた。stores/store-e5aeaee3818de381-2.html の住所が「愛知県名古屋市熱田区沢上２丁目５−２４」、アクセスが「名古屋栄三越 地下1階」と出ている。正しくは名古屋栄三越（中区栄3-5-1）の9階（https://prtimes.jp/main/html/rd/p/000000017.000185183.html・https://sakae.keizai.biz/headline/4023/）。住所と Google 評価 4.2・454件は、data/places_resolved.json の「manual:宮きしめん伊兵衛 栄店|栄」が熱田区の別の店（ChIJv5rjpKJxA2ARYPynMl2aIcA・2026-10-12 取得＝開店前）に結び付いているため。manual_stores.json の GooglePlaceID は別の値（ChIJheIjhABxA2ARR2-1nljYZSA）。階の誤りは manual_stores.json のアクセス欄
+- **acceptance**:
+  1. manual_stores.json の GooglePlaceID が栄三越の店のものかを確かめ、places_resolved.json の結び付きをそれに合わせる（確かめられなければ住所・評価・口コミ数を出さない）
+  2. アクセス欄を「9階」に直し、生成し直した店舗ページに熱田区の住所・地下1階・熱田区の店の評価が出ない
+  3. 同じように manual_stores.json の GooglePlaceID と places_resolved.json の placeId が食い違う店を直す（2026-12-21 に数えて 157 件中 13 件。山本屋総本家 本家が、別会社の山本屋本店 栄本町通店の住所＝栄2-14-5 に結び付いている例を含む。店舗ページに誤った住所が出るかは伊兵衛と総本家 本家だけ確認し、総本家 本家には出ていない）
+- **files**: `data/manual_stores.json` / `data/places_resolved.json`
+
 ### [SEO-160] 焼き鳥特集の掲載店カードを、売り文句ではなく店ごとの根拠つきの選んだ理由に書き換える
 
 - **priority**: P2 → **status**: done
