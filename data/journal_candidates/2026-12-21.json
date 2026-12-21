@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-21",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄・大須で味噌煮込みうどん4選、ひとりランチにも寄れる店",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 94,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 20,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 11日前 → 18"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 7件 (比較,エリア,予約,価格帯,看板,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 127字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "gate_note": "94点（自動公開ライン 100点）。主な不足: recency -7 / topicality -5 / search_intent -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "栄の百貨店で名古屋めしランチ、宮きしめん伊兵衛と総本家 松坂屋店",
+      "verdict": "HOLD",
+      "total": 80,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 11日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 5件 (比較,価格帯,看板,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 99字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "山本屋総本家 本家（栄）味噌煮込みうどんをひとりランチに",
+      "verdict": "HOLD",
+      "total": 78,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 11日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 6件 (価格帯,席,予約,雰囲気,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 111字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋の味噌煮込みうどん、年末年始に開く店と休む日",
+      "verdict": "HOLD",
+      "total": 75,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (ランチ,使い分け) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 100字 +4",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "にこみのたから（大須）味噌煮込みうどんを昼のひとりごはんに",
+      "verdict": "HOLD",
+      "total": 65,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 13,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "大須",
+          "feature": "features/osu-food-walk.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 156日前 → 0"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 6件 (価格帯,席,予約,雰囲気,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 119字 +4",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「大須」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": null,
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "94点（自動公開ライン 100点）。主な不足: recency -7 / topicality -5 / search_intent -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "栄・大須で味噌煮込みうどん4選、ひとりランチにも寄れる店",
+      "lead_draft": "寒い日に、栄や大須で熱い土鍋を囲みたい人へ。大正14年に大須で始まった山本屋総本家の本家、元日も開く山本屋本店 栄本町通店、大須で昭和39年から続くにこみのたから、10月に開いた宮きしめん伊兵衛 栄店の4店を、値段の目安と年末年始の休みつきで紹介します。",
+      "angle": "栄から大須までの同じエリアで比較できる味噌煮込みの店4軒を、看板の一杯・価格帯・席の様子・予約の可否・ランチの使いやすさで使い分ける。麺の硬さの理由と年末年始の営業も添える",
+      "main_store": {
+        "name": "山本屋総本家 本家",
+        "id": "store-e5b1b1e69cace5b1",
+        "area": "栄",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "山本屋総本家 年末年始 営業時間のご案内",
+          "url": "https://yamamotoya.co.jp/news/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "山本屋本店 年末年始営業のお知らせ",
+          "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "名古屋栄三越 年末年始営業時間のご案内",
+          "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail089.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "サカエ経済新聞 名古屋栄三越に「宮きしめん」",
+          "url": "https://sakae.keizai.biz/headline/4023/",
+          "date": "2026-11-03"
+        },
+        {
+          "label": "名古屋三越のプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000017.000185183.html",
+          "date": "2026-10-07"
+        },
+        {
+          "label": "名古屋コンシェルジュ にこみのたから",
+          "url": "https://www.nagoya-info.jp/gourmet/detail/63/"
+        },
+        {
+          "label": "X 名古屋グルメ探偵 アスカイ（たから）",
+          "url": "https://x.com/gourmet_nagoya/status/2078430997616759134",
+          "date": "2026-07-18"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "にこみのたから（大須）味噌煮込みうどんを昼のひとりごはんに",
+      "lead_draft": "大須観音の駅から歩いて5分。昭和39年から続く味噌煮込みうどんの店「にこみのたから」を紹介します。土鍋の麺をふたに取って食べる昔ながらの一杯に、ご飯と漬物がつく定食、昼の丼もあります。平日は昼だけの営業なので、行く時間の目安も書きました。",
+      "angle": "看板の味噌煮込みうどんと定食、テーブル席と座敷の雰囲気、価格帯、予約不可と木曜定休、ランチのひとりごはんに合う理由",
+      "main_store": {
+        "name": "にこみのたから",
+        "id": "",
+        "area": "大須",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "名古屋コンシェルジュ にこみのたから",
+          "url": "https://www.nagoya-info.jp/gourmet/detail/63/"
+        },
+        {
+          "label": "GOOD LUCK TRIP にこみのたから",
+          "url": "https://www.gltjp.com/ja/directory/item/17956/"
+        },
+        {
+          "label": "X 名古屋グルメ探偵 アスカイ",
+          "url": "https://x.com/gourmet_nagoya/status/2078430997616759134",
+          "date": "2026-07-18"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "名古屋の味噌煮込みうどん、年末年始に開く店と休む日",
+      "lead_draft": "帰省や旅行で名古屋に来て、年末年始に味噌煮込みうどんを食べたい人へ。山本屋総本家・山本屋本店・大久手山本屋が公式に出した案内から、大晦日と元日に開く店、休む日、昼の終わりの時間を店ごとに整理しました。",
+      "angle": "年末年始の営業を公式の案内で比較し、大晦日・元日・三が日のランチに寄れる店をエリア別に使い分ける",
+      "main_store": {
+        "name": "山本屋本店 栄本町通店",
+        "id": "J000759628",
+        "area": "栄",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "山本屋総本家 年末年始 営業時間のご案内",
+          "url": "https://yamamotoya.co.jp/news/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "山本屋本店 年末年始営業のお知らせ",
+          "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "大久手山本屋 年末年始営業時間のご案内",
+          "url": "https://a-yamamotoya.co.jp/news/news-334/",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "山本屋総本家 本家（栄）味噌煮込みうどんをひとりランチに",
+      "lead_draft": "大正14年に大須で始まり、いまは栄3丁目に本家がある「山本屋総本家」。粉と水だけで打つ硬めの麺を、ふたに穴の無い土鍋で煮込みます。1階はテーブル席、ほかに座敷もあります。火曜・水曜が休みなので、行く日の決め方も書きました。",
+      "angle": "看板の普通煮込うどん、テーブル席と座敷の雰囲気、価格帯、予約の可否、ランチのひとりごはんに合う理由",
+      "main_store": {
+        "name": "山本屋総本家 本家",
+        "id": "store-e5b1b1e69cace5b1",
+        "area": "栄",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "山本屋総本家 年末年始 営業時間のご案内",
+          "url": "https://yamamotoya.co.jp/news/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "山本屋総本家 本家のおしながき",
+          "url": "https://yamamotoya.co.jp/menu/honke/"
+        },
+        {
+          "label": "旅色 山本屋総本家 本家",
+          "url": "https://tabiiro.jp/gourmet/s/316743-nagoya-yamamotoyasouhonke/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "栄の百貨店で名古屋めしランチ、宮きしめん伊兵衛と総本家 松坂屋店",
+      "lead_draft": "年末の買い物の途中で、名古屋めしの麺を食べたい人へ。名古屋栄三越9階の「宮きしめん伊兵衛 栄店」と、松坂屋名古屋店9階の「山本屋総本家 松坂屋店」を、看板の料理と年末年始の閉店時間つきで紹介します。",
+      "angle": "百貨店の上の階という同じ条件で比較し、看板の麺・価格帯・席・ランチの使い分けを示す",
+      "main_store": {
+        "name": "山本屋総本家 松坂屋店",
+        "id": "",
+        "area": "栄",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "山本屋総本家 年末年始 営業時間のご案内",
+          "url": "https://yamamotoya.co.jp/news/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "名古屋栄三越 年末年始営業時間のご案内",
+          "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail089.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "サカエ経済新聞",
+          "url": "https://sakae.keizai.biz/headline/4023/",
+          "date": "2026-11-03"
+        }
+      ]
+    }
+  ]
+}

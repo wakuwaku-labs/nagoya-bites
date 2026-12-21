@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-21",
+  "slug": "2026-12-21-sakae-osu-miso-nikomi-udon-4",
+  "recorded_at": "2026-12-21T00:28:37.192Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_fix",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "unverifiable",
+      "detail": "行く前のひとこと: 平日は昼だけ で、最後の注文は14時45分です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 32,
+        "verified": 28,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 1,
+        "paired": 7,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "94点（自動公開ライン 100点）。主な不足: recency -7 / topicality -5 / search_intent -4。4店を扱う12月のXの投稿は見つからず。1店目の宮きしめん伊兵衛 栄店はうどんでなくきしめんで、本文に明記（2026-10-08の記事でも紹介済み）。年末年始は山本屋本店・山本屋総本家を公式で確認。伊兵衛は三越の全館の時間だけ確認、にこみのたからは案内が見つからず、どちらも本文に明記。にこみのたからは LOCAL_STORES 未登録のため pending_stores に追加。写真2枚は目視済み（ヒーローは名古屋三越のプレスリリースの写真、本文は山本屋本店のホットペッパー掲載写真）。3枚目は基準に合う候補が無く増やしていない。",
+  "sources": [
+    {
+      "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+      "label": "山本屋総本家 年末年始の営業時間",
+      "type": "公式・その他",
+      "date": "2026-12-10",
+      "fetched_at": "2026-12-21T00:28:17.259Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1289,
+        "sha256": "06214f2dcdaede5b25519e02c0e5d02a713068cdb270347c98543cddeb001aa5"
+      }
+    },
+    {
+      "url": "https://yamamotoya.co.jp/menu/honke/",
+      "label": "山本屋総本家 本家のおしながき",
+      "type": "公式・その他",
+      "date": "12月21日確認",
+      "fetched_at": "2026-12-21T00:28:17.504Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1133,
+        "sha256": "a25a2ace9befd4a21f0b060e73aa7ece170d97a50f8dd60b2945646f75577153"
+      }
+    },
+    {
+      "url": "https://yamamotoya.co.jp/about/",
+      "label": "山本屋総本家 こだわりと歴史",
+      "type": "公式・その他",
+      "date": "12月21日確認",
+      "fetched_at": "2026-12-21T00:28:18.016Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1972,
+        "sha256": "f8c241452bee1f68d778913b3f0c21c1966da18e347acb88a2e54e974f56e961"
+      }
+    },
+    {
+      "url": "https://tabiiro.jp/gourmet/s/316743-nagoya-yamamotoyasouhonke/",
+      "label": "旅色 山本屋総本家 本家",
+      "type": "公式・その他",
+      "date": "12月21日確認",
+      "fetched_at": "2026-12-21T00:28:18.287Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3406,
+        "sha256": "6546906cab6a0fb89d16001214e563911bb91a3d00ae7019001d9adeb1f3c101"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+      "label": "山本屋本店 年末年始の営業時間",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2026-12-21T00:28:18.799Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1388,
+        "sha256": "8ea56de2c0a0efded0c802cd17fe0eba44058131744f24570a4b3e3c42f609c4"
+      }
+    },
+    {
+      "url": "https://yamamotoyahonten.co.jp/grand_menu/",
+      "label": "山本屋本店 定番メニュー",
+      "type": "公式・その他",
+      "date": "12月21日確認",
+      "fetched_at": "2026-12-21T00:28:23.289Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1643,
+        "sha256": "4a927daae762b0048b2e46e4425db9cc8f848c249d454f16cb942f2c63baa571"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000759628/",
+      "label": "ホットペッパー 山本屋本店 栄本町通店",
+      "type": "掲載サイト",
+      "date": "2026-12-01",
+      "fetched_at": "2026-12-21T00:28:23.547Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4461,
+        "sha256": "5af058c7a8258b2e807074661b67df4081f29f854ad67c096a678a9dabd21119"
+      }
+    },
+    {
+      "url": "https://sakae.keizai.biz/headline/4023/",
+      "label": "サカエ経済新聞 宮きしめん伊兵衛 栄店の開店",
+      "type": "公式・その他",
+      "date": "2026-11-03",
+      "fetched_at": "2026-12-21T00:28:23.805Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4939,
+        "sha256": "70b2781d00ee9b7e110edb6d2650da4032b3d0ee7e076c0e21c11d241167d70c"
+      }
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000017.000185183.html",
+      "label": "名古屋三越のプレスリリース（写真の出所）",
+      "type": "報道用の発表",
+      "date": "2026-10-07",
+      "fetched_at": "2026-12-21T00:28:23.989Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2964,
+        "sha256": "2504f8ee74fd2af61785a992984b974e7115c069bca22452cc441cf3a776185d"
+      }
+    },
+    {
+      "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail089.html",
+      "label": "名古屋栄三越 年末年始の営業時間",
+      "type": "公式・その他",
+      "date": "2026-12-09",
+      "fetched_at": "2026-12-21T00:28:24.205Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1242,
+        "sha256": "b3dab2a1b98f0ceaa07a099a182ec956657eb237335f18bf1fd997479dfb410e"
+      }
+    }
+  ],
+  "findings": []
+}
