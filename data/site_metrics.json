@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T11:52:17.159Z",
+  "generatedAt": "2026-12-21T13:16:22.681Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3687,
-    "pageViews": 5307,
-    "sessions": 4140,
-    "avgSessionDuration": 136.4,
-    "bounceRate": 0.281,
+    "activeUsers": 3696,
+    "pageViews": 5319,
+    "sessions": 4157,
+    "avgSessionDuration": 136.1,
+    "bounceRate": 0.283,
     "pagesPerSession": 1.28
   },
   "dailyReference": {
@@ -304,7 +304,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3641,
+      "organic": 3651,
       "direct": 292,
       "social": 27,
       "ai_assistant": 145,
@@ -326,17 +326,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1697
+      "sessions": 1703
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1065
+      "sessions": 1068
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 848
+      "sessions": 849
     },
     {
       "source": "(direct)",
@@ -457,8 +457,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 389,
-      "sessions": 378
+      "pageViews": 391,
+      "sessions": 380
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -466,14 +466,14 @@
       "sessions": 338
     },
     {
+      "path": "/features/nagoya-unaju.html",
+      "pageViews": 119,
+      "sessions": 114
+    },
+    {
       "path": "/features/nagoya-tebasaki.html",
       "pageViews": 117,
       "sessions": 115
-    },
-    {
-      "path": "/features/nagoya-unaju.html",
-      "pageViews": 117,
-      "sessions": 113
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -482,12 +482,12 @@
     }
   ],
   "cta": {
-    "outboundClicks": 425,
+    "outboundClicks": 428,
     "ctaClickRate": 10.3,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 189
+        "clicks": 192
       },
       {
         "domain": "www.google.com",
@@ -548,7 +548,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 340,
+      "organic": 343,
       "direct": 49,
       "social": 4,
       "ai_assistant": 29,
@@ -556,7 +556,7 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 9.3,
+    "ctaClickRate_organic": 9.4,
     "ctaClickRate_direct": 16.8,
     "ctaClickRate_social": 14.8,
     "byPage": [
@@ -637,6 +637,10 @@
         "clicks": 3
       },
       {
+        "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
+        "clicks": 3
+      },
+      {
         "path": "/journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html",
         "clicks": 3
       },
@@ -674,10 +678,6 @@
       },
       {
         "path": "/stores/J004537262.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004698842.html",
         "clicks": 3
       }
     ],
@@ -745,6 +745,11 @@
       {
         "path": "/features/nagoya-kaoawase-washoku.html",
         "domain": "tabelog.com",
+        "clicks": 3
+      },
+      {
+        "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
+        "domain": "www.hotpepper.jp",
         "clicks": 3
       },
       {
@@ -1176,11 +1181,6 @@
         "path": "/stores/J000980343.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000981715.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 1
       }
     ],
     "reservationClicksByPage": [
@@ -1210,6 +1210,10 @@
       },
       {
         "path": "/features/nagoya-kaoawase-washoku.html",
+        "clicks": 3
+      },
+      {
+        "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
         "clicks": 3
       },
       {
@@ -1395,13 +1399,9 @@
       {
         "path": "/stores/J000980343.html",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000981715.html",
-        "clicks": 1
       }
     ],
-    "reservationClicks": 135,
+    "reservationClicks": 137,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 43,
@@ -1427,7 +1427,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3687,
+    "value": 3696,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
