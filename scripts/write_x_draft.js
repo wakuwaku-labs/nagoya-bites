@@ -126,13 +126,37 @@ function planSection(plan, title) {
   return ['', '## 今日の指定', '次の指定は、上の「書き方の決まり」を破らない範囲で守る（決まりが優先）。', ...lines];
 }
 
-/** 保存する割り当ての記録。followed = 指定の型で書けたか（型の指定が無ければ null）。 */
-function planRecord(plan, type) {
+/** 本文の長さの区分（LENGTH_JA と同じ全角の字数。改行・空白は数えず、半角は0.5字）。 */
+function bodyLengthBand(body) {
+  const n = [...String(body || '').replace(/\s/g, '')].reduce((a, c) => a + (/[\x20-\x7e\uff61-\uff9f]/.test(c) ? 0.5 : 1), 0);
+  return n <= 50 ? 'short' : n <= 80 ? 'mid' : 'long';
+}
+
+/**
+ * 指定を軸ごとに守れたか（指定があった軸だけ）。followed は型だけを見るので、◯選の日（型は picks で固定）でも
+ * 1行目・長さの指定が効いていたかを分析側が分けて数えられるように残す（Ondine #3872）。
+ */
+function followedAxes(plan, type, body) {
+  const want = plan.kind_overridden ? plan.kind_overridden.requested : plan.nb_kind;
+  const line = String(body || '').split('\n')[0] || '';
+  const first = plan.first_line === 'assertion' ? !/[？?]/.test(line) : firstLineFollowed(body, plan.first_line);
+  return {
+    ...(want ? { nb_kind: type === want } : {}),
+    ...(plan.first_line ? { first_line: first } : {}),
+    ...(plan.length ? { length: bodyLengthBand(body) === plan.length } : {}),
+  };
+}
+
+/** 保存する割り当ての記録。followed = 指定の型で書けたか（型の指定が無ければ null）。followed_axes = 軸ごとの守れた印。actual_kind = 実際に書いた型。 */
+function planRecord(plan, type, body) {
+  const axes = body === undefined ? {} : followedAxes(plan, type, body);
   return {
     week: plan.week, slot: plan.slot, role: plan.role, experiment_id: plan.experiment_id, cell_id: plan.cell_id,
     topic: plan.topic ?? null, url_variant: plan.url_variant ?? null,
     requested: { nb_kind: plan.kind_overridden ? plan.kind_overridden.requested : plan.nb_kind, first_line: plan.first_line, length: plan.length },
     ...(plan.kind_overridden ? { followed: false, kind_overridden: plan.kind_overridden.reason } : plan.nb_kind ? { followed: type === plan.nb_kind } : {}),
+    ...(Object.keys(axes).length ? { followed_axes: axes } : {}),
+    ...(type ? { actual_kind: type } : {}),
   };
 }
 
@@ -409,7 +433,7 @@ async function run(args, { root = X.ROOT, now = new Date(), call = callClaude } 
       ...(reply.replies !== undefined && !noThread ? { replies: Array.isArray(reply.replies) ? reply.replies.map((x) => (typeof x === 'string' ? x.trim() : x)) : reply.replies } : {}),
       generated_at: now.toISOString(),
       generator: `claude --print（${PROMPT_REL}）`,
-      ...(plan ? { plan: planRecord(plan, reply.type) } : {}),
+      ...(plan ? { plan: planRecord(plan, reply.type, typeof reply.body === 'string' ? reply.body : '') } : {}),
       ...(topicExp ? { topic_experiment: { ...topicExp, followed: firstLineFollowed(reply.body, topicExp.format.first_line) } } : {}),
     };
     const failures = checkAll(draft, { entry, policy, articleText, root });
@@ -489,4 +513,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { isPicksTitle, applyPicksOverride, loadTopicExperiment, topicExperimentSection, firstLineFollowed, seriesFor, seriesSection, loadPlan, planSection, planRecord, run, parseArgs, parseReply, articleMaterial, buildPrompt, checkAll, summary, callClaude };
+module.exports = { bodyLengthBand, followedAxes, isPicksTitle, applyPicksOverride, loadTopicExperiment, topicExperimentSection, firstLineFollowed, seriesFor, seriesSection, loadPlan, planSection, planRecord, run, parseArgs, parseReply, articleMaterial, buildPrompt, checkAll, summary, callClaude };

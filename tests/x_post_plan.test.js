@@ -174,6 +174,8 @@ test('投稿: 指定ありの文面でも --dry-run 相当の検査を通り、�
   assert.strictEqual(live.result, 'posted');
   const row = JSON.parse(fs.readFileSync(path.join(withPlan.root, 'data/x_post_log.json'), 'utf8')).posts[0];
   assert.deepStrictEqual([row.plan_cell, row.plan_experiment, row.plan_followed], ['first_line=question|length=short', 'exp-q-short', true]);
+  assert.strictEqual(row.plan_actual_kind, 'checklist');
+  assert.deepStrictEqual(Object.keys(row.plan_followed_axes).sort(), ['first_line', 'length', 'nb_kind']);
 
   const none = await draftWith({});
   const dry2 = await postRun({ dryRun: true, skipLiveCheck: true }, { root: none.root, env: ENV, fetchImpl: fakeFetch(none.root), now: NOW });
@@ -183,6 +185,21 @@ test('投稿: 指定ありの文面でも --dry-run 相当の検査を通り、�
   const row2 = JSON.parse(fs.readFileSync(path.join(none.root, 'data/x_post_log.json'), 'utf8')).posts[0];
   assert.ok(!Object.keys(row2).some((k) => k.startsWith('plan_')));
   assert.deepStrictEqual(Object.keys(row).filter((k) => !k.startsWith('plan_')).sort(), Object.keys(row2).sort());
+});
+
+test('軸ごとの守れた印: ◯選の日は型だけ守れず、1行目・長さは守れたと分けて残る（Ondine #3872）', () => {
+  const plan = { week: '2026-W51', slot: 6, role: 'exploit', experiment_id: 'e', cell_id: 'c', nb_kind: 'number', first_line: 'question', length: 'mid' };
+  const body = '【名駅】仕事帰りに焼き鳥、一杯どう？\n\n' + 'あ'.repeat(40);
+  const rec = W.planRecord(W.applyPicksOverride(plan, '名駅の焼き鳥おすすめ5選'), 'picks', body);
+  assert.strictEqual(rec.followed, false, '既存の印は変えない');
+  assert.deepStrictEqual(rec.followed_axes, { nb_kind: false, first_line: true, length: true });
+  assert.strictEqual(rec.actual_kind, 'picks');
+  assert.deepStrictEqual(W.planRecord({ ...plan, nb_kind: null, length: null }, 'picks', '焼き鳥の店').followed_axes, { first_line: false }, '指定の無い軸は書かない');
+  assert.strictEqual(W.followedAxes({ first_line: 'assertion' }, 'picks', '焼き鳥、どう？').first_line, false, '言い切りの指定で問いかけは守れていない');
+});
+
+test('長さの区分: 文面づくりの指示（50字まで・51〜80字・81字以上）と同じ境目で分ける', () => {
+  assert.deepStrictEqual(['あ'.repeat(50), 'あ'.repeat(51), 'あ'.repeat(80), 'あ'.repeat(81), 'ab'.repeat(50) + '\n \n', ''].map(W.bodyLengthBand), ['short', 'mid', 'mid', 'long', 'short', 'short']);
 });
 
 test('x_metrics.json: 台帳に plan_* が増えても既存のキー・値は変わらない', async () => {
