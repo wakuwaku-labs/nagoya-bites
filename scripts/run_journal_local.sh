@@ -323,6 +323,32 @@ trap 'rm -f "$LOCKFILE"' EXIT INT TERM
 log "=== 日次ジャーナル ローカル生成開始 (PID $$) ==="
 TODAY_JST=$(TZ=Asia/Tokyo date +%Y-%m-%d)
 
+# ---- 同じ日のうちの自動復旧（--recover-push・Ondine #3872）----
+# 午後に launchd がこの引数で起動する。記事が検査に通って commit 済みなのに push だけ失敗した日に、
+# 取り込みと push をやり直す。記事の生成・検査はしない（作り直さない・検査に落ちた記事は出さない）。
+# X の投稿（18:00）に間に合うよう 12:00 と 15:00 に起動する。やることが無い日は何もせず終わる。
+if [ "${1:-}" = "--recover-push" ]; then
+  log "（復旧モード: push だけやり直します）"
+  journal_quarantine_foreign_commits >/dev/null 2>&1 || true
+  journal_recover_unpushed_today "$TODAY_JST"
+  rc=$?
+  if [ "$rc" = "0" ]; then
+    record_health "ok" "復旧: 午前に push できなかった記事を取り込み直して公開"
+    push_health
+    notify "日次ジャーナルを復旧" "午前に push できなかった記事を公開しました"
+    NOTE_MODE=$(node -e "console.log(require('./data/note_post_policy.json').mode)" 2>/dev/null || echo off)
+    if [ "$NOTE_MODE" = "draft" ] || [ "$NOTE_MODE" = "live" ]; then
+      # note は台帳（data/note_post_log.json）に同じ記事があれば送らない（二重投稿しない）
+      run_with_timeout 600 caffeinate -s -i -d -u node scripts/post_note.js --date "$TODAY_JST" >>"$LOG" 2>&1 \
+        || log "⚠️ note への送信に失敗（非ブロッキング）"
+      push_health
+    fi
+    exit 0
+  fi
+  [ "$rc" = "2" ] && exit 0
+  die "復旧の push に失敗（取り込み・push のどちらか）。ログを確認してください。"
+fi
+
 # ---- SNS原稿(docs/daily-posts/<date>.md)を必須とするか ----
 # 唯一の情報源は data/journal_sns_draft_policy.json の generate_sns_draft。
 # 2026-09-05 にオーナー指示でこれが false になり generate_daily_draft.js が md を

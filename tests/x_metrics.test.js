@@ -188,6 +188,24 @@ test('同じ UTC 日は呼ばない。--force は上書き（件数が増えな�
   assert.strictEqual(readOut(root).snapshots.length, 1);
 });
 
+test('12/19 の型: 00:53Z の次が 23:59Z なら取得する。1時間後の再実行は飛ばす', async () => {
+  const root = tmpRoot(null, LEDGER);
+  await M.run({ root, env: ENV, fetchImpl: fakeFetch({ tweets: TL }), now: new Date('2026-10-25T00:53:00Z'), log: quiet });
+  const f1 = fakeFetch({ tweets: TL });
+  const r1 = await M.run({ root, env: ENV, fetchImpl: f1, now: new Date('2026-10-25T01:53:00Z'), log: quiet });
+  assert.strictEqual(r1.result, 'skipped'); assert.strictEqual(f1.calls.length, 0);
+  const f2 = fakeFetch({ tweets: TL });
+  const r2 = await M.run({ root, env: ENV, fetchImpl: f2, now: new Date('2026-10-25T12:53:00Z'), log: quiet });
+  assert.strictEqual(r2.result, 'ok'); assert.ok(f2.calls.length > 0);
+  assert.strictEqual(readOut(root).snapshots.length, 1, '同じ UTC 日は 1 件のまま');
+  // 日をまたぐ 23 時間後も取る（旧実装はここで飛ばした）
+  const root2 = tmpRoot(null, LEDGER);
+  await M.run({ root: root2, env: ENV, fetchImpl: fakeFetch({ tweets: TL }), now: new Date('2026-10-25T00:53:00Z'), log: quiet });
+  const f3 = fakeFetch({ tweets: TL });
+  const r3 = await M.run({ root: root2, env: ENV, fetchImpl: f3, now: new Date('2026-10-25T23:59:00Z'), log: quiet });
+  assert.strictEqual(r3.result, 'ok'); assert.ok(f3.calls.length > 0);
+});
+
 test('上限を超える見積なら呼ばず budget。既存のスナップショットは残る', async () => {
   const prev = { version: 1, snapshots: [{ at: '2026-10-24T21:40:00.000Z', followers: 1, posts: [] }], budget: { month: '2026-10', spent_usd: 0.995, cap_usd: 1, cap_jpy: 150 } };
   const root = tmpRoot(prev); const f = fakeFetch();

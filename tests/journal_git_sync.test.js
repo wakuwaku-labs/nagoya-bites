@@ -231,3 +231,138 @@ test('作業ツリーの差分で main を付け替えられないときは何�
   assert.strictEqual(git(L, 'branch', '--list', 'backup/*'), '');
   assert.strictEqual(fs.readFileSync(path.join(L, 'base.txt'), 'utf8'), 'uncommitted\n');
 });
+
+// ---- Ondine #3872: 台帳（data/article_review_ledger.json）だけの衝突で記事が丸1日止まった（2026-12-21）----
+// 生成物の作り直しは実物のスクリプトでなく、同じ入出力の代役を置いて確かめる（台帳 = journal/ の記事の一覧、フィード = 同じ）
+function addGenerators(cwd) {
+  fs.mkdirSync(path.join(cwd, 'scripts'), { recursive: true });
+  fs.mkdirSync(path.join(cwd, 'data'), { recursive: true });
+  fs.mkdirSync(path.join(cwd, 'journal'), { recursive: true });
+  write(cwd, 'scripts/build_article_review_ledger.js',
+    "const fs=require('fs');const a=fs.readdirSync('journal').filter(f=>/^2026-.*\\.html$/.test(f)).sort();" +
+    "fs.writeFileSync('data/article_review_ledger.json',JSON.stringify(a)+'\\n');\n");
+  write(cwd, 'scripts/build_journal_index.js',
+    "const fs=require('fs');const a=fs.readdirSync('journal').filter(f=>/^2026-.*\\.html$/.test(f)).sort();" +
+    "for(const n of ['feed.xml','feed.atom','index.html'])fs.writeFileSync('journal/'+n,n+':'+JSON.stringify(a)+'\\n');\n");
+}
+function seedGenerated(cwd) {
+  addGenerators(cwd);
+  write(cwd, 'journal/2026-12-19.html', '<p>19</p>\n');
+  spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd });
+  spawnSync('node', ['scripts/build_journal_index.js'], { cwd });
+}
+
+test('12/21 の型: 台帳だけが衝突しても、作り直して記事を取り込み、続けて push できる', () => {
+  const { L, O } = setup();
+  seedGenerated(L); commit(L, 'seed'); git(L, 'push', '-q', 'origin', 'main'); git(O, 'pull', '-q', 'origin', 'main');
+  // origin: 別の記事が入り、台帳もその分だけ変わる
+  write(O, 'journal/2026-12-20.html', '<p>20</p>\n');
+  spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd: O });
+  commit(O, 'journal: 12-20'); git(O, 'push', '-q', 'origin', 'main');
+  // ローカル: 今日の記事。フィードは触らず台帳だけが origin と食い違う（記事のファイルは重ならない）
+  write(L, 'journal/2026-12-21.html', '<p>21</p>\n');
+  spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd: L });
+  commit(L, 'journal: 12-21');
+
+  const probe = spawnSync('git', ['pull', '--rebase', 'origin', 'main'], { cwd: L, env: ENV, encoding: 'utf8' });
+  assert.notStrictEqual(probe.status, 0, '前提: 台帳が衝突するはず');
+  git(L, 'rebase', '--abort');
+
+  const r = runSync(L);
+  assert.strictEqual(r.status, 0, r.log);
+  assert.deepStrictEqual(inProgress(L), []);
+  assert.ok(fs.existsSync(path.join(L, 'journal/2026-12-20.html')) && fs.existsSync(path.join(L, 'journal/2026-12-21.html')));
+  // 台帳は両方の記事を含む形に作り直されている
+  assert.strictEqual(fs.readFileSync(path.join(L, 'data/article_review_ledger.json'), 'utf8').trim(),
+    JSON.stringify(['2026-12-19.html', '2026-12-20.html', '2026-12-21.html']));
+  assert.match(r.log, /生成物/);
+  git(L, 'push', '-q', 'origin', 'main');
+});
+
+test('フィードと台帳が同時に衝突しても、両方作り直して取り込む', () => {
+  const { L, O } = setup();
+  seedGenerated(L); commit(L, 'seed'); git(L, 'push', '-q', 'origin', 'main'); git(O, 'pull', '-q', 'origin', 'main');
+  for (const [cwd, d] of [[O, '20'], [L, '21']]) {
+    write(cwd, `journal/2026-12-${d}.html`, `<p>${d}</p>\n`);
+    spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd });
+    spawnSync('node', ['scripts/build_journal_index.js'], { cwd });
+    commit(cwd, `journal: 12-${d}`);
+    if (cwd === O) git(O, 'push', '-q', 'origin', 'main');
+  }
+  const r = runSync(L);
+  assert.strictEqual(r.status, 0, r.log);
+  assert.deepStrictEqual(inProgress(L), []);
+  const all = JSON.stringify(['2026-12-19.html', '2026-12-20.html', '2026-12-21.html']);
+  assert.strictEqual(fs.readFileSync(path.join(L, 'data/article_review_ledger.json'), 'utf8').trim(), all);
+  assert.strictEqual(fs.readFileSync(path.join(L, 'journal/feed.xml'), 'utf8').trim(), 'feed.xml:' + all);
+  git(L, 'push', '-q', 'origin', 'main');
+});
+
+test('台帳と一緒に生成物以外が衝突したら、従来どおり止めて進行中状態を残さない', () => {
+  const { L, O } = setup();
+  seedGenerated(L); commit(L, 'seed'); git(L, 'push', '-q', 'origin', 'main'); git(O, 'pull', '-q', 'origin', 'main');
+  for (const [cwd, d] of [[O, '20'], [L, '21']]) {
+    write(cwd, `journal/2026-12-${d}.html`, `<p>${d}</p>\n`);
+    spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd });
+    write(cwd, 'base.txt', `edit ${d}\n`);
+    commit(cwd, `x ${d}`);
+    if (cwd === O) git(O, 'push', '-q', 'origin', 'main');
+  }
+  const r = runSync(L);
+  assert.notStrictEqual(r.status, 0);
+  assert.deepStrictEqual(inProgress(L), []);
+  assert.strictEqual(git(L, 'ls-files', '--unmerged'), '');
+});
+
+// ---- Ondine #3872: 同じ日のうちの自動復旧（記事は commit 済みなのに push だけ失敗した日）----
+function runRecover(cwd, today) {
+  const logFile = path.join(cwd, '..', 'r.log');
+  const script = `set -u; LOG='${logFile}'; log() { echo "$*" >>"$LOG"; }; . '${LIB}'; journal_recover_unpushed_today '${today}'`;
+  const r = spawnSync(fs.existsSync('/bin/bash') ? '/bin/bash' : 'bash', ['-c', script], { cwd, env: ENV, encoding: 'utf8' });
+  return { status: r.status, log: fs.existsSync(logFile) ? fs.readFileSync(logFile, 'utf8') : '' };
+}
+const originHas = (bare, f) => spawnSync('git', ['--git-dir', bare, 'cat-file', '-e', `main:${f}`], { env: ENV }).status === 0;
+
+test('復旧: 台帳の衝突で push できなかった今日の記事を、取り込み直して push する（再実行しても二重にならない）', () => {
+  const { L, O, bare } = setup();
+  seedGenerated(L); commit(L, 'seed'); git(L, 'push', '-q', 'origin', 'main'); git(O, 'pull', '-q', 'origin', 'main');
+  write(O, 'journal/2026-12-20.html', '<p>20</p>\n');
+  spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd: O });
+  commit(O, 'journal: 12-20'); git(O, 'push', '-q', 'origin', 'main');
+  write(L, 'journal/2026-12-21-a.html', '<p>21</p>\n');
+  spawnSync('node', ['scripts/build_article_review_ledger.js'], { cwd: L });
+  commit(L, 'journal: 2026-12-21');
+
+  const r = runRecover(L, '2026-12-21');
+  assert.strictEqual(r.status, 0, r.log);
+  assert.ok(originHas(bare, 'journal/2026-12-21-a.html'), '記事が origin に載る');
+  assert.ok(originHas(bare, 'journal/2026-12-20.html'), '先に入っていた記事も残る');
+  assert.deepStrictEqual(inProgress(L), []);
+  // 2回目: やることが無い（2）。commit も増えない
+  const head = git(L, 'rev-parse', 'HEAD');
+  assert.strictEqual(runRecover(L, '2026-12-21').status, 2);
+  assert.strictEqual(git(L, 'rev-parse', 'HEAD'), head);
+});
+
+test('復旧: 手元にも記事の commit が無い日（検査に落ちた・未生成）は何もしない（作り直さない・出さない）', () => {
+  const { L, bare } = setup();
+  write(L, 'journal-draft-note.txt', 'x\n'); commit(L, 'unrelated local');
+  const r = runRecover(L, '2026-12-21');
+  assert.strictEqual(r.status, 2, r.log);
+  assert.ok(!originHas(bare, 'journal-draft-note.txt'), '記事以外を勝手に push しない');
+  // 未 commit の下書き（検査前）も出さない
+  fs.mkdirSync(path.join(L, 'journal'), { recursive: true });
+  write(L, 'journal/2026-12-21-b.html', '<p>draft</p>\n');
+  assert.strictEqual(runRecover(L, '2026-12-21').status, 2);
+  assert.ok(!originHas(bare, 'journal/2026-12-21-b.html'));
+});
+
+test('復旧: 生成物以外が衝突して取り込めないときは失敗(1)を返し、進行中状態を残さない', () => {
+  const { L, O } = setup();
+  fs.mkdirSync(path.join(L, 'journal'), { recursive: true });
+  write(L, 'journal/2026-12-21-a.html', 'a\n'); write(L, 'base.txt', 'local\n'); commit(L, 'journal: 2026-12-21');
+  write(O, 'base.txt', 'remote\n'); commit(O, 'remote'); git(O, 'push', '-q', 'origin', 'main');
+  const r = runRecover(L, '2026-12-21');
+  assert.strictEqual(r.status, 1, r.log);
+  assert.deepStrictEqual(inProgress(L), []);
+});
