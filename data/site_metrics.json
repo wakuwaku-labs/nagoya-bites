@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T15:46:57.428Z",
+  "generatedAt": "2026-12-21T19:16:55.345Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3593,
-    "pageViews": 5175,
-    "sessions": 4026,
-    "avgSessionDuration": 137.3,
-    "bounceRate": 0.285,
-    "pagesPerSession": 1.29
+    "activeUsers": 3604,
+    "pageViews": 5187,
+    "sessions": 4038,
+    "avgSessionDuration": 137.1,
+    "bounceRate": 0.286,
+    "pagesPerSession": 1.28
   },
   "dailyReference": {
     "date": "2026-12-20",
@@ -309,17 +309,17 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3553,
-      "direct": 288,
+      "organic": 3563,
+      "direct": 291,
       "social": 26,
-      "ai_assistant": 140,
+      "ai_assistant": 141,
       "referral": 34,
       "paid": 0,
       "other": 0
     },
     "pct": {
       "organic": 87.9,
-      "direct": 7.1,
+      "direct": 7.2,
       "social": 0.6,
       "ai_assistant": 3.5,
       "referral": 0.8,
@@ -331,27 +331,27 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1646
+      "sessions": 1651
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1046
+      "sessions": 1049
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 833
+      "sessions": 835
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 257
+      "sessions": 258
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 73
+      "sessions": 74
     },
     {
       "source": "openai",
@@ -386,7 +386,7 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 8
+      "sessions": 10
     },
     {
       "source": "gemini.google.com",
@@ -457,8 +457,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 375,
-      "sessions": 360
+      "pageViews": 376,
+      "sessions": 361
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -466,14 +466,14 @@
       "sessions": 316
     },
     {
+      "path": "/features/nagoya-tebasaki.html",
+      "pageViews": 117,
+      "sessions": 114
+    },
+    {
       "path": "/features/nagoya-unaju.html",
       "pageViews": 117,
       "sessions": 112
-    },
-    {
-      "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 116,
-      "sessions": 113
     },
     {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
@@ -482,7 +482,7 @@
     }
   ],
   "cta": {
-    "outboundClicks": 410,
+    "outboundClicks": 411,
     "ctaClickRate": 10.2,
     "byDomain": [
       {
@@ -495,7 +495,7 @@
       },
       {
         "domain": "tabelog.com",
-        "clicks": 42
+        "clicks": 43
       },
       {
         "domain": "prtimes.jp",
@@ -551,13 +551,13 @@
       "organic": 327,
       "direct": 48,
       "social": 4,
-      "ai_assistant": 28,
+      "ai_assistant": 29,
       "referral": 3,
       "paid": 0,
       "other": 0
     },
     "ctaClickRate_organic": 9.2,
-    "ctaClickRate_direct": 16.7,
+    "ctaClickRate_direct": 16.5,
     "ctaClickRate_social": 15.4,
     "byPage": [
       {
@@ -1400,11 +1400,11 @@
     "reservationClicks": 130,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 44,
-      "reservationOutbound": 45,
-      "naiveSum": 89,
-      "deduped": 46,
-      "overlap": 43,
+      "ctaEvents": 45,
+      "reservationOutbound": 46,
+      "naiveSum": 91,
+      "deduped": 47,
+      "overlap": 44,
       "bySite": [
         {
           "site": "hotpepper.jp",
@@ -1414,16 +1414,16 @@
         },
         {
           "site": "tabelog.com",
-          "cta": 4,
-          "outbound": 6,
-          "deduped": 6
+          "cta": 5,
+          "outbound": 7,
+          "deduped": 7
         }
       ]
     }
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3593,
+    "value": 3604,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
