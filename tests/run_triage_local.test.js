@@ -33,6 +33,16 @@ test('記録は足すだけ。過去の項目が変わる・減るのは通さ�
 test('claude に git・送信・任意のコマンドを許さない', () => {
   for (const t of ['feedback', 'seo']) assert.doesNotMatch(T.allowedTools(t), /git|Bash\(node:\*\)|send|create|trash|WebFetch/);
 });
+test('検索アドバイスの回だけ GAS の版の記録（--record）を呼べる。書いてよいファイルにも入る', () => {
+  assert.match(T.allowedTools('seo'), /Bash\(node scripts\/check_gas_deploy_health\.js:\*\)/);
+  assert.doesNotMatch(T.allowedTools('feedback'), /check_gas_deploy_health/);
+  assert.strictEqual(T.FILES.gasHealth, 'data/gas_deploy_health.json');
+  const p = T.buildPrompt('seo', { seoLog: { entries: [] } }, '2026-12-22');
+  assert.match(p, /check_gas_deploy_health\.js --record --report-file \.local-logs\/gas-report-body\.txt/);
+  assert.match(p, /--record --no-report --date 2026-12-22/);
+  assert.doesNotMatch(T.buildPrompt('feedback', {}, '2026-12-22'), /--record/);
+  assert.deepStrictEqual(T.unexpectedChanges([], [' M data/gas_deploy_health.json']), []);
+});
 test('backlog の節から起票の項目を読む。採用分だけを起票の対象にする', () => {
   const md = '## 進行中\n### [SEO-900] 題にする\n\n- **priority**: P1 → **status**: ready\n- **assignee**: you\n- **due**: 2026-12-20\n\n### [SEO-899] 次\n';
   const s = T.backlogSection(md, 'SEO-900');
