@@ -1,7 +1,7 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
   "mergedCount": 88,
-  "absorbedCount": 97,
+  "absorbedCount": 98,
   "skippedCount": 1,
   "merged": [
     {
@@ -2080,7 +2080,7 @@
         "店名": "島正",
         "エリア": "名古屋市中区",
         "ホットペッパーID": "",
-        "placeId": "",
+        "placeId": "ChIJ70XdxCt3A2ARuzenQit7Rvs",
         "slug": "store-e5b3b6e6ada3"
       },
       "absorbed": [
@@ -2093,14 +2093,9 @@
         }
       ],
       "filledFields": [
-        "Google評価",
-        "placeId",
         "データソース",
-        "住所",
         "価格帯",
         "備考",
-        "口コミ数",
-        "営業ステータス",
         "営業状況",
         "情報源URL"
       ]
@@ -2381,13 +2376,28 @@
           "ホットペッパーID": "",
           "placeId": "ChIJJflGL6VwA2ARLO3QB-ruz4c",
           "slug": "store-e782ade784bc20e3"
+        },
+        {
+          "店名": "炭焼うな富士",
+          "エリア": "名古屋市昭和区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJJflGL6VwA2ARLO3QB-ruz4c",
+          "slug": "store-e782ade784bce381"
         }
       ],
       "filledFields": [
+        "mediaFeatures",
         "おすすめシーン",
         "トレンド情報源",
+        "今日の話題",
+        "今日の話題媒体数",
+        "今日の話題順位",
+        "今日の話題鮮度",
+        "価格帯目安",
         "話題スコア",
-        "話題フラグ"
+        "話題ハイライト",
+        "話題フラグ",
+        "食べログ評価"
       ]
     },
     {
