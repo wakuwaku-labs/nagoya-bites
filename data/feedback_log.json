@@ -57,6 +57,34 @@
       "brand_reason": "(1)Google評価の非表示はCLAUDE.md制約5「Google評価表示を壊さない」に抵触。Google Mapsは競合カテゴリBの最大の前提であり、Google評価との照合はcrossCheckScoreの裏付けシグナルそのもの。出典を消すのは透明性Moatの毀損。(2)黄色指定は実測で#ffd700=1.40:1 / #eab308=1.92:1 と白背景では現状より悪化し要望の主旨と逆行するため文字どおりには採らない。(3)並び順の入れ替えは純粋な好み。ただし要望の主旨「信頼度を見えやすく」はFB-003のコントラスト是正に吸収済み",
       "backlog_category": null,
       "fingerprint": "2cc41f30ce1e6292"
+    },
+    {
+      "id": "FB-004",
+      "date": "2026-12-23",
+      "source": "contact-form",
+      "msg_id": "1a29dd7f690abbe4",
+      "page": "/stores/J004558195.html",
+      "store": "焼肉えんまる",
+      "category": "店舗情報が間違っている",
+      "feedback": "住所欄で「愛知県名古屋市守山区脇田町」が重複している。正しい住所は「〒463-0024 愛知県名古屋市守山区脇田町121」（店の関係者を名乗る連絡・氏名と連絡先は記録しない）",
+      "verdict": "fact_check",
+      "brand_reason": "情報正確性はMoatの根幹。店舗ページの住所の二重表示を確認し、places_resolved.jsonの住所も指摘と一致。ただしこの場では直さず、一次情報での検証ゲート付きでDataKeeperへP1起票（制約7・dispute_requests準拠）",
+      "backlog_category": "データ",
+      "fingerprint": "4f00b4832ca1c9a3"
+    },
+    {
+      "id": "FB-005",
+      "date": "2026-12-23",
+      "source": "contact-form",
+      "msg_id": "1a29dd7f690abbe4",
+      "page": "/stores/J004558195.html",
+      "store": "焼肉えんまる",
+      "category": "こんな機能がほしい",
+      "feedback": "読者が最新情報を確認できる参照先として、店舗ページに公式ホームページ（https://yakiniku-enmaru.jp/）へのリンクを追加してほしい",
+      "verdict": "adopted",
+      "brand_reason": "要検討メモ付き採用。一次情報で確かめられる導線は読者の失敗を減らす。依頼した店だけの優遇は編集独立性を損なうため、全店共通の検証基準を決めることを条件にP2でBuilderへ起票。申告URLは未検証",
+      "backlog_category": "UX",
+      "fingerprint": "e582a13193f0409e"
     }
   ]
 }
