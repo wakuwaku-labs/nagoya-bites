@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-22",
+  "slug": "2026-12-22-sakae-ankake-spa-nenmatsu-lunch-4",
+  "recorded_at": "2026-12-22T00:22:55.354Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_fix",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "unverifiable",
+      "detail": "12月30日は16時まで、 31日と元日は休み です。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "2日は11時から16時まで開きます。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 31,
+        "verified": 24,
+        "unverifiable": 4,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 3,
+        "paired": 2,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "85点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / brand_fit -4。4店を扱う12月のX・Instagramの投稿は見つからず。年末年始はヨコイ 錦店・チャオ BINO栄店・そーれを公式で確認（チャオは画像の表を目視）。そーれの1/1〜1/4は案内の文字に記載が無く、12/31休み・1/5通常営業とだけ書いた。ユウゼンは年末年始・今の値段・日曜の営業を確かめられず、本文に明記。チャオ BINO栄店は LOCAL_STORES 未登録のため pending_stores に追加。写真2枚（そーれ・ユウゼンのホットペッパー掲載写真）は目視済み。",
+  "sources": [
+    {
+      "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+      "label": "ヨコイ 年末年始 営業時間のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-04",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1260,
+        "sha256": "debd4a670ff3625a08d837e2f7aa50042506f021467def0b4536e7088ec1a3a2"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/restaurant/nishiki/",
+      "label": "ヨコイ 錦店の店舗案内",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:09.420Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1723,
+        "sha256": "6022071d5b751761538e659c60ebf61635cefd63d39c6512be41f0d047ec37d3"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/menu/",
+      "label": "ヨコイ メニュー",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:09.590Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3847,
+        "sha256": "5f3988d4889d405b6015efd612e169441e273c079c64cceefba2915910cce1d9"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/secret/",
+      "label": "ヨコイ ソースと麺の説明",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:09.611Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2674,
+        "sha256": "11f042ed65e93db82a9792e2ad79a3013da3c02ebd83b8a2efbc1133e44436d3"
+      }
+    },
+    {
+      "url": "https://www.ciao-nagoya.com/2026/12/04/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+      "label": "チャオ 年末年始営業時間のご案内（画像の表）",
+      "type": "公式・その他",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-22T00:22:11.297Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 439,
+        "sha256": "da4fd05e994f535781d886319cee9f1130f161926a68d494d3ae0cef942d84c2"
+      }
+    },
+    {
+      "url": "https://www.ciao-nagoya.com/shop-ciao/binosakae/",
+      "label": "チャオ BINO栄店の店舗案内",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:11.664Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 632,
+        "sha256": "3680b615023854639808b6fb41c7381154db9d33c306c23f51010e20861e1c99"
+      }
+    },
+    {
+      "url": "https://www.ciao-nagoya.com/menu-%E3%83%81%E3%83%A3%E3%82%AA/",
+      "label": "チャオ メニュー",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:12.291Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3307,
+        "sha256": "64b4b2c97b26cc5b4d0c62d68a49fd9cf964a3d518123ba3bee9457a4e61764c"
+      }
+    },
+    {
+      "url": "https://so-le.co.jp/news/2026-2027/",
+      "label": "そーれ 年末年始 営業のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-22T00:22:12.954Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1100,
+        "sha256": "07f7f92e75269ec54e49aaaae6a9aec5b5e8fc97dd202ace10876fbcee4c05e7"
+      }
+    },
+    {
+      "url": "https://so-le.co.jp/access/",
+      "label": "そーれ 店舗案内",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:13.377Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4154,
+        "sha256": "c827bbfef51c70f5cec758e2ba7afbbb22079576cf17ec011ca5a2e896cfaaa4"
+      }
+    },
+    {
+      "url": "https://so-le.co.jp/menu/",
+      "label": "そーれ メニュー",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:13.766Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7239,
+        "sha256": "c2af1c86a14f6b6f7247182656621708377454a7edcd5637ef68f50bed672a0e"
+      }
+    }
+  ],
+  "findings": []
+}

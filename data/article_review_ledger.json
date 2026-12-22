@@ -1,16 +1,16 @@
 {
  "_README": "既存記事の棚卸し台帳（段階5・S5-1・ADR 0069）。scripts/build_article_review_ledger.js が作る。並べ替えの材料で、公開の条件には使わない。gsc は data/gsc_metrics.json の直近28日。確認日は本文に書かれた「◯月◯日確認」の最新（特集の「更新日」は機械の一括更新で進むので使わない）。",
  "generatedFrom": {
-  "gscGeneratedAt": "2026-12-21T13:16:28.506Z",
+  "gscGeneratedAt": "2026-12-21T19:17:03.047Z",
   "gscRange": {
    "startDate": "2026-11-23",
    "endDate": "2026-12-20"
   }
  },
  "totals": {
-  "articles": 299,
+  "articles": 300,
   "features": 70,
-  "journal": 229,
+  "journal": 230,
   "byProblem": {
    "wording_selection": 65,
    "rating_no_count": 70,
@@ -691,7 +691,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 85,
+   "inboundArticleLinks": 86,
    "inboundHubLinks": 1686,
    "storeLinks": 15,
    "priority": 50.3
@@ -782,7 +782,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 298,
+   "inboundArticleLinks": 299,
    "inboundHubLinks": 6012,
    "storeLinks": 0,
    "priority": 44.7
@@ -1088,7 +1088,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 298,
+   "inboundArticleLinks": 299,
    "inboundHubLinks": 6044,
    "storeLinks": 0,
    "priority": 26.4
@@ -2524,7 +2524,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 298,
+   "inboundArticleLinks": 299,
    "inboundHubLinks": 6050,
    "storeLinks": 0,
    "priority": 6
@@ -2561,7 +2561,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 5,
+   "inboundArticleLinks": 6,
    "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 6
@@ -3349,7 +3349,7 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 298,
+   "inboundArticleLinks": 299,
    "inboundHubLinks": 6012,
    "storeLinks": 0,
    "priority": 4.2
@@ -5173,7 +5173,7 @@
    "searchPosition": 6.8,
    "problems": [],
    "lastFactCheckedDate": "2026-12-17",
-   "inboundArticleLinks": 9,
+   "inboundArticleLinks": 8,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -5218,7 +5218,7 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-20",
-   "inboundArticleLinks": 11,
+   "inboundArticleLinks": 10,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -5235,6 +5235,21 @@
    "lastFactCheckedDate": "2026-12-21",
    "inboundArticleLinks": 14,
    "inboundHubLinks": 3,
+   "storeLinks": 3,
+   "priority": 0
+  },
+  {
+   "path": "journal/2026-12-22-sakae-ankake-spa-nenmatsu-lunch-4.html",
+   "kind": "journal",
+   "title": "栄のあんかけスパ4選、年末のひとりランチに｜ヨコイ 錦店・そーれ・チャオ・ユウゼン｜NAGOYA BITES Journal",
+   "date": "2026-12-22",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 0,
+   "searchPosition": null,
+   "problems": [],
+   "lastFactCheckedDate": "2026-12-22",
+   "inboundArticleLinks": 6,
+   "inboundHubLinks": 0,
    "storeLinks": 3,
    "priority": 0
   }

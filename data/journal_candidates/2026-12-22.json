@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-22",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄のあんかけスパ4選、年末のひとりランチに｜ヨコイ 錦店・そーれ・チャオ・ユウゼン",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 85,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 5件 (時期,価格帯,看板,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 143字 +4",
+          "title 41字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "そーれ（栄）1961年からのあんかけスパをひとりランチに",
+      "verdict": "HOLD",
+      "total": 71,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 15日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 6件 (価格帯,席,予約,雰囲気,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 118字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「一人飲み」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "スパゲティ ユウゼン（栄・新栄町）地下のあんかけスパで昼ごはん",
+      "verdict": "HOLD",
+      "total": 62,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 3072日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (価格帯,席,雰囲気,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 119字 +4",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋のあんかけスパ、年末年始に開く店と休む日",
+      "verdict": "HOLD",
+      "total": 57,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 2,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 15日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (ランチ,使い分け) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 95字 +4",
+          "title 23字 +3"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "金シャチ横丁のあんかけ太郎、名古屋城の帰りにあんかけスパのランチ",
+      "verdict": "HOLD",
+      "total": 55,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 1
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "sources に date が無い（日付のない出典は最新性を主張できない）"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(flexible) 4件 (価格帯,席,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 93字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語がリードのみ「一人飲み」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "デート",
+    "week": "2026-W52",
+    "slot": 1,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "栄のあんかけスパ4選、年末のひとりランチに｜ヨコイ 錦店・そーれ・チャオ・ユウゼン",
+      "lead_draft": "年末の昼に、栄であたたかい名古屋めしを食べたい人へ。とろみのあるソースと太い麺のあんかけスパを、栄駅から歩ける4店で紹介します。胡椒のきいた元祖の味、昔からの店、子どもも食べやすい辛さの店と、向く人はそれぞれ違います。年内の営業がいつまでかも、公式の案内で分かったところまで書きました。",
+      "angle": "冬の年末の昼という時期に、栄駅から歩ける同じエリアのあんかけスパ4店を、看板の一皿・価格帯・席の様子・ランチのひとりごはんで使い分ける。年末年始の営業日も公式の案内で比較する",
+      "main_store": {
+        "name": "そーれ",
+        "id": "J000107646",
+        "area": "栄",
+        "genre": "あんかけスパゲッティ"
+      },
+      "sources": [
+        {
+          "label": "そーれ 2026-2027年度 年末年始 営業のお知らせ",
+          "url": "https://so-le.co.jp/news/2026-2027/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "ヨコイ 年末年始 営業時間のお知らせ",
+          "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "スパゲティハウスチャオ BINO栄店",
+          "url": "https://www.ciao-nagoya.com/shop-ciao/binosakae/"
+        },
+        {
+          "label": "nagoyajin 名古屋のあんかけスパ名店",
+          "url": "https://nagoyajin.nagoya/nagoya-ankake-spaghetti-meiten-2026/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "ホットペッパー スパゲティ ユウゼン",
+          "url": "https://www.hotpepper.jp/strJ000402343/"
+        },
+        {
+          "label": "なごやめし普及促進協議会 あんかけスパ",
+          "url": "https://nagoya-meshi.jp/nagoyameshi02/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "そーれ（栄）1961年からのあんかけスパをひとりランチに",
+      "lead_draft": "栄4丁目で、1961年から続くあんかけスパの店「そーれ」を紹介します。カウンターとテーブルを合わせて42席、全席禁煙で、看板はミラカンです。昼と夜の営業時間、日曜の休み、年末は30日の昼までという案内も、公式サイトで確かめて書きました。",
+      "angle": "看板のミラカン、カウンター席の雰囲気、価格帯、予約、年末の営業、ランチのひとりごはんに合う理由",
+      "main_store": {
+        "name": "そーれ",
+        "id": "J000107646",
+        "area": "栄",
+        "genre": "あんかけスパゲッティ"
+      },
+      "sources": [
+        {
+          "label": "そーれ 年末年始 営業のお知らせ",
+          "url": "https://so-le.co.jp/news/2026-2027/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "そーれ おしながき",
+          "url": "https://so-le.co.jp/menu/"
+        },
+        {
+          "label": "ホットペッパー そーれ",
+          "url": "https://www.hotpepper.jp/strJ000107646/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "名古屋のあんかけスパ、年末年始に開く店と休む日",
+      "lead_draft": "帰省や旅行で名古屋に来て、年末年始にあんかけスパを食べたい人へ。ヨコイの3店とそーれが公式に出した案内から、30日の昼だけ開く店、大晦日の昼に開く店、年明けに始まる日を店ごとに整理しました。",
+      "angle": "年末年始の営業を公式の案内で比較し、大晦日・三が日のランチに寄れる店をエリア別に使い分ける",
+      "main_store": {
+        "name": "スパゲッティハウス ヨコイ 錦店",
+        "id": "store-e382b9e38391e382",
+        "area": "錦",
+        "genre": "あんかけスパゲッティ"
+      },
+      "sources": [
+        {
+          "label": "ヨコイ 年末年始 営業時間のお知らせ",
+          "url": "https://yokoi-anspa.jp/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "そーれ 年末年始 営業のお知らせ",
+          "url": "https://so-le.co.jp/news/2026-2027/",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "チャオ 年末年始営業時間のご案内",
+          "url": "https://www.ciao-nagoya.com/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "スパゲティ ユウゼン（栄・新栄町）地下のあんかけスパで昼ごはん",
+      "lead_draft": "栄駅の12番出口から歩いて5分、地下1階にあるあんかけスパの店「ユウゼン」を紹介します。昭和47年に始まった店で、50席あります。ソースはマイルドに仕上げていると紹介されています。たばこが吸える店なので、気になる人向けの注意も書きました。",
+      "angle": "看板のミックス、木の落ち着いた店内の雰囲気、価格帯、喫煙できる席、ランチに合う理由",
+      "main_store": {
+        "name": "スパゲティ ユウゼン",
+        "id": "J000402343",
+        "area": "栄",
+        "genre": "あんかけスパゲッティ"
+      },
+      "sources": [
+        {
+          "label": "ユウゼン公式",
+          "url": "https://ankake-yuuzen.com/"
+        },
+        {
+          "label": "ホットペッパー ユウゼン",
+          "url": "https://www.hotpepper.jp/strJ000402343/"
+        },
+        {
+          "label": "ウォーカープラス",
+          "url": "https://www.walkerplus.com/article/153883/",
+          "date": "2018-07-25"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "flexible",
+      "title_draft": "金シャチ横丁のあんかけ太郎、名古屋城の帰りにあんかけスパのランチ",
+      "lead_draft": "冬に名古屋城を見たあと、近くで名古屋めしの昼を食べたい人へ。金シャチ横丁の宗春ゾーンにある「あんかけ太郎」を、カウンターとテーブルの席の様子、値段の目安、市役所駅からの近さで紹介します。",
+      "angle": "看板のあんかけスパ、カウンター席、価格帯、観光のランチに合う理由",
+      "main_store": {
+        "name": "あんかけ太郎 名古屋城金シャチ横丁店",
+        "id": "J001236477",
+        "area": "名古屋城",
+        "genre": "あんかけスパゲッティ"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー あんかけ太郎",
+          "url": "https://www.hotpepper.jp/strJ001236477/"
+        },
+        {
+          "label": "なごやめし あんかけスパ",
+          "url": "https://nagoya-meshi.jp/nagoyameshi02/"
+        },
+        {
+          "label": "名古屋コンシェルジュ 栄・伏見エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/"
+        }
+      ]
+    }
+  ]
+}

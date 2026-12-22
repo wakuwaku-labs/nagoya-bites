@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-22",
+  "slug": "2026-12-22-sakae-ankake-spa-nenmatsu-lunch-4",
+  "mode": "shadow",
+  "generated_at": "2026-12-22T00:22:16.590Z",
+  "ledger_by": "writer",
+  "sources": [
+    {
+      "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+      "label": "ヨコイ 年末年始 営業時間のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-04",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1260,
+        "sha256": "debd4a670ff3625a08d837e2f7aa50042506f021467def0b4536e7088ec1a3a2"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/restaurant/nishiki/",
+      "label": "ヨコイ 錦店の店舗案内",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:09.420Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1723,
+        "sha256": "6022071d5b751761538e659c60ebf61635cefd63d39c6512be41f0d047ec37d3"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/menu/",
+      "label": "ヨコイ メニュー",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:09.590Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3847,
+        "sha256": "5f3988d4889d405b6015efd612e169441e273c079c64cceefba2915910cce1d9"
+      }
+    },
+    {
+      "url": "https://yokoi-anspa.jp/secret/",
+      "label": "ヨコイ ソースと麺の説明",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:09.611Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2674,
+        "sha256": "11f042ed65e93db82a9792e2ad79a3013da3c02ebd83b8a2efbc1133e44436d3"
+      }
+    },
+    {
+      "url": "https://www.ciao-nagoya.com/2026/12/04/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+      "label": "チャオ 年末年始営業時間のご案内（画像の表）",
+      "type": "公式・その他",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-22T00:22:11.297Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 439,
+        "sha256": "da4fd05e994f535781d886319cee9f1130f161926a68d494d3ae0cef942d84c2"
+      }
+    },
+    {
+      "url": "https://www.ciao-nagoya.com/shop-ciao/binosakae/",
+      "label": "チャオ BINO栄店の店舗案内",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:11.664Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 632,
+        "sha256": "3680b615023854639808b6fb41c7381154db9d33c306c23f51010e20861e1c99"
+      }
+    },
+    {
+      "url": "https://www.ciao-nagoya.com/menu-%E3%83%81%E3%83%A3%E3%82%AA/",
+      "label": "チャオ メニュー",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:12.291Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3307,
+        "sha256": "64b4b2c97b26cc5b4d0c62d68a49fd9cf964a3d518123ba3bee9457a4e61764c"
+      }
+    },
+    {
+      "url": "https://so-le.co.jp/news/2026-2027/",
+      "label": "そーれ 年末年始 営業のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-22T00:22:12.954Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1100,
+        "sha256": "07f7f92e75269ec54e49aaaae6a9aec5b5e8fc97dd202ace10876fbcee4c05e7"
+      }
+    },
+    {
+      "url": "https://so-le.co.jp/access/",
+      "label": "そーれ 店舗案内",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:13.377Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4154,
+        "sha256": "c827bbfef51c70f5cec758e2ba7afbbb22079576cf17ec011ca5a2e896cfaaa4"
+      }
+    },
+    {
+      "url": "https://so-le.co.jp/menu/",
+      "label": "そーれ メニュー",
+      "type": "公式・その他",
+      "date": "12月22日確認",
+      "fetched_at": "2026-12-22T00:22:13.766Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7239,
+        "sha256": "c2af1c86a14f6b6f7247182656621708377454a7edcd5637ef68f50bed672a0e"
+      }
+    }
+  ],
+  "fetch_summary": {
+    "sources": 10,
+    "ok": 10,
+    "failed": []
+  },
+  "claims": [
+    {
+      "text": "栄の あんかけスパ 4選、年末のひとりランチに。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "2026年12月22日 (火) 季節短信 編集部 。",
+      "kind": "編集部の分析",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "12月22日確認・編集部は未訪問・公開情報をもとにAIが作成。",
+      "kind": "編集部の分析",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "とろみのあるソースと太い麺のあんかけスパを、4店集めました。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "ヨコイ 錦店・チャオ BINO栄店・そーれは12月30日の営業が短く、ユウゼンは年末年始の日程が見つかりませんでした。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "らせ News お知らせ ヨコイ 年末年始 営業時間のお知らせ 2026.12.04 —住吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "集めた条件は2つです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "(LO21:00) 12月31日 11:00-15:00 (LO14:00) 1月1日 定休日 1月2日 11:00-21:00 ※ソースがなくなり次第終了となります。予めご了承くださいませ。 TOPへ戻る 元祖 あんかけスパ 誕生秘話 お",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "なごやめしの紹介サイト によると、昭和30年代に「スパゲティハウスヨコイ」の創業者が考えました。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "News お知らせ ヨコイ 年末年始 営業時間のお知らせ 2026.12.04 —住吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "1961年創業を掲げる「そーれ」も、昭和47年に始まった「ユウゼン」も栄の近くです。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "照合対象外",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "unknown": [
+        "47"
+      ],
+      "note": "来店前に重要な文（価格・時間・席数・予約条件など）ではないため、修正の対象にしない（出典に同じ項目の数字が見つからない）"
+    },
+    {
+      "text": "錦3丁目から、東の新栄町へ向かう順に載せています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (LO",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "2.2mmの太い麺 に、野菜と肉を煮込んで寝かせたソースをかけます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/secret/",
+        "publisher": "ヨコイ ソースと麺の説明",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "錯誤の極太麺 誕生のきっかけは 意外にも? ヨコイのあんかけスパゲッティと言えば、ソースと並ぶ特徴が2.2mmの極太麺です。 うどんやそばをはじめとする麺文化の日本にマッチする太麺を念頭に、ソースに合う麺を探していた横井は、懇意の製麺工場に",
+      "fetched_at": "2026-12-22T00:22:09.611Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "人気のミラカンは、ウインナーやハム、玉ねぎ、ピーマンなどがのって1,250円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/menu/",
+        "publisher": "ヨコイ メニュー",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "1250yen(税込)",
+      "fetched_at": "2026-12-22T00:22:09.590Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-03-21",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "年内は 12月30日の昼まで で、31日から1月3日は休みます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "らせ News お知らせ ヨコイ 年末年始 営業時間のお知らせ 2026.12.04 —住吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-01-04",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "スパゲティハウスチャオ BINO栄店（BINO栄 地下1階）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "ミラカンは1,060円からです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.ciao-nagoya.com/menu-%E3%83%81%E3%83%A3%E3%82%AA/",
+        "publisher": "チャオ メニュー",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "(税込 S¥1060 R¥1130 J¥1230)",
+      "fetched_at": "2026-12-22T00:22:12.291Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-03-21",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "12月30日は16時まで、 31日と元日は休み です。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "取得できず照合不能",
+      "recheck_after": "2026-12-31",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "unknown": [
+        "16"
+      ],
+      "note": "出典に同じ項目の数字が見つからない"
+    },
+    {
+      "text": "2日は11時から16時まで開きます。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "unknown": [
+        "16"
+      ],
+      "note": "出典に同じ項目の数字が見つからない"
+    },
+    {
+      "text": "そーれ（栄4丁目）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "看板の「伝説のミラカン」は、 生のトマトがのる 一皿で1,050円です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/menu/",
+        "publisher": "ヨコイ メニュー",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "野菜とコーンの甘味があんかけに合う! オニオン・ピーマン・マッシュルーム・トマト・コーン --> 1050 yen(税込) カントリー&ポパイ お野菜たっぷり! オニオン・ピーマン・マッシュルーム・トマト・ベーコン・ほうれん草・コーン -",
+      "fetched_at": "2026-12-22T00:22:09.590Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-03-21",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "12月30日は11時から14時まで と短く、31日は休みです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "らせ News お知らせ ヨコイ 年末年始 営業時間のお知らせ 2026.12.04 —住吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2026-12-31",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "通常の営業に戻るのは1月5日です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月6日 通常営業 ランチ 11:00-15:00 (LO14:30)",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "昭和47年創業の、スパゲッティの専門店です。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "照合対象外",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "unknown": [
+        "47"
+      ],
+      "note": "来店前に重要な文（価格・時間・席数・予約条件など）ではないため、修正の対象にしない（出典に同じ項目の数字が見つからない）"
+    },
+    {
+      "text": "ビルの地下1階にあり、50席あります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://so-le.co.jp/access/",
+        "publisher": "そーれ 店舗案内",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "Available 昭和の温もりを残す空間 Nostalgic Showa Era Vibe そ~れ1.5倍増 Sōre 1.5x Portion あんかけ二郎 Ankake Jiro 店舗情報・アクセス Information & Acc",
+      "fetched_at": "2026-12-22T00:22:13.377Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "12月27日は日曜 です。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2026-12-22",
+      "status": "照合対象外",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "unknown": [
+        "12月27日"
+      ],
+      "note": "来店前に重要な文（価格・時間・席数・予約条件など）ではないため、修正の対象にしない（出典に同じ項目の数字が見つからない）"
+    },
+    {
+      "text": "名古屋駅で食べたい人は、 名古屋駅の名古屋めし4選 にKITTEの店を載せています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "栄駅の1番出口から歩いて2分。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "2.2mmの太い麺と黒胡椒のソース。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/secret/",
+        "publisher": "ヨコイ ソースと麺の説明",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "錯誤の極太麺 誕生のきっかけは 意外にも? ヨコイのあんかけスパゲッティと言えば、ソースと並ぶ特徴が2.2mmの極太麺です。 うどんやそばをはじめとする麺文化の日本にマッチする太麺を念頭に、ソースに合う麺を探していた横井は、懇意の製麺工場に",
+      "fetched_at": "2026-12-22T00:22:09.611Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "BINO栄の地下1階。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:30) 1月5日 ランチ営業のみ 11:00-15:00 (",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "11時から21時まで続けて開き、全席禁煙。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "イ 年末年始 営業時間のお知らせ 2026.12.04 —住吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:00-15:00 (LO14:",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "栄駅から歩いて7分。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/secret/",
+        "publisher": "ヨコイ ソースと麺の説明",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "ソース。創業者の横井博が辿り着いた究極のスパゲッティソースです。 ソースの構成は大きく分けて 野菜:7,トマト:2、肉:1 の割合。特に野菜は季節によって含まれる水分が変わるので、ソース作りに最も相応しいものを使います。 それら厳選した材料",
+      "fetched_at": "2026-12-22T00:22:09.611Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "栄駅の12番出口から歩いて5分。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yokoi-anspa.jp/2026/12/04/%e3%83%a8%e3%82%b3%e3%82%a4-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-4/",
+        "publisher": "ヨコイ 年末年始 営業時間のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-04"
+      },
+      "evidence_quote": "らせ News お知らせ ヨコイ 年末年始 営業時間のお知らせ 2026.12.04 —住吉本店— 12月30日 ランチ営業のみ 11:00-15:00 (LO14:30) 12月31日~ 1月3日 定休日 1月4日 ランチ営業のみ 11:",
+      "fetched_at": "2026-12-22T00:22:09.226Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "地下1階に50席。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://so-le.co.jp/access/",
+        "publisher": "そーれ 店舗案内",
+        "type": "公式・その他",
+        "date": "12月22日確認"
+      },
+      "evidence_quote": "Available 昭和の温もりを残す空間 Nostalgic Showa Era Vibe そ~れ1.5倍増 Sōre 1.5x Portion あんかけ二郎 Ankake Jiro 店舗情報・アクセス Information & Acc",
+      "fetched_at": "2026-12-22T00:22:13.377Z",
+      "confirmed_at": "2026-12-22",
+      "status": "照合できた",
+      "recheck_after": "2027-06-19",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    }
+  ],
+  "issues": [],
+  "summary": {
+    "claims": 31,
+    "verified": 24,
+    "unverifiable": 4,
+    "mismatch": 0,
+    "stale": 0,
+    "not_applicable": 3,
+    "paired": 2,
+    "hedge_dropped": 0,
+    "issues": 0,
+    "core_issues": 0
+  }
+}
