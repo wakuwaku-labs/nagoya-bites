@@ -1,11 +1,11 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62202,
- "unique": 23048,
+ "links": 62229,
+ "unique": 23060,
  "kinds": {
-  "fetch": 8435,
+  "fetch": 8446,
   "manual": 7886,
-  "search": 6694,
+  "search": 6695,
   "x-post": 33
  },
  "massHosts": [],
@@ -496,7 +496,7 @@
    ]
   },
   "hotpepper:5": {
-   "at": "2026-12-20T10:25:17.569Z",
+   "at": "2026-12-22T02:36:53.154Z",
    "checked": 760,
    "ok": 743,
    "notOk": [
@@ -860,9 +860,9 @@
    ]
   },
   "other:5": {
-   "at": "2026-12-20T06:56:48.504Z",
-   "checked": 105,
-   "ok": 103,
+   "at": "2026-12-22T02:11:04.442Z",
+   "checked": 112,
+   "ok": 100,
    "notOk": [
     {
      "url": "https://haera.parco.jp/shop/detail/?cd=000050",
@@ -870,9 +870,59 @@
      "reason": "http-504"
     },
     {
-     "url": "https://www.ozmall.co.jp/restaurant/afternoontea/43475/",
+     "url": "https://news.yahoo.co.jp/expert/articles/613a1ebefa1a98a5073fc3118c56211edf0a7bb2",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://note.com/yamato1215/n/nbe1c1540656b",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/116381",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://retty.me/area/PRE23/ARE61/SUB6101/100001743006/",
+     "verdict": "refused",
+     "reason": "http-406"
+    },
+    {
+     "url": "https://www.froma.com/viewjob/7f04395f990b428b/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.inshokuten.com/foodist/article/5588/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.konparu.co.jp/shop/index.html",
      "verdict": "error",
-     "reason": "http-503"
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://www.nippon.com/ja/news/yjj2026091500791/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.ozmall.co.jp/restaurant/afternoontea/43475/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/police/shinsei/fuei/kyoka/hoan/shinyaeigyou.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/engei/aichisan-chikusan.html",
+     "verdict": "error",
+     "reason": "fetch failed"
     }
    ]
   },
