@@ -190,7 +190,9 @@ function main() {
       return;
     }
   }
-  const pending = plan.filter(x => !skipped.has(x.identifier));
+  // 新しい課題の起票先は Ondine（Ondine #1455）。Linear には作らず、既にある課題の更新だけを扱う
+  const newInBacklog = plan.filter(x => x.action === 'create').map(x => x.task.id);
+  const pending = plan.filter(x => x.action !== 'create' && !skipped.has(x.identifier));
   // archived issues are reported but not applied; exclude them from total/update counts
   const counts = pending.reduce((a, x) => (a[x.action]++, a), { create: 0, update: 0, 'mark-duplicate': 0, archived: 0, terminal: 0 });
   const actionable = pending.filter(x => x.action !== 'archived' && x.action !== 'terminal');
@@ -198,6 +200,7 @@ function main() {
     total: actionable.length, create: counts.create, update: counts.update, 'mark-duplicate': counts['mark-duplicate'],
     ...(counts.archived ? { archived: counts.archived } : {}),
     ...(counts.terminal ? { terminal: counts.terminal } : {}),
+    ...(newInBacklog.length ? { notCreatedUseOndine: newInBacklog } : {}),
     tasks: pending.map(x => ({ action: x.action, id: x.task.id, title: x.task.title, linear: x.identifier || null, status: x.status, ...(x.linearState ? { linearState: x.linearState } : {}), priority: x.priority,
       missingFields: x.action === 'create' ? missingCreateFields(x.task) : [] })) }, null, 2));
   if (!apply) return;
