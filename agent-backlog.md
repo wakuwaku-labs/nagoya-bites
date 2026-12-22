@@ -11,7 +11,7 @@
 - **priority**: P0 → **status**: ready
 - **detected**: 2026-12-21
 - **category**: data
-- **owner**: DataKeeper
+- **owner**: 片桐 ← DataKeeper（自動消化ルーチンがP0のため見送り。2026-12-22）
 - **assignee**: ai:claude-code
 - **due**: 2026-12-22
 - **背景**: 2026-12-21 の日次記事を作るときに見つけた。stores/store-e5aeaee3818de381-2.html の住所が「愛知県名古屋市熱田区沢上２丁目５−２４」、アクセスが「名古屋栄三越 地下1階」と出ている。正しくは名古屋栄三越（中区栄3-5-1）の9階（https://prtimes.jp/main/html/rd/p/000000017.000185183.html・https://sakae.keizai.biz/headline/4023/）。住所と Google 評価 4.2・454件は、data/places_resolved.json の「manual:宮きしめん伊兵衛 栄店|栄」が熱田区の別の店（ChIJv5rjpKJxA2ARYPynMl2aIcA・2026-10-12 取得＝開店前）に結び付いているため。manual_stores.json の GooglePlaceID は別の値（ChIJheIjhABxA2ARR2-1nljYZSA）。階の誤りは manual_stores.json のアクセス欄
