@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "錦三丁目から栄5丁目へ移転した予約困難な大人の隠れ家。旬の食材を活かした小皿料理や大将自ら焼く器など、細やかな気配りが光るくずし割烹です。",
+  "insiderNote": "全10席・夜1回転のプライベートな空間で、手間を惜しまない季節の創作和食や冬季限定の活松葉蟹コースなどが楽しめます。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2DVlnV8Sp8ITO6p0Yfa0B79dwd6BJ8OdjWjSvsLdI0hvQfckSgGjna_sa6ueCNE50C-gNU-gv99c-LlJ4xq3yLlBYRkLP7Q3jtWVnmraCIN3ieinb4fnMk4xJv7lR56adlBjIS73BIwiipPr3xbeQwRukuw==",
+      "snippet_quote": "名古屋・錦三丁目の人気店から、矢場町駅近く（中区栄5丁目）へ移転オープンした経歴を持つ。",
+      "supports": "名古屋・錦三丁目から矢場町駅近く（中区栄5丁目）への移転経歴の裏付け"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf6ychOpoQMV55-1qTwmeqPrNC6zZ0EApwnZMwiI2B2YFiRwd-5F_G1Mvi8G7l-6bCJyPgX12x19nw7mYkC17h4Ug44FxcxprGm6fXv1H69Qbh4JZaopSH-OXzVY_c_mMoiLAdDb2AVfEGpfHaOGYJHfzE0njfuR5ehIHQO-pA",
+      "snippet_quote": "予約困難店として紹介されており、過去にミシュランガイドのビブグルマンに掲載された経歴を持つ",
+      "supports": "予約困難店であることや過去のビブグルマン掲載経歴の裏付け"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "名古屋市中区（矢場町・栄エリア）にあるくずし割烹・創作和食店「華丸吉日」について、検索で確認できた業界視点・店舗特徴の情報は以下の通りです。\n\n* **店主のこだわり**\n  * 器は大将自らが焼いたものを使用しており、美しい盛り付けや器も含めて自慢の一つとしている。\n* **提供スタイルの特徴**\n  * 旬の食材を少しずついろいろと味わえる小皿料理が中心。\n  * 全10席、夜は1回転のみのプライベート感あふれる空間（大人の隠れ家）として営業している。\n  * 冬季限定（11/15〜3/20頃予定）で「活松葉蟹コース」などが提供される。\n* **地元グルメメディアでの紹介**\n  * 名古屋・錦三丁目の人気店から、矢場町駅近く（中区栄5丁目）へ移転オープンした経歴を持つ。\n  * ウェブマガジン「旅色」のプレミアムグルメに認定されている。\n* **料理人としての評価**\n  * 素材の旨味を最大限に引き出す職人技（単なる刺身ではなく仕事が施された「造里」など）や、手間を惜しまない季節料理、スタッフの細やかな気配りに対して定評がある。\n  * 予約困難店として紹介されており、過去にミシュランガイドのビブグルマンに掲載された経歴を持つことなどが伝えられている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2DVlnV8Sp8ITO6p0Yfa0B79dwd6BJ8OdjWjSvsLdI0hvQfckSgGjna_sa6ueCNE50C-gNU-gv99c-LlJ4xq3yLlBYRkLP7Q3jtWVnmraCIN3ieinb4fnMk4xJv7lR56adlBjIS73BIwiipPr3xbeQwRukuw==",
+        "title": "tabiiro.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE58JtyeSq0NZ9UjyKMKFD3861pdqgu8Dklj_vJR1kXWeAAxTw5Ct2am3vWdYTBIpBk9Jvv3FjSiH8LkkAaWdYcSdiQfkKoCH8NlEordg_9FC6YYdUQLb7yKkaZJZjs4DI7XyWAjscPwcBj_1wpcm8D",
+        "title": "nagoya-bites.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIYlMpV3MO4VX-GTH5b8lbWGiOvVMsewqHP0bLB7ljEG4K5T-oazIAnGXMPOaYKxc3cS8r5B9rJsuEZZQ0uajsFdfW80xJtXtUDRn5ycgdgJiM4O6lEKdFepU46wwlMP4=",
+        "title": "youtube.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf6ychOpoQMV55-1qTwmeqPrNC6zZ0EApwnZMwiI2B2YFiRwd-5F_G1Mvi8G7l-6bCJyPgX12x19nw7mYkC17h4Ug44FxcxprGm6fXv1H69Qbh4JZaopSH-OXzVY_c_mMoiLAdDb2AVfEGpfHaOGYJHfzE0njfuR5ehIHQO-pA",
+        "title": "tabiiro.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8moI_XQqSnrQrI6AXf898fO6wLFtexqyZ5kpdpklsRNnfU66guPX0WTpkQFXCbp0YfqLYRACk59rB-OB-UBwTPNF9RSJ5nTtD4__aLGkhxifYIV1GLBYuImCfnjxQWQdLN5mKZW2Vlx9irUw=",
+        "title": "retty.me"
+      }
+    ]
+  },
+  "store_id": "manual_華丸吉日",
+  "store_name": "華丸吉日",
+  "area": "名古屋市中区",
+  "genre": "くずし割烹、創作和食、蟹料理",
+  "rating": "4.3",
+  "generated_at": "2026-12-22T00:09:41.458Z"
+}

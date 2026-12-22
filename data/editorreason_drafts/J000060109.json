@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "毎朝市場で厳選する魚介やA5等級飛騨牛などこだわりの食材を活かした料理を提供。ライブ感あるカウンター席や丁寧な接客も高い評価を得ています。",
+  "insiderNote": "料理長が毎朝市場で仕入れる日替わり刺身や、A5等級飛騨牛を活かした多彩な料理、出汁にこだわる煮物などが魅力です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFALsUytk7v98_gWnx1KiZy45BRkNz-nYlfgCbeW8ydHOJgZawU4c8m0xcH9uJRzqFn_V_-ENEaRBWQnAMz8OIm8FyditVs011kgz0zhKBAmh-3TRPiCZ-BN017Av5vPK6WIA51kcWy",
+      "snippet_quote": "料理長自らが毎朝市場へ仕入れに出向き、その日に厳選した魚介類を使った日替わりの刺身盛り合わせなどを提供している。",
+      "supports": "料理長自らが毎朝市場へ仕入れに出向き、厳選した魚介類や日替わりの刺身を提供している点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3A3IdP9_HVDe-3gJmFIsBuidpUOE0nn4np_T32iGSNLs903oRapLBWTLALcXjd_WoPuS8246-WFErWHk6cKAXDvmiSY_4tjJ4Q2osP5c3luaJhA==",
+      "snippet_quote": "A5等級の飛騨牛を活かし、サラダ、ステーキ、肉じゃが、土鍋飯など様々な料理に仕立てて提供している。",
+      "supports": "A5等級の飛騨牛を様々な料理に仕立てて提供している点"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "名古屋の飲食店「おばんざい割烹 阿羅漢 アラカン」（正式名称：おばんざい割烹 茂治 別邸 阿羅漢）について、Google検索で確認できた業界視点の情報は以下の通りです。\n\n* **店主・料理人のこだわりおよび料理の特徴**\n  * 純然たる和食からアレンジした創作和食まで、約20種類の旬の食材を活かしたおばんざいを提供している。\n  * 料理長自らが毎朝市場へ仕入れに出向き、その日に厳選した魚介類を使った日替わりの刺身盛り合わせなどを提供している。\n  * A5等級の飛騨牛を活かし、サラダ、ステーキ、肉じゃが、土鍋飯など様々な料理に仕立てて提供している。\n  * 出汁（ダシ）にこだわりを持っており、煮物やおでん、飛騨牛と大根の出汁煮などが提供されている。\n  * 季節の土鍋飯（桜海老、浅利、飛騨牛など）もメニューに組み込まれている。\n  * お酒のラインナップでは、新潟の銘酒「八海山」や焼酎の「佐藤」などが選べるようになっている。\n\n* **提供スタイルの特徴**\n  * ライブ感のあるオープンキッチンのカウンター席が用意されており、料理人の技を間近で見ることができる。\n  * 少人数向けのカウンター席のほか、4名から最大28名まで対応可能な個室・半個室を備える。\n\n* **地元グルメメディアやユーザーからの評価**\n  * 予約時の電話対応において、当日変更になる食材についての丁寧な事前連絡や、苦手な食材への配慮といったスタッフのきめ細やかな接客・お気遣いが評価されている。\n  * 料理の味わいやコースのコストパフォーマンス面、お酒のセレクションに対して高い満足度が寄せられている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFALsUytk7v98_gWnx1KiZy45BRkNz-nYlfgCbeW8ydHOJgZawU4c8m0xcH9uJRzqFn_V_-ENEaRBWQnAMz8OIm8FyditVs011kgz0zhKBAmh-3TRPiCZ-BN017Av5vPK6WIA51kcWy",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3A3IdP9_HVDe-3gJmFIsBuidpUOE0nn4np_T32iGSNLs903oRapLBWTLALcXjd_WoPuS8246-WFErWHk6cKAXDvmiSY_4tjJ4Q2osP5c3luaJhA==",
+        "title": "owst.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWpwMvX13SN5VUJacSeNHOX00fnqjy-_spmG7-TA8QkClKn4oQI84J0F9jJVLgOI93iGuPR-lkOCGtH26ULRqqS8eY1O4VGFmghon9mZ5kNoy6cxLCphccR4GqegNfbtkbnFtrsinroMnD",
+        "title": "jalan.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdy-IJV5Tyrab7_yqpj9gyx2W6aon0DgdCz0xOfd4UTTZ-J7DaDSVvC7W-1Kt_1ebfZzZtbASqony0SkP1MfuPicRcMCijEe2T6igq_E4RiLUZoqsQB-C8JMf6WaGTBhqmx8KQB_uAHsnI5uuf",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZTX0dC0TaQ76YdJd3uh8UE_uKxGKHeD1H7l4-FzHwPYfPXpuja_PiRu4GJ2tIM508d5gCbgj5Bf6_UU-nMgg6OxiExcWjWgzKmJRNL_zN6Sn2YpUWM7UI91YzGmDhliz-R3Wg01OYHA==",
+        "title": "hotpepper.jp"
+      }
+    ]
+  },
+  "store_id": "J000060109",
+  "store_name": "おばんざい割烹 阿羅漢 アラカン",
+  "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+  "genre": "和食",
+  "rating": "4.3",
+  "generated_at": "2026-12-22T00:08:55.059Z"
+}

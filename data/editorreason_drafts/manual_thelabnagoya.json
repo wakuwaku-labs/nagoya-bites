@@ -1,0 +1,60 @@
+{
+  "status": "OK",
+  "editorReason": "有名イタリアン出身シェフが手掛け、立ち食いスタイルを取り入れたガトーショコラ専門店。グルテンフリーのシュワッと溶ける独自の食感が話題です。",
+  "insiderNote": "特注焼き釜と1人の職人による丁寧な手仕事が生み出す「THE chocola」は、オンラインで最大1〜2年待ちの人気を集める逸品です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyiZ3sNtZkN4WXpKvWjXypQnYp1Z-pmhg4WAMxCh6MPSof-AWGkmwo4crYJf01jWmQJIYLXsWTE9XXt_I_1Jl4yvwj_QamQDfBZg-clP5zb9qo0piRo6lzq6QmV8KF6LU-_8qBgdYUrf9FVN2bp8A7kw==",
+      "snippet_quote": "「ケーキは座って食べるもの」という常識を覆し、駅のホームのきしめん文化などから着想を得た、日本初となる「立ち食い（スタンド）スタイル」を取り入れたガトーショコラ専門店",
+      "supports": "日本初の立ち食いスタイルを取り入れたガトーショコラ専門店であること"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa38b6w9Af3sIYGUgLWMjvIBEA0eYoUzjaMPKXBJ9To5WcKzV7_yBULrfU989sQjDHjiVuYnMwzbVxLR69lLJ3Jrde1DcJ3ict38NcsMWGRyNRvpYQ7lTVRzeM0jgGydCNVFmMxlDRqcJGuoIZnC0zFg==",
+      "snippet_quote": "有名イタリアンレストランなどで料理人を務めた経歴を持ち、チョコレートアーティストとしても活動する澤田明男氏が手掛けています。",
+      "supports": "有名イタリアン等の料理人経歴を持つ澤田明男氏が手掛けていること"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で得られた「THE LAB NAGOYA」（名古屋市北区）に関する業界視点の情報は以下の通りです。\n\n* **店主・料理人としての評価**\n  * 有名イタリアンレストランなどで料理人を務めた経歴を持ち、チョコレートアーティストとしても活動する澤田明男氏が手掛けています。\n* **提供スタイルの特徴**\n  * 「ケーキは座って食べるもの」という常識を覆し、駅のホームのきしめん文化などから着想を得た、日本初となる「立ち食い（スタンド）スタイル」を取り入れたガトーショコラ専門店として営業スタイルを刷新しています（※着席のイートインやテイクアウトも展開）。\n  * 看板商品のガトーショコラ「THE chocola」は、独自に開発した特注の焼き釜を使用し、品質と価値を守るため1人の職人の手によって丁寧に焼き上げられています。\n  * グルテンフリーかつ上白糖を一切使用せず、新鮮な卵白と濃厚なバターを混ぜ合わせた「超」微粒子状のメレンゲを使用することで、まるでチョコレートの雲のようにシュワッと溶けるような軽い口当たりを実現しています。\n* **地元グルメメディア・メディアでの紹介、反響**\n  * 名古屋発のガトーショコラ「THE chocola」を名古屋名物として全国へ広げることを目指しており、オンライン販売では発送まで最大1〜2年待ちとなるほどの人気を集める予約困難店・行列店として紹介されています。\n  * 地元メディアや各種プレスリリース等において、SAKUMACHI商店街（名鉄瀬戸線・尼ケ坂駅高架下）に位置する店舗の復活オープンや、テレビ番組での紹介をきっかけに問い合わせが殺到したことなどが大きく取り上げられています。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2isRkTXHkP0BtJ_mip_YY0ekEaP4VBaeu0yUTHFGZL9zbW-huIKRhV41UIY3RJKeJDAChGJc9fjfPwd8mgaY9O4b8B6CFBenmn58brvyJ42vBvAjMZoseUPG",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlscY6FSwf28uyK-Uk5V4Xvd1leuQHTZGxx0iagGO4OZoTLTWDHAF-EKZH4DbvWydgBVDlTGLlAeLqGU9FnMVMiTlZp0go4roQp2mRrcDFXsx9VjimPLVnNg==",
+        "title": "nagoyadot.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyiZ3sNtZkN4WXpKvWjXypQnYp1Z-pmhg4WAMxCh6MPSof-AWGkmwo4crYJf01jWmQJIYLXsWTE9XXt_I_1Jl4yvwj_QamQDfBZg-clP5zb9qo0piRo6lzq6QmV8KF6LU-_8qBgdYUrf9FVN2bp8A7kw==",
+        "title": "prtimes.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjQ7WxRPZ1fpAtFYXNoMvm64--vGeafBhICXbKbvMVRZ4OqjqR8wc2k3k-ABZkszsJhFEz41Q1vixv9Nt-IlGjsdXVBlVi5u6xn6Ih40HOzFsemxSxN7XyFWK0LnY1g9p1WqvlprTI_7x87g==",
+        "title": "aichispot.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa38b6w9Af3sIYGUgLWMjvIBEA0eYoUzjaMPKXBJ9To5WcKzV7_yBULrfU989sQjDHjiVuYnMwzbVxLR69lLJ3Jrde1DcJ3ict38NcsMWGRyNRvpYQ7lTVRzeM0jgGydCNVFmMxlDRqcJGuoIZnC0zFg==",
+        "title": "prtimes.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfwvXr-qo1kloN9ge2WHeuHHwUHIESKMEN4j6YkgKkkB35ZFn9LWbQCeSXqQBJipFNyNXhKkAyl4hlGZUbaq_Bp1WMUqbEeSUyXqjnrUffFDT-dmqsaHEaZea3huGHyVSZAA1Pqiw=",
+        "title": "ameblo.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY3TUhkHt-LxUUYtdWbOYzIiL_jXbabR2SSGKx8xTteWdtKuBiCY9xFA-ooCkN0CoqYTjdQIZV9j0eeJMwyRkMS_FtVsn_nTYWVYCMRtYmZaOsvJnO2jwbQJinQzfDSoeIo3plVQ==",
+        "title": "gourmetyossy-blog.com"
+      }
+    ]
+  },
+  "store_id": "manual_thelabnagoya",
+  "store_name": "THE LAB NAGOYA",
+  "area": "名古屋市北区",
+  "genre": "ガトーショコラ専門店、カフェ",
+  "rating": "4.3",
+  "generated_at": "2026-12-22T00:09:35.720Z"
+}

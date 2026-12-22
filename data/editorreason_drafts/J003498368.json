@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "全席完全個室のプライベートな空間を提供し、品質にこだわった黒毛和牛や旬の食材を用いた料理が楽しめます。",
+  "insiderNote": "宴会や接待向けのおもてなしにもきめ細かく対応しており、特別なシーンにふさわしい上質な和食店です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBkZHydlQArn903lV0_VvrSUOc_kl9v6wgwIAIb6rBJEEEigRRhFGukvOI_z5IiG4CNpyLvXMct0ksptWwMr5yQqlz0MQxp40NokxCIpgtqXKH6QcUXQYGQeFDGww=",
+      "snippet_quote": "全席完全個室（または夜景が見える全室個室）を備えており",
+      "supports": "全席完全個室の提供スタイルの特徴を裏付けている"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFdZak96SwmK71A1OjOy9pOaoNz6yGeHxEuVKHEANDRZaeXtw3xYvq-qWuoouXnV2q2K1hKeDDdn3it3M0SzFbiHy2Hmi_oox1VlGujdjQagVUq3ro7ODxBXD-1tf8sJPFNRB6Y66ONA==",
+      "snippet_quote": "品質にこだわった上質な黒毛和牛（もも肉やザブトンなど）を使用した焼き物・肉料理を提供している。",
+      "supports": "品質にこだわった黒毛和牛を使用した料理の提供を裏付けている"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で得られた「別邸杜の倉」に関する業界視点の情報は以下の通りです（検索結果に記載されている内容のみを抽出しています）。\n\n* **提供スタイルの特徴**\n  * 全席完全個室（または夜景が見える全室個室）を備えており、プライベートな空間で過ごせる。\n  * 宴会、会食、懇親会のほか、接待向けのおもてなし（ハイヤー・タクシーの手配、花束やお土産の準備代行など）に対応している。\n* **料理・食材に関するこだわり**\n  * 品質にこだわった上質な黒毛和牛（もも肉やザブトンなど）を使用した焼き物・肉料理を提供している。\n  * 料理長厳選の本日の特選お造り盛合せや旬の食材を取り入れている。\n\n※店主の個別の人となりや、地元グルメメディアでの詳細な紹介、特定の料理人としての詳細な評価に関する情報は、検索結果から確認できませんでした。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBkZHydlQArn903lV0_VvrSUOc_kl9v6wgwIAIb6rBJEEEigRRhFGukvOI_z5IiG4CNpyLvXMct0ksptWwMr5yQqlz0MQxp40NokxCIpgtqXKH6QcUXQYGQeFDGww=",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAm1ZiqgZSbwHkpe30jkRq8DgZNbG8oEoBrTEuwIFt5WmY5fT4rhPlIkr3Ok-A8hHvwyhsIZEkn9XDcKOUaW3UUSOqxld33qZgOZOEeMNOXsZCw19vGW82PQ==",
+        "title": "gnavi.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFdZak96SwmK71A1OjOy9pOaoNz6yGeHxEuVKHEANDRZaeXtw3xYvq-qWuoouXnV2q2K1hKeDDdn3it3M0SzFbiHy2Hmi_oox1VlGujdjQagVUq3ro7ODxBXD-1tf8sJPFNRB6Y66ONA==",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjArFhhfMoUnVYZxde6IDXRTSFSL7Jm4U6fJPuDV3YbZBcTgair8JCIQtPB516rwxtNiQOUa1xiuvGBqd44bTHK0b-jubz6yLdo0TE8jzqrHIhPnvolGY=",
+        "title": "owst.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZXpF_yykkeCO7y01w44l7wJeMH54kHrJVt4b5cGdI6BnYCvdDDMai_BRvjP5eI70eXDumyKPIQRJuPNsG_-0cu6eCVxu_eFYDFDt5aFI=",
+        "title": "gorp.jp"
+      }
+    ]
+  },
+  "store_id": "J003498368",
+  "store_name": "別邸杜の倉",
+  "area": "名古屋（名古屋駅/西区/中村区）",
+  "genre": "和食",
+  "rating": "4.4",
+  "generated_at": "2026-12-22T00:08:40.401Z"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "OK",
+  "editorReason": "丸の内に位置し、朝獲れ地魚や注文率95%の刺盛など本格炭火割烹をリーズナブルに提供する古民家風の隠れ家。カウンターや個室も完備。",
+  "insiderNote": "朝獲れ地魚や直送の新鮮な魚介を順にさばくこだわりがあり、ランチでも一切手抜きなしの海鮮丼や炭火焼御膳を提供している。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJcuY9pXJORNOfvXie2iUDeegY7WMCqmt9vWqgZ0X0H6zI-PCAX9iWjNK9lHa8YhRI77JYuWU1c1ulu8aijQ21jePfT74eDjBNp6ORjiQ6Ew1DTSpLJ8EykleKrg==",
+      "snippet_quote": "本格的な炭火割烹をリーズナブルに提供",
+      "supports": "本格的な炭火割烹をリーズナブルに提供している点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmvQkLnN1YvfwYCDE1hfto0Jc5XIGvH7VCsuFXGfrsymOrUp6-KHwNUbHGSmNv19YSkWGZ_0mRDgdh89bCFSdi0gHh2BoatDykJb3cv048Wp64Ha9IvXUYm5qMN3daWyyuMg==",
+      "snippet_quote": "古民家風の雰囲気や隠れ家的な要素",
+      "supports": "古民家風の雰囲気や隠れ家的な要素を持つ店舗である点"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "検索で得られた「炭火割烹 魚炭 うおずみ」に関する情報は以下の通りです。\n\n* **提供スタイルの特徴・空間**\n  * 名古屋市中区丸の内（丸の内駅から徒歩3分）に位置し、古民家風の雰囲気や隠れ家的な要素を持った店舗として紹介されています。\n  * 本格的な炭火割烹をリーズナブルに提供しているとされています。\n  * 店内には、目の前で職人の技を楽しむことができるカウンター席や、個室、2階席（靴を脱いでゆったり過ごせる仕様）などが用意されています。\n* **メニュー・食材に関する特徴**\n  * 朝獲れ地魚や全国の漁港・提携漁師からの直送による新鮮な魚介を使用し、順にさばいて提供するスタイルをとっています。\n  * 看板メニューとして「龍のおとし子刺盛」が注文率95%の人気メニューとして挙げられています。\n  * ランチタイムにおいても「一切の手抜きはございません」として、海鮮丼や刺身御膳、炭火焼御膳、会席料理などを提供しています。\n\n※店主のこだわりや料理人としての評価、特定の地元グルメメディアでの詳細な紹介に関する固有の記載は、今回の検索結果内では確認できませんでした。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJcuY9pXJORNOfvXie2iUDeegY7WMCqmt9vWqgZ0X0H6zI-PCAX9iWjNK9lHa8YhRI77JYuWU1c1ulu8aijQ21jePfT74eDjBNp6ORjiQ6Ew1DTSpLJ8EykleKrg==",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFCzcLNzHLZ18svwF3c6XSxP8Abi1Df6MWUJ3ur6dZSlm_qdvpeCtUZBU6iBNcesDrJu-dp7zmfXQztkCWuzJGzmRIamBEnNknk-5dqw==",
+        "title": "nuk-c.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmvQkLnN1YvfwYCDE1hfto0Jc5XIGvH7VCsuFXGfrsymOrUp6-KHwNUbHGSmNv19YSkWGZ_0mRDgdh89bCFSdi0gHh2BoatDykJb3cv048Wp64Ha9IvXUYm5qMN3daWyyuMg==",
+        "title": "hotpepper.jp"
+      }
+    ]
+  },
+  "store_id": "J001201978",
+  "store_name": "炭火割烹 魚炭 うおずみ",
+  "area": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+  "genre": "和食",
+  "rating": "",
+  "generated_at": "2026-12-22T00:08:45.080Z"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "OK",
+  "editorReason": "名店で20年以上修業したシェフが手がける、手間暇を惜しまない最高峰の洋食店。特選素材を活かした絶品ハンバーグやシチューが味わえる。",
+  "insiderNote": "A5等級雌の黒毛和牛や約1週間かけるビーフシチューなど、素材と調理法に一切妥協のない本格洋食を提供。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP8h15C_QLqzu_n4MKNCKKJ1ThKHA6-XWbKEkLt1ylkQlRghniqy3lpMU6QHcIFKEjbUexfsKuc7a10sNj_-nRDiTQL7jdGz6-7__t8PKmSMhtyWLGelekM-5o08rWbUUYIgCALXzViuvIyg==",
+      "snippet_quote": "オーナーシェフの阿井俊貴氏は、名東区にあった名店「キッチン雅木」や一社の「キッチン ノム」などで20年以上の修業を積んだ洋食のエキスパート。",
+      "supports": "シェフの経歴について"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB22pHqRlLr9vzRGH1BSYKSpiyz8SuQV5tfdR7HGK0LlUNo6pWC-dTvBCevn6414E58oU9yWsmMZFGNP9mgX6LHSWUEikxOPQsaOMercJFel-cr4RTm6ss-zLw6A==",
+      "snippet_quote": "地元の人気グルメ情報やメディア等において、「名古屋で絶対に外せない最高峰の洋食店」「日本の洋食の最高峰」として常に高評価を得ている名店として紹介されている。",
+      "supports": "名古屋最高峰の洋食店としての評価について"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で得られた情報に基づき、「kitchen俊貴」に関する業界視点の情報をまとめます。\n\n* **店主の経歴とこだわり**\n  * オーナーシェフの阿井俊貴氏は、名東区にあった名店「キッチン雅木」や一社の「キッチン ノム」などで20年以上の修業を積んだ洋食のエキスパート。\n  * 食材や調理法に一切の妥協を許さず、手間暇を惜しまない丁寧な洋食作りを行っている。\n  * 食材では「特選黒毛和牛 A5等級雌限定」などにこだわりを持つ。\n  * ハンバーグは、お箸やフォークを入れた際に大切な肉汁をなるべく出さず、口の中で溢れるように工夫されており、外側をパン粉で包み込む「雅木」伝統のスタイルが用いられている。\n  * 一番の人気メニューであるビーフシチューは、ブラウンルーから手作りし、和牛骨のエキス、野菜の甘み、和牛の旨味などを重ねて、仕上がりまでに約1週間を費やしている。また、タラバ蟹のクリームコロッケは3時間以上じっくりと煮込んで旨味を凝縮させている。\n\n* **提供スタイルの特徴**\n  * 一番人気の「特選黒毛和牛A5等級雌限定 ハンバーグステーキランチ」などでは、タラバ蟹のクリームコロッケ、北海道産ホタテのフライ、車海老のフライといったフライ類から1品を選べるセットや、キャベツのマリネサラダ、温かい野菜などが添えられるスタイルで提供される。\n  * ハンバーグは、まず何もつけずに肉本来の甘みや風味を味わい、その後添えられている岩塩や、8時間以上煮込んで作られる濃厚なデミグラスソースをつけて味の変化を楽しむことができる。\n  * 初めての場合はバランスよくおすすめがちりばめられたコース、2回目以降はアラカルトで好きなものを選ぶ楽しみ方が提案されている。\n\n* **地元グルメメディアでの紹介・料理人としての評価**\n  * 地元の人気グルメ情報やメディア等において、「名古屋で絶対に外せない最高峰の洋食店」「日本の洋食の最高峰」として常に高評価を得ている名店として紹介されている。\n  * 伝統の馴染み深い味わいの中にアレンジを加え昇華させたこだわりの料理が評価されており、オープン当初から遠方からも客が訪れる人気店となっている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP8h15C_QLqzu_n4MKNCKKJ1ThKHA6-XWbKEkLt1ylkQlRghniqy3lpMU6QHcIFKEjbUexfsKuc7a10sNj_-nRDiTQL7jdGz6-7__t8PKmSMhtyWLGelekM-5o08rWbUUYIgCALXzViuvIyg==",
+        "title": "kelly-net.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB22pHqRlLr9vzRGH1BSYKSpiyz8SuQV5tfdR7HGK0LlUNo6pWC-dTvBCevn6414E58oU9yWsmMZFGNP9mgX6LHSWUEikxOPQsaOMercJFel-cr4RTm6ss-zLw6A==",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHePxThhH88xHjd6b2LLbw20w3_QF3ykyWbR_ht7nDstOflpHbekN2x_-e1T0X4jBAfeerR-jPo2PSWWMTd5pqe9yp72jGrQ_v1CClpIzqARxKp",
+        "title": "kitchen-toshiki.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxs2j66aTf0yi_I5uIf_EU4-yseQUwP6KDtb0m7ABiZsHFet38XmHbG21mtK8W0O84IvgrFa7U32mPIgfz-UCXdWmTy9FSM7FmgN9JhI54zqlkuqnDL_4=",
+        "title": "kitchen-toshiki.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxJX2862dj-5Ia5qaNzoQuf4WT-6m0zM-w9JqnSW4etvVCyVbRYy0CYf_6F20fPuvbkuYYyWoW3r6vJxtvCo06TSaW8mg7l6FcQ6KZy7-thd0a04wWMZorkUStVc3SzGwA",
+        "title": "youtube.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHceb-HrDYUFxUTkANMBOzTsxri2oju-5dZzFhmNxXe5aVUvqlRzaJw03UG4BRayfYsmZMZw7JYLKam6NbFS9FIzR3Tx-HJUskk6RXZxvplBLY9yQMESRff21O6uFDWQj-Geg==",
+        "title": "nagoya-bites.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFGVdQzETWLAG2AcD7C6mSTHfDsR7dol_G5_9pcgM3MuJUMCdq2kml7e2CcjYlqulsBBmwupO8y7GGaz25dKWzoHr79UAVdSe1T_n1tubhEDuV5HsJ8C5vYIxUsiAchqpYF-J8ET3RcgqAAFq8",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3_b0pHGS-hIHTRPc5wyam06eYCEAX7myoj5boi59qUEqMAXbV_GoHN5HYEpI4KiW8piHdmI0eDhCyLYMZjkLyGbyhUpxvPfMmOnecZVYXexLNKHhv_Om7aCrZLLwikVo=",
+        "title": "ikyu.com"
+      }
+    ]
+  },
+  "store_id": "manual_kitchen俊貴",
+  "store_name": "kitchen俊貴",
+  "area": "名古屋市東区",
+  "genre": "洋食・ハンバーグ・フライ",
+  "rating": "4.3",
+  "generated_at": "2026-12-22T00:08:27.656Z"
+}

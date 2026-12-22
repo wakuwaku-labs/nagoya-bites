@@ -1,0 +1,80 @@
+{
+  "status": "OK",
+  "editorReason": "名店出身の店主が厳選した肉厚な青うなぎを、炭火で香ばしく外カリ中ジューシーに関西風の地焼きで仕上げるこだわりの名店。",
+  "insiderNote": "名古屋の名店「炭焼 うな富士」で約15年修業した店主が2018年に開業。三河の厳選された青うなぎを備長炭で焼き上げる。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv1no09u91WUnHPQvOluRy_mpYUQk8us9eno1R2PMv2GhJ25clatYA0nb0UsGMYm49k-9HEtX07A7NU9xmnNOeRHf0Gi87TBZZRoxktkIwrmXVHH793yXCQPWXQPkp7fiZ",
+      "snippet_quote": "名古屋のうなぎの名店「炭焼 うな富士」にておよそ15年（2003年より）修業を積み",
+      "supports": "店主の修業経歴に関する事実"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwbil-HQ0OKENvmJohW_Eivo9YIoqodR_Riyd0mNIaqR9dyz7lWAdj7CB0_1Yt4GWipC5Nj5kbMVrwVKRLd6u-yRI_IuBsFCeIrjylhHBdEsg3rtevmSY_PnbN9hW_7tGQLtnX4ed1RA==",
+      "snippet_quote": "三河（または三河の問屋）などから仕入れる、厳選された「青うなぎ」を使用している。",
+      "supports": "厳選された青うなぎの仕入れに関する事実"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索の結果から得られた、名古屋の飲食店「うなぎ家 しば福や」に関する業界視点の情報は以下の通りです。\n\n### 1. 店主のこだわり・経歴\n* **生い立ちと修業背景**: \n  * 店主の柴田哲滝氏は、うなぎの養殖業を営んでいた父親の背中を見て育ち、大学卒業後は建設業界（現場監督）を経て料理の世界へ転身した。\n  * 名古屋のうなぎの名店「炭焼 うな富士」にておよそ15年（2003年より）修業を積み、大番頭・二番手として活躍したのち独立し、2018年5月に同店を開業した。\n* **食材・仕入れのこだわり**: \n  * 三河（または三河の問屋）などから仕入れる、厳選された「青うなぎ」を使用している。\n  * 通常のサイズ（4〜5本で1kg程度）よりも一回り大きな、3本で1kgの肉厚でジューシーな青うなぎを目利きの職人が選び抜いて使用している。\n* **タレと焼きのこだわり**: \n  * タレは継ぎ足すことで引き継がれており、大ぶりでジューシーなうなぎを最後まで美味しく味わえるよう、深みがありつつも軽やかで、甘辛くほっとする味わいを追求している。\n  * 炭火でじっくりと焼き上げる関西風の「地焼き」を採用しており、経験豊富な職人が一本一本ムラなく丁寧に串打ち・焼き上げを行うことで、余計な脂を落とし、口に運ぶ瞬間の皮が弾けるような「外はカリッと、中はふっくらジューシー」な食感を実現している。\n\n### 2. 提供スタイルの特徴\n* **店舗空間**: \n  * 江戸時代から続く歴史情緒ある名古屋市西区那古野の「四間道（しけみち）」エリアに位置し、大正初期の古民家（民家）をリノベーションした、上品で洗練された和モダンな空間（1階・2階、カウンター席など）を提供している。\n* **メニュー展開**: \n  * 定番のうな丼、うな重、ひつまぶしのほか、茹でた肝をワサビであえた「肝わさび」など、型にはまらない独自の酒の肴やオリジナルメニューも取り揃えている。\n\n### 3. 地元グルメメディア・外部評価での紹介\n* **メディア露出**: \n  * 2018年のオープン以降、テレビ（バラエティ番組等）や新聞、東海地域のグルメ雑誌などのメディアにたびたび取り上げられ、全国的にも注目を集めている。\n* **料理人としての評価・受賞歴**: \n  * 2019年に発行された『ミシュランガイド愛知・岐阜・三重2019特別版』に掲載されるなど、名古屋を代表する名店出身の職人が手がける折り紙つきの鰻店として評価されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv1no09u91WUnHPQvOluRy_mpYUQk8us9eno1R2PMv2GhJ25clatYA0nb0UsGMYm49k-9HEtX07A7NU9xmnNOeRHf0Gi87TBZZRoxktkIwrmXVHH793yXCQPWXQPkp7fiZ",
+        "title": "hitosara.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwbil-HQ0OKENvmJohW_Eivo9YIoqodR_Riyd0mNIaqR9dyz7lWAdj7CB0_1Yt4GWipC5Nj5kbMVrwVKRLd6u-yRI_IuBsFCeIrjylhHBdEsg3rtevmSY_PnbN9hW_7tGQLtnX4ed1RA==",
+        "title": "kiwamino.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZdkFo9riAFE-ojJVER8k-rnlB14fNZn0AbMxg8FSAVOiyZW91-OIOA-1T2r_wEk-OZAvtc76MVftIcE13mPl5fVRYLaCKzLV7iZwP2nr5fAziZswyhhpFI7U=",
+        "title": "unagi-daisuki.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEccPgZmlIdS6m79bb6BW_8zqPyML4AT5yh79VfHmQswBDtbMYSktk8w0eYqRE308Sn0UU84ST7qoOj9Hkhqsq_eFz_EhIWUnGOnTkZZAZNvh3-mB4xciLy",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3XJ5UOruKf1iKgTeZuHs5R58I1MZXc8IC7N21j-Yqj6Tsze_IjCfLlePa5CsSk5ujC6W5l2YlQlLHC9B50q3gTLkgqn4eskEWpyYrOyWMpAaB9mjDxZxV6xZQUgnxZ0CsGn7krw==",
+        "title": "gnavi.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXAKiMGqWpXTZwcOfdFVCwkY3MCwvi3a9rLwKkoKZiXpLfpXQC8lJ7O8f4T1-KeOrtOVAlW3heWfTOre3KYdDDGDbOx-D5OtQwzTEjLnocqttnZ3vVrH9hStQp4KA=",
+        "title": "shibafukuya.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjmSAW8u_NPzaMVY6nG2rhqlgES9TYidFUMrFux3cnmXa8R2YHDSEb-ujGj9cC1cxBju_MGp76sA8ninTPsVaeB19XDOusQvA3-1pvB8V8pWcikgPXJi5yxDXXFulXt4A=",
+        "title": "shibafukuya.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExHumLXzBDIevsIQr_HfVzEgkzED5C9r01XEco6_USfZL-b_vdcMHJMvyvoV81D7CZjCdX37qHJfZ2IE04I5yQiK6TemqAGz4n3Ui4R8Gvu6mB56lnscg=",
+        "title": "gotrip.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcRRSgajD2rYPnr6uEYN8UMGgagvS8xi58uywB8jOKLJ00RuGDRE9g68LWsJx8AD37sdNyexnbtX3euYXGxRVfAPgKvONOzPAObU4z9OA=",
+        "title": "tri-eat.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERsOEppzB0q4PmRgFF-pR0iT-0kYxTR7K_ZkXCGvXDgwMwiiIi-4MeXDvXw_85892r0tP5WVsuC6v_6y7ym298JamvQoPFRY4nfnXbE_kOY2xIaqYVYJXmik5K8MWx",
+        "title": "shibafukuya.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr_dDi89SsUDSKVufR015464gxO9pONIesrMYsz7t6Q-O8ht-dESkm7zEH2AmXFfpr_eBgBHKPw0sBJKukNN8rC0mvDDrV1bW0DoHdK8LSuqvKPeFlSAoJE8vfeflQGydd_dFLlX8=",
+        "title": "nagoya-meshi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBptUT7JA2CYThKYknA0PKT9f21RGtR4abo9-3j1bDdz9Zfqv8FMlgFdJFOrDT0K_pIq2VmTKJtSpskNFtyfj_h8WQ7RseFiH316CWgS-xf_GbZX5iFKseJzU=",
+        "title": "unagi-daisuki.com"
+      }
+    ]
+  },
+  "store_id": "J003763807",
+  "store_name": "うなぎ家 しば福や",
+  "area": "名古屋（名古屋駅/西区/中村区）",
+  "genre": "和食",
+  "rating": "4.5",
+  "generated_at": "2026-12-22T00:09:12.378Z"
+}

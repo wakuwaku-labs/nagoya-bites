@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "味噌ソムリエの店主が約30種類の味噌と旬の食材を組み合わせた創作和食を提供。こだわりの日本酒も充実する大人のための専門店。",
+  "insiderNote": "味噌ソムリエの資格を持つオーナーが厳選する約30種の味噌料理と、銘柄酒が揃う日本酒セルフ飲み放題が大きな魅力です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG31XYs1wXOJ7a97bJtWjMnk8Pe1xki34-R5vhNNkoPFXmpnDnMwTz--va4YzVLkqDDnwDwH1vU-a6dxhtBPP29t74u43jPYbpmYJr-J3ozsZhWeeApL1ltBA==",
+      "snippet_quote": "オーナー（店主）は「味噌ソムリエ」の資格を有しており、全国から取り寄せた約30種類以上の味噌を駆使して旬の食材や魚介を引き立てる料理を提供している。",
+      "supports": "味噌ソムリエの店主が約30種類の味噌で料理を提供している点"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF53LNaq_9JnEz5UgpT4lpEsms7Ym9cHSh3PoNhr7MSCtLdP4imTEAlBs1t0vygHe6Usz4SUMOfPc1ghSOLPmLa1J5hmIsrPxTO9nsL__fSSGTNg6xCqzHUZYEF7USgi5hiZBWbGoSi",
+      "snippet_quote": "味噌ラーメンや味噌煮込みうどんといった一般的な名古屋めしとは異なり、多彩な味噌の創作料理や珍しい味噌料理をじっくり楽しめる大人向けの専門店として評価されている。",
+      "supports": "多彩な味噌の創作料理を楽しめる大人向けの専門店という評価"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で確認できた、名古屋の飲食店「味噌処 友遊」に関する業界視点の情報は以下の通りです。\n\n* **店主・経営者のこだわり**\n  * オーナー（店主）は「味噌ソムリエ」の資格を有しており、全国から取り寄せた約30種類以上の味噌を駆使して旬の食材や魚介を引き立てる料理を提供している。\n  * 「美味にして滋養。体にいい最高の酒の肴を提供します」をコンセプトに掲げている。\n\n* **提供スタイルの特徴**\n  * 味噌や和食に合わせる日本酒のラインナップにこだわりがあり、季節限定酒や他店では見かけないような銘柄を取り揃えている。\n  * カウンター席限定で、冷蔵ショーケースから「獺祭」「九平次」「新政」などの銘柄も含めて自由に選べる120分の日本酒セルフ飲み放題サービスを行っている。\n  * 個室や半個室を多数完備しており、接待や宴会、大人の利用を意識した落ち着いた空間づくりがなされている。\n\n* **料理・メニューの特徴**\n  * 定番の味噌おでんや味噌串カツのほか、豆腐の味噌漬け（バゲット添え）、好みの味噌を選んで野菜と楽しむバーニャカウダ、ヘラに味噌を付けて香ばしく焼き上げる「焼き味噌」（煮干し味噌、明太味噌、にんにく味噌など）、黒毛和牛や越後もち豚の朴葉味噌焼きなどが提供されている。\n  * 名物の逸品として「メレンゲふんわり焼き」なども展開されている。\n\n* **地元グルメメディアや口コミ等での評価**\n  * 味噌ラーメンや味噌煮込みうどんといった一般的な名古屋めしとは異なり、多彩な味噌の創作料理や珍しい味噌料理をじっくり楽しめる大人向けの専門店として評価されている。\n  * 日本酒の品揃えの豊富さや、酒の進むつまみとしての「焼き味噌」や「豆腐の味噌漬け」などが好評を博している。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG31XYs1wXOJ7a97bJtWjMnk8Pe1xki34-R5vhNNkoPFXmpnDnMwTz--va4YzVLkqDDnwDwH1vU-a6dxhtBPP29t74u43jPYbpmYJr-J3ozsZhWeeApL1ltBA==",
+        "title": "gnavi.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF53LNaq_9JnEz5UgpT4lpEsms7Ym9cHSh3PoNhr7MSCtLdP4imTEAlBs1t0vygHe6Usz4SUMOfPc1ghSOLPmLa1J5hmIsrPxTO9nsL__fSSGTNg6xCqzHUZYEF7USgi5hiZBWbGoSi",
+        "title": "navitime.co.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0H3DgWtXlQ0ytYcf3f8DVN-molHNsTLrfdfL2ll9YU1BTyChbu_d9UEyfLCw0HFqLYYY13JPlwy53XlacWnCuO3Y5OwWhjhk5VTYWshk1WMs-Ioa9dPkCBUptoYKC",
+        "title": "enkaibancho.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHCKJ2U35Tsi5Qmw076kRwv-_mM5GnxESTAcb3IGp8U9MduB4-pRLMM4KXuXTgM8_s_qk0NIKoZcSwhSrVGr2GSgjWmlrdhdOwziHn-V3hTPR3jw==",
+        "title": "owst.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzbm4JMuis8uttPC_fs7qWgu-ZFT5JQz0EEy3vtMWcCAnE4YF2H7ixf2Rg8F9dGOLkPffZHGXMZfd2TYQ1olNc0hNihmS-WuOIfqX8Jw8gl1gsGghEjTyga_xJaNO3yi_MKXwkK5-ZKIitjFNc",
+        "title": "retty.me"
+      }
+    ]
+  },
+  "store_id": "J001195119",
+  "store_name": "味噌処 友遊",
+  "area": "名古屋（名古屋駅/西区/中村区）",
+  "genre": "和食",
+  "rating": "4.2",
+  "generated_at": "2026-12-22T00:08:49.844Z"
+}
