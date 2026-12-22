@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T19:16:55.345Z",
+  "generatedAt": "2026-12-21T23:55:45.301Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3604,
-    "pageViews": 5187,
-    "sessions": 4038,
-    "avgSessionDuration": 137.1,
+    "activeUsers": 3609,
+    "pageViews": 5192,
+    "sessions": 4044,
+    "avgSessionDuration": 137,
     "bounceRate": 0.286,
     "pagesPerSession": 1.28
   },
@@ -309,7 +309,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3563,
+      "organic": 3568,
       "direct": 291,
       "social": 26,
       "ai_assistant": 141,
@@ -336,12 +336,12 @@
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 1049
+      "sessions": 1051
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 835
+      "sessions": 838
     },
     {
       "source": "(direct)",
@@ -457,8 +457,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 376,
-      "sessions": 361
+      "pageViews": 378,
+      "sessions": 364
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -466,19 +466,19 @@
       "sessions": 316
     },
     {
+      "path": "/features/nagoya-unaju.html",
+      "pageViews": 118,
+      "sessions": 113
+    },
+    {
       "path": "/features/nagoya-tebasaki.html",
       "pageViews": 117,
       "sessions": 114
     },
     {
-      "path": "/features/nagoya-unaju.html",
-      "pageViews": 117,
-      "sessions": 112
-    },
-    {
       "path": "/journal/2026-10-26-marunouchi-bistro-dia-salon-de-m-live-the-dia.html",
-      "pageViews": 92,
-      "sessions": 90
+      "pageViews": 93,
+      "sessions": 91
     }
   ],
   "cta": {
@@ -1423,7 +1423,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3604,
+    "value": 3609,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,

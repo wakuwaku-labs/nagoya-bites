@@ -2,58 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-08-13",
-      "totals": {
-        "activeUsers": 681,
-        "pageViews": 1047,
-        "sessions": 788,
-        "avgSessionDuration": 141.8,
-        "bounceRate": 0.359,
-        "pagesPerSession": 1.33
-      },
-      "channels_pct": {
-        "organic": 61.9,
-        "direct": 25.1,
-        "social": 9.9,
-        "referral": 2,
-        "paid": 0,
-        "other": 1.1
-      },
-      "search_channels": {
-        "bing": 221,
-        "direct": 178,
-        "google": 161,
-        "ai_assistant": 118,
-        "yahoo": 85,
-        "other": 9
-      },
-      "cta": {
-        "outboundClicks": 63,
-        "ctaClickRate": 8
-      },
-      "gsc": {
-        "generatedAt": "2026-08-13T23:44:20.259Z",
-        "dateRange": {
-          "startDate": "2026-07-16",
-          "endDate": "2026-08-12"
-        },
-        "totals": {
-          "clicks": 426,
-          "impressions": 36590,
-          "ctr": 0.0116,
-          "position": 14.9,
-          "impressionsPerDay": 1306.8
-        },
-        "intent_kpi": {
-          "discovery_impressions": 333,
-          "discovery_clicks": 10,
-          "discovery_impressions_share": 1.6
-        },
-        "pageTypes": null,
-        "backfilledFrom": "b7f2e0ad8e"
-      }
-    },
-    {
       "date": "2026-08-14",
       "totals": {
         "activeUsers": 688,
@@ -9783,6 +9731,106 @@
         "google": 1652,
         "bing": 1050,
         "yahoo": 839,
+        "direct": 268,
+        "ai_assistant": 141,
+        "other": 65,
+        "social": 26,
+        "duckduckgo": 14
+      },
+      "cta": {
+        "outboundClicks": 411,
+        "ctaClickRate": 10.2,
+        "ctaClickRate_organic": 9.2,
+        "ctaClickRate_direct": 16.5,
+        "ctaClickRate_social": 15.4
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "totals": {
+        "activeUsers": 3609,
+        "pageViews": 5192,
+        "sessions": 4044,
+        "avgSessionDuration": 137,
+        "bounceRate": 0.286,
+        "pagesPerSession": 1.28
+      },
+      "gsc": {
+        "generatedAt": "2026-12-21T23:55:51.778Z",
+        "dateRange": {
+          "startDate": "2026-11-23",
+          "endDate": "2026-12-20"
+        },
+        "totals": {
+          "clicks": 1494,
+          "impressions": 121036,
+          "ctr": 0.0123,
+          "position": 10.4,
+          "impressionsPerDay": 4322.7
+        },
+        "intent_kpi": {
+          "discovery_impressions": 4693,
+          "discovery_clicks": 148,
+          "discovery_impressions_share": 8.7
+        },
+        "pageTypes": {
+          "feature": {
+            "pages": 49,
+            "clicks": 572,
+            "impressions": 21773,
+            "ctr": 0.0263,
+            "position": 9.4
+          },
+          "journal": {
+            "pages": 162,
+            "clicks": 377,
+            "impressions": 19552,
+            "ctr": 0.0193,
+            "position": 8.5
+          },
+          "store": {
+            "pages": 2634,
+            "clicks": 520,
+            "impressions": 75471,
+            "ctr": 0.0069,
+            "position": 10.3
+          },
+          "home": {
+            "pages": 1,
+            "clicks": 3,
+            "impressions": 1461,
+            "ctr": 0.0021,
+            "position": 46.8
+          },
+          "area_hub": {
+            "pages": 125,
+            "clicks": 23,
+            "impressions": 3266,
+            "ctr": 0.007,
+            "position": 18
+          },
+          "other": {
+            "pages": 2,
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 2
+          }
+        }
+      },
+      "channels_pct": {
+        "organic": 87.9,
+        "direct": 7.2,
+        "social": 0.6,
+        "ai_assistant": 3.5,
+        "referral": 0.8,
+        "paid": 0,
+        "other": 0
+      },
+      "search_channels": {
+        "google": 1652,
+        "bing": 1052,
+        "yahoo": 842,
         "direct": 268,
         "ai_assistant": 141,
         "other": 65,
