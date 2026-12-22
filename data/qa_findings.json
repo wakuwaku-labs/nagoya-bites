@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
-  "head": "9e72d721c6b4b5927699c9b7c94b438c124ef331",
-  "verdict": "WARN",
+  "date": "2026-12-22",
+  "head": "695dc8d4413a57bff4d805c52c7e3fe8ba47edd1",
+  "verdict": "FAIL",
   "findings": [
     {
       "category": "Security",
@@ -9,7 +9,7 @@
       "id": "QA-SEC-NPM-AUDIT",
       "sev": "soft",
       "priority": "P2",
-      "title": "npm 依存に既知脆弱性 8 件（critical 0 / high 2 / moderate 6）",
+      "title": "npm 依存に既知脆弱性 3 件（critical 0 / high 2 / moderate 1）",
       "body": "`npm audit --omit=dev` 結果。\n- acceptance: 破壊的変更の無い範囲で `npm audit fix`／高リスクは個別精査／残存はリスク受容理由を記録／次回QAで推移を追跡（制約4: サイト用新依存は追加しない）"
     }
   ],
