@@ -609,7 +609,7 @@ function hpShopToStoreRecord(shop) {
   const name = shop.name || '';
   const areaName = (shop.middle_area && shop.middle_area.name) || (shop.small_area && shop.small_area.name) || '';
   const genre = (shop.genre && shop.genre.name) || '';
-  const address = shop.address || '';
+  const address = require('./scripts/lib/address_dedup').dedupAddress(shop.address || ''); // FB-004: 町名の二重表記を直す
   const prefMatch = address.match(/^(.+?[都道府県])/);
   const pref = prefMatch ? prefMatch[1] : '愛知県';
   const localityMatch = address.match(/[都道府県](.+?[市区町村])/);
