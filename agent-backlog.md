@@ -10724,3 +10724,25 @@ Notion課題トラッカーから移行したLinearが、課題の進捗・担�
   2. 境界（JST日付が変わる瞬間）を跨ぐケースのテストを追加する
   3. `npm test` が通る
 - **files**: `scripts/fetch_trending_articles.js`, `scripts/trending_scout.js`
+
+---
+
+### [ISSUE-198] 話題店候補プール（candidates[]）に期間限定出店が終了済み・未開店の店が滞留し、掲載検証が無駄打ちになる
+
+- **priority**: P3 → **status**: ready
+- **detected**: 2026-12-24
+- **category**: ops / 話題店発掘ループ
+- **owner**: DataKeeper
+- **source**: 話題店発掘ループ（スケジュール実行）のStep 6で発見（internal-audit）。`node scripts/promote_trending_candidate.js --check` が「検証対象」とした3件をWebSearchで一次情報確認した際に判明
+- **brand-filter**: ✅ 適合 — 架空店ブロック・実在検証の基準自体は変えない。期間限定出店の終了・未開店の見分けを手順に足すだけで、検証を緩めるものではない
+- **背景**:
+  - `六厘舎 JR名古屋駅1番線`（検出2026-09-19・出典4件）は段階ゲートを満たし「検証対象」と判定されたが、WebSearchで一次情報を確認したところ、JR名古屋駅1番線での期間限定出店（2026-09-01〜2026-11-29の90日間）で**既に終了済み**（https://bestcalendar.jp/press/149510 他）。実在検証を進めても「今は存在しない」ため掲載できない
+  - `資さんうどん 熱田一番店`（検出2026-12-15・出典2件）も同様に「検証対象」と判定されたが、グランドオープンは**2027-01-21予定でまだ未開店**（https://www.ryutsuu.biz/store/s101379.html 他）。今掲載すると開店前の店を実在店舗として出すことになる
+  - `promote_trending_candidate.js --check` の段階ゲート（検出から3日以上+出典2件以上）は「話題性としての裏付け」のみを見ており、「今も営業しているか」「既に開店しているか」は見ていない。結果、この2件は今後も「検証対象」として出続け、Step 6を実行するたびに同じ無駄なWebSearch確認が発生する
+  - 現状、`promote_trending_candidate.js` にはcandidates[]からの削除・除外コマンドが無く、このセッション（クラウド実行）からはオーナーのMac上のOndine CLI（`~/orca/.../ondine-agent.mjs`）にも到達できないため、この場ではbacklogへの起票のみ行い、Ondineへの同期は次にOndineへ到達できるセッション（日次triageのローカル実行等）に委ねる
+- **acceptance**:
+  1. `promote_trending_candidate.js --check`（または関連スクリプト）に、候補を`candidates[]`から除外する手段（例: `reject "<店名>" --reason <理由>`）を追加するか、既存のフィルタと同じ要領で「期間限定出店終了」「未開店（開店日が未来）」を理由付きで除外できるようにする
+  2. `六厘舎 JR名古屋駅1番線` と `資さんうどん 熱田一番店` をこの機構で処理する（六厘舎は終了済みとして除外、資さんうどんは開店日2027-01-21まで保留に倒す。削除ではなく理由を残す）
+  3. 今後のStep 6実行で同じ2件が「検証対象」として再表示されない
+  4. `npm test` が通る
+- **files**: `scripts/promote_trending_candidate.js`, `data/trending_stores.json`
