@@ -10,7 +10,7 @@
 
 - **priority**: P1 → **status**: done
 - **resolved**: 2026-12-23
-- **resolved_by**: (commit)
+- **resolved_by**: 3c1f87d2
 - **結果**: Places（data/places_resolved.json・〒463-0024 守山区脇田町121）と一致を確認。原因は Hot Pepper の住所欄に町名までの文字列と詳しい住所が続けて入ること。scripts/lib/address_dedup.js（後ろが前の続きと確かめられた場合だけ直す・建物名の「愛知県水産会館」等は触らない）を build.js に組み込み、data/stores.json と店舗ページ15本の同型15件を scripts/apply_address_dedup.js で直した（全店走査で二重は15件・残り0）
 - **detected**: 2026-12-23
 - **category**: データ
