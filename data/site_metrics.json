@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T19:14:30.725Z",
+  "generatedAt": "2026-12-23T22:37:20.736Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3636,
-    "pageViews": 5268,
-    "sessions": 4061,
-    "avgSessionDuration": 136.6,
+    "activeUsers": 3643,
+    "pageViews": 5276,
+    "sessions": 4070,
+    "avgSessionDuration": 136.4,
     "bounceRate": 0.282,
     "pagesPerSession": 1.3
   },
@@ -319,8 +319,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3613,
-      "direct": 297,
+      "organic": 3620,
+      "direct": 298,
       "social": 24,
       "ai_assistant": 139,
       "referral": 32,
@@ -341,7 +341,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1651
+      "sessions": 1655
     },
     {
       "source": "bing",
@@ -351,7 +351,7 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 855
+      "sessions": 858
     },
     {
       "source": "(direct)",
@@ -391,7 +391,7 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 11
+      "sessions": 12
     },
     {
       "source": "duckduckgo",
@@ -467,18 +467,18 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 403,
-      "sessions": 389
+      "pageViews": 405,
+      "sessions": 391
     },
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 324,
-      "sessions": 298
+      "pageViews": 327,
+      "sessions": 301
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 135,
-      "sessions": 127
+      "pageViews": 136,
+      "sessions": 128
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -1429,7 +1429,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3636,
+    "value": 3643,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
