@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-23",
+  "slug": "2026-12-23-sakae-hitsumabushi-nenmatsu-lunch-4",
+  "recorded_at": "2026-12-23T00:23:56.513Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "review:number_mismatch",
+      "detail": "栄駅から歩いて3分の地下1階。 ／ しら河の公式ページは栄駅から徒歩5分と案内しているが、記事は3分としている。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "ひつまぶしは4,990円です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 31,
+        "verified": 27,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 1,
+        "paired": 8,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 1,
+      "verified_findings": 1
+    }
+  },
+  "score": "97点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -4。4店を扱う12月のX・Instagramの投稿は見つからず、いば昇の公式Instagramは臨時休業の案内先として載せた。年末年始の営業は4店とも公式で確認。備長 ラシック店の値段は公式の品書きが画像で読めず、ホットペッパー掲載（2026/10/12更新）の値で本文に明記。当日の待ち時間は未確認と本文に明記。いば昇は LOCAL_STORES 未登録のため pending_stores に追加。写真3枚（しら河・備長・むなぎのホットペッパー掲載写真）は目視済み。",
+  "sources": [
+    {
+      "url": "https://ibashou.jp/",
+      "label": "錦三丁目 いば昇 公式サイト（年末年始のお知らせ・お品書き）",
+      "type": "公式・その他",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-23T00:23:36.318Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4330,
+        "sha256": "3c4358204f01720d63751ab67805b547bcc8c8efef4fa12da4e6daa63e23395a"
+      }
+    },
+    {
+      "url": "https://www.instagram.com/ibashou1909_nagoya/",
+      "label": "錦三丁目 いば昇 公式Instagram（臨時休業の案内先）",
+      "type": "公式・その他",
+      "date": "12月23日確認",
+      "fetched_at": "2026-12-23T00:23:36.982Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 677,
+        "sha256": "673acf08b6ca0cd6c352e3a405827f1426ad792547c2d3ddedc29ce014597548"
+      }
+    },
+    {
+      "url": "https://hitsumabushi.jp/2641",
+      "label": "しら河 年末年始の営業のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-11-03",
+      "fetched_at": "2026-12-23T00:23:37.344Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1359,
+        "sha256": "791363c892dd53d4270f9f9c66f2cbb6876a85552685febc6d9052fddc412b40"
+      }
+    },
+    {
+      "url": "https://hitsumabushi.jp/shirakawa/shirakawa_menu",
+      "label": "しら河 お品書き",
+      "type": "公式・その他",
+      "date": "12月23日確認",
+      "fetched_at": "2026-12-23T00:23:37.568Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1640,
+        "sha256": "00e96b384a0d5fc29ec3ed0f2ced4b5bcecdc691011951d751f12d783c48ffd8"
+      }
+    },
+    {
+      "url": "https://hitsumabushi.jp/tenpo",
+      "label": "しら河 店舗案内",
+      "type": "公式・その他",
+      "date": "12月23日確認",
+      "fetched_at": "2026-12-23T00:23:38.012Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1910,
+        "sha256": "4edccbee01e6764d30dcf5a513431f5a5d0ebd7fadd7216cd51d589799740c4b"
+      }
+    },
+    {
+      "url": "https://hitsumabushi.jp/calendar",
+      "label": "しら河 混雑予想カレンダー",
+      "type": "公式・その他",
+      "date": "12月23日確認",
+      "fetched_at": "2026-12-23T00:23:38.284Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 981,
+        "sha256": "d6f8e8f17c75fc1fa3df5d97f9b24b277a2134001e634fb253b5f1ae4df341bc"
+      }
+    },
+    {
+      "url": "https://hitsumabushi.co.jp/news/20261203",
+      "label": "ひつまぶし名古屋備長 年末年始の営業時間について",
+      "type": "公式・その他",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-23T00:23:38.377Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4555,
+        "sha256": "d28559c24ca248c168bd91a26bace30a9b426216ef75515cf46205edbe8bc786"
+      }
+    },
+    {
+      "url": "https://hitsumabushi.co.jp/store_details/Lachic",
+      "label": "ひつまぶし名古屋備長 ラシック店の案内",
+      "type": "公式・その他",
+      "date": "12月23日確認",
+      "fetched_at": "2026-12-23T00:23:38.400Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 827,
+        "sha256": "84b03d1ba7dab2a7d2f0989051b8dc223d210ffab78dd5a5930b6dba777bed06"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000025296/food/",
+      "label": "ホットペッパー 備長 ラシック店の料理（値段・写真の出所）",
+      "type": "掲載サイト",
+      "date": "2026-10-12",
+      "fetched_at": "2026-12-23T00:23:38.627Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3511,
+        "sha256": "8a0da1134c6ed468d3d7979a662f5bd9ea6cc40cf4ab485febe1fb59ac546960"
+      }
+    },
+    {
+      "url": "https://nagoyaunagi.com/524/",
+      "label": "むなぎ 年末年始の営業のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-21",
+      "fetched_at": "2026-12-23T00:23:38.922Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1133,
+        "sha256": "30e1c8ec59362d51b7339feea0005e811a77759764c443a5c2638edef8c80164"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "栄駅から歩いて3分の地下1階。",
+      "kind": "number_mismatch",
+      "quote": "「名古屋駅」「栄駅」「今池駅」より各駅徒歩5分駅チカです。",
+      "reason": "しら河の公式ページは栄駅から徒歩5分と案内しているが、記事は3分としている。",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

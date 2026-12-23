@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-23",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "年末ランチは名古屋めし、栄のひつまぶし4選｜家族や帰省の人と",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 97,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 20,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 7件 → 15",
+          "話題の証跡URL 1件 → 5"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 10件 (比較,エリア,予約,価格帯,雰囲気,看板,ランチ,初めて,おすすめ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 131字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "gate_note": "97点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "大みそかも開く栄のひつまぶし、昼に行くなら",
+      "verdict": "HOLD",
+      "total": 75,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,予約) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 119字 +4",
+          "title 21字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "むなぎの紅白重、白焼きとひつまぶしを一度に",
+      "verdict": "HOLD",
+      "total": 73,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 4,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(deep_dive) 3件 (価格帯,予約,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 109字 +4",
+          "title 21字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「栄」+1",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "錦三丁目 いば昇、甘さ控えめのひつまぶし",
+      "verdict": "HOLD",
+      "total": 58,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 4,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(deep_dive) 2件 (予約,雰囲気) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 117字 +4",
+          "title 20字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「錦」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "しら河 栄ガスビル店、少なめも選べるひつまぶし",
+      "verdict": "HOLD",
+      "total": 46,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 4,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 50日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(deep_dive) 2件 (ランチ,使い分け) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 118字 +4",
+          "title 23字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "ひとり飲み・ひとりごはん",
+    "week": "2026-W52",
+    "slot": 2,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "97点（自動公開ライン 100点）。主な不足: topicality -5 / brand_fit -4 / search_intent -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "年末ランチは名古屋めし、栄のひつまぶし4選｜家族や帰省の人と",
+      "lead_draft": "年末に家族や帰省した人と、栄で名古屋めしのランチを食べたい人へ。昔からの一軒、量を選べる店、買い物のビルに入る店、大みそかも夜まで開く店の4つを紹介します。同じひつまぶしでも、タレの味や予約のしやすさは違います。年末年始の営業も、公式の案内で確かめて書きました。",
+      "angle": "栄という同じエリアのひつまぶし4店を、看板の一品・価格帯・店の雰囲気・予約のしやすさで比較し、年末のランチを家族や初めての人とどう使い分けるかをおすすめの相手ごとに書く。少なめの量を選べるコスパも見る",
+      "main_store": {
+        "name": "しら河 栄ガスビル店",
+        "id": "J000389901",
+        "area": "栄",
+        "genre": "ひつまぶし"
+      },
+      "sources": [
+        {
+          "label": "しら河 年末年始営業のご案内",
+          "url": "https://hitsumabushi.jp/2641",
+          "date": "2026-11-03"
+        },
+        {
+          "label": "ひつまぶし名古屋備長 年末年始の営業",
+          "url": "https://hitsumabushi.co.jp/news/20261203",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "炭焼ひつまぶし鰻 むなぎ 年末年始の営業",
+          "url": "https://nagoyaunagi.com/524/",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "錦三丁目 いば昇 公式サイト",
+          "url": "https://ibashou.jp/",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "錦三丁目 いば昇 公式Instagram",
+          "url": "https://www.instagram.com/ibashou1909_nagoya/"
+        },
+        {
+          "label": "ホットペッパー ひつまぶし名古屋備長 ラシック店",
+          "url": "https://www.hotpepper.jp/strJ000025296/food/"
+        },
+        {
+          "label": "東海ウォーカー ひつまぶしの食べ方",
+          "url": "https://www.walkerplus.com/article/156348/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "大みそかも開く栄のひつまぶし、昼に行くなら",
+      "lead_draft": "大みそかの昼に栄でひつまぶしを食べたい人へ。公式の案内で12月31日の営業を確かめられた2店を、予約と時間の違いで紹介します。早めに閉まる店と、いつもどおり夜まで開く店があります。買い物や初詣の前に寄る人が、当日に迷わないための記事です。",
+      "angle": "大みそかという時期に栄で開くひつまぶし2店を、予約と時間で比較する",
+      "main_store": {
+        "name": "炭焼ひつまぶし鰻 むなぎ(武奈伎)",
+        "id": "J001284178",
+        "area": "栄",
+        "genre": "ひつまぶし"
+      },
+      "sources": [
+        {
+          "label": "むなぎ 年末年始の営業",
+          "url": "https://nagoyaunagi.com/524/",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "備長 年末年始の営業",
+          "url": "https://hitsumabushi.co.jp/news/20261203",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "deep_dive",
+      "title_draft": "錦三丁目 いば昇、甘さ控えめのひつまぶし",
+      "lead_draft": "明治42年創業のうなぎ店、錦三丁目いば昇を紹介します。タレは地元のたまり醤油をブレンドし、甘さは控えめです。坪庭を眺める椅子席があり、昔ながらの店で落ち着いて食べたい人に向きます。年末年始の休みと予約の人数も公式の案内で確かめました。",
+      "angle": "一軒の老舗を、タレの味と店の雰囲気・予約の決まりから見る",
+      "main_store": {
+        "name": "錦三丁目 いば昇",
+        "id": "",
+        "area": "栄",
+        "genre": "うなぎ"
+      },
+      "sources": [
+        {
+          "label": "いば昇 公式サイト",
+          "url": "https://ibashou.jp/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "deep_dive",
+      "title_draft": "しら河 栄ガスビル店、少なめも選べるひつまぶし",
+      "lead_draft": "栄駅の近くでひつまぶしを食べたいけれど、量が多いのは不安という人へ。しら河 栄ガスビル店には、量を少なめにしたミニひつまぶしがあります。混み具合の予想と当日の順番待ちを、公式サイトで見られる点も助かります。年末年始の時間もまとめました。",
+      "angle": "量を選べる店を、ランチと家族連れの使い分けから見る",
+      "main_store": {
+        "name": "しら河 栄ガスビル店",
+        "id": "J000389901",
+        "area": "栄",
+        "genre": "ひつまぶし"
+      },
+      "sources": [
+        {
+          "label": "しら河 年末年始営業",
+          "url": "https://hitsumabushi.jp/2641",
+          "date": "2026-11-03"
+        },
+        {
+          "label": "しら河 お品書き",
+          "url": "https://hitsumabushi.jp/shirakawa/shirakawa_menu"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "deep_dive",
+      "title_draft": "むなぎの紅白重、白焼きとひつまぶしを一度に",
+      "lead_draft": "栄のひつまぶし店むなぎには、白焼きとひつまぶしを二段に重ねた紅白重があります。両方を食べくらべたい人に向く一品です。年末年始も毎日開き、予約した人を優先すると公式で案内しています。値段は普通のひつまぶしより上がります。",
+      "angle": "二段重という看板の一品を、予約と価格帯から見る",
+      "main_store": {
+        "name": "炭焼ひつまぶし鰻 むなぎ(武奈伎)",
+        "id": "J001284178",
+        "area": "栄",
+        "genre": "ひつまぶし"
+      },
+      "sources": [
+        {
+          "label": "むなぎ 年末年始の営業",
+          "url": "https://nagoyaunagi.com/524/",
+          "date": "2026-12-21"
+        },
+        {
+          "label": "むなぎ お品書き",
+          "url": "https://nagoyaunagi.com/menu"
+        }
+      ]
+    }
+  ]
+}
