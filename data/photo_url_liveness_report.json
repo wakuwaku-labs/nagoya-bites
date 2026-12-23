@@ -1,25 +1,36 @@
 {
   "version": 1,
-  "lastRun": "2026-12-22",
-  "lastRunAt": "2026-12-22T00:29:44.423Z",
-  "checked": 5041,
+  "lastRun": "2026-12-23",
+  "lastRunAt": "2026-12-23T00:41:49.277Z",
+  "checked": 5042,
   "summary": {
     "ok": 5041,
-    "dead": 0,
+    "dead": 1,
     "unknown": 0,
     "byHost": {
       "hotpepper": {
-        "ok": 4827,
-        "dead": 0,
+        "ok": 4826,
+        "dead": 1,
         "unknown": 0
       },
       "places": {
-        "ok": 214,
+        "ok": 215,
         "dead": 0,
         "unknown": 0
       }
     }
   },
-  "dead": [],
+  "dead": [
+    {
+      "店名": "銀しゃり 名古屋駅西口店",
+      "host": "hotpepper",
+      "url": "https://imgfp.hotp.jp/IMGH/10/19/P049481019/P049481019_480.jpg",
+      "status": 404,
+      "ホットペッパーID": "J003829667",
+      "写真アセットID": "P049481019",
+      "firstDetected": "2026-12-23",
+      "lastChecked": "2026-12-23"
+    }
+  ],
   "unknownSample": []
 }
