@@ -1,11 +1,11 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62229,
- "unique": 23060,
+ "links": 62265,
+ "unique": 23074,
  "kinds": {
-  "fetch": 8446,
-  "manual": 7886,
-  "search": 6695,
+  "fetch": 8458,
+  "manual": 7887,
+  "search": 6696,
   "x-post": 33
  },
  "massHosts": [],
@@ -588,7 +588,7 @@
    ]
   },
   "hotpepper:6": {
-   "at": "2026-12-20T10:48:02.858Z",
+   "at": "2026-12-23T00:56:17.114Z",
    "checked": 693,
    "ok": 674,
    "notOk": [
@@ -927,10 +927,46 @@
    ]
   },
   "other:6": {
-   "at": "2026-12-20T06:12:26.355Z",
-   "checked": 117,
-   "ok": 117,
-   "notOk": []
+   "at": "2026-12-23T00:32:04.882Z",
+   "checked": 126,
+   "ok": 119,
+   "notOk": [
+    {
+     "url": "https://hamoni.jp/shop/8fZqaCGVKFLi2QCYKbRR",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://hitosara.com/0003009032/course.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://kabutan.jp/stock/news?code=3479&b=n202609251222",
+     "verdict": "error",
+     "reason": "http-405"
+    },
+    {
+     "url": "https://ooicho.com/blog/detail/20250124211146/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://www.inshokuten.com/foodist/article/8217/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.jgroup.jp/business/jproject/shop/80",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://x.com/CityNagoyajo/status/1954383348790681727",
+     "verdict": "broken",
+     "reason": "http-404"
+    }
+   ]
   },
   "tabelog:0": {
    "at": "2026-12-20T08:57:40.980Z",
