@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": "2026-12-24",
-  "lastRunAt": "2026-12-24T00:28:58.397Z",
+  "lastRunAt": "2026-12-24T00:46:45.772Z",
   "checked": 5038,
   "summary": {
-    "ok": 5038,
+    "ok": 5037,
     "dead": 0,
-    "unknown": 0,
+    "unknown": 1,
     "byHost": {
       "hotpepper": {
         "ok": 4823,
@@ -14,12 +14,18 @@
         "unknown": 0
       },
       "places": {
-        "ok": 215,
+        "ok": 214,
         "dead": 0,
-        "unknown": 0
+        "unknown": 1
       }
     }
   },
   "dead": [],
-  "unknownSample": []
+  "unknownSample": [
+    {
+      "店名": "le Lotus（ロテュス）",
+      "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB58AovKv8rKpjsgkv0uu9MYTm1n48XcmwDHE89dqBJaqxdZIrFCFmIAZR39i8k8N04tojjdmOLExT0nKe2AIzDmp-D-eKT58X5jXbFeOQF4yW_Off6KjDqjUgimjQNs18CJHW=s1600-w1200",
+      "error": "ECONNRESET"
+    }
+  ]
 }
