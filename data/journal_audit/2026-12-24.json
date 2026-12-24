@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-24",
+  "slug": "2026-12-24-nagoya-toshikoshi-soba-omisoka-4",
+  "recorded_at": "2026-12-24T00:25:28.258Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 12月30日 ／ 記事 —）: 持ち帰りの年越しそばは、つけ汁付きの2人前で1,620円。"
+    },
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 21 ／ 記事 —）: 大晦日は11時から22時まで。"
+    },
+    {
+      "type": "review:other",
+      "detail": "調理場を囲むカウンターがあり、作る様子を見ながら待てます。 ／ E10の席情報は「カウンター なし」だが、記事はカウンターがあると言い切っている"
+    },
+    {
+      "type": "review:other",
+      "detail": "手打ちそばとカウンター席。 ／ E10の席情報は「カウンター なし」だが、記事は紗羅餐の特徴にカウンター席を挙げている"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 38,
+        "verified": 34,
+        "unverifiable": 1,
+        "mismatch": 2,
+        "stale": 0,
+        "not_applicable": 1,
+        "paired": 3,
+        "hedge_dropped": 0,
+        "issues": 2,
+        "core_issues": 2
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 2,
+      "verified_findings": 2
+    }
+  },
+  "score": "94点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6",
+  "sources": [
+    {
+      "url": "http://kuroobi.nagoya/info/7019443",
+      "label": "蕎麦割烹 黒帯 公式（年末年始の営業と持ち帰り年越しそば・画像の案内）",
+      "type": "公式・その他",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-24T00:24:58.011Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1314,
+        "sha256": "c9ad582f81d3d0a95f8cec257f05c335b5ecf55db68ec9b12e4d79ee393dd533"
+      }
+    },
+    {
+      "url": "http://kuroobi.nagoya/menu",
+      "label": "蕎麦割烹 黒帯 公式（お品書き）",
+      "type": "公式・その他",
+      "date": "12月24日確認",
+      "fetched_at": "2026-12-24T00:24:58.123Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1583,
+        "sha256": "d3d1f1b795aac2e566344a4e92e9c822c8cc24e7a4085dc58f990b728948388d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000994432/",
+      "label": "蕎麦割烹 黒帯（ホットペッパー）",
+      "type": "掲載サイト",
+      "date": "12月24日確認",
+      "fetched_at": "2026-12-24T00:24:58.507Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4849,
+        "sha256": "e5daf619cb0055dfc1a752c915ee202229148cf03e833b4cd13507a7b7757758"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/restaurant/news/254",
+      "label": "JRセントラルタワーズ レストラン街の年末年始の営業",
+      "type": "公式・その他",
+      "date": "2026-12-12",
+      "fetched_at": "2026-12-24T00:24:58.894Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1405,
+        "sha256": "f4f3e459e711b54af1c04fcf7913fd6a013f0ec7a7d6459e2dc1c24c0b0a5e1c"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/strage/news/file6b1ccb738229c401899205.pdf",
+      "label": "同 12月31日の店ごとの営業時間（PDF）",
+      "type": "公式・その他",
+      "date": "2026-12-11",
+      "fetched_at": "2026-12-24T00:24:59.186Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 134390,
+        "sha256": "0460d67ccf3e1bda36e5aeba3c2370a3ac1e6d693ae1ce9e3dd31f0bfef03bc1"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/news/253",
+      "label": "JRセントラルタワーズ 主要施設の年末年始の営業",
+      "type": "公式・その他",
+      "date": "2026-12-12",
+      "fetched_at": "2026-12-24T00:24:59.369Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1556,
+        "sha256": "e4ae80cba6759a04fa18fb77f3663f0cd830a15a933fd5eff6a8c09fc492e945"
+      }
+    },
+    {
+      "url": "https://r.goope.jp/ynagoya1966",
+      "label": "江戸蕎麥 やぶそば 名古屋店 公式",
+      "type": "公式・その他",
+      "date": "12月24日確認",
+      "fetched_at": "2026-12-24T00:24:59.588Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 817,
+        "sha256": "c993725cba068e2226c186ced052108e9c9ba4d6b5d00c77fbbe7e5c710fadae"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000394419/",
+      "label": "江戸蕎麥 やぶそば（ホットペッパー）",
+      "type": "掲載サイト",
+      "date": "12月24日確認",
+      "fetched_at": "2026-12-24T00:24:59.811Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4745,
+        "sha256": "b589f9c66cab02cd496a7d2b697b9142e8a5f57c32119c36b3f242d4e707d723"
+      }
+    },
+    {
+      "url": "https://www.midland-square.com/news/news1888.html",
+      "label": "ミッドランドスクエア 年末年始営業のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-08",
+      "fetched_at": "2026-12-24T00:25:00.028Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3300,
+        "sha256": "69e6750b0131b0687be130d3efc053db7816582514c7c5e55516dff0b496e5b4"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000657399/",
+      "label": "紗羅餐 ミッドランドスクエア店（ホットペッパー・店の情報は2020年1月更新）",
+      "type": "掲載サイト",
+      "date": "12月24日確認",
+      "fetched_at": "2026-12-24T00:25:00.235Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5196,
+        "sha256": "60d1f398b029a0665785dea5a168ca54adc762471eff68890c2fd09868917dd8"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "調理場を囲むカウンターがあり、作る様子を見ながら待てます。",
+      "kind": "other",
+      "quote": "お席 総席数 30席 最大宴会収容人数 30人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "E10の席情報は「カウンター なし」だが、記事はカウンターがあると言い切っている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "手打ちそばとカウンター席。",
+      "kind": "other",
+      "quote": "お席 総席数 30席 最大宴会収容人数 30人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "E10の席情報は「カウンター なし」だが、記事は紗羅餐の特徴にカウンター席を挙げている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

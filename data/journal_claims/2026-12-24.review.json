@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-24",
+  "slug": "2026-12-24-nagoya-toshikoshi-soba-omisoka-4",
+  "recorded_at": "2026-12-24T00:25:07.956Z",
+  "model": null,
+  "model_note": "指定なし（実行環境の既定のモデル）",
+  "prompt_version": "review-2026-11-17",
+  "prompt_sha256": "1b8d3033f2429040",
+  "excerpts": [
+    {
+      "id": "E1",
+      "url": "http://kuroobi.nagoya/info/7019443",
+      "lines": 2
+    },
+    {
+      "id": "E2",
+      "url": "http://kuroobi.nagoya/menu",
+      "lines": 2
+    },
+    {
+      "id": "E3",
+      "url": "https://www.hotpepper.jp/strJ000994432/",
+      "lines": 15
+    },
+    {
+      "id": "E4",
+      "url": "https://www.towers.jp/restaurant/news/254",
+      "lines": 6
+    },
+    {
+      "id": "E5",
+      "url": "https://www.towers.jp/strage/news/file6b1ccb738229c401899205.pdf",
+      "lines": 1
+    },
+    {
+      "id": "E6",
+      "url": "https://www.towers.jp/news/253",
+      "lines": 2
+    },
+    {
+      "id": "E7",
+      "url": "https://r.goope.jp/ynagoya1966",
+      "lines": 4
+    },
+    {
+      "id": "E8",
+      "url": "https://www.hotpepper.jp/strJ000394419/",
+      "lines": 10
+    },
+    {
+      "id": "E9",
+      "url": "https://www.midland-square.com/news/news1888.html",
+      "lines": 5
+    },
+    {
+      "id": "E10",
+      "url": "https://www.hotpepper.jp/strJ000657399/",
+      "lines": 17
+    }
+  ],
+  "ok": true,
+  "elapsed_sec": 12,
+  "findings": [
+    {
+      "sentence": "調理場を囲むカウンターがあり、作る様子を見ながら待てます。",
+      "kind": "other",
+      "quote": "お席 総席数 30席 最大宴会収容人数 30人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "E10の席情報は「カウンター なし」だが、記事はカウンターがあると言い切っている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "手打ちそばとカウンター席。",
+      "kind": "other",
+      "quote": "お席 総席数 30席 最大宴会収容人数 30人 個室 なし 座敷 なし 掘りごたつ なし カウンター なし",
+      "reason": "E10の席情報は「カウンター なし」だが、記事は紗羅餐の特徴にカウンター席を挙げている",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

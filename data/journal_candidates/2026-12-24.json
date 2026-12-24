@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-24",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅で年越しそば、大晦日も開くそば店4選｜石月・黒帯ほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 94,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 8件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 6件 (時期,予約,雰囲気,ランチ,おすすめ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 124字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "94点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "江戸蕎麥 やぶそば（名古屋駅）大晦日の夜に駅の上でそばを",
+      "verdict": "HOLD",
+      "total": 70,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 12日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,予約) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 89字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋で持ち帰りの年越しそば、予約の締め切りを2店で確認",
+      "verdict": "HOLD",
+      "total": 61,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 1
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 20日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,予約) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 99字 +4",
+          "title 28字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「緑区・天白区」+1",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "蕎麦割烹 黒帯（原駅）大晦日は翌1時まで、年越しそばの持ち帰りも",
+      "verdict": "HOLD",
+      "total": 59,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 3
+      },
+      "search_intent_links": [
+        {
+          "kw": "海鮮",
+          "feature": "features/nagoya-seafood.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 21日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,予約) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 97字 +4",
+          "title 32字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「緑区・天白区」+1",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「割烹」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "石月 大名古屋ビルヂング、冬の牡蠣そばと鴨のつけ汁そば",
+      "verdict": "HOLD",
+      "total": 52,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 1
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 23日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (旬) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 90字 +4",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語がリードのみ「名駅」+1",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "ひとり飲み・ひとりごはん",
+    "week": "2026-W52",
+    "slot": 3,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "94点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "名古屋駅で年越しそば、大晦日も開くそば店4選｜石月・黒帯ほか",
+      "lead_draft": "大晦日に名古屋で年越しそばを食べたい人へ。昼だけ開く店、夕方まで、夜まで、日付が変わるまで開く店を4軒集めました。買い物の途中に寄るのか、除夜の鐘の前後に食べるのか。行ける時間から選べるように、今年の大晦日の営業と予約の扱いを店ごとに書いています。",
+      "angle": "大晦日という時期に、ランチだけ・夕方まで・夜まで・深夜までの時間で使い分ける年越しそばのおすすめ4店。予約の可否と持ち帰りの締め切り、店の雰囲気を店ごとに比べる",
+      "main_store": {
+        "name": "石臼挽きそば 石月 大名古屋ビルヂング",
+        "id": "J001165641",
+        "area": "名古屋駅",
+        "genre": "そば"
+      },
+      "sources": [
+        {
+          "label": "蕎麦割烹 黒帯 公式（年末年始の営業と持ち帰り年越しそば）",
+          "url": "http://kuroobi.nagoya/info/7019443",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "JRセントラルタワーズ レストラン街の年末年始の営業",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "石月 大名古屋ビルヂング（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001165641/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "紗羅餐 ミッドランドスクエア店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000657399/"
+        },
+        {
+          "label": "名古屋コンシェルジュ 年末年始特集",
+          "url": "https://www.nagoya-info.jp/feature/detail/10/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "ウェザーニュース 年越しそばの意味",
+          "url": "https://weathernews.jp/news/202512/290106/",
+          "date": "2025-12-31"
+        },
+        {
+          "label": "名古屋鉄道 プレスリリース（ナナちゃんストリートの年末年始企画）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000594.000089084.html",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "中京テレビNEWS（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/6ee182fbc615fc7a79cd98317f0e8984898c191d",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "ミッドランドスクエア 年末年始営業のご案内",
+          "url": "https://www.midland-square.com/news/news1888.html",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "マイナビニュース 名古屋市営地下鉄の終夜運転",
+          "url": "https://news.mynavi.jp/article/20261203-5464342/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "蕎麦割烹 黒帯（原駅）大晦日は翌1時まで、年越しそばの持ち帰りも",
+      "lead_draft": "天白区の原駅から歩いて2分のそば店、黒帯。今年の大晦日は昼の11時から翌1時まで続けて開きます。家で食べたい人には、2人前からの持ち帰りの年越しそばもあります。予約の締め切りは12月30日です。",
+      "angle": "大晦日という時期の深夜営業と持ち帰り予約を1軒で紹介する",
+      "main_store": {
+        "name": "蕎麦割烹 黒帯",
+        "id": "J000994432",
+        "area": "原",
+        "genre": "そば"
+      },
+      "sources": [
+        {
+          "label": "黒帯 公式",
+          "url": "http://kuroobi.nagoya/info/7019443",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "黒帯 お品書き",
+          "url": "http://kuroobi.nagoya/menu"
+        },
+        {
+          "label": "黒帯（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000994432/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "名古屋で持ち帰りの年越しそば、予約の締め切りを2店で確認",
+      "lead_draft": "家でゆっくり年越しそばを食べたい人へ。天白区の黒帯は12月30日まで、中川区のえび家は12月29日まで、持ち帰りの予約を受け付けています。どちらも数に限りがあるので、早めに決めたい人向けの案内です。",
+      "angle": "年末の時期に持ち帰り予約の締め切りを比べる",
+      "main_store": {
+        "name": "蕎麦割烹 黒帯",
+        "id": "J000994432",
+        "area": "原",
+        "genre": "そば"
+      },
+      "sources": [
+        {
+          "label": "黒帯 公式",
+          "url": "http://kuroobi.nagoya/info/7019443",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "えび家 公式",
+          "url": "https://ebiya.nagoya/info/7021244",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "ウェザーニュース",
+          "url": "https://weathernews.jp/news/202512/290106/",
+          "date": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "江戸蕎麥 やぶそば（名古屋駅）大晦日の夜に駅の上でそばを",
+      "lead_draft": "名古屋駅の真上、JRセントラルタワーズの13階にあるやぶそば。今年の大晦日は夜の22時まで開きます。帰省の乗り換えや買い物の帰りに、駅から外へ出ずに年越しそばを食べられる店です。",
+      "angle": "大晦日の夜という時期に、駅直結の席と予約の扱いを紹介する",
+      "main_store": {
+        "name": "江戸蕎麥 やぶそば",
+        "id": "J000394419",
+        "area": "名古屋駅",
+        "genre": "そば"
+      },
+      "sources": [
+        {
+          "label": "タワーズ レストラン街",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "やぶそば 名古屋店 公式",
+          "url": "https://r.goope.jp/ynagoya1966"
+        },
+        {
+          "label": "やぶそば（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000394419/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "石月 大名古屋ビルヂング、冬の牡蠣そばと鴨のつけ汁そば",
+      "lead_draft": "名古屋駅前の大名古屋ビルヂング地下1階にある、石臼挽きそばの石月。冬は牡蠣南蛮や鴨のつけ汁など、季節のそばが並びます。大晦日は夕方の18時まで。昼の買い物の合間に寄りやすい店です。",
+      "angle": "冬の旬の具材をのせた季節限定のそばを紹介する",
+      "main_store": {
+        "name": "石臼挽きそば 石月 大名古屋ビルヂング",
+        "id": "J001165641",
+        "area": "名古屋駅",
+        "genre": "そば"
+      },
+      "sources": [
+        {
+          "label": "石月（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001165641/",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "石月 料理（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ001165641/food/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "大名古屋ビルヂング",
+          "url": "https://dainagoyabuilding.com/"
+        }
+      ]
+    }
+  ]
+}
