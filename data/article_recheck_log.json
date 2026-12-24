@@ -433,8 +433,8 @@
    "next_due": "2027-01-04"
   },
   "journal/2026-08-14-obon-latter-half-marunouchi.html": {
-   "last_checked": "2026-12-08",
-   "last_checked_at": "2026-12-08T07:06:02.414Z",
+   "last_checked": "2026-12-24",
+   "last_checked_at": "2026-12-24T01:22:44.830Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -444,7 +444,7 @@
    "mismatch": 0,
    "sources": {
     "ok": 5,
-    "total": 6
+    "total": 5
    },
    "findings": [
     {
@@ -469,7 +469,7 @@
      "reported_at": "2026-11-24"
     }
    ],
-   "next_due": "2026-12-22"
+   "next_due": "2027-01-07"
   },
   "features/nagoya-sweets.html": {
    "last_checked": "2026-12-22",
@@ -644,20 +644,27 @@
    "next_due": "2027-02-23"
   },
   "journal/2026-08-27-sakae-mitsukoshi-kihachi-cafe.html": {
-   "last_checked": "2026-12-10",
-   "last_checked_at": "2026-12-10T09:25:07.656Z",
+   "last_checked": "2026-12-24",
+   "last_checked_at": "2026-12-24T01:22:44.830Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
    "facts": 30,
-   "verified": 20,
-   "unverifiable": 10,
-   "mismatch": 0,
+   "verified": 21,
+   "unverifiable": 8,
+   "mismatch": 1,
    "sources": {
     "ok": 5,
     "total": 7
    },
    "findings": [
+    {
+     "type": "number_mismatch_ambiguous",
+     "severity": "core",
+     "detail": "出典と数字が違うが、直し方が1つに決まらない（フード: 記事 1750 ／ 出典 1.4）: フード1,750〜2,400円、キハチトライフルロール990円、コーヒー730円。",
+     "claim": "フード1,750〜2,400円、キハチトライフルロール990円、コーヒー730円。",
+     "reported_at": "2026-12-24"
+    },
     {
      "type": "period_ended",
      "severity": "core",
@@ -666,11 +673,11 @@
      "reported_at": "2026-11-26"
     }
    ],
-   "next_due": "2026-12-24"
+   "next_due": "2027-01-07"
   },
   "journal/2026-10-09-nagoyajo-kinshachi-yokocho-autumn-menu.html": {
-   "last_checked": "2026-12-10",
-   "last_checked_at": "2026-12-10T09:25:07.656Z",
+   "last_checked": "2026-12-24",
+   "last_checked_at": "2026-12-24T01:22:44.830Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -680,7 +687,7 @@
    "mismatch": 0,
    "sources": {
     "ok": 7,
-    "total": 8
+    "total": 7
    },
    "findings": [
     {
@@ -698,7 +705,7 @@
      "reported_at": "2026-11-26"
     }
    ],
-   "next_due": "2026-12-24"
+   "next_due": "2027-01-07"
   },
   "journal/2026-08-02-meieki-honoma-namahiyamugi.html": {
    "last_checked": "2026-11-27",
@@ -1570,22 +1577,22 @@
   }
  },
  "summary": {
-  "overdue": 164,
+  "overdue": 163,
   "overdue_ledger": 1,
-  "oldest_overdue_ledger_days": 2,
-  "overdue_legacy": 163,
-  "oldest_overdue_legacy_days": 230,
-  "due_total": 167,
+  "oldest_overdue_ledger_days": 3,
+  "overdue_legacy": 162,
+  "oldest_overdue_legacy_days": 231,
+  "due_total": 166,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-23",
-  "at": "2026-12-23T01:16:35.307Z",
+  "date": "2026-12-24",
+  "at": "2026-12-24T01:22:44.830Z",
   "mode": "record",
-  "due": 167,
+  "due": 166,
   "processed": 3,
-  "alerts": 0,
+  "alerts": 1,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
