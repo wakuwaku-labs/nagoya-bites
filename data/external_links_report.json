@@ -11,17 +11,17 @@
  "massHosts": [],
  "slices": {
   "hotpepper:0": {
-   "at": "2026-12-20T10:50:22.591Z",
+   "at": "2026-12-24T00:48:39.630Z",
    "checked": 680,
-   "ok": 665,
+   "ok": 662,
    "notOk": [
     {
-     "url": "https://www.hotpepper.jp/strJ000398080/",
+     "url": "https://www.hotpepper.jp/strJ000846352/",
      "verdict": "broken",
      "reason": "http-404"
     },
     {
-     "url": "https://www.hotpepper.jp/strJ000846352/",
+     "url": "https://www.hotpepper.jp/strJ001161711/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -41,11 +41,6 @@
      "reason": "http-404"
     },
     {
-     "url": "https://www.hotpepper.jp/strJ003340548/",
-     "verdict": "broken",
-     "reason": "http-404"
-    },
-    {
      "url": "https://www.hotpepper.jp/strJ003497896/course_cnod35/",
      "verdict": "broken",
      "reason": "http-404"
@@ -57,6 +52,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ003941098/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ003958557/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -76,12 +76,27 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ004049160/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004049818/",
      "verdict": "broken",
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ004470700/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004470812/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004613142/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -690,14 +705,64 @@
    ]
   },
   "other:0": {
-   "at": "2026-12-20T06:56:35.632Z",
-   "checked": 109,
-   "ok": 108,
+   "at": "2026-12-24T00:25:32.855Z",
+   "checked": 117,
+   "ok": 106,
    "notOk": [
     {
+     "url": "https://hitosara.com/0006088860/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://news.yahoo.co.jp/articles/9115d9165097cedae8f86209a92b267463f9a598",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/123825",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.inshokuten.com/foodist/article/4796/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.inshokuten.com/foodist/article/5319/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.kab.co.jp/news/article/17104212",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.ozmall.co.jp/restaurant/7675/?PD=256",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/police_reiki/reiki_honbun/u393RG00000412.html",
      "verdict": "error",
-     "reason": "http-503"
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/chikusan-c/0000011264.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/engei/aichisan-hamono.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://x.com/nagoya_foods/status/2045085229317263452",
+     "verdict": "broken",
+     "reason": "http-404"
     }
    ]
   },
