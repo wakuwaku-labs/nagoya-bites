@@ -79,7 +79,12 @@ function loadListingPolicy() {
 function cmdCheck() {
   const trending = readJson(TRENDING_PATH, { candidates: [] });
   const pol = loadListingPolicy();
-  const candidates = (trending.candidates || []).filter(c => c && c['店名'] && !c._promoted_to_pending);
+  const today = jstToday();
+  const all = (trending.candidates || []).filter(c => c && c['店名'] && !c._promoted_to_pending);
+  // 除外（reject）済み、または保留期限（hold --until）が未到来の候補は検証対象に出さない（ISSUE-198）
+  const skipped = all.filter(c => c._excluded_reason && (!c._hold_until || c._hold_until > today));
+  const candidates = all.filter(c => !skipped.includes(c));
+  skipped.forEach(c => console.log(`🚫 除外/保留 ${c['店名']} — ${c._excluded_reason}${c._hold_until ? `（${c._hold_until}まで保留）` : ''}`));
   if (candidates.length === 0) {
     console.log('candidates[] は空です（発掘元 _comment のみ、または全て promote 済み）。');
     return;
@@ -109,6 +114,27 @@ function parseFlags(argv) {
     }
   }
   return flags;
+}
+
+// reject: 期間限定出店の終了など、今後も掲載できない候補を理由つきで除外（削除はしない）
+// hold  : 未開店など、--until <YYYY-MM-DD> までは検証対象に出さない（期日以降に再び対象になる）
+function cmdExclude(kind, name, flags) {
+  if (!name || !flags.reason || flags.reason === true) {
+    console.error(`使い方: node scripts/promote_trending_candidate.js ${kind} "<店名>" --reason "<理由>"${kind === 'hold' ? ' --until <YYYY-MM-DD>' : ''}`);
+    process.exit(1);
+  }
+  if (kind === 'hold' && !/^\d{4}-\d{2}-\d{2}$/.test(String(flags.until))) {
+    console.error('hold には --until <YYYY-MM-DD> が必要です');
+    process.exit(1);
+  }
+  const trending = readJson(TRENDING_PATH, { candidates: [] });
+  const c = (trending.candidates || []).find(x => x && x['店名'] === name);
+  if (!c) { console.error(`candidates[] に「${name}」が見つかりません`); process.exit(1); }
+  c._excluded_reason = String(flags.reason);
+  c._excluded_at = jstToday();
+  if (kind === 'hold') c._hold_until = String(flags.until); else delete c._hold_until;
+  writeJson(TRENDING_PATH, trending);
+  console.log(`${kind === 'hold' ? '保留' : '除外'}しました: ${name}（${c._excluded_reason}）`);
 }
 
 function cmdAddPending(name, flags) {
@@ -281,6 +307,8 @@ function cmdStatus(name) {
 const [cmd, ...rest] = process.argv.slice(2);
 if (cmd === '--check' || cmd === 'check') {
   cmdCheck();
+} else if (cmd === 'reject' || cmd === 'hold') {
+  cmdExclude(cmd, rest[0], parseFlags(rest.slice(1)));
 } else if (cmd === 'add-pending') {
   const name = rest[0];
   const flags = parseFlags(rest.slice(1));
@@ -293,6 +321,8 @@ if (cmd === '--check' || cmd === 'check') {
   console.error('Usage:');
   console.error('  node scripts/promote_trending_candidate.js --check');
   console.error('  node scripts/promote_trending_candidate.js add-pending "<店名>" --area <エリア> --genre <ジャンル> --access <アクセス> --price <価格帯> --note "<おすすめポイント>" --source-confirm-url <URL>');
+  console.error('  node scripts/promote_trending_candidate.js reject "<店名>" --reason "<理由>"   # 期間限定終了など。理由つきで除外');
+  console.error('  node scripts/promote_trending_candidate.js hold "<店名>" --reason "<理由>" --until <YYYY-MM-DD>   # 未開店など。期日まで検証対象から外す');
   console.error('  node scripts/promote_trending_candidate.js status ["<店名>"]');
   console.error('  node scripts/promote_trending_candidate.js finalize "<店名>"   # statusが検証済みになったら、話題フラグ=trueでstores[]へ（今日の話題店の候補プールに入る）');
   process.exit(1);

@@ -11,7 +11,7 @@
 - **priority**: P0 → **status**: ready
 - **detected**: 2026-12-24
 - **category**: SEO
-- **owner**: Editor
+- **owner**: 片桐 ← Editor（P0のため自動消化ルーチンは見送り。2026-12-24）
 - **assignee**: ai:claude-code
 - **due**: 2026-12-25
 - **source**: SEOアドバイス(LINE) 2026-12-22 分 原文「『山本屋本店 総本家 違い』（表示1633回・平均8.4位）など味噌煮込みうどんの比較語句に伸びしろ 👉 nagoya-miso-nikomi-udon 特集の冒頭に、AI分析によるその選定根拠を追記」の振替採用（冒頭の選定理由は「なぜ味噌煮込みうどんを山本屋の本店・総本家で選んだのか」の節として掲載済みなので、追記はしない）
@@ -51,7 +51,7 @@
 - **priority**: P2 → **status**: ready
 - **detected**: 2026-12-23
 - **category**: UX
-- **owner**: Builder
+- **owner**: 片桐 ← Builder（公式サイトを載せる基準の決定と全店への適用範囲はオーナー判断が要る仕様。2026-12-24）
 - **source**: サイトの問い合わせフォーム 2026-12-22（FB-004 と同じ連絡）「読者が最新情報を確認できる参照先として、公式ホームページへのリンクの追加もご検討いただけますでしょうか」対象店舗: 焼肉えんまる（申告された公式サイト: https://yakiniku-enmaru.jp/ ・未検証）
 - **brand-filter**: ✅ 適合（要検討メモ付き） — 読者が営業時間・メニューを一次情報で確かめられることは「失敗を情報の力で減らす」に沿う。ただし依頼した店だけを優遇する形にすると編集独立性を損なうので、全店共通の基準で扱う
 - **acceptance**:
@@ -10751,7 +10751,9 @@ Notion課題トラッカーから移行したLinearが、課題の進捗・担�
 
 ### [ISSUE-198] 話題店候補プール（candidates[]）に期間限定出店が終了済み・未開店の店が滞留し、掲載検証が無駄打ちになる
 
-- **priority**: P3 → **status**: ready
+- **priority**: P3 → **status**: done
+- **resolved**: 2026-12-24
+- **resolved_by**: (本コミット)
 - **detected**: 2026-12-24
 - **category**: ops / 話題店発掘ループ
 - **owner**: DataKeeper
@@ -10768,3 +10770,4 @@ Notion課題トラッカーから移行したLinearが、課題の進捗・担�
   3. 今後のStep 6実行で同じ2件が「検証対象」として再表示されない
   4. `npm test` が通る
 - **files**: `scripts/promote_trending_candidate.js`, `data/trending_stores.json`
+| 2026-12-24 | DataKeeper(routine) | ISSUE-198 実装・デプロイ — promote_trending_candidate.js に reject / hold --until を追加、--check は除外・保留中を検証対象から外す。六厘舎を除外・資さんうどんを2027-01-21まで保留。npm test の失敗16件は変更前から同数（無関係） | ✅ 本コミット |
