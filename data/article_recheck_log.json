@@ -526,8 +526,8 @@
    "next_due": "2027-01-05"
   },
   "journal/2026-08-16-sakae-magari-kakigori.html": {
-   "last_checked": "2026-12-09",
-   "last_checked_at": "2026-12-09T05:33:27.127Z",
+   "last_checked": "2026-12-25",
+   "last_checked_at": "2026-12-25T01:16:11.346Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -562,7 +562,7 @@
      "reported_at": "2026-11-25"
     }
    ],
-   "next_due": "2026-12-23"
+   "next_due": "2027-01-08"
   },
   "journal/2026-09-03-meieki-meichika-sharin-tsukemen.html": {
    "last_checked": "2026-12-23",
@@ -725,13 +725,13 @@
    "next_due": "2027-02-24"
   },
   "journal/2026-08-28-meieki-autumn-sweets-weekday.html": {
-   "last_checked": "2026-12-11",
-   "last_checked_at": "2026-12-11T10:53:20.768Z",
+   "last_checked": "2026-12-25",
+   "last_checked_at": "2026-12-25T01:16:11.346Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
-   "facts": 30,
-   "verified": 28,
+   "facts": 29,
+   "verified": 27,
    "unverifiable": 2,
    "mismatch": 0,
    "sources": {
@@ -761,7 +761,7 @@
      "reported_at": "2026-11-27"
     }
    ],
-   "next_due": "2026-12-25"
+   "next_due": "2027-01-08"
   },
   "journal/2026-08-21-meieki-1bansen-rokurinsha.html": {
    "last_checked": "2026-11-27",
@@ -1574,25 +1574,42 @@
    },
    "findings": [],
    "next_due": "2027-01-19"
+  },
+  "journal/2026-12-20-sakae-christmas-dinner-date-4.html": {
+   "last_checked": "2026-12-25",
+   "last_checked_at": "2026-12-25T01:16:11.346Z",
+   "outcome": "ok",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 41,
+   "verified": 41,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 10,
+    "total": 10
+   },
+   "findings": [],
+   "next_due": "2027-01-24"
   }
  },
  "summary": {
-  "overdue": 163,
+  "overdue": 164,
   "overdue_ledger": 1,
-  "oldest_overdue_ledger_days": 3,
-  "overdue_legacy": 162,
-  "oldest_overdue_legacy_days": 231,
-  "due_total": 166,
+  "oldest_overdue_ledger_days": 4,
+  "overdue_legacy": 163,
+  "oldest_overdue_legacy_days": 232,
+  "due_total": 167,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-24",
-  "at": "2026-12-24T01:22:44.830Z",
+  "date": "2026-12-25",
+  "at": "2026-12-25T01:16:11.346Z",
   "mode": "record",
-  "due": 166,
+  "due": 167,
   "processed": 3,
-  "alerts": 1,
+  "alerts": 0,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
