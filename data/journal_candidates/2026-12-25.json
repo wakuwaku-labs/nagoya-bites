@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-25",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "熱田神宮の初詣できしめん・ひつまぶし、元日・三が日の和食4店",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 88,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 7
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 8件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 3件 (時期,予約,ランチ) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 115字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「熱田」+4",
+          "シーン語がリードのみ「個室」+1",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "gate_note": "88点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "白鳥 甲羅本店（熱田）三が日に家族でかに料理、個室と予約の注意",
+      "verdict": "HOLD",
+      "total": 77,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        },
+        {
+          "kw": "個室",
+          "feature": "features/private-room.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,予約) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 99字 +4",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「熱田」+4",
+          "タイトルにシーン語「個室」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "宮きしめん 神宮店（熱田神宮）元日は朝8時半から、大晦日は夜通しも",
+      "verdict": "HOLD",
+      "total": 68,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (時期) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 102字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「熱田」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "もちつもたれつ 神宮店（神宮前）冬の雑煮とせいろ蒸しの昼ごはん",
+      "verdict": "HOLD",
+      "total": 68,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 3日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (時期) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 95字 +4",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋駅で元日ランチ、駅の上のレストラン街で1月1日に開く店",
+      "verdict": "HOLD",
+      "total": 66,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 13日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,ランチ) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 100字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "イベント",
+    "week": "2026-W52",
+    "slot": 4,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "88点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "熱田神宮の初詣できしめん・ひつまぶし、元日・三が日の和食4店",
+      "lead_draft": "熱田神宮へ初詣に行く人へ。お参りのあとに寄れて、お正月に開く時間が公式の案内で分かる店を4軒集めました。境内のきしめん、駅前と南門のひつまぶし、個室のあるかに料理。元日に開く店と2日から開く店があるので、行く日に合わせて選べます。",
+      "angle": "年始・初詣の時期に、元日から開く店と2日から開く店を分け、ランチの予算、席、予約の要否、お正月だけの限定の品書きを店ごとに紹介する",
+      "main_store": {
+        "name": "あつた辨天",
+        "id": "J003806913",
+        "area": "熱田",
+        "genre": "ひつまぶし"
+      },
+      "sources": [
+        {
+          "label": "宮きしめん 神宮店 公式（年末年始営業時間）",
+          "url": "https://miyakishimen.co.jp/news/?id=1524554716-077558",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "熱田神宮 公式（初詣の駐車場閉鎖）",
+          "url": "https://www.atsutajingu.or.jp/jingu/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "あつた辨天 公式",
+          "url": "https://www.atsuta-benten.com/"
+        },
+        {
+          "label": "白鳥 甲羅本店 公式",
+          "url": "https://kora-honten.jp/store/shirotori/"
+        },
+        {
+          "label": "あつた蓬莱軒 公式（年末年始の営業）",
+          "url": "https://www.houraiken.com/fcblog/193728.html",
+          "date": "2026-11-17"
+        },
+        {
+          "label": "白鳥 甲羅本店（ホットペッパー）",
+          "url": "https://www.hotpepper.jp/strJ000395638/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "マイナビニュース 地下鉄の終夜運転",
+          "url": "https://news.mynavi.jp/article/20261203-5464342/",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "Aichi Now 熱田神宮",
+          "url": "https://aichinow.pref.aichi.jp/spots/detail/10/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "宮きしめん 神宮店（熱田神宮）元日は朝8時半から、大晦日は夜通しも",
+      "lead_draft": "熱田神宮の境内にある宮きしめん 神宮店。お正月の三が日は朝8時半から18時まで開きます。大晦日は22時から翌5時までの年越し営業もあり、除夜の鐘のあとに温かいきしめんを食べられます。支払いは現金だけです。",
+      "angle": "年末年始の時期の特別営業と、境内の席、きしめんの予算を1軒で紹介する",
+      "main_store": {
+        "name": "宮きしめん 神宮店",
+        "id": "",
+        "area": "熱田",
+        "genre": "きしめん"
+      },
+      "sources": [
+        {
+          "label": "宮きしめん 神宮店 公式",
+          "url": "https://miyakishimen.co.jp/news/?id=1524554716-077558",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "宮きしめん 神宮店 店舗案内",
+          "url": "https://miyakishimen.co.jp/jingu/"
+        },
+        {
+          "label": "熱田神宮 公式",
+          "url": "https://www.atsutajingu.or.jp/jingu/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "名古屋駅で元日ランチ、駅の上のレストラン街で1月1日に開く店",
+      "lead_draft": "元日の名古屋駅でお昼を食べたい人へ。駅の真上にあるレストラン街は、元日も11時から開く店があります。休む店も多いので、公式の表で開くと分かった店だけを選びました。帰省の乗り換えや初売りの前に使えます。",
+      "angle": "年始の時期に、駅直結でランチの席を探す人へ、開く店の時間を比べる",
+      "main_store": {
+        "name": "とんかつ 恵亭",
+        "id": "J000394022",
+        "area": "名古屋駅",
+        "genre": "とんかつ"
+      },
+      "sources": [
+        {
+          "label": "タワーズ レストラン街",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "店ごとの時間（PDF）",
+          "url": "https://www.towers.jp/strage/news/file6b1ccb738229c401899205.pdf",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "ミッドランドスクエア",
+          "url": "https://www.midland-square.com/news/news1888.html",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "seasonal",
+      "title_draft": "白鳥 甲羅本店（熱田）三が日に家族でかに料理、個室と予約の注意",
+      "lead_draft": "熱田神宮の西側にあるかに料理の店、白鳥 甲羅本店。お正月の三が日は11時から22時まで続けて開きます。掘りごたつの個室があり、親戚の集まりに使いやすい店です。三が日は会計に1割の予約料がかかります。",
+      "angle": "年始の家族の集まりの時期に、個室と予約の条件、正月限定の品書きを紹介する",
+      "main_store": {
+        "name": "白鳥 甲羅本店",
+        "id": "J000395638",
+        "area": "熱田",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "白鳥 甲羅本店 公式",
+          "url": "https://kora-honten.jp/store/shirotori/"
+        },
+        {
+          "label": "甲羅本店 年末年始メニュー",
+          "url": "https://kora-honten.jp/campaign/newyearmenu_rc_2026-2027/",
+          "date": "2026-12-23"
+        },
+        {
+          "label": "ホットペッパー",
+          "url": "https://www.hotpepper.jp/strJ000395638/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "もちつもたれつ 神宮店（神宮前）冬の雑煮とせいろ蒸しの昼ごはん",
+      "lead_draft": "神宮前駅から歩いて2分、お餅と雑煮、せいろ蒸しの店がもちつもたれつ 神宮店です。季節の野菜を使った雑煮とせいろ蒸しの定食があり、お参りの一休みに使えます。年始の営業は店の案内に出ていません。",
+      "angle": "冬の時期に、お餅の定食と席の様子を紹介する",
+      "main_store": {
+        "name": "もちつもたれつ 神宮店",
+        "id": "J003694094",
+        "area": "熱田",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー",
+          "url": "https://www.hotpepper.jp/strJ003694094/"
+        },
+        {
+          "label": "旅色",
+          "url": "https://tabiiro.jp/gourmet/s/316588-nagoya-mochitumotaretu/"
+        },
+        {
+          "label": "熱田神宮 公式",
+          "url": "https://www.atsutajingu.or.jp/jingu/",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
