@@ -108,10 +108,15 @@
    ]
   },
   "hotpepper:1": {
-   "at": "2026-12-20T10:49:59.376Z",
-   "checked": 736,
-   "ok": 725,
+   "at": "2026-12-25T00:44:09.512Z",
+   "checked": 742,
+   "ok": 726,
    "notOk": [
+    {
+     "url": "https://www.hotpepper.jp/strJ000823853/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
     {
      "url": "https://www.hotpepper.jp/strJ001147414/",
      "verdict": "broken",
@@ -128,12 +133,27 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ003829821/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004025575/",
      "verdict": "broken",
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ004067240/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004090119/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004469250/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -154,6 +174,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ004591258/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004633291/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -767,10 +792,55 @@
    ]
   },
   "other:1": {
-   "at": "2026-12-20T06:56:32.130Z",
-   "checked": 121,
-   "ok": 119,
+   "at": "2026-12-25T00:18:01.676Z",
+   "checked": 130,
+   "ok": 117,
    "notOk": [
+    {
+     "url": "https://news.yahoo.co.jp/articles/9608dfc96d0dead0bd2436c15604c0e7ed1f8c4e",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/120323",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://retty.me/restaurant/100001699283/",
+     "verdict": "refused",
+     "reason": "http-406"
+    },
+    {
+     "url": "https://tetsudo-ch.com/13041098.html",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.centralpark.co.jp/event/%e5%9c%9f%e9%8d%8b%e3%81%94%e3%81%af%e3%82%93x%e3%81%a8%e3%82%93%e3%81%8b%e3%81%a4%e3%80%80chitaka%e3%80%8010%e6%9c%88%e4%b8%8b%e6%97%acopen%ef%bc%81/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.city.nagoya.jp/kurashi/boshu/1017843/1050354.html",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.inshokuten.com/supplier/knowledge/detail/71",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.konparu.co.jp/menu/index.html",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://www.misodikara.jp/hpgen/HPB/entries/10.html",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
     {
      "url": "https://www.nsk-eki.com/info/detail/?cd=000082",
      "verdict": "refused",
@@ -778,8 +848,18 @@
     },
     {
      "url": "https://www.ozmall.co.jp/restaurant/8709/afternoontea/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/chikusan/0000023668.html",
      "verdict": "error",
-     "reason": "http-503"
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://x.com/nagoya_foods/status/2039540193347383775",
+     "verdict": "broken",
+     "reason": "http-404"
     }
    ]
   },
