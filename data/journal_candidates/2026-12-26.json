@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-26",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅でモーニング、小倉トースト5選｜つばめパン・かこ・リヨンほか 帰省の朝に",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 85,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "モーニング",
+          "feature": "features/nagoya-morning.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 8日前 → 18"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 7件 (比較,エリア,雰囲気,看板,初めて,おすすめ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 132字 +4",
+          "title 40字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「モーニング」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -10 / recency -7 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅の喫茶店、ひとりで入りやすいモーニング3選",
+      "verdict": "HOLD",
+      "total": 51,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 2,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "モーニング",
+          "feature": "features/nagoya-morning.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 152日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 2件 (比較,雰囲気) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 75字 +2",
+          "title 25字 +3"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「モーニング」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "モーニング喫茶 リヨン（名古屋駅）一日中モーニングの喫茶店",
+      "verdict": "HOLD",
+      "total": 44,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "モーニング",
+          "feature": "features/nagoya-morning.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 154日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 71字 +2",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「モーニング」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "喫茶モーニング（名古屋駅西）木のぬくもりの店で小倉トースト",
+      "verdict": "HOLD",
+      "total": 44,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "モーニング",
+          "feature": "features/nagoya-morning.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 154日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 73字 +2",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「モーニング」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "コンパルほか、栄の地下街で朝から開く喫茶店",
+      "verdict": "HOLD",
+      "total": 36,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 4,
+        "uniqueness": 0,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "モーニング",
+          "feature": "features/nagoya-morning.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "sources に date が無い（日付のない出典は最新性を主張できない）"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 0件 → 0"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 57字 +2",
+          "title 21字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「喫茶」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W52",
+    "slot": 5,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "85点（自動公開ライン 100点）。主な不足: topicality -10 / recency -7 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅でモーニング、小倉トースト5選｜つばめパン・かこ・リヨンほか 帰省の朝に",
+      "lead_draft": "帰省や旅行の朝に、名古屋駅から歩いて行ける小倉トーストの店を5軒集めました。飲み物を頼むとトーストが付く、名古屋の喫茶店らしい朝ごはんです。自家製ジャムをのせた厚切り、はさんで焼いたサンド、蔵を使った喫茶店など、店の雰囲気と年末年始に気をつけたい休みをまとめます。",
+      "angle": "帰省客・家族やひとりの朝に。名古屋駅エリアの小倉トーストを店の雰囲気・看板で比較し、初めての人が使い分けできるおすすめ5選。年末年始の休みと並びやすさの注意点つき",
+      "main_store": {
+        "name": "天然酵母の食パン専門店 つばめパン&Milk 名駅店",
+        "id": "J001279756",
+        "area": "名古屋駅",
+        "genre": "カフェ"
+      },
+      "sources": [
+        {
+          "label": "つばめパン公式 年末年始営業日のお知らせ",
+          "url": "https://tsubamepan.jp/news/detail.php?id=79",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "名古屋コンシェルジュ なごやめし",
+          "url": "https://www.nagoya-info.jp/gourmet/digest/"
+        },
+        {
+          "label": "じゃらんニュース",
+          "url": "https://www.jalan.net/news/article/457133/",
+          "date": "2026-07-27"
+        },
+        {
+          "label": "たべまろ",
+          "url": "https://www.tabemaro.jp/column/morning-nagoya-station/",
+          "date": "2026-07-25"
+        },
+        {
+          "label": "ホットペッパー つばめパン&Milk 名駅店",
+          "url": "https://www.hotpepper.jp/strJ001279756/"
+        },
+        {
+          "label": "Hanako",
+          "url": "https://hanako.tokyo/food/473919/",
+          "date": "2025-05-21"
+        },
+        {
+          "label": "るるぶ&more.",
+          "url": "https://rurubu.jp/andmore/article/8883",
+          "date": "2025-09-01"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅の喫茶店、ひとりで入りやすいモーニング3選",
+      "lead_draft": "名古屋駅から歩いて行ける喫茶店のうち、カウンター席や小さな席があってひとりで入りやすい店を3軒集めました。朝の時間帯の頼み方と店の雰囲気をまとめます。",
+      "angle": "ひとりの朝に合う喫茶店をカウンターと雰囲気で比較",
+      "main_store": {
+        "name": "コーヒーハウス KAKO 花車本店",
+        "id": "kako",
+        "area": "名古屋駅",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "じゃらんニュース",
+          "url": "https://www.jalan.net/news/article/457133/",
+          "date": "2026-07-27"
+        },
+        {
+          "label": "たべまろ",
+          "url": "https://www.tabemaro.jp/column/morning-nagoya-station/",
+          "date": "2026-07-25"
+        },
+        {
+          "label": "るるぶ&more.",
+          "url": "https://rurubu.jp/andmore/article/8883",
+          "date": "2025-09-01"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "today_one",
+      "title_draft": "モーニング喫茶 リヨン（名古屋駅）一日中モーニングの喫茶店",
+      "lead_draft": "名古屋駅から歩いて5分ほどの地下にある喫茶店です。朝だけでなく昼を過ぎてもモーニングが頼めて、飲み物代だけで小倉あんのプレスサンドが付きます。",
+      "angle": "朝寝坊した日にも使える、名古屋駅のモーニング",
+      "main_store": {
+        "name": "喫茶リヨン",
+        "id": "store-e596abe88cb6e383-2",
+        "area": "名古屋駅",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "たべまろ",
+          "url": "https://www.tabemaro.jp/column/morning-nagoya-station/",
+          "date": "2026-07-25"
+        },
+        {
+          "label": "るるぶ&more.",
+          "url": "https://rurubu.jp/andmore/article/8883",
+          "date": "2025-09-01"
+        },
+        {
+          "label": "まっぷるウェブ",
+          "url": "https://www.mapple.net/original/516123/",
+          "date": "2024-09-02"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "喫茶モーニング（名古屋駅西）木のぬくもりの店で小倉トースト",
+      "lead_draft": "名古屋駅の西側、商店街の近くにある喫茶店です。1階と2階に席があり、営業時間中はずっとモーニングを頼めます。看板はバターをのせた小倉トーストです。",
+      "angle": "駅西で家族や友人とゆっくり過ごす朝の喫茶店",
+      "main_store": {
+        "name": "喫茶モーニング",
+        "id": "store-e596abe88cb6e383",
+        "area": "名古屋駅",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "Hanako",
+          "url": "https://hanako.tokyo/food/473919/",
+          "date": "2025-05-21"
+        },
+        {
+          "label": "たべまろ",
+          "url": "https://www.tabemaro.jp/column/morning-nagoya-station/",
+          "date": "2026-07-25"
+        },
+        {
+          "label": "aumo",
+          "url": "https://aumo.jp/articles/54494",
+          "date": "2024-09-19"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "コンパルほか、栄の地下街で朝から開く喫茶店",
+      "lead_draft": "栄の地下街で朝8時から開いている喫茶店を集めました。名物のサンドイッチと、買い物の前に寄りやすい場所をまとめます。",
+      "angle": "栄の買い物前に寄る朝の喫茶店",
+      "main_store": {
+        "name": "コンパル 栄西店",
+        "id": "J000024967",
+        "area": "栄",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー コンパル 栄西店",
+          "url": "https://www.hotpepper.jp/strJ000024967/"
+        },
+        {
+          "label": "ホットペッパー コンパル 栄東店",
+          "url": "https://www.hotpepper.jp/strJ000023017/"
+        },
+        {
+          "label": "名古屋コンシェルジュ コンパル大須本店",
+          "url": "https://www.nagoya-info.jp/gourmet/detail/23/"
+        }
+      ]
+    }
+  ]
+}

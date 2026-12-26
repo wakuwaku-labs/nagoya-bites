@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-26",
+  "slug": "2026-12-26-meieki-morning-ogura-toast-5",
+  "recorded_at": "2026-12-26T00:43:09.222Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_publish",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 40,
+        "verified": 37,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 8,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "85点（自動公開ライン 100点）。主な不足: topicality -10 / recency -7 / brand_fit -4。5店の12月のX・Instagramの投稿は見つからず0件のまま採点。年末年始の休みの日付は5店とも店の発表で確認できず、本文に明記。写真は1枚（つばめパンのホットペッパー掲載写真・目視済み）。ニューポピーの掲載写真は10月22日の記事で使用済みのため載せていない。",
+  "sources": [
+    {
+      "url": "https://tsubamepan.jp/news/detail.php?id=79",
+      "label": "つばめパン 公式（年末年始営業日のお知らせ）",
+      "type": "公式・その他",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-26T00:42:38.932Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 401,
+        "sha256": "d9f7996a4cb18e6a3ea4c44a61a567d51b0ca87e5e89551e1ab0340148b64f55"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/digest/",
+      "label": "名古屋コンシェルジュ（なごやめし）",
+      "type": "公式・その他",
+      "date": "12月26日確認",
+      "fetched_at": "2026-12-26T00:42:39.138Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8557,
+        "sha256": "9fe5966af48919db6eb017eef6bd9495fd283d32222b36c3c983ff756b9df56e"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001279756/",
+      "label": "ホットペッパー つばめパン&Milk 名駅店",
+      "type": "掲載サイト",
+      "date": "12月26日確認",
+      "fetched_at": "2026-12-26T00:42:39.477Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4534,
+        "sha256": "7e0557f14db8c54d0df5ab5dcb27c26606b9e63aee56b3fd42bcb2c2b1352e04"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001236424/",
+      "label": "ホットペッパー 喫茶ニューポピー",
+      "type": "掲載サイト",
+      "date": "2026-08-14",
+      "fetched_at": "2026-12-26T00:42:39.669Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3551,
+        "sha256": "d175923bb86e60a54cca1582f1d538937711e946e2cca763d142cdb67ee7e552"
+      }
+    },
+    {
+      "url": "https://www.jalan.net/news/article/457133/",
+      "label": "じゃらんニュース（名古屋・岐阜の喫茶店モーニング）",
+      "type": "公式・その他",
+      "date": "2026-07-27",
+      "fetched_at": "2026-12-26T00:42:41.253Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 11144,
+        "sha256": "122f5d5f190551c191d5b83f0855102f831858d73e8ca1776a20c5f451f4ffa2"
+      }
+    },
+    {
+      "url": "https://www.tabemaro.jp/column/morning-nagoya-station/",
+      "label": "たべまろ（名古屋駅周辺のモーニング）",
+      "type": "公式・その他",
+      "date": "2026-07-25",
+      "fetched_at": "2026-12-26T00:42:43.729Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 13481,
+        "sha256": "687149ab40096adff92211c80caf4a21cde3c71c7e4c0b4a311f5e4960fe8c93"
+      }
+    },
+    {
+      "url": "https://rurubu.jp/andmore/article/8883",
+      "label": "るるぶ&more.（名古屋のモーニング）",
+      "type": "公式・その他",
+      "date": "2025-09-01",
+      "fetched_at": "2026-12-26T00:42:44.261Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6527,
+        "sha256": "09b5247b0bdb7d44dd78ebd6a8056515f7c7797a412ec8569f839bf00198a752"
+      }
+    },
+    {
+      "url": "https://hanako.tokyo/food/473919/",
+      "label": "Hanako（名古屋の喫茶店3選）",
+      "type": "公式・その他",
+      "date": "2025-05-21",
+      "fetched_at": "2026-12-26T00:42:44.714Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5650,
+        "sha256": "e126938c339de2f8df2b6c7cc90f4c4e6d8a986004effafb74010df52089ba59"
+      }
+    },
+    {
+      "url": "https://www.mapple.net/original/516123/",
+      "label": "まっぷるウェブ（リヨン）",
+      "type": "公式・その他",
+      "date": "2024-09-02",
+      "fetched_at": "2026-12-26T00:42:44.913Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6401,
+        "sha256": "78b7bc80c571b35d70d85ce3f11f0934747221164b6f08a20fb56139e8ba943b"
+      }
+    },
+    {
+      "url": "https://rurubu.jp/andmore/article/8560",
+      "label": "るるぶ&more.（喫茶モーニング）",
+      "type": "公式・その他",
+      "date": "2019-08-31",
+      "fetched_at": "2026-12-26T00:42:45.252Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2975,
+        "sha256": "99b6d54e4acb23679e2a00c3435b97669a359215e1cf0f812cbbe803e25e299e"
+      }
+    }
+  ],
+  "findings": []
+}

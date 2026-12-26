@@ -2,6 +2,15 @@
   "_note": "ジャーナル起動時に他ルーチンの未コミット差分が検出された記録（SEO-104）",
   "entries": [
     {
+      "detected_at": "2026-12-26T09:00:07.479+09:00",
+      "files": [
+        ".agents/skills/source-command-solve-next/",
+        "origin/"
+      ],
+      "action": "skipped_stash",
+      "message": "ジャーナルは退避せず続行。`git stash pop` 等の手動操作は不要。他ルーチンが書いたとみられる差分。"
+    },
+    {
       "detected_at": "2026-12-25T09:00:08.804+09:00",
       "files": [
         ".agents/skills/source-command-solve-next/",
@@ -300,14 +309,6 @@
       ],
       "dropped_own_commits": 0,
       "message": "~/nagoya-bites の main にだけあった（origin に無い）コミットを退避して記事を続行。必要なものは PR で出し直す。"
-    },
-    {
-      "detected_at": "2026-11-24T09:00:08.020+09:00",
-      "files": [
-        ".agents/skills/source-command-solve-next/"
-      ],
-      "action": "skipped_stash",
-      "message": "ジャーナルは退避せず続行。`git stash pop` 等の手動操作は不要。他ルーチンが書いたとみられる差分。"
     }
   ]
 }
