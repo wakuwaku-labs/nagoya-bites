@@ -195,10 +195,15 @@
    ]
   },
   "hotpepper:2": {
-   "at": "2026-12-20T10:51:32.862Z",
-   "checked": 731,
-   "ok": 707,
+   "at": "2026-12-26T00:33:07.679Z",
+   "checked": 734,
+   "ok": 703,
    "notOk": [
+    {
+     "url": "https://www.hotpepper.jp/strJ000108015/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
     {
      "url": "https://www.hotpepper.jp/strJ000954839/",
      "verdict": "broken",
@@ -206,6 +211,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ001162002/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ001222799/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -250,6 +260,11 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ003942334/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ003985125/",
      "verdict": "broken",
      "reason": "http-404"
@@ -275,7 +290,17 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ004421781/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004444089/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004470715/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -285,12 +310,17 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ004558919/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004591007/",
      "verdict": "broken",
      "reason": "http-404"
     },
     {
-     "url": "https://www.hotpepper.jp/strJ004591829/",
+     "url": "https://www.hotpepper.jp/strJ004612516/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -306,6 +336,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ004678062/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004678128/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -864,10 +899,50 @@
    ]
   },
   "other:2": {
-   "at": "2026-12-20T07:02:36.694Z",
-   "checked": 117,
-   "ok": 115,
+   "at": "2026-12-26T00:03:13.029Z",
+   "checked": 126,
+   "ok": 112,
    "notOk": [
+    {
+     "url": "https://kinshachi-yokocho.com/news-topics/autumn-limited-menu-2025/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://note.com/cozy_ram9690/n/n9893c665bdbd",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/100940",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/104571/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/154584",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://restaurant.ikyu.com/area/aichi/002/0215/t-scene372/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://retty.me/area/PRE23/ARE63/SUB6304/100000499883/",
+     "verdict": "refused",
+     "reason": "http-406"
+    },
+    {
+     "url": "https://www.gltjp.com/ja/directory/item/17956/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
     {
      "url": "https://www.gov-online.go.jp/article/201106/entry-9580.html",
      "verdict": "refused",
@@ -877,6 +952,26 @@
      "url": "https://www.kihachi.jp/restaurant-cafe/shoplist/sakae/",
      "verdict": "error",
      "reason": "site-maintenance"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/press-release/2026aichisake-2.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/owari-nourin/0000015853.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.pref.aichi.jp/soshiki/suisan/0000057540.html",
+     "verdict": "error",
+     "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.recruit.co.jp/newsroom/pressrelease/2026/0122_146554.html",
+     "verdict": "refused",
+     "reason": "http-403"
     }
    ]
   },
