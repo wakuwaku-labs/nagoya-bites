@@ -18150,7 +18150,10 @@
     "title": "-Rin-のご予約 - 矢場町/居酒屋 | 食べログ",
     "kind": "tabelog",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-09-20T13:58:48.825Z"
+    "checkedAt": "2026-09-20T13:58:48.825Z",
+    "lastAttemptAt": "2026-12-26T23:53:54.164Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "b0efbcff53c8c54c6d9a92f1a4895796": {
     "ok": true,
@@ -18165,7 +18168,10 @@
     "title": "和牛もつ鍋 三方 （SANPOU）のご予約 - 矢場町/もつ鍋 | 食べログ",
     "kind": "tabelog",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-09-20T13:58:51.059Z"
+    "checkedAt": "2026-09-20T13:58:51.059Z",
+    "lastAttemptAt": "2026-12-26T23:53:59.311Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "0e1f47708faa28e2979f40419e5f7dd9": {
     "ok": true,
@@ -18180,7 +18186,10 @@
     "title": "乙星のご予約 - 伏見/居酒屋 | 食べログ",
     "kind": "tabelog",
     "area": "栄(ミナミ)/矢場町/大須/上前津",
-    "checkedAt": "2026-09-20T13:58:53.230Z"
+    "checkedAt": "2026-09-20T13:58:53.230Z",
+    "lastAttemptAt": "2026-12-26T23:54:04.522Z",
+    "lastAttemptReason": "fetch-error",
+    "lastAttemptError": "HTTP 403"
   },
   "8e4bad006bd74c10de4f014ca4af4fc8": {
     "ok": true,
@@ -133068,5 +133077,25 @@
     "kind": "hotpepper",
     "area": "緑区・南区・天白区・瑞穂区",
     "checkedAt": "2026-12-24T19:29:16.689Z"
+  },
+  "fda3f72ab47d4dbf9b43907c18466e27": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230105/23005391/",
+    "storeName": "すゞ家 赤門店",
+    "kind": "tabelog",
+    "area": "名古屋市中区",
+    "checkedAt": "2026-12-26T23:53:43.662Z"
+  },
+  "802e0bf2328e96809d9098673bd5d5ca": {
+    "ok": false,
+    "reason": "fetch-error",
+    "error": "HTTP 403",
+    "url": "https://tabelog.com/aichi/A2301/A230103/23042471/",
+    "storeName": "栄吉飯店 えいきちはんてん",
+    "kind": "tabelog",
+    "area": "栄(ミナミ)/矢場町/大須/上前津",
+    "checkedAt": "2026-12-26T23:53:49.271Z"
   }
 }
