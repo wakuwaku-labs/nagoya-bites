@@ -815,14 +815,14 @@
    "next_due": "2026-12-28"
   },
   "journal/2026-11-19-nagoya-izakaya-bonenkai-year-end-surcharge.html": {
-   "last_checked": "2026-12-12",
-   "last_checked_at": "2026-12-12T11:01:51.041Z",
+   "last_checked": "2026-12-26",
+   "last_checked_at": "2026-12-26T01:03:45.082Z",
    "outcome": "findings",
    "reason": "ledger_due",
    "basis": "ledger",
    "facts": 61,
-   "verified": 47,
-   "unverifiable": 13,
+   "verified": 45,
+   "unverifiable": 15,
    "mismatch": 1,
    "sources": {
     "ok": 10,
@@ -837,7 +837,7 @@
      "reported_at": "2026-11-28"
     }
    ],
-   "next_due": "2026-12-26"
+   "next_due": "2027-01-09"
   },
   "journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html": {
    "last_checked": "2026-12-13",
@@ -1591,25 +1591,75 @@
    },
    "findings": [],
    "next_due": "2027-01-24"
+  },
+  "journal/2026-12-14-sakae-motsunabe-izakaya-5.html": {
+   "last_checked": "2026-12-26",
+   "last_checked_at": "2026-12-26T01:03:45.082Z",
+   "outcome": "findings",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 43,
+   "verified": 40,
+   "unverifiable": 3,
+   "mismatch": 0,
+   "sources": {
+    "ok": 10,
+    "total": 10
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-12-25）を過ぎた記述: 12月25日までは、久屋大通公園で「名古屋クリスマスマーケット」も開かれています（ ベストカレンダー ）。",
+     "claim": "12月25日までは、久屋大通公園で「名古屋クリスマスマーケット」も開かれています（ ベストカレンダー ）。",
+     "reported_at": "2026-12-26"
+    }
+   ],
+   "next_due": "2027-01-09"
+  },
+  "journal/2026-12-15-meieki-kishimen-tamon-dainagoya.html": {
+   "last_checked": "2026-12-26",
+   "last_checked_at": "2026-12-26T01:03:45.082Z",
+   "outcome": "findings",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 16,
+   "verified": 16,
+   "unverifiable": 0,
+   "mismatch": 0,
+   "sources": {
+    "ok": 9,
+    "total": 9
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-12-20）を過ぎた記述: 直近では、JR名古屋駅の1番線ホームに、北九州のうどん店が 12月20日まで 期間限定で出ていると話題です（ トラベル ",
+     "claim": "直近では、JR名古屋駅の1番線ホームに、北九州のうどん店が 12月20日まで 期間限定で出ていると話題です（ トラベル Watch ）。",
+     "reported_at": "2026-12-26"
+    }
+   ],
+   "next_due": "2027-01-09"
   }
  },
  "summary": {
   "overdue": 164,
-  "overdue_ledger": 1,
-  "oldest_overdue_ledger_days": 4,
-  "overdue_legacy": 163,
-  "oldest_overdue_legacy_days": 232,
+  "overdue_ledger": 0,
+  "oldest_overdue_ledger_days": 0,
+  "overdue_legacy": 164,
+  "oldest_overdue_legacy_days": 233,
   "due_total": 167,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-25",
-  "at": "2026-12-25T01:16:11.346Z",
+  "date": "2026-12-26",
+  "at": "2026-12-26T01:03:45.082Z",
   "mode": "record",
   "due": 167,
   "processed": 3,
-  "alerts": 0,
+  "alerts": 2,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
