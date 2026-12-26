@@ -10772,3 +10772,4 @@ Notion課題トラッカーから移行したLinearが、課題の進捗・担�
 - **files**: `scripts/promote_trending_candidate.js`, `data/trending_stores.json`
 | 2026-12-24 | DataKeeper(routine) | ISSUE-198 実装・デプロイ — promote_trending_candidate.js に reject / hold --until を追加、--check は除外・保留中を検証対象から外す。六厘舎を除外・資さんうどんを2027-01-21まで保留。npm test の失敗16件は変更前から同数（無関係） | ✅ 本コミット |
 | 2026-12-25 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — `status: ready` 15件はすべて owner=片桐（P0のSEO-162・ISSUE-197、オーナー判断/本人操作/API鍵/外部ログイン要）で自動対象外。in_progress の SEO-129/SEO-067 も片桐側の承認・操作待ち、SEO-068 は日次ジャーナルが消費する多サイクル施策で単発実装なし。実装0件で正常終了。 | ⏸ 実装なし |
+| 2026-12-26 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — `status: ready` / in_progress の全件が owner=片桐（オーナー判断・本人操作・API鍵・外部ログイン要）で自動対象外。新規の安全候補なし。実装0件で正常終了。Notion同期は変更なしのためスキップ。 | ⏸ 実装なし |
