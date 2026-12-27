@@ -1,4 +1,4 @@
-status: in_progress
+status: done
 
 # note 自動投稿の Chrome を分ける（Ondine #4161）
 
@@ -10,10 +10,12 @@ note の自動投稿が、本人の普段の Chrome を使わないようにす�
 
 ## できていること
 - 原因: 12/11 に共有の置き場所から Chrome for Testing が消え、12/12〜12/27 は普段の Chrome に戻っていた
-- 専用の置き場所・投稿前の入れ直し・見張り役の知らせを実装（docs/decisions/0086 の追記）
+- 専用の置き場所・投稿前の入れ直し・見張り役の知らせ（docs/decisions/0086 の追記）。PR #954
+- 窓ありで開いて、NAGOYA BITES のログインと com.google.chrome.for.testing（別アプリ扱い）を実測
+- main で落ちていた誘導ページへのリンク2ページも直した
 
 ## 次にやること
-- ログインの確認 → 全試験 → main へ合流 → 12/28 朝の投稿を data/note_post_health.json の browser=test で確かめる
+- 12/28 朝の投稿の後、data/note_post_health.json の browser が test か確かめる（chrome なら見張り役が Issue を出す）
 
 ## 試したが駄目だったこと
 - 投稿の直前に自動で入れ直す作り: 回線が遅いと持ち時間を使い切る
