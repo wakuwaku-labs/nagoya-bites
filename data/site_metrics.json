@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T19:14:13.518Z",
+  "generatedAt": "2026-12-27T21:55:02.420Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3454,
-    "pageViews": 5001,
-    "sessions": 3918,
-    "avgSessionDuration": 142,
+    "activeUsers": 3457,
+    "pageViews": 5004,
+    "sessions": 3922,
+    "avgSessionDuration": 141.9,
     "bounceRate": 0.276,
     "pagesPerSession": 1.28
   },
@@ -339,7 +339,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3441,
+      "organic": 3444,
       "direct": 277,
       "social": 22,
       "ai_assistant": 134,
@@ -361,7 +361,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1612
+      "sessions": 1614
     },
     {
       "source": "bing",
@@ -371,7 +371,7 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 834
+      "sessions": 835
     },
     {
       "source": "(direct)",
@@ -497,13 +497,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 448,
-      "sessions": 434
+      "pageViews": 449,
+      "sessions": 435
     },
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 289,
-      "sessions": 271
+      "pageViews": 290,
+      "sessions": 272
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
@@ -600,7 +600,7 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 10.1,
+    "ctaClickRate_organic": 10,
     "ctaClickRate_direct": 20.6,
     "ctaClickRate_social": 18.2,
     "byPage": [
@@ -1455,7 +1455,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3454,
+    "value": 3457,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
