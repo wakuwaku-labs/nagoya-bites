@@ -764,21 +764,43 @@
    "next_due": "2027-01-08"
   },
   "journal/2026-08-21-meieki-1bansen-rokurinsha.html": {
-   "last_checked": "2026-11-27",
-   "last_checked_at": "2026-11-27T03:37:04.494Z",
-   "outcome": "ok",
+   "last_checked": "2026-12-27",
+   "last_checked_at": "2026-12-27T00:35:17.560Z",
+   "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
-   "facts": 39,
-   "verified": 36,
-   "unverifiable": 3,
+   "facts": 40,
+   "verified": 38,
+   "unverifiable": 2,
    "mismatch": 0,
    "sources": {
     "ok": 5,
     "total": 6
    },
-   "findings": [],
-   "next_due": "2026-12-27"
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-29）を過ぎた記述: 2026年9月1日から11月29日までの90日間、JR名古屋駅の1番線に東京のつけめん専門店「六厘舎」が期間限定で入る。",
+     "claim": "2026年9月1日から11月29日までの90日間、JR名古屋駅の1番線に東京のつけめん専門店「六厘舎」が期間限定で入る。",
+     "reported_at": "2026-12-27"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-29）を過ぎた記述: 運営するのは駅の商業施設を手がける名古屋ステーション開発で、出店期間は9月1日（火）から11月29日（日）までの90日間",
+     "claim": "運営するのは駅の商業施設を手がける名古屋ステーション開発で、出店期間は9月1日（火）から11月29日（日）までの90日間だ。",
+     "reported_at": "2026-12-27"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-11-29）を過ぎた記述: 2026年9月1日〜11月29日の90日間だけの期間限定店。",
+     "claim": "2026年9月1日〜11月29日の90日間だけの期間限定店。",
+     "reported_at": "2026-12-27"
+    }
+   ],
+   "next_due": "2027-01-10"
   },
   "journal/2026-08-23-meieki-kokokara-yakiniku.html": {
    "last_checked": "2026-11-28",
@@ -840,14 +862,14 @@
    "next_due": "2027-01-09"
   },
   "journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html": {
-   "last_checked": "2026-12-13",
-   "last_checked_at": "2026-12-13T09:05:27.814Z",
+   "last_checked": "2026-12-27",
+   "last_checked_at": "2026-12-27T00:35:17.560Z",
    "outcome": "findings",
    "reason": "due",
    "basis": "machine",
-   "facts": 29,
-   "verified": 26,
-   "unverifiable": 3,
+   "facts": 27,
+   "verified": 23,
+   "unverifiable": 4,
    "mismatch": 0,
    "sources": {
     "ok": 2,
@@ -857,12 +879,12 @@
     {
      "type": "period_ended",
      "severity": "core",
-     "detail": "期間の終わり（2026-11-24）を過ぎた記述: Instagramでは11月24日まで、2,000円の食事券が10名に当たる企画も行っている。",
-     "claim": "Instagramでは11月24日まで、2,000円の食事券が10名に当たる企画も行っている。",
-     "reported_at": "2026-11-29"
+     "detail": "期間の終わり（2026-11-24）を過ぎた記述: また、11月24日までの間、2,000円の食事券が10名に当たる企画も行っていた（終了済み）。",
+     "claim": "また、11月24日までの間、2,000円の食事券が10名に当たる企画も行っていた（終了済み）。",
+     "reported_at": "2026-12-27"
     }
    ],
-   "next_due": "2026-12-27"
+   "next_due": "2027-01-10"
   },
   "journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html": {
    "last_checked": "2026-12-13",
@@ -890,14 +912,14 @@
    "next_due": "2026-12-27"
   },
   "journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html": {
-   "last_checked": "2026-12-13",
-   "last_checked_at": "2026-12-13T09:05:27.814Z",
+   "last_checked": "2026-12-27",
+   "last_checked_at": "2026-12-27T00:35:17.560Z",
    "outcome": "findings",
    "reason": "due",
    "basis": "machine",
-   "facts": 26,
-   "verified": 24,
-   "unverifiable": 2,
+   "facts": 25,
+   "verified": 21,
+   "unverifiable": 4,
    "mismatch": 0,
    "sources": {
     "ok": 4,
@@ -912,7 +934,7 @@
      "reported_at": "2026-11-29"
     }
    ],
-   "next_due": "2026-12-27"
+   "next_due": "2027-01-10"
   },
   "journal/2026-10-18-kurokawa-sakutako-nagoya-shoyu-takoyaki.html": {
    "last_checked": "2026-11-30",
@@ -1644,20 +1666,20 @@
   }
  },
  "summary": {
-  "overdue": 164,
+  "overdue": 165,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 164,
-  "oldest_overdue_legacy_days": 233,
-  "due_total": 167,
+  "overdue_legacy": 165,
+  "oldest_overdue_legacy_days": 234,
+  "due_total": 168,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-26",
-  "at": "2026-12-26T01:03:45.082Z",
+  "date": "2026-12-27",
+  "at": "2026-12-27T00:35:17.560Z",
   "mode": "record",
-  "due": 167,
+  "due": 168,
   "processed": 3,
   "alerts": 2,
   "applied": 0
