@@ -6,6 +6,7 @@
  *
  * 取り方（段階D1・Ondine #1601）: 台帳 data/x_post_log.json の tweet_id（先頭の投稿だけ。スレッドの続きは数えない）のうち、
  * 投稿後 1 日・3 日・7 日の節目に達してまだ取っていない物（30 日以内）だけを GET /2/tweets?ids= で 1 回にまとめて取る。
+ * 取得の失敗（残高切れなど）で3日目を取り逃した投稿は、30 日以内なら後の回が1件ずつ取り直す（missedPosts・Ondine #4177）。
  * 取らなかった投稿は直近の値を carried:true つきで写す（Ondine の一覧が欠けないように）。項目は public_metrics のまま。
  *
  * 使い方: node scripts/fetch_x_metrics.js [--dry-run] [--force]
@@ -29,6 +30,11 @@ const TWEETS_READ_USD = 0.005; // 投稿の読み取り 1 件。ids の取得が
 const MILESTONE_DAYS = [1, 3, 7];  // 投稿後この日数に達したら 1 回取る（ids 方式の既定）。timeline 方式の既定は [1, 3]（下の milestonesFor）
 const GRACE_DAYS = 1.5;            // 節目から何日以内なら取りに行くか（過ぎた分の遡りはしない＝初回に古い投稿を一括で取らない）
 const WINDOW_DAYS = 30;            // これを過ぎた投稿は取りに行かない
+const CATCHUP_MILESTONE = 3;       // 取り逃しを埋める節目（日数）。1 日目は 3 日目が取れていれば要らない
+const CATCHUP_MAX = 3;             // 1 回の実行で取り直す件数の上限
+const CATCHUP_AS_MILESTONE_DAYS = 7; // 投稿からこの日数までに取り直せた値だけを「3日目の値」と名乗らせる。それより後は milestone_days を付けない
+const CATCHUP_RESULTS = 5;         // 取り直し 1 件の max_results（X の下限）。投稿時刻の前後だけに絞るので実際に返るのは普通 1 件
+const CATCHUP_SPAN_MS = 5 * 60000; // 投稿時刻の前後この幅だけを読む
 const IDS_MAX = 100;               // GET /2/tweets?ids= の 1 回の上限
 const MAX_RESULTS = 10;            // 旧方式（タイムライン直近 10 件）の件数。互換のため export だけ残す
 const DAY_MS = 86400000;
@@ -143,6 +149,18 @@ function duePosts(heads, snapshots, milestones = MILESTONE_DAYS) {
   return due.sort((a, b) => a.ageDays - b.ageDays);
 }
 
+/**
+ * 3日目の値を取り逃した投稿（節目の猶予 GRACE_DAYS を過ぎ、投稿から3日以降の値が1つも無い物）。新しい順に CATCHUP_MAX 件まで。
+ * 12/5 の投稿は、3日目が残高切れ（402）の日と重なり、猶予を過ぎて二度と取られなかった。
+ */
+function missedPosts(heads, snapshots) {
+  return heads
+    .filter((h) => h.ageDays >= CATCHUP_MILESTONE + GRACE_DAYS)
+    .filter((h) => !fetchedRows(snapshots, h.id).some((r) => (r.at - h.postedMs) / DAY_MS >= CATCHUP_MILESTONE))
+    .sort((a, b) => a.ageDays - b.ageDays)
+    .slice(0, CATCHUP_MAX);
+}
+
 /** 台帳の先頭の投稿と、そのスレッドの続きの tweet_id（タイムラインの件数を決めるのに使う）。 */
 function ledgerTweetCount(root, sinceMs) {
   const log = X.readLog(root);
@@ -202,8 +220,11 @@ function plan({ root, snapshots, now, mode, env = {} }) {
       n = Math.max(5, Math.min(100, ledgerTweetCount(root, oldest - 60000) + 3));
     }
   }
-  return { heads, due, n, milestones };
+  const dueIds = new Set(due.map((d) => d.id));
+  const missed = missedPosts(heads, snapshots).filter((h) => !dueIds.has(h.id));
+  return { heads, due, n, milestones, missed };
 }
+const xTime = (ms) => new Date(ms).toISOString().replace(/\.\d{3}Z$/, 'Z'); // X の start_time / end_time は秒まで
 const estimateFor = (mode, n) => round3(USER_READ_USD + perItemUsd(mode) * n);
 
 // ── 一回限りの試し（段階C2）: 非公開の数字（non_public_metrics など）が自分のアプリで取れるか ─────────────
@@ -280,7 +301,11 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
   data.budget = normalizeBudget(data.budget, month);
   const mode = fetchMode(env);
   const pl = plan({ root, snapshots: data.snapshots, now, mode, env });
-  const est = estimateFor(mode, pl.n);
+  // 取り直しの分で上限を超えるなら、取り直しだけをやめる（毎日の取得は止めない）
+  const baseEst = estimateFor(mode, pl.n);
+  const catchupUsd = OWNED_READ_USD * CATCHUP_RESULTS;
+  while (pl.missed.length && round3(data.budget.spent_usd + baseEst + catchupUsd * pl.missed.length) > CAP_USD + 1e-9) pl.missed.pop();
+  const est = round3(baseEst + catchupUsd * pl.missed.length);
   const finish = (result, reason, persist = true) => {
     data.last_run = { at: iso, result, reason: reason || null };
     if (persist) X.writeJson(REL, data, root);
@@ -288,7 +313,7 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
   };
 
   if (dryRun) {
-    log(`[dry-run] 方法 ${mode}／今日取る投稿 ${pl.due.length}件（台帳の先頭 ${pl.heads.length}件のうち節目 ${pl.milestones.join('・')}日に達して未取得）／取得件数 ${pl.n}／見積 $${est.toFixed(3)}（User Read $${USER_READ_USD} + ${pl.n}件 × $${perItemUsd(mode)}。${mode === 'timeline' ? `参考: 高い方の単価 $${TWEETS_READ_USD} なら $${estimateFor('ids', pl.n).toFixed(3)}` : ''}）／今月 ${month} の使用額 $${data.budget.spent_usd.toFixed(3)} / 上限 $${CAP_USD.toFixed(2)}（${data.budget.cap_jpy}円）。単価の出典 ${PRICING_SOURCE}（${PRICING_CHECKED} 確認）。通信はしていません`);
+    log(`[dry-run] 方法 ${mode}／今日取る投稿 ${pl.due.length}件（台帳の先頭 ${pl.heads.length}件のうち節目 ${pl.milestones.join('・')}日に達して未取得）／3日目の取り直し ${pl.missed.length}件／取得件数 ${pl.n}／見積 $${est.toFixed(3)}（User Read $${USER_READ_USD} + ${pl.n}件 × $${perItemUsd(mode)}。${mode === 'timeline' ? `参考: 高い方の単価 $${TWEETS_READ_USD} なら $${estimateFor('ids', pl.n).toFixed(3)}` : ''}）／今月 ${month} の使用額 $${data.budget.spent_usd.toFixed(3)} / 上限 $${CAP_USD.toFixed(2)}（${data.budget.cap_jpy}円）。単価の出典 ${PRICING_SOURCE}（${PRICING_CHECKED} 確認）。通信はしていません`);
     return finish('skipped', 'dry-run', false);
   }
 
@@ -354,10 +379,39 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
     }
   }
 
+  // 3日目を取り逃した投稿の取り直し。投稿時刻の前後だけをタイムラインから読む。失敗しても今日の記録は続ける（次の回がまた試す）
+  let catchup = null;
+  if (pl.missed.length && postsFetch.status !== 'unavailable') {
+    catchup = { due: pl.missed.length, fetched: 0 };
+    for (const h of pl.missed) {
+      let tw;
+      try {
+        tw = await xGet(`/users/${u.id}/tweets`, {
+          max_results: String(CATCHUP_RESULTS),
+          start_time: xTime(h.postedMs - CATCHUP_SPAN_MS), end_time: xTime(h.postedMs + CATCHUP_SPAN_MS),
+          'tweet.fields': TWEET_FIELDS, ...MEDIA_QUERY,
+        }, cred, fetchImpl);
+      } catch (e) {
+        catchup.reason = `通信に失敗: ${e && e.name ? e.name : 'error'}`;
+        break;
+      }
+      if (tw.status !== 200 || !tw.body || typeof tw.body !== 'object') { catchup.reason = errReason(tw.status, tw.body); break; }
+      const items = Array.isArray(tw.body.data) ? tw.body.data : [];
+      data.budget.spent_usd = round3(data.budget.spent_usd + OWNED_READ_USD * items.length);
+      const t = items.find((x) => String(x.id) === h.id);
+      if (!t) continue; // 消された投稿など
+      for (const [k, v] of videoViews(tw.body)) videoMap.set(k, v);
+      fetched.push({ t, d: { id: h.id, milestone: h.ageDays <= CATCHUP_AS_MILESTONE_DAYS ? CATCHUP_MILESTONE : null, ageDays: h.ageDays, late: true } });
+      catchup.fetched += 1;
+    }
+  }
+
   const fetchedIds = new Set(fetched.map((f) => String(f.t.id)));
   const posts = fetched.map(({ t, d }) => {
     const row = buildPost(t, u.username);
     row.milestone_days = d.milestone;
+    row.measured_age_days = Math.round(d.ageDays * 10) / 10; // 投稿から何日後に測った値か
+    if (d.late) row.late = true;
     row.video_views = videoMap.has(String(t.id)) ? videoMap.get(String(t.id)) : null;
     return row;
   });
@@ -377,6 +431,7 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
     tweet_count: numOrNull(pm.tweet_count),
     posts,
     posts_fetch: postsFetch,
+    ...(catchup ? { catchup } : {}),
   };
   // 日ごとに 1 件を保つ（読む側が前提にしている）: 同じ UTC 日の前のスナップショットは置き換える。
   // 置き換える前の「実際に取った」投稿（節目の取得済みの印）は、新しい方に無ければ引き継ぐ（取り直して課金しないため）
@@ -405,4 +460,4 @@ if (require.main === module) {
     .catch((e) => { console.error('予期しない失敗:', e && e.message ? e.message : 'error'); process.exit(1); });
 }
 
-module.exports = { MIN_GAP_H, run, probeNonpublic, xGet, credentials, errReason, estimate, estimateFor, duePosts, milestonesFor, ledgerHeads, plan, fetchMode, load, TWEETS_READ_USD, MILESTONE_DAYS, USER_READ_USD, OWNED_READ_USD, CAP_USD, MAX_RESULTS, MAX_SNAPSHOTS };
+module.exports = { MIN_GAP_H, run, probeNonpublic, xGet, credentials, errReason, estimate, estimateFor, duePosts, missedPosts, milestonesFor, ledgerHeads, plan, fetchMode, load, TWEETS_READ_USD, MILESTONE_DAYS, USER_READ_USD, OWNED_READ_USD, CAP_USD, MAX_RESULTS, MAX_SNAPSHOTS };

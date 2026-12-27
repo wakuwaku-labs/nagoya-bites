@@ -1,6 +1,6 @@
 name: NAGOYA BITES — X の数字の取得の見張り
 
-# 最後の成功が 36 時間より古い、または error / budget のまま 1 日続いたら Issue を立てる（重複させない）。
+# 最後の成功が 36 時間より古い、または error / budget のまま 1 日続いた、または投稿できたのに3日目の数字が無い日が直近 14 日に 2 日以上なら Issue を立てる（重複させない）。
 # 直ったら自動で閉じる。判定は scripts/check_x_metrics_health.js。
 # 通知テスト: workflow_dispatch の test=true で「[通知テスト] X の数字の見張り」Issue を1件立てる（test_close=true で閉じる）。
 
@@ -81,7 +81,7 @@ jobs:
               } else { core.info('問題なし'); }
               return;
             }
-            const title = '🔴 X の数字の取得が止まっています';
+            const title = r.issue_title;
             if (existing) {
               await github.rest.issues.update({ owner, repo, issue_number: existing.number, title, body: r.issue_body });
               core.info(`Issue #${existing.number} の本文を更新しました`);
