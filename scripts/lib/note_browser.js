@@ -12,18 +12,35 @@ const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Conte
 // macOS が「もう起動中」と見なし、本人がアイコンを押しても窓が出なくなる（Ondine #3018）。
 const TEST_PROFILE_DIR = process.env.NOTE_TEST_PROFILE_DIR || path.join(os.homedir(), '.config/nagoya-bites/note-profile-cft');
 
-/** いちばん新しい Chrome for Testing の実行ファイル。無ければ null */
-function findTestChrome(root = path.join(os.homedir(), 'Library/Caches/ms-playwright')) {
-  let dirs = [];
-  try { dirs = fs.readdirSync(root); } catch { return null; }
-  const revs = dirs.map((d) => /^chromium-(\d+)$/.exec(d)).filter(Boolean).sort((a, b) => Number(b[1]) - Number(a[1]));
-  for (const [dir] of revs) {
-    for (const arch of ['chrome-mac-arm64', 'chrome-mac-x64']) {
-      const bin = path.join(root, dir, arch, 'Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing');
-      if (fs.existsSync(bin)) return bin;
+// このサイト専用の置き場所を先に探す。共有の ms-playwright は、ほかの道具が Playwright を入れるときに「使われていない」と見なして
+// 消すことがある（2026-12-11 09:46 に消え、12/27 まで気づかれずに普段の Chrome で投稿していた・Ondine #4161）
+const OWN_BROWSERS_DIR = path.join(os.homedir(), '.config/nagoya-bites/ms-playwright');
+const SHARED_BROWSERS_DIR = path.join(os.homedir(), 'Library/Caches/ms-playwright');
+const PLAYWRIGHT = 'playwright@1.63.0'; // 入れるブラウザの版を固定する（Chrome for Testing 153。この版で note の投稿が通っている）
+
+/** いちばん新しい Chrome for Testing の実行ファイル（専用の置き場所を優先）。無ければ null */
+function findTestChrome(roots = [OWN_BROWSERS_DIR, SHARED_BROWSERS_DIR]) {
+  for (const root of [roots].flat()) {
+    let dirs = [];
+    try { dirs = fs.readdirSync(root); } catch { continue; }
+    const revs = dirs.map((d) => /^chromium-(\d+)$/.exec(d)).filter(Boolean).sort((a, b) => Number(b[1]) - Number(a[1]));
+    for (const [dir] of revs) {
+      if (!fs.existsSync(path.join(root, dir, 'INSTALLATION_COMPLETE'))) continue; // 入れている途中・途中で止まった物は使わない
+      for (const arch of ['chrome-mac-arm64', 'chrome-mac-x64']) {
+        const bin = path.join(root, dir, arch, 'Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing');
+        if (fs.existsSync(bin)) return bin;
+      }
     }
   }
   return null;
+}
+
+/** Chrome for Testing を専用の置き場所へ入れる（無料・約160MB）。朝の投稿の前に run_journal_local.sh が note_login.js --install-browser で呼ぶ */
+function installTestChrome() {
+  require('child_process').execFileSync('npx', ['-y', PLAYWRIGHT, 'install', '--no-shell', 'chromium'], {
+    cwd: os.tmpdir(), stdio: ['ignore', 'ignore', 'inherit'],
+    env: { ...process.env, PATH: `${path.dirname(process.execPath)}:${process.env.PATH || ''}`, PLAYWRIGHT_BROWSERS_PATH: OWN_BROWSERS_DIR },
+  });
 }
 
 /** どちらで開くか。'chrome' = 普段の Chrome の実行ファイルと元の専用プロファイル / 'test' = Chrome for Testing と専用の置き場所 */
@@ -31,6 +48,13 @@ function pickEngine(env = process.env, testChrome = findTestChrome()) {
   return env.NOTE_BROWSER === 'chrome' || env.CHROME_PATH || env.NOTE_PROFILE_DIR || !testChrome ? 'chrome' : 'test';
 }
 const testBrowsers = new WeakSet();
+
+/** 開く直前に決める。Chrome for Testing が無くて元のブラウザに戻るときは、黙らずに書く（投稿は止めない） */
+function chooseEngine(env = process.env, testChrome = findTestChrome(), warn = console.error) {
+  const engine = pickEngine(env, testChrome);
+  if (engine === 'chrome' && !testChrome) warn('note: ⚠️ Chrome for Testing が無いため、普段の Chrome で開きます。入れ直し: node scripts/note_login.js --install-browser（docs/decisions/0086）');
+  return engine;
+}
 
 /**
  * note のログイン Cookie は「ブラウザを閉じると消える種類」のものがあり、プロファイルだけでは次回に残らなかった
@@ -57,7 +81,7 @@ async function restoreCookies(page) {
   return list.length;
 }
 
-async function launch({ headless, engine = pickEngine() }) {
+async function launch({ headless, engine = chooseEngine() }) {
   const puppeteer = require('puppeteer');
   if (engine === 'test') {
     // 偽のキーチェーン（puppeteer の既定）のまま使う。実物だと許可の窓が出て、朝の自動実行が止まりうる
@@ -191,4 +215,7 @@ async function ensureAccount(page, want) {
   throw new Error(`投稿先のアカウントが違います（今: ${who ? who.nickname : '未ログイン'} / 必要: ${want}）。Google での入り直しも通りませんでした（${r.ok ? '別のアカウントに入った' : r.at}）。node scripts/note_login.js --google を試し、だめなら node scripts/note_login.js --own で本人が ${want} にログイン`);
 }
 
-module.exports = { CHROME, TEST_PROFILE_DIR, findTestChrome, pickEngine, takeNoteLogin, saveCookies, restoreCookies, PROFILE_DIR, COOKIES, launch, clickByText, isLoggedIn, currentUser, loginWithGoogle, ensureAccount };
+/** 開いたブラウザの種類（投稿の記録に残し、見張り役が普段の Chrome に戻ったことに気づけるようにする） */
+const browserKind = (browser) => (testBrowsers.has(browser) ? 'test' : 'chrome');
+
+module.exports = { CHROME, TEST_PROFILE_DIR, OWN_BROWSERS_DIR, findTestChrome, installTestChrome, pickEngine, chooseEngine, browserKind, takeNoteLogin, saveCookies, restoreCookies, PROFILE_DIR, COOKIES, launch, clickByText, isLoggedIn, currentUser, loginWithGoogle, ensureAccount };

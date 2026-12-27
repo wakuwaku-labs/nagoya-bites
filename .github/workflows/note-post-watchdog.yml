@@ -58,7 +58,7 @@ jobs:
             if (r.ok) {
               if (existing) {
                 await github.rest.issues.createComment({ owner, repo, issue_number: existing.number,
-                  body: `✅ note に記事が出たのを確認しました（JST ${r.today}・${r.status}）。自動でクローズします。` });
+                  body: `✅ 問題が消えたのを確認しました（JST ${r.today}・${r.status}）。自動でクローズします。` });
                 await github.rest.issues.update({ owner, repo, issue_number: existing.number, state: 'closed' });
               } else {
                 core.info(`問題なし（${r.status}）`);
@@ -66,7 +66,9 @@ jobs:
               return;
             }
             const kinds = [...new Set(r.problems.map(p => p.error_class || p.kind))].join('・');
-            const title = `🔴 note 自動投稿が止まっています（${kinds}・最新 ${r.problems[0].date}）`;
+            // 記事は出ているが普段の Chrome で投稿した日（docs/decisions/0086）は「止まっています」と書かない
+            const what = r.problems.every(p => p.kind === 'wrong_browser') ? 'が普段の Chrome で動いています' : 'が止まっています';
+            const title = `🔴 note 自動投稿${what}（${kinds}・最新 ${r.problems[0].date}）`;
             if (existing) {
               await github.rest.issues.update({ owner, repo, issue_number: existing.number, title, body: r.issue_body });
               core.info(`Issue #${existing.number} の本文を更新しました`);

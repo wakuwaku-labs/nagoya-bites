@@ -14,6 +14,7 @@
  *   - human_action … 未ログイン・別アカウントなど、人が直すしかない失敗が最後の結果に残っている（猶予を待たない）
  *   - blocked      … 下書きの検査に落ちて送っていない
  *   - missing_post … 記事の公開（published_at）から graceHours を過ぎても note の RSS に出ていない
+ *   - wrong_browser … 記事は出たが、普段の Chrome で投稿した（本人の Chrome が開かなくなる原因。docs/decisions/0086）
  * 鳴らさないとき: mode が live でない / ジャーナルが休みの日（それは journal-watchdog.yml の役目）
  * RSS が読めなかった日は、Mac の記録が「公開済み」なら出ているとみなす（取得の一時的な失敗で鳴らさない）。
  *
@@ -95,6 +96,11 @@ function check({ root = ROOT, now = new Date(), rss = null } = {}) {
       }
     }
   }
+  // 12/12〜12/27 は知らせが無く、普段の Chrome に戻ったまま気づけなかった（Ondine #4161）
+  if (health && health.result === 'live' && health.browser === 'chrome') {
+    problems.push({ kind: 'wrong_browser', date: health.date, slug: health.slug, title: null, error_class: null,
+      reason: '最後の投稿で、分けたブラウザ（Chrome for Testing）ではなく普段の Chrome を使った' });
+  }
   return { ok: problems.length === 0, status: problems.length ? 'problem' : 'ok', mode: policy.mode, today,
     rss: items ? `${items.length} 件` : '読めなかった', last_run: health, problems };
 }
@@ -103,6 +109,7 @@ const FIX = {
   human_action: '投稿用の Chrome の窓が note に NAGOYA BITES で入れませんでした（投稿の前の自動の入り直しも通らなかった）。Mac のターミナルで `node scripts/note_login.js --google` を実行し、だめなら `node scripts/note_login.js --own`（開いた窓で本人が NAGOYA BITES にログイン）のあと `node scripts/post_note.js --date <日付>` で出し直してください（判断の記録 0057）。',
   blocked: '下書きの検査（使わない言い方・記事に無い数字・UTM）に落ちたため送っていません。理由の項目を見て scripts/lib/note_draft.js か記事を直し、`node scripts/post_note.js --date <日付>` で出し直してください。',
   missing_post: 'Mac の ~/nagoya-bites/.local-logs/journal-<日付>.log の「note へ送信」の行と、失敗時の画面の写真 ~/.config/nagoya-bites/note-fail/<日付>.png を見てください。Mac がスリープしていた・窓が開けなかった等の一時的な失敗なら `node scripts/post_note.js --date <日付>` で出し直せます（同じ記事は二重に出ません）。',
+  wrong_browser: '記事の出し直しは要りません。Mac の ~/nagoya-bites で `node scripts/note_login.js --install-browser` を実行して分けたブラウザを入れ直し、`node scripts/note_login.js --check` でログインを確かめてください（未ログインなら `--sync`）。入っているのに続くときは、.local-logs/journal-<日付>.log の「元のブラウザでやり直します」の手前にある失敗の理由を見てください（判断の記録 0086）。次の投稿が分けたブラウザで出ると、この Issue は自動で閉じます。',
 };
 
 function issueBody(r) {
@@ -116,7 +123,7 @@ function issueBody(r) {
     lines.push('');
   }
   if (r.last_run) lines.push(`Mac 側の最後の結果: \`${r.last_run.result}\`（${r.last_run.date}・${r.last_run.recorded_at}）`, '');
-  lines.push('---', 'この Issue は note に記事が出たのを確認すると自動でクローズされます（note-post-watchdog.yml）。止めたいときは data/note_post_policy.json の mode を dry-run か off にしてください。');
+  lines.push('---', 'この Issue は、問題が消えたのを確認すると自動でクローズされます（note-post-watchdog.yml）。止めたいときは data/note_post_policy.json の mode を dry-run か off にしてください。');
   return lines.join('\n');
 }
 

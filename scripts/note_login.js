@@ -8,6 +8,7 @@
  *   node scripts/note_login.js --check  # ログイン済みか・どのアカウントかを確かめるだけ（窓は出さない）
  *   node scripts/note_login.js --google # 専用プロファイルの Google ログインで NAGOYA BITES に入り直す（30秒ほど窓が出る）。
  *                                       # 普段の Chrome と別のログインになるので、本人が普段の Chrome で切り替えても切れない（ADR 0057）
+ *   node scripts/note_login.js --install-browser # 投稿に使う Chrome for Testing を専用の置き場所へ入れる（あれば何もしない・ADR 0086）
  *   node scripts/note_login.js --sync   # 元の専用プロファイルの note のログインを、投稿に使う Chrome for Testing へ渡す（ADR 0086）
  */
 const N = require('./lib/note_browser');
@@ -63,6 +64,14 @@ async function sync(want) {
   }
   const want = (() => { try { return require('./lib/note_draft').loadPolicy(require('path').join(__dirname, '..')).account.nickname; } catch { return null; } })() || 'NAGOYA BITES';
   if (process.argv.includes('--sync')) return sync(want);
+  // --install-browser: 投稿に使う Chrome for Testing を専用の置き場所へ入れる（あれば何もしない）
+  if (process.argv.includes('--install-browser')) {
+    if (!N.findTestChrome(N.OWN_BROWSERS_DIR)) N.installTestChrome();
+    const bin = N.findTestChrome(N.OWN_BROWSERS_DIR);
+    console.log(`note: 投稿に使うブラウザ: ${bin || '入れられませんでした'}`);
+    if (!bin) process.exitCode = 1;
+    return;
+  }
   if (process.argv.includes('--google')) {
     const b = await N.launch({ headless: false, engine: 'chrome' });
     let done = false;

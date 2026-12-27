@@ -36,9 +36,14 @@ const writeLog = (l) => fs.writeFileSync(LOG, JSON.stringify(l, null, 2) + '\n')
 // 最後の結果を GitHub の見張り役（note-post-watchdog.yml）へ運ぶ。run_journal_local.sh が push する。
 // 台帳（gitignore）と違い追跡するファイルなので、1件だけを上書きする（差分を小さく保つ）
 const HEALTH = path.join(ROOT, 'data/note_post_health.json');
+let browserUsed; // 'test' = Chrome for Testing / 'chrome' = 普段の Chrome（docs/decisions/0086）
 function recordHealth(run) {
   const doc = { _comment: '日次ジャーナルの note 投稿の最後の結果（scripts/post_note.js が書き、run_journal_local.sh が push する）。見張り役は .github/workflows/note-post-watchdog.yml' };
-  doc.last_run = { error_class: null, reason: null, url: null, ...run, recorded_at: new Date().toISOString() };
+  let prev = null;
+  try { prev = JSON.parse(fs.readFileSync(HEALTH, 'utf8')).last_run; } catch { /* 初回・壊れているときは引き継がない */ }
+  // 送信済みで何も開かなかった回は、同じ記事を実際に出したときのブラウザを引き継ぐ
+  const browser = browserUsed || (prev && prev.slug === run.slug && prev.browser) || null;
+  doc.last_run = { error_class: null, reason: null, url: null, ...run, browser, recorded_at: new Date().toISOString() };
   fs.writeFileSync(HEALTH, JSON.stringify(doc, null, 2) + '\n');
 }
 /** 失敗の分類。login = 人が直すしかない（未ログイン・別アカウント）。 */
@@ -485,6 +490,7 @@ if (require.main === module) (async () => {
     if (record) recordHealth({ date: out.date, slug: out.slug, result: 'failed', error_class: errorClass(e.message), reason: '窓を開けない: ' + e.message.slice(0, 280) });
     console.error('note: 窓を開けません: ' + e.message); process.exitCode = 1; return;
   }
+  browserUsed = B.browserKind(browser);
   const page = await browser.newPage();
   await page.setViewport({ width: 1200, height: 900 });
   const dialogs = watchDialogs(page);

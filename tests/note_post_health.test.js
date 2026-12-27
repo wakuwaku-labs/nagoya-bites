@@ -94,3 +94,11 @@ test('liveSince より前の記事・昨日より前の記事は見ない', () =
   const r = check({ root: fixture(), now: new Date('2026-10-26T04:00:00Z'), rss: rssWith() });
   assert.strictEqual(r.ok, true);
 });
+
+test('記事が出ていても、普段の Chrome で投稿した日は知らせる。分けたブラウザ・記録が無い日は知らせない（Ondine #4161）', () => {
+  const run = (browser) => check({ root: fixture({ health: { date: '2026-10-23', slug: SLUG, result: 'live', browser } }), now: NOW, rss: rssWith(TITLE) });
+  const r = run('chrome');
+  assert.deepStrictEqual(r.problems.map((p) => p.kind), ['wrong_browser']);
+  assert.match(issueBody(r), /--install-browser/);
+  for (const b of ['test', null, undefined]) assert.strictEqual(run(b).ok, true);
+});

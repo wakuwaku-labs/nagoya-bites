@@ -19,7 +19,24 @@ test('Chrome for Testing は番号のいちばん新しい物。無ければ nul
     const d = path.join(root, `chromium-${n}`, 'chrome-mac-arm64', 'Google Chrome for Testing.app/Contents/MacOS');
     fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'Google Chrome for Testing'), '');
   }
+  assert.strictEqual(N.findTestChrome(root), null, '入れ終わった印が無い物は使わない');
+  for (const n of ['999', '1243']) fs.writeFileSync(path.join(root, `chromium-${n}`, 'INSTALLATION_COMPLETE'), '');
   assert.match(N.findTestChrome(root), /chromium-1243/);
+  // 専用の置き場所を先に探し、無いときだけ共有の置き場所を使う
+  const empty = fs.mkdtempSync(path.join(os.tmpdir(), 'cft-own-'));
+  assert.match(N.findTestChrome([empty, root]), /chromium-1243/);
+  fs.mkdirSync(path.join(empty, 'chromium-1'), { recursive: true });
+  fs.cpSync(path.join(root, 'chromium-999'), path.join(empty, 'chromium-1'), { recursive: true });
+  assert.ok(N.findTestChrome([empty, root]).startsWith(empty));
+});
+
+test('Chrome for Testing が無くて元のブラウザに戻るときは、入れ直し方を書く。あるときは何も書かない', () => {
+  const run = (env, bin) => { const said = []; return [N.chooseEngine(env, bin, (m) => said.push(m)), said.join('')]; };
+  assert.deepStrictEqual(run({}, '/x'), ['test', '']);
+  assert.deepStrictEqual(run({ NOTE_BROWSER: 'chrome' }, '/x'), ['chrome', '']);
+  const [engine, said] = run({}, null);
+  assert.strictEqual(engine, 'chrome');
+  assert.match(said, /--install-browser/);
 });
 
 const fakePage = (cookies, sent = []) => ({ sent, createCDPSession: async () => ({ send: async (m, a) => { sent.push([m, a]); return { cookies }; } }) });
