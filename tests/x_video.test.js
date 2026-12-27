@@ -180,7 +180,9 @@ test('動画の行は、毎日の投稿の出し直し・日ごとの記録・�
   const failed = { slug: 'j', status: 'failed', error_class: 'payment', date: '2026-12-22', attempted_at: '2026-12-22T09:00:00Z' };
   const policy = { mode: 'live', retry: { enabled: true, errorClasses: ['payment'] } };
   assert.deepStrictEqual(R.eligibility({ policy, log: { posts: [video, failed] }, entry: { slug: 'j' }, date: '2026-12-22' }), { ok: true, reason: 'retry' });
-  assert.strictEqual(D.build({ log: { posts: [video] }, metrics: null }).summary.days, 0);
+  // 動画しか無い日は「毎日の投稿の記録が無い日」（no_post）になり、投稿できた日には数えない
+  const days = D.build({ log: { posts: [video] }, metrics: null, since: '2026-12-22', now: new Date('2026-12-23T03:00:00Z') });
+  assert.deepStrictEqual([days.summary.success_days, days.days.map((d) => d.outcome)], [0, ['no_post']]);
   const daily = ['20', '21'].map((d) => ({ slug: d, status: 'posted', date: `2026-12-${d}`, text_mode: 'title' }));
   assert.ok(H.draftUnused({ draft: { generate: true, useInPost: true, alertAfterDays: 2, since: '2026-12-01' } }, { posts: [...daily, video] }));
 });

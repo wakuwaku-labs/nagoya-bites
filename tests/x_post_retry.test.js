@@ -109,7 +109,7 @@ test('上限以外の失敗・停止中・今日すでに1本出ている・取�
 
 test('投稿できた日と出なかった日を分け、表示回数は出た日だけに付ける', () => {
   const out = D.build({
-    since: '2026-12-10',
+    since: '2026-12-10', now: new Date('2026-12-14T12:00:00Z'),
     log: { posts: [
       { date: '2026-12-10', status: 'posted', posted_at: '2026-12-10T09:00:00Z', tweet_id: '1', thread: { replies: [{ tweet_id: '2' }] } },
       { date: '2026-12-11', status: 'failed', error_class: 'payment' },

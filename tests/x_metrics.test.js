@@ -307,3 +307,95 @@ test('probe: 403 は取得不可として HTTP 状態を残し落ちない／上
   assert.strictEqual((await M.probeNonpublic({ root: tmpRoot(null, []), env: ENV, fetchImpl: f, now: NOW, log: quiet })).result, 'no_target');
   assert.strictEqual(f.calls.length, 0);
 });
+
+// ── 3日目の取り逃しの取り直しと、欠けの記録（Ondine #4177）────────────────────
+const D = require('../scripts/x_post_days');
+const snapAt = (at, posts = []) => ({ at, followers: 1, posts });
+const DAY1 = (id, v) => ({ id, created_at: '2026-10-20T02:30:00.000Z', text: 'x', impressions: v, milestone_days: 1 });
+
+test('取り直し: 3日目が取得の失敗と重なって猶予を過ぎた投稿を、投稿時刻の前後だけ読んで埋める', async () => {
+  const led = [lp('5', '2026-10-20T02:30:00.000Z')]; // NOW の約 5.8 日前。1日目の値だけある
+  const root = tmpRoot({ version: 1, snapshots: [snapAt('2026-10-21T03:00:00.000Z', [DAY1('5', 17)])] }, led);
+  const f = fakeFetch({ tweets: { data: [{ id: '5', created_at: '2026-10-20T02:30:00.000Z', text: 'x', public_metrics: pm(41) }] } });
+  const r = await M.run({ root, env: ENV, fetchImpl: f, now: NOW, log: quiet });
+  assert.strictEqual(r.result, 'ok');
+  assert.strictEqual(f.calls.length, 2);
+  const u = new URL(f.calls[1].url);
+  assert.deepStrictEqual([u.pathname, u.searchParams.get('start_time'), u.searchParams.get('end_time'), u.searchParams.get('max_results')],
+    ['/2/users/77/tweets', '2026-10-20T02:25:00Z', '2026-10-20T02:35:00Z', '5']);
+  const s = readOut(root).snapshots[1];
+  const p = s.posts[0];
+  assert.deepStrictEqual([p.impressions, p.milestone_days, p.late, p.measured_age_days, p.carried], [41, 3, true, 5.8, undefined]);
+  assert.deepStrictEqual(s.catchup, { due: 1, fetched: 1 });
+  assert.strictEqual(readOut(root).budget.spent_usd, 0.011);
+  // 埋まったら二度と取らない
+  const f2 = fakeFetch();
+  await M.run({ root, env: ENV, fetchImpl: f2, now: new Date('2026-10-26T21:40:00Z'), log: quiet });
+  assert.strictEqual(f2.calls.length, 1);
+});
+
+test('取り直し: 7日より後に測った値は3日目の値と名乗らない。30日超・3日目が取れている投稿は対象外。1回3件まで', () => {
+  const at = (d) => new Date(NOW.getTime() - d * 86400000).toISOString();
+  const root = tmpRoot(null, [lp('20', at(20)), lp('31', at(31)), lp('10', at(10)), lp('4', at(4)), lp('8', at(8)), lp('9', at(9)), lp('12', at(12))]);
+  const snaps = [snapAt(at(6.5), [{ id: '10', impressions: 9 }])]; // 10 は 3.5 日目に取れている
+  assert.deepStrictEqual(M.plan({ root, snapshots: snaps, now: NOW, mode: 'timeline' }).missed.map((h) => h.id), ['8', '9', '12']);
+});
+
+test('取り直し: 7日より後の値は milestone_days が null で残る', async () => {
+  const root = tmpRoot(null, [lp('6', '2026-10-10T02:30:00.000Z')]);
+  const f = fakeFetch({ tweets: { data: [{ id: '6', created_at: '2026-10-10T02:30:00.000Z', text: 'x', public_metrics: pm(41) }] } });
+  await M.run({ root, env: ENV, fetchImpl: f, now: NOW, log: quiet });
+  const p = readOut(root).snapshots[0].posts[0];
+  assert.deepStrictEqual([p.impressions, p.milestone_days, p.late, p.measured_age_days], [41, null, true, 15.8]);
+});
+
+test('取り直しの失敗・上限は、毎日の取得を止めない', async () => {
+  const led = [lp('5', '2026-10-20T02:30:00.000Z')];
+  const root = tmpRoot(null, led);
+  const r = await M.run({ root, env: ENV, fetchImpl: fakeFetch({ twStatus: 429, tweets: {} }), now: NOW, log: quiet });
+  assert.strictEqual(r.result, 'ok');
+  const s = readOut(root).snapshots[0];
+  assert.strictEqual(s.catchup.fetched, 0); assert.ok(s.catchup.reason.includes('429')); assert.strictEqual(s.followers, 12);
+  const root2 = tmpRoot({ version: 1, snapshots: [], budget: { month: '2026-10', spent_usd: 0.988 } }, led);
+  const f = fakeFetch();
+  assert.strictEqual((await M.run({ root: root2, env: ENV, fetchImpl: f, now: NOW, log: quiet })).result, 'ok');
+  assert.strictEqual(f.calls.length, 1); // フォロワーだけ。取り直しは見送る
+});
+
+test('日ごとの表: 行の無い日を埋め、失敗・投稿なし・欠け・途中を 0 と区別する', () => {
+  const out = D.build({
+    since: '2026-12-01', now: new Date('2026-12-12T12:00:00Z'),
+    log: { posts: [
+      lp('1', '2026-12-01T02:30:00Z'), lp('2', '2026-12-02T02:30:00Z'),
+      { date: '2026-12-04', status: 'failed', error_class: 'payment' },
+      { ...lp('5', '2026-12-06T10:00:00Z'), date: '2026-12-05' },
+      lp('6', '2026-12-11T02:30:00Z'), lp('7', '2026-12-12T02:30:00Z'),
+    ] },
+    metrics: { snapshots: [
+      snapAt('2026-12-03T03:00:00Z', [{ id: '1', impressions: 9 }, { id: '2', impressions: 17 }]),
+      snapAt('2026-12-04T12:00:00Z', [{ id: '1', impressions: 57 }, { id: '2', impressions: 17, carried: true }]),
+      snapAt('2026-12-10T12:00:00Z', [{ id: '5', impressions: 31 }]),
+    ] },
+  });
+  const by = Object.fromEntries(out.days.map((d) => [d.date, d]));
+  assert.strictEqual(out.days.length, 12);
+  assert.deepStrictEqual(out.days.map((d) => d.date), [...out.days.map((d) => d.date)].sort());
+  assert.deepStrictEqual([by['2026-12-01'].record, by['2026-12-01'].impressions, by['2026-12-01'].measured_age_days], ['measured', 57, 3.4]);
+  assert.deepStrictEqual([by['2026-12-02'].record, by['2026-12-02'].measured_age_days], ['missing', 1]);
+  assert.deepStrictEqual([by['2026-12-03'].outcome, by['2026-12-03'].impressions], ['no_post', null]);
+  assert.deepStrictEqual([by['2026-12-04'].record, by['2026-12-04'].impressions], ['post_failed', null]);
+  assert.deepStrictEqual([by['2026-12-05'].impressions, by['2026-12-05'].delivered_on, by['2026-12-05'].delivered_impressions], [null, '2026-12-06', 31]);
+  assert.strictEqual(by['2026-12-11'].record, 'provisional');
+  assert.strictEqual(by['2026-12-12'].record, 'provisional');
+  assert.deepStrictEqual([out.summary.missing_record_days, out.summary.missed_days, out.summary.impressions_avg_measured_days], [1, 2, 57]);
+});
+
+test('見張り: 投稿できたのに3日目の数字が無い日が2日以上なら知らせる。1日・投稿の失敗では鳴らない', () => {
+  const n = new Date('2026-10-25T22:00:00Z');
+  const mk = (ledger) => tmpRoot({ snapshots: [snapAt('2026-10-25T21:40:00Z')], last_run: { at: n.toISOString(), result: 'ok' } }, ledger);
+  const a = lp('1', '2026-10-15T02:30:00Z'); const b = lp('2', '2026-10-16T02:30:00Z');
+  assert.ok(H.check(mk([a, { date: '2026-10-16', status: 'failed' }]), n).ok);
+  const r = H.check(mk([a, b]), n);
+  assert.ok(!r.ok); assert.deepStrictEqual(r.gaps, ['2026-10-15', '2026-10-16']);
+  assert.ok(r.issue_title.includes('欠け') && r.issue_body.includes('2026-10-15'));
+});

@@ -1,143 +1,211 @@
 {
-  "_comment": "X に投稿できた日と、その日の表示回数（scripts/x_post_days.js が x-metrics.yml の中で毎日書く）。late・failed はその日に出なかった日",
+  "_comment": "X に投稿できた日と、その日の表示回数（scripts/x_post_days.js が x-metrics.yml の中で毎日書く）。late・failed はその日に出なかった日、no_post は投稿の記録が無い日（どちらも 0 ではなく null）。record が missing の日は投稿できたのに3日目の値が無い",
   "since": "2026-12-01",
   "summary": {
-    "days": 24,
-    "success_days": 19,
+    "days": 27,
+    "success_days": 20,
     "recovered_days": 0,
     "missed_days": 5,
+    "no_post_days": 2,
+    "missing_record_days": 1,
+    "impressions_avg_measured_days": 60.9,
     "impressions_avg_success_days": 58.3,
-    "second_days": 5,
+    "second_days": 6,
     "second_impressions_avg": 9.5,
-    "success_days_without_impressions": 1
+    "success_days_without_impressions": 2
   },
   "days": [
     {
       "date": "2026-12-01",
       "outcome": "posted",
-      "impressions": 57
+      "impressions": 57,
+      "record": "measured",
+      "measured_age_days": 3.3
     },
     {
       "date": "2026-12-02",
       "outcome": "posted",
-      "impressions": 68
+      "impressions": 68,
+      "record": "measured",
+      "measured_age_days": 3
+    },
+    {
+      "date": "2026-12-03",
+      "outcome": "no_post",
+      "impressions": null,
+      "record": "no_post"
     },
     {
       "date": "2026-12-04",
       "outcome": "posted",
-      "impressions": 56
+      "impressions": 56,
+      "record": "measured",
+      "measured_age_days": 3
     },
     {
       "date": "2026-12-05",
       "outcome": "posted",
-      "impressions": 17
+      "impressions": 17,
+      "record": "missing",
+      "measured_age_days": 1
     },
     {
       "date": "2026-12-06",
       "outcome": "posted",
-      "impressions": 92
+      "impressions": 92,
+      "record": "measured",
+      "measured_age_days": 4.3
     },
     {
       "date": "2026-12-07",
       "outcome": "posted",
-      "impressions": 40
+      "impressions": 40,
+      "record": "measured",
+      "measured_age_days": 3.3
     },
     {
       "date": "2026-12-08",
       "outcome": "late",
-      "impressions": null
+      "impressions": null,
+      "record": "post_failed",
+      "delivered_on": "2026-12-13",
+      "delivered_impressions": 31
     },
     {
       "date": "2026-12-09",
       "outcome": "late",
-      "impressions": null
+      "impressions": null,
+      "record": "post_failed",
+      "delivered_on": "2026-12-14",
+      "delivered_impressions": 55
     },
     {
       "date": "2026-12-10",
       "outcome": "posted",
-      "impressions": 46
+      "impressions": 46,
+      "record": "measured",
+      "measured_age_days": 3.1
     },
     {
       "date": "2026-12-11",
       "outcome": "failed",
       "error_class": "payment",
-      "impressions": null
+      "impressions": null,
+      "record": "post_failed"
     },
     {
       "date": "2026-12-12",
       "outcome": "failed",
       "error_class": "payment",
-      "impressions": null
+      "impressions": null,
+      "record": "post_failed"
     },
     {
       "date": "2026-12-13",
       "outcome": "failed",
       "error_class": "payment",
-      "impressions": null
+      "impressions": null,
+      "record": "post_failed"
     },
     {
       "date": "2026-12-14",
       "outcome": "posted",
-      "impressions": 85
+      "impressions": 85,
+      "record": "measured",
+      "measured_age_days": 3.7
     },
     {
       "date": "2026-12-15",
       "outcome": "posted",
-      "impressions": 65
+      "impressions": 65,
+      "record": "measured",
+      "measured_age_days": 3.7
+    },
+    {
+      "date": "2026-12-16",
+      "outcome": "no_post",
+      "impressions": null,
+      "record": "no_post"
     },
     {
       "date": "2026-12-17",
       "outcome": "posted",
-      "impressions": 42
+      "impressions": 42,
+      "record": "measured",
+      "measured_age_days": 3.7
     },
     {
       "date": "2026-12-18",
       "outcome": "posted",
-      "impressions": 34
+      "impressions": 34,
+      "record": "measured",
+      "measured_age_days": 3.7
     },
     {
       "date": "2026-12-19",
       "outcome": "posted",
-      "impressions": 65
+      "impressions": 65,
+      "record": "measured",
+      "measured_age_days": 3.7
     },
     {
       "date": "2026-12-20",
       "outcome": "posted",
-      "impressions": 77
+      "impressions": 77,
+      "record": "measured",
+      "measured_age_days": 3.7
     },
     {
       "date": "2026-12-21",
       "outcome": "posted",
-      "impressions": 70
+      "impressions": 70,
+      "record": "measured",
+      "measured_age_days": 3.7
     },
     {
       "date": "2026-12-22",
       "outcome": "posted",
       "impressions": 37,
+      "record": "measured",
+      "measured_age_days": 3.7,
       "second_impressions": 5
     },
     {
       "date": "2026-12-23",
       "outcome": "posted",
       "impressions": 79,
+      "record": "measured",
+      "measured_age_days": 3.7,
       "second_impressions": 3
     },
     {
       "date": "2026-12-24",
       "outcome": "posted",
       "impressions": 47,
+      "record": "provisional",
+      "measured_age_days": 1.7,
       "second_impressions": 10
     },
     {
       "date": "2026-12-25",
       "outcome": "posted",
       "impressions": 72,
+      "record": "provisional",
+      "measured_age_days": 1.7,
       "second_impressions": 20
     },
     {
       "date": "2026-12-26",
       "outcome": "posted",
       "impressions": null,
+      "record": "provisional",
+      "second_impressions": null
+    },
+    {
+      "date": "2026-12-27",
+      "outcome": "posted",
+      "impressions": null,
+      "record": "provisional",
       "second_impressions": null
     }
   ]
