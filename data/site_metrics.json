@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T15:33:44.990Z",
+  "generatedAt": "2026-12-27T19:14:13.518Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3431,
-    "pageViews": 4969,
-    "sessions": 3900,
-    "avgSessionDuration": 142.3,
-    "bounceRate": 0.279,
-    "pagesPerSession": 1.27
+    "activeUsers": 3454,
+    "pageViews": 5001,
+    "sessions": 3918,
+    "avgSessionDuration": 142,
+    "bounceRate": 0.276,
+    "pagesPerSession": 1.28
   },
   "dailyReference": {
     "date": "2026-12-26",
@@ -339,8 +339,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3416,
-      "direct": 275,
+      "organic": 3441,
+      "direct": 277,
       "social": 22,
       "ai_assistant": 134,
       "referral": 32,
@@ -351,7 +351,7 @@
       "organic": 88.1,
       "direct": 7.1,
       "social": 0.6,
-      "ai_assistant": 3.5,
+      "ai_assistant": 3.4,
       "referral": 0.8,
       "paid": 0,
       "other": 0
@@ -361,17 +361,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1595
+      "sessions": 1612
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 972
+      "sessions": 973
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 827
+      "sessions": 834
     },
     {
       "source": "(direct)",
@@ -404,14 +404,14 @@
       "sessions": 13
     },
     {
-      "source": "note",
-      "medium": "social",
+      "source": "(not set)",
+      "medium": "(not set)",
       "sessions": 12
     },
     {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 10
+      "source": "note",
+      "medium": "social",
+      "sessions": 12
     },
     {
       "source": "duckduckgo",
@@ -497,18 +497,18 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 444,
-      "sessions": 430
+      "pageViews": 448,
+      "sessions": 434
     },
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 288,
-      "sessions": 270
+      "pageViews": 289,
+      "sessions": 271
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 215,
-      "sessions": 206
+      "pageViews": 231,
+      "sessions": 222
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -522,12 +522,12 @@
     }
   ],
   "cta": {
-    "outboundClicks": 435,
+    "outboundClicks": 440,
     "ctaClickRate": 11.2,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 195
+        "clicks": 200
       },
       {
         "domain": "www.google.com",
@@ -592,7 +592,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 341,
+      "organic": 346,
       "direct": 57,
       "social": 4,
       "ai_assistant": 31,
@@ -600,8 +600,8 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 10,
-    "ctaClickRate_direct": 20.7,
+    "ctaClickRate_organic": 10.1,
+    "ctaClickRate_direct": 20.6,
     "ctaClickRate_social": 18.2,
     "byPage": [
       {
@@ -713,15 +713,15 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J004509859.html",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J004537262.html",
         "clicks": 3
       },
       {
         "path": "/stores/J004698842.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004745170.html",
         "clicks": 3
       }
     ],
@@ -833,6 +833,11 @@
       },
       {
         "path": "/stores/J004402326.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 3
+      },
+      {
+        "path": "/stores/J004509859.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
       },
@@ -964,11 +969,6 @@
       {
         "path": "/stores/J004509691.html",
         "domain": "www.google.com",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J004509859.html",
-        "domain": "www.hotpepper.jp",
         "clicks": 2
       },
       {
@@ -1277,6 +1277,10 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J004509859.html",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J004698498.html",
         "clicks": 3
       },
@@ -1330,10 +1334,6 @@
       },
       {
         "path": "/stores/J004445406.html",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J004509859.html",
         "clicks": 2
       },
       {
@@ -1429,7 +1429,7 @@
         "clicks": 1
       }
     ],
-    "reservationClicks": 136,
+    "reservationClicks": 137,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 50,
@@ -1455,7 +1455,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3431,
+    "value": 3454,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
