@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-27",
+  "slug": "2026-12-27-meieki-kanayama-ganjitsu-lunch-5",
+  "recorded_at": "2026-12-27T00:30:56.965Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_fix",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "unverifiable",
+      "detail": "ふだんの昼は1人1,100円くらい。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 50,
+        "verified": 47,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 3,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "90点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / brand_fit -4。5店の12月のX・Instagramの投稿は見つからず0件のまま採点。日曜の定番の店選びのコツ（industry_insider）の候補は基準に届かず、採点1位の季節短信を採用。元日の営業は名古屋駅の4店を館の公式の表（PDF・目視）、金山ソウルを店の公式で確認。『75店のうち24店』は公式の表を数えた数。元日の品書きと混み具合は案内で分からず、本文に明記。写真2枚（竹葉亭・金山ソウルのホットペッパー掲載写真）は目視済み。嘉鮮はロゴ入り、モレットは2009年撮影の店構え、陳は人物写真のため載せていない。 機械の照合50件のうち27件は館のPDFの生データと突き合わせた結果で根拠にならないため、PDF由来の時間と店の数は表を開いて目視で確かめた。",
+  "sources": [
+    {
+      "url": "https://www.towers.jp/restaurant/news/254",
+      "label": "JRセントラルタワーズ「年末年始のレストラン街の営業時間」",
+      "type": "公式・その他",
+      "date": "2026-12-12",
+      "fetched_at": "2026-12-27T00:30:37.036Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1405,
+        "sha256": "f4f3e459e711b54af1c04fcf7913fd6a013f0ec7a7d6459e2dc1c24c0b0a5e1c"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/strage/news/file6b1ccb738229c401899205.pdf",
+      "label": "JRセントラルタワーズ「12・13階レストラン街 店ごとの特別営業時間」（PDF）",
+      "type": "公式・その他",
+      "date": "2026-12-11",
+      "fetched_at": "2026-12-27T00:30:37.140Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 134390,
+        "sha256": "0460d67ccf3e1bda36e5aeba3c2370a3ac1e6d693ae1ce9e3dd31f0bfef03bc1"
+      }
+    },
+    {
+      "url": "https://www.asunal.jp/_statics_cms/pdf/261218.pdf",
+      "label": "アスナル金山「年末年始営業時間のお知らせ」（PDF）",
+      "type": "公式・その他",
+      "date": "12月27日確認",
+      "fetched_at": "2026-12-27T00:30:37.725Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1472826,
+        "sha256": "508d61a0400f65e2c440c7e5802238331f651c55d9ad34740e9248b1948404c3"
+      }
+    },
+    {
+      "url": "https://kumsan-kanayama.zetton.co.jp/",
+      "label": "金山ソウル 公式「年末年始の営業時間」",
+      "type": "公式・その他",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-27T00:30:37.852Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3342,
+        "sha256": "3858185afd157fbe25042833c838d0995ceb2b28c2820e2ffdb270eb15ed79ff"
+      }
+    },
+    {
+      "url": "https://www.chikuyotei.com/nagoya.html",
+      "label": "竹葉亭 公式（名古屋店）",
+      "type": "公式・その他",
+      "date": "12月27日確認",
+      "fetched_at": "2026-12-27T00:30:38.217Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1274,
+        "sha256": "66b3e32a734bcb96169c11c88d0ceaafb3f653fdb1c43161a073cd80e75daeae"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/restaurant/tenants/42",
+      "label": "タワーズプラザ 店舗案内（東京 竹葉亭）",
+      "type": "公式・その他",
+      "date": "12月27日確認",
+      "fetched_at": "2026-12-27T00:30:38.769Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1481,
+        "sha256": "640785ffe3e59be6cad6af6d41a78033cd50d9c04e7e3aa49a16b8a9f5db381a"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/restaurant/tenants/25",
+      "label": "タワーズプラザ 店舗案内（魚がし料理 嘉鮮）",
+      "type": "公式・その他",
+      "date": "12月27日確認",
+      "fetched_at": "2026-12-27T00:30:38.788Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1427,
+        "sha256": "8a303bf3ade6679318283743eb4ad620c75f536a94ebd327faf05abd6e7b717e"
+      }
+    },
+    {
+      "url": "http://www.kamon-group.com/kasen.html",
+      "label": "嘉文グループ 公式（嘉鮮）",
+      "type": "公式・その他",
+      "date": "12月27日確認",
+      "fetched_at": "2026-12-27T00:30:38.907Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1465,
+        "sha256": "addfd5cba994bc9c784b3291af3902edfc696566a8f508d304e0162c4de25d45"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000742708/",
+      "label": "ホットペッパー（嘉鮮）",
+      "type": "掲載サイト",
+      "date": "2026-06-18",
+      "fetched_at": "2026-12-27T00:30:39.543Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6760,
+        "sha256": "c22dddd7e943e5b4c317b65e2b3627e46706cf102409c0d31948a3dcfc22b87c"
+      }
+    },
+    {
+      "url": "https://www.towers.jp/restaurant/tenants/22",
+      "label": "タワーズプラザ 店舗案内（京たまごキッチンモレット）",
+      "type": "公式・その他",
+      "date": "12月27日確認",
+      "fetched_at": "2026-12-27T00:30:39.859Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1695,
+        "sha256": "84afbaa76bcd7a04e891b23136abc0ae97f59d2b215cf55026b3b340cdd06127"
+      }
+    }
+  ],
+  "findings": []
+}

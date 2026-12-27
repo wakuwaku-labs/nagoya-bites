@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-27",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅で元日のランチ、家族で入れる5店｜竹葉亭・モレット・嘉鮮ほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 90,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 4件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 6件 (時期,予約,雰囲気,看板,ランチ,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 92字 +4",
+          "title 34字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "焼肉レストラン Shachi サチ（栄）元日も開く炭火焼肉、予約の前に知っておくこと",
+      "verdict": "HOLD",
+      "total": 82,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "焼肉",
+          "feature": "features/nagoya-yakiniku.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 3件 (席,予約,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 87字 +4",
+          "title 42字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「焼肉」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅で元日のランチ、開いている店の見つけ方｜竹葉亭・モレット・金山ソウルほか",
+      "verdict": "HOLD",
+      "total": 78,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 8件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 2件 (構造,繁忙) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 102字 +4",
+          "title 40字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "金山で元日のランチ、アスナル金山で開く店｜金山ソウル・アロハテーブルほか",
+      "verdict": "HOLD",
+      "total": 61,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "金山",
+          "feature": "stores/area/kanayama/index.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 16日前 → 12"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 3件 (時期,予約,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 72字 +2",
+          "title 36字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「金山」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "2時間制の居酒屋、90分で切り上げるとどうなるか｜名古屋の宴会の席の時間",
+      "verdict": "HOLD",
+      "total": 47,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 4,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "宴会",
+          "feature": "features/banquet.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "sources に date が無い（日付のない出典は最新性を主張できない）"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(industry_insider) 3件 (オペ,回転,構造) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "店なしテーマ +3",
+          "lead 67字 +2",
+          "title 36字 +1"
+        ],
+        "novelty": [
+          "初出コラム (COL-OPS-003) → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "タイトルにシーン語「宴会」+4",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c2",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "喫茶・カフェ",
+    "week": "2026-W52",
+    "slot": 6,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "industry_insider",
+      "title_draft": "名古屋駅で元日のランチ、開いている店の見つけ方｜竹葉亭・モレット・金山ソウルほか",
+      "lead_draft": "元日に名古屋駅で昼ごはんを食べたい人へ。駅の上のレストラン街は元日も営業と案内していますが、店ごとの表を見ると、開くのは75店のうち24店です。館の案内と店の表の見方を、元日に開く5店を例にまとめました。",
+      "angle": "元日の営業は「館の休み」と「店ごとの判断」の2段で決まる構造。繁忙の年末と元日で開く店の数がどれだけ変わるかを、公式の表を数えて示し、予約できる店・できない店の使い分けまで書く",
+      "main_store": {
+        "name": "東京竹葉亭 名古屋店",
+        "id": "J000107859",
+        "area": "名古屋駅",
+        "genre": "うなぎ"
+      },
+      "sources": [
+        {
+          "label": "JRセントラルタワーズ公式 年末年始のレストラン街",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "大名古屋ビルヂング公式",
+          "url": "https://dainagoyabuilding.com/infos/3753/",
+          "date": "2026-12-25"
+        },
+        {
+          "label": "中日ビル公式",
+          "url": "https://chunichi-building.jp/event-news/p6678/",
+          "date": "2026-12-25"
+        },
+        {
+          "label": "ミッドランドスクエア公式",
+          "url": "https://www.midland-square.com/news/news1888.html",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "アスナル金山公式",
+          "url": "https://www.asunal.jp/_statics_cms/pdf/261218.pdf"
+        },
+        {
+          "label": "オアシス21公式",
+          "url": "https://www.sakaepark.co.jp/?p=5975",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "エスカ公式",
+          "url": "https://www.esca-sc.com/news/1333/",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "ホットペッパー 焼肉レストラン Shachi",
+          "url": "https://www.hotpepper.jp/strJ004723025/",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "seasonal",
+      "title_draft": "名古屋駅で元日のランチ、家族で入れる5店｜竹葉亭・モレット・嘉鮮ほか",
+      "lead_draft": "元日に名古屋駅で家族と昼ごはんを食べたい人へ。駅の上のレストラン街で元日に開く店は、75店のうち24店です。うなぎ、オムライス、魚の店など、元日の時間が公式の表で分かる店を紹介します。",
+      "angle": "元日のランチという時期に絞り、店の看板・雰囲気・予約の可否と、元日に閉まる時間での使い分けを書く",
+      "main_store": {
+        "name": "モレット JRセントラルタワーズ",
+        "id": "J000394028",
+        "area": "名古屋駅",
+        "genre": "オムライス"
+      },
+      "sources": [
+        {
+          "label": "JRセントラルタワーズ公式 年末年始のレストラン街",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "大名古屋ビルヂング公式",
+          "url": "https://dainagoyabuilding.com/infos/3753/",
+          "date": "2026-12-25"
+        },
+        {
+          "label": "ミッドランドスクエア公式",
+          "url": "https://www.midland-square.com/news/news1888.html",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "エスカ公式",
+          "url": "https://www.esca-sc.com/news/1333/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "金山で元日のランチ、アスナル金山で開く店｜金山ソウル・アロハテーブルほか",
+      "lead_draft": "金山で元日に食事をしたい人へ。駅前のアスナル金山は元日は休業ですが、一部の店だけが開きます。公式の表から、元日に開く飲食の店と時間を紹介します。",
+      "angle": "元日の時期に、金山で開く店の看板と予約、閉まる時間を書く",
+      "main_store": {
+        "name": "金山ソウル",
+        "id": "J000651757",
+        "area": "金山",
+        "genre": "韓国料理"
+      },
+      "sources": [
+        {
+          "label": "アスナル金山公式",
+          "url": "https://www.asunal.jp/_statics_cms/pdf/261218.pdf"
+        },
+        {
+          "label": "ホットペッパー 金山ソウル",
+          "url": "https://www.hotpepper.jp/strJ000651757/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "名古屋コンシェルジュ 金山",
+          "url": "https://www.nagoya-info.jp/area/kanayama/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "焼肉レストラン Shachi サチ（栄）元日も開く炭火焼肉、予約の前に知っておくこと",
+      "lead_draft": "栄駅から歩いて2分ほどの焼肉店です。ホットペッパーの掲載では、大晦日と元日も営業と案内しています。どんな店か、たばこや年齢の決まりなど、行く前に確かめたいことをまとめました。",
+      "angle": "看板の炭火焼肉と席、予約、元日の営業を1軒で紹介する",
+      "main_store": {
+        "name": "焼肉レストラン Shachi サチ",
+        "id": "J004723025",
+        "area": "栄",
+        "genre": "焼肉"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 焼肉レストラン Shachi",
+          "url": "https://www.hotpepper.jp/strJ004723025/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "オアシス21公式",
+          "url": "https://www.sakaepark.co.jp/?p=5975",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "中日ビル公式",
+          "url": "https://chunichi-building.jp/event-news/p6678/",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "industry_insider",
+      "title_draft": "2時間制の居酒屋、90分で切り上げるとどうなるか｜名古屋の宴会の席の時間",
+      "lead_draft": "居酒屋の席の時間はなぜ2時間が多いのか。飲み放題の注文の締め切りと合わせて、名古屋で宴会を予約する前に見ておきたいところをまとめます。",
+      "angle": "席の回転とオペの構造から、席の時間の見方を書く",
+      "main_store": {
+        "name": "",
+        "id": "",
+        "area": "名古屋",
+        "genre": "居酒屋"
+      },
+      "column_id": "COL-OPS-003",
+      "sources": [
+        {
+          "label": "ホットペッパー 名古屋の居酒屋",
+          "url": "https://www.hotpepper.jp/SA33/"
+        }
+      ]
+    }
+  ]
+}
