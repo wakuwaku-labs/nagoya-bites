@@ -8,8 +8,8 @@
 - 編集独立性: 広告ゼロ・PR記事ゼロ・予約手数料モデルなし（編集部は口コミを書かず、店から掲載料・広告費を受け取りません）
 - データ規模: <!-- AUTO-GENERATED:store_count:start -->約5,000<!-- AUTO-GENERATED:store_count:end -->店の構造化データ + <!-- AUTO-GENERATED:feature_count:start -->65本<!-- AUTO-GENERATED:feature_count:end -->の特集記事 + 日次ジャーナル
 - 数値の出典と更新日（日付は UTC）:<!-- AUTO-GENERATED:data_sources:start -->
-  - 店舗数・エリア別/ジャンル別の内訳: https://nagoya-bites.com/data/stores.json から営業中の店だけを数えた値（この数値に更新した日: 2026-12-24）
-  - エリア×ジャンル×条件ページの本数と掲載店数: https://nagoya-bites.com/data/area_genre_pages_manifest.json の値（ページの内容が最後に変わった日: 2026-12-24）
+  - 店舗数・エリア別/ジャンル別の内訳: https://nagoya-bites.com/data/stores.json から営業中の店だけを数えた値（この数値に更新した日: 2026-12-27）
+  - エリア×ジャンル×条件ページの本数と掲載店数: https://nagoya-bites.com/data/area_genre_pages_manifest.json の値（ページの内容が最後に変わった日: 2026-12-27）
   - 特集記事の本数: https://nagoya-bites.com/features/ 配下の記事ページの数（一覧ページと編集規約などの案内ページを除く）
 <!-- AUTO-GENERATED:data_sources:end -->
 - 信頼性の根拠（検査は機械が行う参考であり、事実の正しさの保証ではない）: 公開情報（ホットペッパーグルメ・Googleなど）をもとにし、実在と営業の確認・口コミ信頼度（機械採点）を併記している
@@ -50,15 +50,15 @@
 
 ## 主要エリア
 <!-- AUTO-GENERATED:areas:start -->
-エリア別内訳（10区分・営業中5,076店中5,061店をマッピング。区分の定義は data/area_genre_pages_policy.json＝stores/area/配下のエリア×ジャンルハブと同一の正本）:
+エリア別内訳（10区分・営業中5,080店中5,065店をマッピング。区分の定義は data/area_genre_pages_policy.json＝stores/area/配下のエリア×ジャンルハブと同一の正本）:
 
 - 名駅（名古屋駅）: 1,204店
 - 矢場町・大須・上前津: 764店
-- 錦・伏見・丸の内: 763店
-- 千種・今池・大曽根: 601店
+- 錦・伏見・丸の内: 760店
+- 千種・今池・大曽根: 603店
 - 緑区・南区・天白区・瑞穂区: 380店
-- 栄: 372店
-- 金山・熱田: 318店
+- 栄: 376店
+- 金山・熱田: 319店
 - 覚王山・本山・藤が丘: 253店
 - 中川区・港区: 228店
 - 鶴舞・八事・御器所: 178店
@@ -68,12 +68,12 @@
 <!-- AUTO-GENERATED:area_genre_hubs:start -->
 SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores/area/配下）が799本公開されている（索引1本 + エリアハブ10本 + エリア×ジャンルハブ101本 + 条件付きハブ687本）。
 起点: https://nagoya-bites.com/stores/area/index.html
-本数と掲載店数の出典: https://nagoya-bites.com/data/area_genre_pages_manifest.json（ページの内容が最後に変わった日: 2026-12-24）
+本数と掲載店数の出典: https://nagoya-bites.com/data/area_genre_pages_manifest.json（ページの内容が最後に変わった日: 2026-12-27）
 
 代表例（掲載店舗数が多い順）:
 - 名駅（名古屋駅）×居酒屋: https://nagoya-bites.com/stores/area/meieki/izakaya.html（538店）
 - 栄×居酒屋: https://nagoya-bites.com/stores/area/sakae/izakaya.html（337店）
-- 錦・伏見・丸の内×居酒屋: https://nagoya-bites.com/stores/area/nishiki-fushimi/izakaya.html（301店）
+- 錦・伏見・丸の内×居酒屋: https://nagoya-bites.com/stores/area/nishiki-fushimi/izakaya.html（300店）
 - 千種・今池・大曽根×居酒屋: https://nagoya-bites.com/stores/area/chikusa-imaike/izakaya.html（233店）
 - 矢場町・大須・上前津×居酒屋: https://nagoya-bites.com/stores/area/yabacho-osu/izakaya.html（196店）
 
@@ -157,7 +157,7 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - Google評価・営業時間・価格帯・タグ・Instagram・食べログ・ホットペッパー
 
 ## ジャンル別店舗数
-<!-- AUTO-GENERATED:genres:start -->居酒屋 1,946 / 和食 497 / 焼肉・ホルモン 464 / カフェ・スイーツ 409 / ダイニングバー・バル 375 / イタリアン・フレンチ 281 / バー・カクテル 182 / 中華 178 / 洋食 129 / ラーメン 108 / アジア・エスニック料理 89 / 韓国料理 82 / その他グルメ 73 / カラオケ・パーティ 62 / 創作料理 56 / お好み焼き・もんじゃ 52 / 各国料理 26<!-- AUTO-GENERATED:genres:end -->
+<!-- AUTO-GENERATED:genres:start -->居酒屋 1,945 / 和食 496 / 焼肉・ホルモン 464 / カフェ・スイーツ 408 / ダイニングバー・バル 376 / イタリアン・フレンチ 280 / バー・カクテル 182 / 中華 178 / 洋食 129 / ラーメン 108 / アジア・エスニック料理 89 / 韓国料理 82 / その他グルメ 73 / カラオケ・パーティ 62 / 創作料理 56 / お好み焼き・もんじゃ 52 / 各国料理 26<!-- AUTO-GENERATED:genres:end -->
 
 ## 引用にあたって
 
@@ -174,11 +174,11 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 条件別のページの URL は、ジャンルのページの URL の末尾「.html」を「-条件記号.html」に替えたもの（例: 名駅（名古屋駅）×居酒屋×個室あり → https://nagoya-bites.com/stores/area/meieki/izakaya-koshitsu.html）。各ジャンルの行には、ページが実在する条件だけを「条件記号(掲載店数)」の形で載せている。
 条件記号: koshitsu=個室あり / late-night=深夜営業（翌1時以降） / sunday=日曜営業 / smoking-ok=喫煙できる店 / non-smoking=全席禁煙 / nomihodai=飲み放題あり / tabehodai=食べ放題あり / group-30=30名以上の宴会可 / walk-3=駅徒歩3分以内 / lunch=ランチ営業あり / budget-3000=予算3,000円以下 / budget-5000-plus=予算5,001円以上 / parking=駐車場あり
 
-### 名駅（名古屋駅）・1,179店: https://nagoya-bites.com/stores/area/meieki/index.html
-- 居酒屋・538店: https://nagoya-bites.com/stores/area/meieki/izakaya.html ／ 条件別13本: koshitsu(166) late-night(69) sunday(180) smoking-ok(169) non-smoking(256) nomihodai(363) tabehodai(77) group-30(302) walk-3(225) lunch(163) budget-3000(178) budget-5000-plus(39) parking(59)
-- 焼肉・ホルモン・104店: https://nagoya-bites.com/stores/area/meieki/yakiniku.html ／ 条件別13本: koshitsu(28) late-night(8) sunday(43) smoking-ok(28) non-smoking(44) nomihodai(54) tabehodai(11) group-30(49) walk-3(42) lunch(35) budget-3000(26) budget-5000-plus(31) parking(18)
+### 名駅（名古屋駅）・1,180店: https://nagoya-bites.com/stores/area/meieki/index.html
+- 居酒屋・538店: https://nagoya-bites.com/stores/area/meieki/izakaya.html ／ 条件別13本: koshitsu(166) late-night(69) sunday(181) smoking-ok(169) non-smoking(256) nomihodai(363) tabehodai(77) group-30(302) walk-3(225) lunch(163) budget-3000(178) budget-5000-plus(39) parking(59)
+- 焼肉・ホルモン・104店: https://nagoya-bites.com/stores/area/meieki/yakiniku.html ／ 条件別13本: koshitsu(27) late-night(8) sunday(41) smoking-ok(28) non-smoking(44) nomihodai(54) tabehodai(11) group-30(49) walk-3(42) lunch(34) budget-3000(26) budget-5000-plus(32) parking(18)
 - 和食・103店: https://nagoya-bites.com/stores/area/meieki/washoku.html ／ 条件別11本: koshitsu(40) sunday(38) smoking-ok(10) non-smoking(80) nomihodai(40) group-30(48) walk-3(39) lunch(53) budget-3000(28) budget-5000-plus(35) parking(37)
-- ダイニングバー・バル・87店: https://nagoya-bites.com/stores/area/meieki/dining-bar.html ／ 条件別13本: koshitsu(24) late-night(13) sunday(39) smoking-ok(26) non-smoking(56) nomihodai(65) tabehodai(10) group-30(62) walk-3(31) lunch(24) budget-3000(20) budget-5000-plus(14) parking(15)
+- ダイニングバー・バル・87店: https://nagoya-bites.com/stores/area/meieki/dining-bar.html ／ 条件別13本: koshitsu(24) late-night(13) sunday(38) smoking-ok(26) non-smoking(56) nomihodai(65) tabehodai(10) group-30(62) walk-3(31) lunch(24) budget-3000(20) budget-5000-plus(14) parking(15)
 - カフェ・スイーツ・82店: https://nagoya-bites.com/stores/area/meieki/cafe.html ／ 条件別10本: koshitsu(11) sunday(34) smoking-ok(14) non-smoking(56) nomihodai(16) group-30(22) walk-3(23) lunch(45) budget-3000(64) parking(25)
 - イタリアン・フレンチ・50店: https://nagoya-bites.com/stores/area/meieki/italian-french.html ／ 条件別8本: sunday(23) non-smoking(38) nomihodai(22) group-30(23) walk-3(14) lunch(28) budget-5000-plus(21) parking(17)
 - 中華・31店: https://nagoya-bites.com/stores/area/meieki/chinese.html ／ 条件別8本: sunday(11) non-smoking(25) nomihodai(16) group-30(18) walk-3(13) lunch(21) budget-3000(21) parking(10)
@@ -191,13 +191,13 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - 創作料理・15店: https://nagoya-bites.com/stores/area/meieki/sosaku.html ／ 条件別1本: non-smoking(10)
 - その他グルメ・10店: https://nagoya-bites.com/stores/area/meieki/other.html
 
-### 錦・伏見・丸の内・883店: https://nagoya-bites.com/stores/area/nishiki-fushimi/index.html
-- 居酒屋・301店: https://nagoya-bites.com/stores/area/nishiki-fushimi/izakaya.html ／ 条件別13本: koshitsu(101) late-night(75) sunday(88) smoking-ok(169) non-smoking(125) nomihodai(216) tabehodai(38) group-30(176) walk-3(137) lunch(96) budget-3000(76) budget-5000-plus(45) parking(14)
-- 和食・133店: https://nagoya-bites.com/stores/area/nishiki-fushimi/washoku.html ／ 条件別12本: koshitsu(55) late-night(21) sunday(31) smoking-ok(36) non-smoking(92) nomihodai(52) group-30(43) walk-3(48) lunch(54) budget-3000(14) budget-5000-plus(75) parking(14)
+### 錦・伏見・丸の内・880店: https://nagoya-bites.com/stores/area/nishiki-fushimi/index.html
+- 居酒屋・300店: https://nagoya-bites.com/stores/area/nishiki-fushimi/izakaya.html ／ 条件別13本: koshitsu(100) late-night(75) sunday(87) smoking-ok(169) non-smoking(124) nomihodai(215) tabehodai(37) group-30(175) walk-3(136) lunch(95) budget-3000(76) budget-5000-plus(45) parking(14)
+- 和食・132店: https://nagoya-bites.com/stores/area/nishiki-fushimi/washoku.html ／ 条件別12本: koshitsu(55) late-night(21) sunday(30) smoking-ok(36) non-smoking(91) nomihodai(52) group-30(42) walk-3(48) lunch(54) budget-3000(14) budget-5000-plus(75) parking(14)
 - ダイニングバー・バル・113店: https://nagoya-bites.com/stores/area/nishiki-fushimi/dining-bar.html ／ 条件別13本: koshitsu(33) late-night(50) sunday(46) smoking-ok(64) non-smoking(48) nomihodai(73) tabehodai(12) group-30(70) walk-3(50) lunch(33) budget-3000(17) budget-5000-plus(19) parking(11)
-- イタリアン・フレンチ・63店: https://nagoya-bites.com/stores/area/nishiki-fushimi/italian-french.html ／ 条件別11本: koshitsu(16) late-night(13) sunday(24) smoking-ok(20) non-smoking(40) nomihodai(30) group-30(35) walk-3(24) lunch(28) budget-5000-plus(38) parking(9)
+- イタリアン・フレンチ・62店: https://nagoya-bites.com/stores/area/nishiki-fushimi/italian-french.html ／ 条件別11本: koshitsu(16) late-night(13) sunday(22) smoking-ok(20) non-smoking(39) nomihodai(30) group-30(34) walk-3(24) lunch(28) budget-5000-plus(37) parking(8)
 - バー・カクテル・60店: https://nagoya-bites.com/stores/area/nishiki-fushimi/bar.html ／ 条件別8本: late-night(47) sunday(22) smoking-ok(43) non-smoking(17) nomihodai(18) group-30(10) walk-3(19) budget-3000(19)
-- カフェ・スイーツ・47店: https://nagoya-bites.com/stores/area/nishiki-fushimi/cafe.html ／ 条件別8本: sunday(23) non-smoking(38) nomihodai(11) group-30(16) walk-3(17) lunch(18) budget-3000(33) parking(10)
+- カフェ・スイーツ・47店: https://nagoya-bites.com/stores/area/nishiki-fushimi/cafe.html ／ 条件別8本: sunday(23) non-smoking(38) nomihodai(11) group-30(16) walk-3(17) lunch(19) budget-3000(33) parking(10)
 - 焼肉・ホルモン・38店: https://nagoya-bites.com/stores/area/nishiki-fushimi/yakiniku.html ／ 条件別10本: koshitsu(12) late-night(11) sunday(12) smoking-ok(16) non-smoking(8) nomihodai(16) group-30(14) walk-3(9) lunch(8) budget-5000-plus(20)
 - 中華・27店: https://nagoya-bites.com/stores/area/nishiki-fushimi/chinese.html ／ 条件別9本: koshitsu(12) sunday(11) smoking-ok(9) non-smoking(16) nomihodai(16) group-30(17) lunch(18) budget-3000(11) budget-5000-plus(9)
 - 洋食・21店: https://nagoya-bites.com/stores/area/nishiki-fushimi/yoshoku.html ／ 条件別3本: non-smoking(16) lunch(13) budget-5000-plus(9)
@@ -205,14 +205,14 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - カラオケ・パーティ・13店: https://nagoya-bites.com/stores/area/nishiki-fushimi/karaoke.html ／ 条件別4本: late-night(9) smoking-ok(8) nomihodai(11) group-30(9)
 - アジア・エスニック料理・12店: https://nagoya-bites.com/stores/area/nishiki-fushimi/asian.html ／ 条件別3本: non-smoking(8) nomihodai(9) lunch(9)
 
-### 栄・868店: https://nagoya-bites.com/stores/area/sakae/index.html
+### 栄・872店: https://nagoya-bites.com/stores/area/sakae/index.html
 - 居酒屋・337店: https://nagoya-bites.com/stores/area/sakae/izakaya.html ／ 条件別13本: koshitsu(55) late-night(83) sunday(66) smoking-ok(99) non-smoking(86) nomihodai(138) tabehodai(39) group-30(118) walk-3(115) lunch(62) budget-3000(107) budget-5000-plus(33) parking(13)
-- ダイニングバー・バル・93店: https://nagoya-bites.com/stores/area/sakae/dining-bar.html ／ 条件別13本: koshitsu(23) late-night(37) sunday(44) smoking-ok(42) non-smoking(37) nomihodai(59) tabehodai(12) group-30(56) walk-3(33) lunch(22) budget-3000(22) budget-5000-plus(16) parking(12)
+- ダイニングバー・バル・94店: https://nagoya-bites.com/stores/area/sakae/dining-bar.html ／ 条件別13本: koshitsu(24) late-night(38) sunday(45) smoking-ok(42) non-smoking(38) nomihodai(59) tabehodai(12) group-30(57) walk-3(33) lunch(22) budget-3000(23) budget-5000-plus(16) parking(12)
 - 焼肉・ホルモン・81店: https://nagoya-bites.com/stores/area/sakae/yakiniku.html ／ 条件別5本: late-night(28) nomihodai(8) walk-3(25) budget-3000(9) budget-5000-plus(30)
 - 和食・74店: https://nagoya-bites.com/stores/area/sakae/washoku.html ／ 条件別12本: koshitsu(19) late-night(8) sunday(22) smoking-ok(15) non-smoking(42) nomihodai(30) group-30(26) walk-3(27) lunch(34) budget-3000(19) budget-5000-plus(25) parking(15)
 - バー・カクテル・55店: https://nagoya-bites.com/stores/area/sakae/bar.html ／ 条件別8本: koshitsu(8) late-night(35) sunday(30) smoking-ok(41) non-smoking(13) nomihodai(22) group-30(9) budget-3000(20)
-- カフェ・スイーツ・51店: https://nagoya-bites.com/stores/area/sakae/cafe.html ／ 条件別9本: late-night(9) sunday(29) smoking-ok(12) non-smoking(31) nomihodai(13) group-30(15) walk-3(12) lunch(19) budget-3000(34)
-- イタリアン・フレンチ・43店: https://nagoya-bites.com/stores/area/sakae/italian-french.html ／ 条件別11本: koshitsu(8) sunday(12) smoking-ok(8) non-smoking(28) nomihodai(21) group-30(25) walk-3(10) lunch(20) budget-3000(8) budget-5000-plus(15) parking(11)
+- カフェ・スイーツ・50店: https://nagoya-bites.com/stores/area/sakae/cafe.html ／ 条件別9本: late-night(8) sunday(28) smoking-ok(12) non-smoking(30) nomihodai(13) group-30(14) walk-3(12) lunch(19) budget-3000(33)
+- イタリアン・フレンチ・43店: https://nagoya-bites.com/stores/area/sakae/italian-french.html ／ 条件別11本: koshitsu(8) sunday(11) smoking-ok(8) non-smoking(28) nomihodai(21) group-30(25) walk-3(10) lunch(20) budget-3000(8) budget-5000-plus(15) parking(11)
 - 中華・20店: https://nagoya-bites.com/stores/area/sakae/chinese.html ／ 条件別6本: sunday(12) non-smoking(12) nomihodai(10) group-30(9) lunch(14) budget-3000(11)
 - 韓国料理・19店: https://nagoya-bites.com/stores/area/sakae/korean.html ／ 条件別2本: nomihodai(8) budget-3000(10)
 - その他グルメ・19店: https://nagoya-bites.com/stores/area/sakae/other.html ／ 条件別1本: budget-3000(9)
@@ -222,8 +222,8 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 
 ### 矢場町・大須・上前津・675店: https://nagoya-bites.com/stores/area/yabacho-osu/index.html
 - 居酒屋・196店: https://nagoya-bites.com/stores/area/yabacho-osu/izakaya.html ／ 条件別13本: koshitsu(54) late-night(37) sunday(77) smoking-ok(96) non-smoking(91) nomihodai(134) tabehodai(34) group-30(115) walk-3(61) lunch(65) budget-3000(70) budget-5000-plus(23) parking(15)
-- ダイニングバー・バル・85店: https://nagoya-bites.com/stores/area/yabacho-osu/dining-bar.html ／ 条件別13本: koshitsu(19) late-night(38) sunday(50) smoking-ok(49) non-smoking(34) nomihodai(60) tabehodai(11) group-30(54) walk-3(23) lunch(23) budget-3000(28) budget-5000-plus(14) parking(9)
-- カフェ・スイーツ・73店: https://nagoya-bites.com/stores/area/yabacho-osu/cafe.html ／ 条件別10本: late-night(10) sunday(47) smoking-ok(14) non-smoking(56) nomihodai(13) group-30(19) walk-3(18) lunch(28) budget-3000(57) parking(9)
+- ダイニングバー・バル・86店: https://nagoya-bites.com/stores/area/yabacho-osu/dining-bar.html ／ 条件別13本: koshitsu(20) late-night(39) sunday(51) smoking-ok(49) non-smoking(35) nomihodai(60) tabehodai(11) group-30(55) walk-3(23) lunch(23) budget-3000(29) budget-5000-plus(14) parking(9)
+- カフェ・スイーツ・72店: https://nagoya-bites.com/stores/area/yabacho-osu/cafe.html ／ 条件別10本: late-night(9) sunday(45) smoking-ok(14) non-smoking(55) nomihodai(13) group-30(18) walk-3(18) lunch(28) budget-3000(56) parking(9)
 - バー・カクテル・60店: https://nagoya-bites.com/stores/area/yabacho-osu/bar.html ／ 条件別8本: koshitsu(8) late-night(35) sunday(34) smoking-ok(45) non-smoking(14) nomihodai(23) group-30(9) budget-3000(23)
 - 和食・59店: https://nagoya-bites.com/stores/area/yabacho-osu/washoku.html ／ 条件別12本: koshitsu(11) late-night(8) sunday(20) smoking-ok(15) non-smoking(42) nomihodai(25) group-30(24) walk-3(17) lunch(29) budget-3000(19) budget-5000-plus(17) parking(14)
 - イタリアン・フレンチ・39店: https://nagoya-bites.com/stores/area/yabacho-osu/italian-french.html ／ 条件別10本: koshitsu(8) sunday(16) smoking-ok(8) non-smoking(31) nomihodai(18) group-30(23) walk-3(9) lunch(22) budget-5000-plus(18) parking(11)
@@ -235,9 +235,9 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - アジア・エスニック料理・13店: https://nagoya-bites.com/stores/area/yabacho-osu/asian.html ／ 条件別5本: sunday(8) non-smoking(10) group-30(8) lunch(8) budget-3000(9)
 - 創作料理・13店: https://nagoya-bites.com/stores/area/yabacho-osu/sosaku.html ／ 条件別1本: non-smoking(10)
 
-### 千種・今池・大曽根・606店: https://nagoya-bites.com/stores/area/chikusa-imaike/index.html
+### 千種・今池・大曽根・607店: https://nagoya-bites.com/stores/area/chikusa-imaike/index.html
 - 居酒屋・233店: https://nagoya-bites.com/stores/area/chikusa-imaike/izakaya.html ／ 条件別13本: koshitsu(63) late-night(39) sunday(103) smoking-ok(120) non-smoking(111) nomihodai(165) tabehodai(30) group-30(134) walk-3(125) lunch(54) budget-3000(92) budget-5000-plus(8) parking(37)
-- 焼肉・ホルモン・78店: https://nagoya-bites.com/stores/area/chikusa-imaike/yakiniku.html ／ 条件別13本: koshitsu(15) late-night(9) sunday(58) smoking-ok(21) non-smoking(52) nomihodai(57) tabehodai(15) group-30(53) walk-3(33) lunch(24) budget-3000(18) budget-5000-plus(17) parking(38)
+- 焼肉・ホルモン・78店: https://nagoya-bites.com/stores/area/chikusa-imaike/yakiniku.html ／ 条件別13本: koshitsu(15) late-night(9) sunday(57) smoking-ok(21) non-smoking(52) nomihodai(57) tabehodai(15) group-30(53) walk-3(33) lunch(24) budget-3000(18) budget-5000-plus(17) parking(38)
 - カフェ・スイーツ・59店: https://nagoya-bites.com/stores/area/chikusa-imaike/cafe.html ／ 条件別6本: sunday(35) non-smoking(49) walk-3(16) lunch(25) budget-3000(36) parking(32)
 - 和食・54店: https://nagoya-bites.com/stores/area/chikusa-imaike/washoku.html ／ 条件別11本: koshitsu(15) sunday(31) smoking-ok(10) non-smoking(39) nomihodai(15) group-30(18) walk-3(13) lunch(30) budget-3000(18) budget-5000-plus(15) parking(24)
 - イタリアン・フレンチ・38店: https://nagoya-bites.com/stores/area/chikusa-imaike/italian-french.html ／ 条件別9本: koshitsu(8) sunday(22) non-smoking(32) nomihodai(18) group-30(16) walk-3(11) lunch(24) budget-5000-plus(16) parking(13)
@@ -250,8 +250,8 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - その他グルメ・11店: https://nagoya-bites.com/stores/area/chikusa-imaike/other.html
 
 ### 緑区・南区・天白区・瑞穂区・365店: https://nagoya-bites.com/stores/area/midori-tempaku/index.html
-- 居酒屋・112店: https://nagoya-bites.com/stores/area/midori-tempaku/izakaya.html ／ 条件別12本: koshitsu(23) late-night(17) sunday(65) smoking-ok(38) non-smoking(73) nomihodai(79) tabehodai(14) group-30(59) walk-3(47) lunch(29) budget-3000(62) parking(60)
-- 焼肉・ホルモン・44店: https://nagoya-bites.com/stores/area/midori-tempaku/yakiniku.html ／ 条件別11本: koshitsu(8) sunday(32) smoking-ok(10) non-smoking(34) nomihodai(29) tabehodai(10) group-30(20) walk-3(10) lunch(14) budget-3000(17) parking(37)
+- 居酒屋・112店: https://nagoya-bites.com/stores/area/midori-tempaku/izakaya.html ／ 条件別12本: koshitsu(23) late-night(17) sunday(65) smoking-ok(38) non-smoking(73) nomihodai(79) tabehodai(12) group-30(59) walk-3(47) lunch(29) budget-3000(62) parking(60)
+- 焼肉・ホルモン・44店: https://nagoya-bites.com/stores/area/midori-tempaku/yakiniku.html ／ 条件別11本: koshitsu(8) sunday(32) smoking-ok(11) non-smoking(33) nomihodai(29) tabehodai(10) group-30(20) walk-3(10) lunch(14) budget-3000(17) parking(37)
 - カフェ・スイーツ・38店: https://nagoya-bites.com/stores/area/midori-tempaku/cafe.html ／ 条件別6本: sunday(23) non-smoking(33) walk-3(8) lunch(20) budget-3000(21) parking(26)
 - 和食・37店: https://nagoya-bites.com/stores/area/midori-tempaku/washoku.html ／ 条件別8本: sunday(26) non-smoking(31) nomihodai(12) group-30(18) walk-3(9) lunch(26) budget-3000(20) parking(32)
 - イタリアン・フレンチ・29店: https://nagoya-bites.com/stores/area/midori-tempaku/italian-french.html ／ 条件別8本: sunday(18) non-smoking(25) nomihodai(14) group-30(10) lunch(22) budget-3000(11) budget-5000-plus(8) parking(25)
@@ -261,8 +261,8 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - アジア・エスニック料理・13店: https://nagoya-bites.com/stores/area/midori-tempaku/asian.html ／ 条件別4本: non-smoking(11) lunch(8) budget-3000(12) parking(8)
 - ダイニングバー・バル・11店: https://nagoya-bites.com/stores/area/midori-tempaku/dining-bar.html ／ 条件別2本: nomihodai(9) parking(8)
 
-### 金山・熱田・319店: https://nagoya-bites.com/stores/area/kanayama/index.html
-- 居酒屋・193店: https://nagoya-bites.com/stores/area/kanayama/izakaya.html ／ 条件別13本: koshitsu(31) late-night(30) sunday(49) smoking-ok(46) non-smoking(60) nomihodai(88) tabehodai(29) group-30(77) walk-3(110) lunch(36) budget-3000(77) budget-5000-plus(8) parking(12)
+### 金山・熱田・320店: https://nagoya-bites.com/stores/area/kanayama/index.html
+- 居酒屋・193店: https://nagoya-bites.com/stores/area/kanayama/izakaya.html ／ 条件別13本: koshitsu(31) late-night(30) sunday(49) smoking-ok(45) non-smoking(61) nomihodai(88) tabehodai(28) group-30(77) walk-3(110) lunch(36) budget-3000(77) budget-5000-plus(8) parking(12)
 - 和食・26店: https://nagoya-bites.com/stores/area/kanayama/washoku.html ／ 条件別7本: sunday(13) non-smoking(18) group-30(8) walk-3(11) lunch(13) budget-3000(8) parking(8)
 - 焼肉・ホルモン・23店: https://nagoya-bites.com/stores/area/kanayama/yakiniku.html ／ 条件別8本: koshitsu(10) sunday(11) smoking-ok(8) non-smoking(12) nomihodai(18) group-30(14) walk-3(16) budget-5000-plus(8)
 - イタリアン・フレンチ・11店: https://nagoya-bites.com/stores/area/kanayama/italian-french.html ／ 条件別1本: lunch(9)
@@ -283,7 +283,7 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - 焼肉・ホルモン・38店: https://nagoya-bites.com/stores/area/nakagawa-minato/yakiniku.html ／ 条件別8本: sunday(27) non-smoking(31) nomihodai(27) tabehodai(12) group-30(27) lunch(15) budget-3000(19) parking(32)
 - 和食・23店: https://nagoya-bites.com/stores/area/nakagawa-minato/washoku.html ／ 条件別6本: sunday(15) non-smoking(16) group-30(10) lunch(15) budget-3000(10) parking(17)
 - 中華・20店: https://nagoya-bites.com/stores/area/nakagawa-minato/chinese.html ／ 条件別7本: sunday(15) non-smoking(15) nomihodai(12) group-30(11) lunch(13) budget-3000(18) parking(15)
-- カフェ・スイーツ・19店: https://nagoya-bites.com/stores/area/nakagawa-minato/cafe.html ／ 条件別5本: sunday(14) non-smoking(13) lunch(9) budget-3000(12) parking(14)
+- カフェ・スイーツ・19店: https://nagoya-bites.com/stores/area/nakagawa-minato/cafe.html ／ 条件別5本: sunday(13) non-smoking(13) lunch(9) budget-3000(12) parking(14)
 - ラーメン・16店: https://nagoya-bites.com/stores/area/nakagawa-minato/ramen.html ／ 条件別4本: sunday(9) lunch(11) budget-3000(13) parking(13)
 - アジア・エスニック料理・11店: https://nagoya-bites.com/stores/area/nakagawa-minato/asian.html ／ 条件別3本: sunday(8) non-smoking(10) budget-3000(10)
 

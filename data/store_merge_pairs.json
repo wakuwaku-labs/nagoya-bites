@@ -1,7 +1,7 @@
 {
   "_note": "ISSUE-132: build.js が統合した重複レコードの記録（scripts/lib/store_dedup.js）。absorbed 側の stores/<slug>.html は削除していない",
-  "mergedCount": 86,
-  "absorbedCount": 96,
+  "mergedCount": 88,
+  "absorbedCount": 98,
   "skippedCount": 1,
   "merged": [
     {
@@ -676,6 +676,181 @@
     },
     {
       "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "那古野 しば福や 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J003671888",
+        "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
+        "slug": "J003671888"
+      },
+      "absorbed": [
+        {
+          "店名": "那古野 しば福や 名駅店 (なごの しばふくや めいえきてん)",
+          "エリア": "名古屋市中村区",
+          "ホットペッパーID": "",
+          "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
+          "slug": "store-e982a3e58fa4e987"
+        }
+      ],
+      "filledFields": [
+        "Instagram",
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由",
+        "食べログURL"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004026741",
+        "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
+        "slug": "J004026741"
+      },
+      "absorbed": [
+        {
+          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004026739",
+          "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
+          "slug": "J004026739"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "炊き肉屋 しじみ倶楽部 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004723438",
+        "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
+        "slug": "J004723438"
+      },
+      "absorbed": [
+        {
+          "店名": "炊き肉屋 しじみ倶楽部",
+          "エリア": "名古屋駅西",
+          "ホットペッパーID": "",
+          "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
+          "slug": "store-e7828ae3818de882"
+        }
+      ],
+      "filledFields": [
+        "mediaFeatures",
+        "おすすめポイント",
+        "データソース",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "追加日"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "裏の山の木の子 名古屋",
+        "エリア": "名古屋市中村区",
+        "ホットペッパーID": "",
+        "placeId": "ChIJQ0B325V3A2AR3vq544bDVq0",
+        "slug": "store-e8a38fe381aee5b1"
+      },
+      "absorbed": [
+        {
+          "店名": "裏の山の木の子 名古屋",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004634124",
+          "placeId": "",
+          "slug": "J004634124"
+        }
+      ],
+      "filledFields": [
+        "お子様連れ",
+        "カード可",
+        "キャッチ",
+        "コース",
+        "サブジャンル",
+        "ホットペッパーID",
+        "ランチ",
+        "価格帯",
+        "個室",
+        "営業時間",
+        "定休日",
+        "宴会収容",
+        "市区町村",
+        "席数",
+        "平均予算",
+        "最寄駅",
+        "条件取得日",
+        "深夜営業",
+        "禁煙",
+        "経度",
+        "緯度"
+      ]
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "居酒屋 権兵衛 名駅店",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J003649512",
+        "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
+        "slug": "J003649512"
+      },
+      "absorbed": [
+        {
+          "店名": "権兵衛 名駅南店",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J004403777",
+          "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
+          "slug": "J004403777"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "炭火焼 鰻籠 鳥籠",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J004493228",
+        "placeId": "ChIJX4-hv7lvA2ARg1EOQ5XbI58",
+        "slug": "J004493228"
+      },
+      "absorbed": [
+        {
+          "店名": "炭火焼　鰻籠",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J003603009",
+          "placeId": "ChIJX4-hv7lvA2ARg1EOQ5XbI58",
+          "slug": "J003603009"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
         "name_exact"
       ],
       "kept": {
@@ -728,181 +903,6 @@
         }
       ],
       "filledFields": []
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004026741",
-        "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
-        "slug": "J004026741"
-      },
-      "absorbed": [
-        {
-          "店名": "肉ト魚 大衆酒場 ひとめぼれ 名駅3丁目店",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004026739",
-          "placeId": "ChIJZZGMBAB3A2ARH9kiPsuBrGY",
-          "slug": "J004026739"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "owner_confirmed"
-      ],
-      "kept": {
-        "店名": "居酒屋 権兵衛 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J003649512",
-        "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
-        "slug": "J003649512"
-      },
-      "absorbed": [
-        {
-          "店名": "権兵衛 名駅南店",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004403777",
-          "placeId": "ChIJd90UPYB3A2AR-LjU9DzINC8",
-          "slug": "J004403777"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "那古野 しば福や 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J003671888",
-        "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
-        "slug": "J003671888"
-      },
-      "absorbed": [
-        {
-          "店名": "那古野 しば福や 名駅店 (なごの しばふくや めいえきてん)",
-          "エリア": "名古屋市中村区",
-          "ホットペッパーID": "",
-          "placeId": "ChIJnW67G8p3A2ARX8O3SH7nuFk",
-          "slug": "store-e982a3e58fa4e987"
-        }
-      ],
-      "filledFields": [
-        "Instagram",
-        "おすすめシーン",
-        "おすすめポイント",
-        "キュレーター",
-        "トレンド情報源",
-        "価格帯目安",
-        "編集部推薦",
-        "話題スコア",
-        "話題フラグ",
-        "追加日",
-        "選定理由",
-        "食べログURL"
-      ]
-    },
-    {
-      "reasons": [
-        "owner_confirmed"
-      ],
-      "kept": {
-        "店名": "炭火焼 鰻籠 鳥籠",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004493228",
-        "placeId": "ChIJX4-hv7lvA2ARg1EOQ5XbI58",
-        "slug": "J004493228"
-      },
-      "absorbed": [
-        {
-          "店名": "炭火焼　鰻籠",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J003603009",
-          "placeId": "ChIJX4-hv7lvA2ARg1EOQ5XbI58",
-          "slug": "J003603009"
-        }
-      ],
-      "filledFields": []
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "裏の山の木の子 名古屋",
-        "エリア": "名古屋市中村区",
-        "ホットペッパーID": "",
-        "placeId": "ChIJQ0B325V3A2AR3vq544bDVq0",
-        "slug": "store-e8a38fe381aee5b1"
-      },
-      "absorbed": [
-        {
-          "店名": "裏の山の木の子 名古屋",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J004634124",
-          "placeId": "",
-          "slug": "J004634124"
-        }
-      ],
-      "filledFields": [
-        "お子様連れ",
-        "カード可",
-        "キャッチ",
-        "コース",
-        "サブジャンル",
-        "ホットペッパーID",
-        "ランチ",
-        "価格帯",
-        "個室",
-        "営業時間",
-        "定休日",
-        "宴会収容",
-        "市区町村",
-        "席数",
-        "平均予算",
-        "最寄駅",
-        "条件取得日",
-        "深夜営業",
-        "禁煙",
-        "経度",
-        "緯度"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "炊き肉屋 しじみ倶楽部 名駅店",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004723438",
-        "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
-        "slug": "J004723438"
-      },
-      "absorbed": [
-        {
-          "店名": "炊き肉屋 しじみ倶楽部",
-          "エリア": "名古屋駅西",
-          "ホットペッパーID": "",
-          "placeId": "ChIJR4CuXwB3A2ARBlE5pZJ_ptw",
-          "slug": "store-e7828ae3818de882"
-        }
-      ],
-      "filledFields": [
-        "mediaFeatures",
-        "おすすめポイント",
-        "データソース",
-        "備考",
-        "営業状況",
-        "情報源URL",
-        "追加日"
-      ]
     },
     {
       "reasons": [
@@ -1007,32 +1007,6 @@
     },
     {
       "reasons": [
-        "owner_confirmed"
-      ],
-      "kept": {
-        "店名": "喫茶River リバー",
-        "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J004025267",
-        "placeId": "ChIJ0YoK_YN3A2ARYxGb7HfJ8FY",
-        "slug": "J004025267"
-      },
-      "absorbed": [
-        {
-          "店名": "喫茶River",
-          "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J001264243",
-          "placeId": "ChIJ0YoK_YN3A2ARYxGb7HfJ8FY",
-          "slug": "J001264243"
-        }
-      ],
-      "filledFields": [
-        "Instagram",
-        "おすすめポイント",
-        "貸切"
-      ]
-    },
-    {
-      "reasons": [
         "placeid_match"
       ],
       "kept": {
@@ -1070,22 +1044,26 @@
         "owner_confirmed"
       ],
       "kept": {
-        "店名": "Cafe & Bar ゆきっち",
+        "店名": "喫茶River リバー",
         "エリア": "名古屋（名古屋駅/西区/中村区）",
-        "ホットペッパーID": "J003850472",
-        "placeId": "ChIJf9FPHxV3A2ARQX26MRlyIhk",
-        "slug": "J003850472"
+        "ホットペッパーID": "J004025267",
+        "placeId": "ChIJ0YoK_YN3A2ARYxGb7HfJ8FY",
+        "slug": "J004025267"
       },
       "absorbed": [
         {
-          "店名": "Cafe & Bar ゆきっち はなれ",
+          "店名": "喫茶River",
           "エリア": "名古屋（名古屋駅/西区/中村区）",
-          "ホットペッパーID": "J003850482",
-          "placeId": "ChIJf9FPHxV3A2ARQX26MRlyIhk",
-          "slug": "J003850482"
+          "ホットペッパーID": "J001264243",
+          "placeId": "ChIJ0YoK_YN3A2ARYxGb7HfJ8FY",
+          "slug": "J001264243"
         }
       ],
-      "filledFields": []
+      "filledFields": [
+        "Instagram",
+        "おすすめポイント",
+        "貸切"
+      ]
     },
     {
       "reasons": [
@@ -1114,6 +1092,28 @@
     },
     {
       "reasons": [
+        "owner_confirmed"
+      ],
+      "kept": {
+        "店名": "Cafe & Bar ゆきっち",
+        "エリア": "名古屋（名古屋駅/西区/中村区）",
+        "ホットペッパーID": "J003850472",
+        "placeId": "ChIJf9FPHxV3A2ARQX26MRlyIhk",
+        "slug": "J003850472"
+      },
+      "absorbed": [
+        {
+          "店名": "Cafe & Bar ゆきっち はなれ",
+          "エリア": "名古屋（名古屋駅/西区/中村区）",
+          "ホットペッパーID": "J003850482",
+          "placeId": "ChIJf9FPHxV3A2ARQX26MRlyIhk",
+          "slug": "J003850482"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
         "name_exact"
       ],
       "kept": {
@@ -1130,40 +1130,6 @@
           "ホットペッパーID": "",
           "placeId": "ChIJh8FpXrp2A2AR_OXafePl90Q",
           "slug": "store-e38197e38289e6b2"
-        }
-      ],
-      "filledFields": [
-        "おすすめシーン",
-        "おすすめポイント",
-        "キュレーター",
-        "トレンド情報源",
-        "価格帯目安",
-        "編集部推薦",
-        "話題スコア",
-        "話題フラグ",
-        "追加日",
-        "選定理由",
-        "食べログURL"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "水炊き 吟醸もつ鍋 由乃 ゆの 錦本店",
-        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-        "ホットペッパーID": "J001161668",
-        "placeId": "ChIJy6nhCdVwA2ARBWqaSQeO-ow",
-        "slug": "J001161668"
-      },
-      "absorbed": [
-        {
-          "店名": "水炊き 吟醸もつ鍋 由乃",
-          "エリア": "名古屋市中区栄",
-          "ホットペッパーID": "",
-          "placeId": "ChIJy6nhCdVwA2ARBWqaSQeO-ow",
-          "slug": "store-e6b0b4e7828ae381"
         }
       ],
       "filledFields": [
@@ -1212,6 +1178,62 @@
         "追加日",
         "食べログURL"
       ]
+    },
+    {
+      "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "水炊き 吟醸もつ鍋 由乃 ゆの 錦本店",
+        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+        "ホットペッパーID": "J001161668",
+        "placeId": "ChIJy6nhCdVwA2ARBWqaSQeO-ow",
+        "slug": "J001161668"
+      },
+      "absorbed": [
+        {
+          "店名": "水炊き 吟醸もつ鍋 由乃",
+          "エリア": "名古屋市中区栄",
+          "ホットペッパーID": "",
+          "placeId": "ChIJy6nhCdVwA2ARBWqaSQeO-ow",
+          "slug": "store-e6b0b4e7828ae381"
+        }
+      ],
+      "filledFields": [
+        "おすすめシーン",
+        "おすすめポイント",
+        "キュレーター",
+        "トレンド情報源",
+        "価格帯目安",
+        "編集部推薦",
+        "話題スコア",
+        "話題フラグ",
+        "追加日",
+        "選定理由",
+        "食べログURL"
+      ]
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "一家しゃぶしゃぶ 錦店",
+        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+        "ホットペッパーID": "J004766963",
+        "placeId": "",
+        "slug": "J004766963"
+      },
+      "absorbed": [
+        {
+          "店名": "一家しゃぶしゃぶ 錦店",
+          "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+          "ホットペッパーID": "J004767024",
+          "placeId": "",
+          "slug": "J004767024"
+        }
+      ],
+      "filledFields": []
     },
     {
       "reasons": [
@@ -1311,6 +1333,50 @@
     },
     {
       "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "2nd酒場JAPAN セカンドサカバジャパン 新栄店",
+        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+        "ホットペッパーID": "J003851294",
+        "placeId": "",
+        "slug": "J003851294"
+      },
+      "absorbed": [
+        {
+          "店名": "2nd酒場JAPAN セカンドサカバジャパン 新栄店",
+          "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+          "ホットペッパーID": "J004766496",
+          "placeId": "",
+          "slug": "J004766496"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
+        "name_exact"
+      ],
+      "kept": {
+        "店名": "BeTogetherBeTogether 今夜Bar",
+        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+        "ホットペッパーID": "J001275181",
+        "placeId": "ChIJb262-cNxA2ARCegOetKFhRY",
+        "slug": "J001275181"
+      },
+      "absorbed": [
+        {
+          "店名": "BeTogetherBeTogether 今夜Bar",
+          "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
+          "ホットペッパーID": "J001259004",
+          "placeId": "ChIJb262-cNxA2ARCegOetKFhRY",
+          "slug": "J001259004"
+        }
+      ],
+      "filledFields": []
+    },
+    {
+      "reasons": [
         "placeid_match"
       ],
       "kept": {
@@ -1353,28 +1419,6 @@
         "食べログURL",
         "食べログ評価"
       ]
-    },
-    {
-      "reasons": [
-        "name_exact"
-      ],
-      "kept": {
-        "店名": "BeTogetherBeTogether 今夜Bar",
-        "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-        "ホットペッパーID": "J001275181",
-        "placeId": "ChIJb262-cNxA2ARCegOetKFhRY",
-        "slug": "J001275181"
-      },
-      "absorbed": [
-        {
-          "店名": "BeTogetherBeTogether 今夜Bar",
-          "エリア": "栄ｷﾀ錦/伏見丸の内/泉/東桜/新栄",
-          "ホットペッパーID": "J001259004",
-          "placeId": "ChIJb262-cNxA2ARCegOetKFhRY",
-          "slug": "J001259004"
-        }
-      ],
-      "filledFields": []
     },
     {
       "reasons": [
@@ -1512,6 +1556,35 @@
     },
     {
       "reasons": [
+        "placeid_match"
+      ],
+      "kept": {
+        "店名": "YUBUNE COFFEE",
+        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
+        "ホットペッパーID": "J004747003",
+        "placeId": "ChIJvzvqB6pvA2AR9QTpdCzZ7_I",
+        "slug": "J004747003"
+      },
+      "absorbed": [
+        {
+          "店名": "YUBUNE coffee",
+          "エリア": "栄",
+          "ホットペッパーID": "",
+          "placeId": "ChIJvzvqB6pvA2AR9QTpdCzZ7_I",
+          "slug": "yubune-coffee"
+        }
+      ],
+      "filledFields": [
+        "おすすめポイント",
+        "データソース",
+        "備考",
+        "営業状況",
+        "情報源URL",
+        "追加日"
+      ]
+    },
+    {
+      "reasons": [
         "name_exact"
       ],
       "kept": {
@@ -1569,35 +1642,6 @@
       ],
       "filledFields": [
         "Instagram"
-      ]
-    },
-    {
-      "reasons": [
-        "placeid_match"
-      ],
-      "kept": {
-        "店名": "YUBUNE COFFEE",
-        "エリア": "栄(ミナミ)/矢場町/大須/上前津",
-        "ホットペッパーID": "J004747003",
-        "placeId": "ChIJvzvqB6pvA2AR9QTpdCzZ7_I",
-        "slug": "J004747003"
-      },
-      "absorbed": [
-        {
-          "店名": "YUBUNE coffee",
-          "エリア": "栄",
-          "ホットペッパーID": "",
-          "placeId": "ChIJvzvqB6pvA2AR9QTpdCzZ7_I",
-          "slug": "yubune-coffee"
-        }
-      ],
-      "filledFields": [
-        "おすすめポイント",
-        "データソース",
-        "備考",
-        "営業状況",
-        "情報源URL",
-        "追加日"
       ]
     },
     {
@@ -2323,13 +2367,8 @@
         "mediaFeatures",
         "おすすめシーン",
         "トレンド情報源",
-        "今日の話題",
-        "今日の話題媒体数",
-        "今日の話題順位",
-        "今日の話題鮮度",
         "価格帯目安",
         "話題スコア",
-        "話題ハイライト",
         "話題フラグ",
         "食べログ評価"
       ]
