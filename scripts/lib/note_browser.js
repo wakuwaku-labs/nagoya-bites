@@ -35,7 +35,7 @@ function findTestChrome(roots = [OWN_BROWSERS_DIR, SHARED_BROWSERS_DIR]) {
   return null;
 }
 
-/** Chrome for Testing を専用の置き場所へ入れる（無料・約160MB）。朝の投稿の前に run_journal_local.sh が note_login.js --install-browser で呼ぶ */
+/** Chrome for Testing を専用の置き場所へ入れる（無料・約190MB・遅い回線で10分ほど）。朝の投稿の前に run_journal_local.sh が note_login.js --install-browser で呼ぶ */
 function installTestChrome() {
   require('child_process').execFileSync('npx', ['-y', PLAYWRIGHT, 'install', '--no-shell', 'chromium'], {
     cwd: os.tmpdir(), stdio: ['ignore', 'ignore', 'inherit'],

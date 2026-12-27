@@ -1104,7 +1104,7 @@ log "🚀 main へ push 完了（origin に本日記事の commit を確認）�
 NOTE_MODE=$(node -e "console.log(require('./data/note_post_policy.json').mode)" 2>/dev/null || echo off)
 if [ "$NOTE_MODE" = "draft" ] || [ "$NOTE_MODE" = "live" ]; then
   # 投稿に使う Chrome for Testing が消えていたら入れ直す（あれば一瞬で終わる・ADR 0086）。入れられない日も、普段の Chrome で投稿は続ける
-  if ! run_with_timeout 600 node scripts/note_login.js --install-browser >>"$LOG" 2>&1; then
+  if ! run_with_timeout 1200 node scripts/note_login.js --install-browser >>"$LOG" 2>&1; then
     log "⚠️ 投稿に使う Chrome for Testing を入れ直せませんでした（非ブロッキング・この日は普段の Chrome で投稿します）"
   fi
   log "note へ送信（post_note.js・mode=${NOTE_MODE}）"

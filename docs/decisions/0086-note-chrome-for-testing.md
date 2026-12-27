@@ -17,11 +17,11 @@
 ## 追記（2026-12-27・Ondine #4161）
 分けた状態が 12/11 に崩れ、12/12〜12/27 の投稿は知らせが無いまま普段の Chrome で出ていた。別の道具が Playwright を入れ直したときに、共有の置き場所（~/Library/Caches/ms-playwright）から Chrome for Testing が消えたため（同じ日に仕込みまとめツールでも起きた）。
 6. Chrome for Testing はこのサイト専用の `~/.config/nagoya-bites/ms-playwright` に置き、先に探す。版は `playwright@1.63.0` に固定する。
-7. 朝の投稿の前に毎回 `node scripts/note_login.js --install-browser` を通し、消えていれば入れ直す（投稿の持ち時間とは別に最大10分）。
+7. 朝の投稿の前に毎回 `node scripts/note_login.js --install-browser` を通し、消えていれば入れ直す（投稿の持ち時間とは別に最大20分。約190MB）。
 8. 使ったブラウザを data/note_post_health.json の `browser` に残し、普段の Chrome で投稿した日は見張り役（note-post-watchdog.yml）が Issue で知らせる。やり直しの1回だけの日も知らせ、次の投稿で自動で閉じる。
 
 ## 選ばなかった案と理由
-- 投稿の直前（`launch` の中）で入れ直す: 回線が遅い日に数分かかり、投稿の持ち時間（10分）を使い切る。試験の中でも通信してしまう。
+- 投稿の直前（`launch` の中）で入れ直す: 回線が遅い日は10分ほどかかり、投稿の持ち時間（10分）を使い切る。試験の中でも通信してしまう。
 - 元の専用プロファイルをそのまま Chrome for Testing で開く: 暗号の鍵が違い、ログインが消える（仕込みまとめツールの写しで確認）。
 - Google のログインも移す: 了承の範囲を超える。
 
