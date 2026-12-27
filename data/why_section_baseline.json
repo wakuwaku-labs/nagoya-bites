@@ -1,8 +1,11 @@
 {
  "_README": "「なぜ…」の節が無いまま公開されている既存頁の猶予リスト。ここにある頁は警告、無い頁は FAIL。節を足したら scripts/apply_why_sections.js が外す。",
  "pages": [
-  "features/nagoya-gyoza.html",
   "features/nagoya-korean.html",
   "features/nagoya-reservation-difficult.html"
- ]
+ ],
+ "reasons": {
+  "features/nagoya-korean.html": "2026-12-28 確認（Ondine #2613）: 「名古屋×韓国料理」を裏づける公的・公式の出所が無い。名古屋市観光情報の特集一覧にあるのは駅西の韓国食材専門店の紹介やビアガーデンの掲載で、掲載10店の広がり（栄・大須・丸の内・池下・藤が丘など）の理由にならない。出所が出るまで猶予を続ける。",
+  "features/nagoya-reservation-difficult.html": "2026-12-28 確認（Ondine #2613）: 掲載9店が予約困難だという公的・公式の出所が無い。予約一般の資料を足しても選んだ理由にならないので、猶予を続ける。"
+ }
 }
