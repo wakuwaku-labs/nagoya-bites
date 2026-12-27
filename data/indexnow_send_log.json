@@ -2,27 +2,30 @@
   "ok": true,
   "dry_run": false,
   "status": 200,
-  "sent": 4,
+  "sent": 7,
   "response": "",
   "breakdown": {
     "cap": 200,
     "fixed": 3,
     "journal": 1,
     "stores": {
-      "selected": 0,
-      "pending": 0,
+      "selected": 2,
+      "pending": 2,
       "comment_not_on_page": 0
     },
     "hubs": {
-      "selected": 0,
-      "pending": 0
+      "selected": 1,
+      "pending": 1
     }
   },
   "urls": [
     "https://nagoya-bites.com/",
     "https://nagoya-bites.com/journal/",
     "https://nagoya-bites.com/features/",
-    "https://nagoya-bites.com/journal/2026-12-27-meieki-kanayama-ganjitsu-lunch-5.html"
+    "https://nagoya-bites.com/journal/2026-12-27-meieki-kanayama-ganjitsu-lunch-5.html",
+    "https://nagoya-bites.com/stores/store-e9babae5b18be381.html",
+    "https://nagoya-bites.com/stores/store-e383a9e383bce383.html",
+    "https://nagoya-bites.com/stores/area/nakagawa-minato/ramen.html"
   ],
-  "logged_at": "2026-12-27T22:13:30.933Z"
+  "logged_at": "2026-12-27T22:33:02.406Z"
 }
