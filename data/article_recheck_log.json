@@ -820,8 +820,8 @@
    "next_due": "2027-02-25"
   },
   "journal/2026-11-25-osu-world-food-lunch-5.html": {
-   "last_checked": "2026-11-28",
-   "last_checked_at": "2026-11-28T03:15:48.156Z",
+   "last_checked": "2026-12-28",
+   "last_checked_at": "2026-12-28T00:55:53.012Z",
    "outcome": "ok",
    "reason": "ledger_due",
    "basis": "ledger",
@@ -834,7 +834,7 @@
     "total": 7
    },
    "findings": [],
-   "next_due": "2026-12-28"
+   "next_due": "2027-03-27"
   },
   "journal/2026-11-19-nagoya-izakaya-bonenkai-year-end-surcharge.html": {
    "last_checked": "2026-12-26",
@@ -887,14 +887,14 @@
    "next_due": "2027-01-10"
   },
   "journal/2026-10-05-atsuta-sapporo-miso-tokura-arahata.html": {
-   "last_checked": "2026-12-13",
-   "last_checked_at": "2026-12-13T09:05:27.814Z",
+   "last_checked": "2026-12-28",
+   "last_checked_at": "2026-12-28T00:55:53.012Z",
    "outcome": "findings",
    "reason": "due",
    "basis": "machine",
-   "facts": 37,
+   "facts": 36,
    "verified": 33,
-   "unverifiable": 3,
+   "unverifiable": 2,
    "mismatch": 1,
    "sources": {
     "ok": 5,
@@ -904,12 +904,12 @@
     {
      "type": "number_mismatch_ambiguous",
      "severity": "core",
-     "detail": "出典と数字が違うが、直し方が1つに決まらない（味噌ラーメン: 記事 1000 ／ 出典 3・950）: 味噌ラーメン1,000〜1,100円、19席（カウンター7・テーブル12）、昼夜2部制、日曜祝日定休、現金のみ。",
+     "detail": "出典と数字が違うが、直し方が1つに決まらない（味噌ラーメン: 記事 1000 ／ 出典 950）: 味噌ラーメン1,000〜1,100円、19席（カウンター7・テーブル12）、昼夜2部制、日曜祝日定休、現金のみ。",
      "claim": "味噌ラーメン1,000〜1,100円、19席（カウンター7・テーブル12）、昼夜2部制、日曜祝日定休、現金のみ。",
-     "reported_at": "2026-11-29"
+     "reported_at": "2026-12-28"
     }
    ],
-   "next_due": "2026-12-27"
+   "next_due": "2027-01-11"
   },
   "journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html": {
    "last_checked": "2026-12-27",
@@ -954,21 +954,21 @@
    "next_due": "2027-02-27"
   },
   "features/nagoya-yakitori.html": {
-   "last_checked": "2026-12-14",
-   "last_checked_at": "2026-12-14T09:30:37.092Z",
+   "last_checked": "2026-12-28",
+   "last_checked_at": "2026-12-28T00:55:53.012Z",
    "outcome": "no_sources",
    "reason": "due",
    "basis": "machine",
-   "facts": 20,
+   "facts": 26,
    "verified": 0,
-   "unverifiable": 20,
+   "unverifiable": 26,
    "mismatch": 0,
    "sources": {
     "ok": 0,
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-28"
+   "next_due": "2027-01-11"
   },
   "journal/2026-08-04-sakae-leesar-coffee.html": {
    "last_checked": "2026-11-30",
@@ -1666,22 +1666,22 @@
   }
  },
  "summary": {
-  "overdue": 165,
+  "overdue": 166,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 165,
-  "oldest_overdue_legacy_days": 234,
-  "due_total": 168,
+  "overdue_legacy": 166,
+  "oldest_overdue_legacy_days": 235,
+  "due_total": 169,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-27",
-  "at": "2026-12-27T00:35:17.560Z",
+  "date": "2026-12-28",
+  "at": "2026-12-28T00:55:53.012Z",
   "mode": "record",
-  "due": 168,
+  "due": 169,
   "processed": 3,
-  "alerts": 2,
+  "alerts": 1,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
