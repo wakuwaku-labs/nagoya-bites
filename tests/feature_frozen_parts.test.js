@@ -38,7 +38,7 @@ const FROZEN = {
     title: '名古屋 味噌煮込みうどん完全ガイド｜山本屋本店・総本家の違いと厳選4店【2026年最新】｜NAGOYA BITES',
     canonical: 'https://nagoya-bites.com/features/nagoya-miso-nikomi-udon.html',
     h1: '名古屋 味噌煮込みうどん完全ガイド｜山本屋本店・総本家の違いと厳選4店',
-    lead: '6ad3f811d9937c0e1eb16526ee449ab345faae92',
+    lead: 'cf1938dee43bfff6556a535311e5e74992d38576', // 2026-12-29 冒頭の誤り（「全て予約可」「江戸〜明治期に確立」）を出典のある事実に直した（SEO-162・本人の依頼・Ondine #4003）
   },
   'kospa-insider': {
     title: '名古屋のコスパ最強グルメ【見極め方】｜NAGOYA BITES',
