@@ -195,6 +195,19 @@ function replaceBetweenInline(src, startMark, endMark, newInner) {
   return src.replace(re, `${startMark}${newInner}${endMark}`);
 }
 
+// 季節の札と同じ特集の常設の札は、季節の札を出している間だけ hidden にする（同じ記事が2枚出ないように・#3021）。
+// 期間が終われば季節の札が消えるので、次の実行で常設の札が自動で戻る。冪等。
+const SEASONAL_BLOCK_RE = /<!-- FEATURED_SEASONAL_START -->[\s\S]*?<!-- FEATURED_SEASONAL_END -->/;
+function hideStaticDuplicates(featSrc) {
+  const block = (featSrc.match(SEASONAL_BLOCK_RE) || [''])[0];
+  const shown = new Set([...block.matchAll(/<a class="article-card[^"]*" href="([^"]+)"/g)].map(m => m[1]));
+  const mark = (part) => part.replace(/(<a class="article-card[^"]*" href="([^"]+)")(?: hidden)?>/g,
+    (all, open, href) => `${open}${shown.has(href) ? ' hidden' : ''}>`);
+  if (!block) return mark(featSrc);
+  const at = featSrc.indexOf(block);
+  return mark(featSrc.slice(0, at)) + block + mark(featSrc.slice(at + block.length));
+}
+
 // ───────── 鮮度保証: 今月の旬リード & ショーケース回転 ─────────
 // monthlyFeature の画像/サイズを items の thumb か features/index.html から解決する。
 function resolveThumb(slug, itemsById, featMap) {
@@ -437,7 +450,7 @@ function main() {
         ? activeSeasonal.map(renderSeasonalCard).join('\n\n')
         : '  <!-- 現在表示中の季節特集はありません -->';
       featSrc = replaceBetween(featSrc, '<!-- FEATURED_SEASONAL_START -->', '<!-- FEATURED_SEASONAL_END -->', seasonalInner);
-      fs.writeFileSync(FEATURES_INDEX, featSrc);
+      fs.writeFileSync(FEATURES_INDEX, hideStaticDuplicates(featSrc));
       console.log(`[build_featured] features/index.html 更新 ✓`);
     }
   }
@@ -449,4 +462,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { isActive, todayJST, monthOf, isoWeek, selectShowcase, validateConfig, parseFeatureCards, listFeatureSlugs, monthScenesOf, refreshSeasonNotes };
+module.exports = { isActive, todayJST, monthOf, isoWeek, selectShowcase, validateConfig, parseFeatureCards, listFeatureSlugs, monthScenesOf, refreshSeasonNotes, hideStaticDuplicates };

@@ -120,7 +120,7 @@ function rewriteLinks(html, { dirKind, selfSlug, merge, isStore = false }) {
 }
 
 function removeIndexCard(html, from) {
-  const re = new RegExp(`[ \\t]*<a class="article-card" href="${from}\\.html">[\\s\\S]*?</a>\\n(?:[ \\t]*\\n)?`);
+  const re = new RegExp(`[ \\t]*<a class="article-card" href="${from}\\.html"[^>]*>[\\s\\S]*?</a>\\n(?:[ \\t]*\\n)?`);
   return html.replace(re, '');
 }
 
