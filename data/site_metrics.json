@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T15:29:49.810Z",
+  "generatedAt": "2026-12-28T15:52:43.301Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3435,
-    "pageViews": 4945,
-    "sessions": 3888,
+    "activeUsers": 3440,
+    "pageViews": 4951,
+    "sessions": 3890,
     "avgSessionDuration": 133.9,
     "bounceRate": 0.273,
     "pagesPerSession": 1.27
@@ -344,8 +344,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3422,
-      "direct": 271,
+      "organic": 3427,
+      "direct": 272,
       "social": 23,
       "ai_assistant": 137,
       "referral": 32,
@@ -366,17 +366,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1597
+      "sessions": 1600
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 979
+      "sessions": 980
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 825
+      "sessions": 826
     },
     {
       "source": "(direct)",
@@ -409,14 +409,14 @@
       "sessions": 13
     },
     {
-      "source": "note",
-      "medium": "social",
+      "source": "(not set)",
+      "medium": "(not set)",
       "sessions": 12
     },
     {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 11
+      "source": "note",
+      "medium": "social",
+      "sessions": 12
     },
     {
       "source": "duckduckgo",
@@ -507,8 +507,8 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 456,
-      "sessions": 445
+      "pageViews": 458,
+      "sessions": 447
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -517,8 +517,8 @@
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 250,
-      "sessions": 240
+      "pageViews": 252,
+      "sessions": 242
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -527,8 +527,8 @@
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 104,
-      "sessions": 100
+      "pageViews": 105,
+      "sessions": 101
     }
   ],
   "cta": {
@@ -611,7 +611,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.9,
-    "ctaClickRate_direct": 21.8,
+    "ctaClickRate_direct": 21.7,
     "ctaClickRate_social": 17.4,
     "byPage": [
       {
@@ -1469,7 +1469,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3435,
+    "value": 3440,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
