@@ -1,7 +1,7 @@
 {
  "_README": "既存記事の棚卸し台帳（段階5・S5-1・ADR 0069）。scripts/build_article_review_ledger.js が作る。並べ替えの材料で、公開の条件には使わない。gsc は data/gsc_metrics.json の直近28日。確認日は本文に書かれた「◯月◯日確認」の最新（特集の「更新日」は機械の一括更新で進むので使わない）。",
  "generatedFrom": {
-  "gscGeneratedAt": "2026-12-28T01:07:05.860Z",
+  "gscGeneratedAt": "2026-12-28T01:39:28.336Z",
   "gscRange": {
    "startDate": "2026-11-30",
    "endDate": "2026-12-27"
@@ -1017,7 +1017,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 7,
+   "inboundArticleLinks": 6,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 22.5
@@ -2509,7 +2509,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 1,
+   "inboundArticleLinks": 0,
    "inboundHubLinks": 3,
    "storeLinks": 3,
    "priority": 6
@@ -4780,7 +4780,7 @@
    "searchPosition": 7,
    "problems": [],
    "lastFactCheckedDate": "2026-11-23",
-   "inboundArticleLinks": 11,
+   "inboundArticleLinks": 10,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -4795,7 +4795,7 @@
    "searchPosition": 8.9,
    "problems": [],
    "lastFactCheckedDate": "2026-11-23",
-   "inboundArticleLinks": 7,
+   "inboundArticleLinks": 6,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -5110,7 +5110,7 @@
    "searchPosition": 7.2,
    "problems": [],
    "lastFactCheckedDate": "2026-12-13",
-   "inboundArticleLinks": 6,
+   "inboundArticleLinks": 5,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -5230,7 +5230,7 @@
    "searchPosition": 6.3,
    "problems": [],
    "lastFactCheckedDate": "2026-12-21",
-   "inboundArticleLinks": 13,
+   "inboundArticleLinks": 12,
    "inboundHubLinks": 3,
    "storeLinks": 3,
    "priority": 0
@@ -5275,7 +5275,7 @@
    "searchPosition": 8.1,
    "problems": [],
    "lastFactCheckedDate": "2026-12-24",
-   "inboundArticleLinks": 5,
+   "inboundArticleLinks": 4,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -5335,8 +5335,8 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-28",
-   "inboundArticleLinks": 6,
-   "inboundHubLinks": 0,
+   "inboundArticleLinks": 11,
+   "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
   },
@@ -5365,8 +5365,8 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-28",
-   "inboundArticleLinks": 8,
-   "inboundHubLinks": 0,
+   "inboundArticleLinks": 11,
+   "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
   }
