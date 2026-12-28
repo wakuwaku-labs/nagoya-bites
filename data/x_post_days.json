@@ -7,12 +7,12 @@
     "recovered_days": 0,
     "missed_days": 5,
     "no_post_days": 2,
-    "missing_record_days": 1,
-    "impressions_avg_measured_days": 60.9,
-    "impressions_avg_success_days": 58.3,
+    "missing_record_days": 0,
+    "impressions_avg_measured_days": 60.7,
+    "impressions_avg_success_days": 62.7,
     "second_days": 6,
-    "second_impressions_avg": 9.5,
-    "success_days_without_impressions": 2
+    "second_impressions_avg": 9.6,
+    "success_days_without_impressions": 1
   },
   "days": [
     {
@@ -45,9 +45,9 @@
     {
       "date": "2026-12-05",
       "outcome": "posted",
-      "impressions": 17,
-      "record": "missing",
-      "measured_age_days": 1
+      "impressions": 61,
+      "record": "measured",
+      "measured_age_days": 23
     },
     {
       "date": "2026-12-06",
@@ -181,10 +181,10 @@
     {
       "date": "2026-12-24",
       "outcome": "posted",
-      "impressions": 47,
-      "record": "provisional",
-      "measured_age_days": 1.7,
-      "second_impressions": 10
+      "impressions": 58,
+      "record": "measured",
+      "measured_age_days": 3.7,
+      "second_impressions": 17
     },
     {
       "date": "2026-12-25",
@@ -197,9 +197,10 @@
     {
       "date": "2026-12-26",
       "outcome": "posted",
-      "impressions": null,
+      "impressions": 87,
       "record": "provisional",
-      "second_impressions": null
+      "measured_age_days": 1.7,
+      "second_impressions": 3
     },
     {
       "date": "2026-12-27",
