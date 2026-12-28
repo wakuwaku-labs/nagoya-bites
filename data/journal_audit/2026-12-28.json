@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-28",
+  "slug": "2026-12-28-osu-tabearuki-hatsumode-4",
+  "recorded_at": "2026-12-28T00:35:54.809Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_publish",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 39,
+        "verified": 37,
+        "unverifiable": 2,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 2,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "87点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / brand_fit -4。4店の12月のX・Instagramの投稿は見つからず0件のまま採点。年末年始の営業は昔の矢場とん・コンパル・大須ういろを公式の案内（画像とPDFは目視）で確認、匠屋は公式の案内が無く本文に明記。大須ういろ 大須本店は LOCAL_STORES 未登録のため pending_stores に追加。写真2枚は目視済み",
+  "sources": [
+    {
+      "url": "https://www.yabaton.com/news/1414",
+      "label": "矢場とん「年末年始営業時間のご案内」（店ごとの表）",
+      "type": "公式・その他",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-28T00:35:34.911Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 348,
+        "sha256": "8a5a609417c15fa592f99101efb5a8e84e7f2f893b854ec001698085ac8b343a"
+      }
+    },
+    {
+      "url": "https://www.yabaton.com/stores/mukashino-yabaton-osukannon-honten",
+      "label": "矢場とん 店舗案内（昔の矢場とん 大須観音本店）",
+      "type": "公式・その他",
+      "date": "12月28日確認",
+      "fetched_at": "2026-12-28T00:35:35.050Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 470,
+        "sha256": "fdbe2797377b38304947bbe4afb46fd6695b40630d9aa0b26fc86739f665cf0c"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001260432/",
+      "label": "ホットペッパー（昔の矢場とん 大須）",
+      "type": "掲載サイト",
+      "date": "2025-10-31",
+      "fetched_at": "2026-12-28T00:35:35.516Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6524,
+        "sha256": "c3d68e0844529945cbb4db46c9a0b9251c5c54da6a7cc8feba16b54376e4a3ce"
+      }
+    },
+    {
+      "url": "https://tabelog.com/aichi/A2301/A230105/23075674/",
+      "label": "食べログ（昔の矢場とん 大須）店の紹介文",
+      "type": "掲載サイト",
+      "date": "12月28日確認",
+      "fetched_at": "2026-12-28T00:35:35.968Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 12528,
+        "sha256": "b487b0c0d3814e931503830bca833b70a40d836f2ccd249334543b692cbe53a8"
+      }
+    },
+    {
+      "url": "https://osuuiro.co.jp/news/2026-2027.html",
+      "label": "大須ういろ「年末年始の営業時間のご案内」",
+      "type": "公式・その他",
+      "date": "2026-12-26",
+      "fetched_at": "2026-12-28T00:35:36.318Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 624,
+        "sha256": "3ed5a9f1092d36236d6c9a65780c7e50a96290ee9ea6191d6071caf4940620fd"
+      }
+    },
+    {
+      "url": "https://osuuiro.co.jp/product/uirobar",
+      "label": "大須ういろ 商品案内（ウイロバー）",
+      "type": "公式・その他",
+      "date": "12月28日確認",
+      "fetched_at": "2026-12-28T00:35:36.401Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1819,
+        "sha256": "0c5bdf775ac525f113d90cf5387611a63740d22b4cdbc7d95de537e139586b7b"
+      }
+    },
+    {
+      "url": "https://shop.osuuiro.co.jp/items/28775728/",
+      "label": "大須ういろ 公式通販（ウイロバー5本入り）",
+      "type": "公式・その他",
+      "date": "12月28日確認",
+      "fetched_at": "2026-12-28T00:35:36.968Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2675,
+        "sha256": "a3ec4f628cf0ff00fbe14a062bb6ea6fc495752b8e1dd1942dcb54f1519cf7b1"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/souvenir/detail/35/",
+      "label": "名古屋コンシェルジュ（大須ういろ本店）",
+      "type": "公式・その他",
+      "date": "12月28日確認",
+      "fetched_at": "2026-12-28T00:35:37.101Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6458,
+        "sha256": "761033f06a3c21fd676517e8e4adbf1b1656e9aaaf31dc0c9cfb0becc2aa78c3"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004766827/",
+      "label": "ホットペッパー（匠屋）",
+      "type": "掲載サイト",
+      "date": "2026-12-26",
+      "fetched_at": "2026-12-28T00:35:37.373Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5336,
+        "sha256": "41168b8a31bb852406b410d75fe24295245c0cdf979290b33ceccc7b91d4bfe7"
+      }
+    },
+    {
+      "url": "https://www.konparu.co.jp/contents/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B(08-09)%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93.pdf",
+      "label": "コンパル「年末年始営業のご案内」（PDF）",
+      "type": "公式・その他",
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-28T00:35:37.480Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 16431,
+        "sha256": "95b507341ae82b8461210c82ddcaef789ef4bc3421071cd079c7a5fdb5e1720e"
+      }
+    }
+  ],
+  "findings": []
+}

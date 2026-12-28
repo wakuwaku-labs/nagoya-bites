@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-28",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "大須の食べ歩き4選、初詣の帰りに名古屋めし｜昔の矢場とん・コンパル・大須ういろほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 87,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "大須",
+          "feature": "features/osu-food-walk.html"
+        },
+        {
+          "kw": "食べ歩き",
+          "feature": "features/osu-food-walk.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 3件 (比較,価格帯,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 111字 +4",
+          "title 41字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「大須」+4",
+          "タイトルにシーン語「食べ歩き」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "87点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "匠屋（大須）和牛の肉寿司を食べ歩きで、3席だけの持ち帰り専門店",
+      "verdict": "HOLD",
+      "total": 81,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "大須",
+          "feature": "features/osu-food-walk.html"
+        },
+        {
+          "kw": "食べ歩き",
+          "feature": "features/osu-food-walk.html"
+        },
+        {
+          "kw": "焼肉",
+          "feature": "features/nagoya-yakiniku.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 2件 (席,看板) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 78字 +2",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「大須」+4",
+          "タイトルにシーン語「食べ歩き」+4",
+          "タイトルにジャンル語「和牛」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "昔の矢場とん 大須、大晦日の夜から味噌串かつ｜初詣の前後に寄れる店",
+      "verdict": "HOLD",
+      "total": 80,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "大須",
+          "feature": "features/osu-food-walk.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 11日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 4件 (席,予約,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 86字 +4",
+          "title 33字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「大須」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "大須観音の初詣、元日に開く店はどこ？味噌串かつ・ういろの2軒",
+      "verdict": "HOLD",
+      "total": 80,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "大須",
+          "feature": "features/osu-food-walk.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 3件 (時期,予約,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 61字 +2",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「大須」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "コンパルの年末年始、大須・栄・名駅で開く日を店ごとに比べました",
+      "verdict": "HOLD",
+      "total": 78,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 12,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 3件 (比較,エリア,価格帯) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 73字 +2",
+          "title 31字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語がリードのみ「モーニング」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W53",
+    "slot": 0,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "87点（自動公開ライン 100点）。主な不足: topicality -10 / uniqueness -5 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "大須の食べ歩き4選、初詣の帰りに名古屋めし｜昔の矢場とん・コンパル・大須ういろほか",
+      "lead_draft": "大須観音へお参りした帰りに、商店街で名古屋らしいものをつまみたい人へ。境内に屋台は出ないので、食べ歩きは商店街の店が頼りです。味噌の串かつ、エビフライサンド、ういろ、肉寿司の4軒を、年末年始の営業の時間と一緒に紹介します。",
+      "angle": "大須の食べ歩きを、年末年始に開く日と時間で比較する。4店の看板・価格帯・席の有無・持ち帰りの窓口を並べ、元日に開く店と休む店を公式の案内で分け、どの時間に回ると続けて寄れるかまで書く",
+      "main_store": {
+        "name": "昔の矢場とん 大須",
+        "id": "J001260432",
+        "area": "大須",
+        "genre": "味噌串かつ"
+      },
+      "sources": [
+        {
+          "label": "矢場とん公式 年末年始営業時間のご案内",
+          "url": "https://www.yabaton.com/news/1414",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "大須ういろ公式 年末年始の営業時間",
+          "url": "https://osuuiro.co.jp/news/2026-2027.html",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "コンパル公式 年末年始営業時間のご案内",
+          "url": "https://www.konparu.co.jp/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "大須観音公式 新年行事について",
+          "url": "https://www.osu-kannon.jp/gyouji/2027shinnen.html",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "大須商店街公式 大須の由来",
+          "url": "https://osu.nagoya/ja/osu-yurai.php"
+        },
+        {
+          "label": "ホットペッパー 匠屋",
+          "url": "https://www.hotpepper.jp/strJ004766827/",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "昔の矢場とん 大須、大晦日の夜から味噌串かつ｜初詣の前後に寄れる店",
+      "lead_draft": "大須観音の近くにある、味噌の串かつとみそおでんの店です。大晦日は夜10時半にもう一度開き、元日は朝10時から開きます。どんな店か、値段の目安、年末年始の時間をまとめました。",
+      "angle": "看板の味噌串かつとみそおでん、店の雰囲気と席、予約、家族や友人に合う場面を1軒で紹介する",
+      "main_store": {
+        "name": "昔の矢場とん 大須",
+        "id": "J001260432",
+        "area": "大須",
+        "genre": "味噌串かつ"
+      },
+      "sources": [
+        {
+          "label": "矢場とん公式 年末年始営業時間のご案内",
+          "url": "https://www.yabaton.com/news/1414",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "大須観音公式 新年行事について",
+          "url": "https://www.osu-kannon.jp/gyouji/2027shinnen.html",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "ホットペッパー 昔の矢場とん 大須",
+          "url": "https://www.hotpepper.jp/strJ001260432/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "大須観音の初詣、元日に開く店はどこ？味噌串かつ・ういろの2軒",
+      "lead_draft": "元日に大須観音へ行く人へ。境内に屋台は出ません。商店街で元日に開くと公式が案内している食べ物の店を、時間つきで紹介します。",
+      "angle": "元日の初詣という時期に絞り、店の看板と営業の時間、予約の要否を書く",
+      "main_store": {
+        "name": "昔の矢場とん 大須",
+        "id": "J001260432",
+        "area": "大須",
+        "genre": "味噌串かつ"
+      },
+      "sources": [
+        {
+          "label": "矢場とん公式 年末年始営業時間のご案内",
+          "url": "https://www.yabaton.com/news/1414",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "大須ういろ公式 年末年始の営業時間",
+          "url": "https://osuuiro.co.jp/news/2026-2027.html",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "大須観音公式 新年行事について",
+          "url": "https://www.osu-kannon.jp/gyouji/2027shinnen.html",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "匠屋（大須）和牛の肉寿司を食べ歩きで、3席だけの持ち帰り専門店",
+      "lead_draft": "大須商店街の中にある、肉寿司の持ち帰り専門の店です。赤身・三角バラ・サーロインの3種を食べ比べる品が看板です。品書きと値段の目安、支払い方法をまとめました。",
+      "angle": "看板の和牛3種食べ比べ、席の数、支払い、どんな時に合うかを1軒で紹介する",
+      "main_store": {
+        "name": "匠屋",
+        "id": "J004766827",
+        "area": "大須",
+        "genre": "肉寿司"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 匠屋",
+          "url": "https://www.hotpepper.jp/strJ004766827/",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "大須商店街公式 大須の由来",
+          "url": "https://osu.nagoya/ja/osu-yurai.php"
+        },
+        {
+          "label": "いこみゃあ大須 食べ歩きの営業時間",
+          "url": "https://ikomya-osu.nagoya/gourmet/osu-foodcrawl-businesshours/",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "weekly_digest",
+      "title_draft": "コンパルの年末年始、大須・栄・名駅で開く日を店ごとに比べました",
+      "lead_draft": "エビフライサンドで知られる喫茶店コンパルの年末年始の営業を、店ごとにまとめました。元日は全店が休みで、2日から開く店と4日から開く店に分かれます。",
+      "angle": "同じ喫茶店の7店を、開く日と時間、エリアで比較する。価格帯と席も並べる",
+      "main_store": {
+        "name": "コンパル 大須本店",
+        "id": "J000430215",
+        "area": "大須",
+        "genre": "喫茶店"
+      },
+      "sources": [
+        {
+          "label": "コンパル公式 年末年始営業時間のご案内",
+          "url": "https://www.konparu.co.jp/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "ニッポン旅マガジン コンパル大須本店",
+          "url": "https://tabi-mag.jp/ai0310/",
+          "date": "2026-08-17"
+        },
+        {
+          "label": "ホットペッパー コンパル 大須本店",
+          "url": "https://www.hotpepper.jp/strJ000430215/",
+          "date": "2026-08-14"
+        }
+      ]
+    }
+  ]
+}
