@@ -2,61 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-08-17",
-      "totals": {
-        "activeUsers": 716,
-        "pageViews": 1146,
-        "sessions": 836,
-        "avgSessionDuration": 162.7,
-        "bounceRate": 0.352,
-        "pagesPerSession": 1.37
-      },
-      "channels_pct": {
-        "organic": 63.2,
-        "direct": 24.5,
-        "social": 10.4,
-        "referral": 1.9,
-        "paid": 0,
-        "other": 0
-      },
-      "search_channels": {
-        "bing": 215,
-        "google": 198,
-        "direct": 188,
-        "ai_assistant": 124,
-        "yahoo": 94,
-        "duckduckgo": 7
-      },
-      "cta": {
-        "outboundClicks": 78,
-        "ctaClickRate": 9.3,
-        "ctaClickRate_organic": 4.3,
-        "ctaClickRate_direct": 15.4,
-        "ctaClickRate_social": 26.1
-      },
-      "gsc": {
-        "generatedAt": "2026-08-17T18:37:30.921Z",
-        "dateRange": {
-          "startDate": "2026-07-20",
-          "endDate": "2026-08-16"
-        },
-        "totals": {
-          "clicks": 457,
-          "impressions": 38424,
-          "ctr": 0.0119,
-          "position": 15.1,
-          "impressionsPerDay": 1372.3
-        },
-        "intent_kpi": {
-          "discovery_impressions": 495,
-          "discovery_clicks": 13,
-          "discovery_impressions_share": 2.2
-        },
-        "pageTypes": null,
-        "backfilledFrom": "9f8c56efc9"
-      }
-    },
-    {
       "date": "2026-08-18",
       "totals": {
         "activeUsers": 738,
@@ -9972,6 +9917,106 @@
         "google": 1616,
         "bing": 974,
         "yahoo": 838,
+        "direct": 256,
+        "ai_assistant": 134,
+        "other": 61,
+        "social": 22,
+        "duckduckgo": 9
+      },
+      "cta": {
+        "outboundClicks": 440,
+        "ctaClickRate": 11.2,
+        "ctaClickRate_organic": 10,
+        "ctaClickRate_direct": 20.6,
+        "ctaClickRate_social": 18.2
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "totals": {
+        "activeUsers": 3459,
+        "pageViews": 5007,
+        "sessions": 3926,
+        "avgSessionDuration": 141.8,
+        "bounceRate": 0.276,
+        "pagesPerSession": 1.28
+      },
+      "gsc": {
+        "generatedAt": "2026-12-27T23:57:56.962Z",
+        "dateRange": {
+          "startDate": "2026-11-29",
+          "endDate": "2026-12-26"
+        },
+        "totals": {
+          "clicks": 1443,
+          "impressions": 107719,
+          "ctr": 0.0134,
+          "position": 10.8,
+          "impressionsPerDay": 3847.1
+        },
+        "intent_kpi": {
+          "discovery_impressions": 4600,
+          "discovery_clicks": 126,
+          "discovery_impressions_share": 9.6
+        },
+        "pageTypes": {
+          "feature": {
+            "pages": 49,
+            "clicks": 548,
+            "impressions": 20920,
+            "ctr": 0.0262,
+            "position": 9.8
+          },
+          "journal": {
+            "pages": 166,
+            "clicks": 440,
+            "impressions": 18273,
+            "ctr": 0.0241,
+            "position": 8.4
+          },
+          "store": {
+            "pages": 2628,
+            "clicks": 431,
+            "impressions": 64583,
+            "ctr": 0.0067,
+            "position": 10.5
+          },
+          "home": {
+            "pages": 1,
+            "clicks": 4,
+            "impressions": 1510,
+            "ctr": 0.0026,
+            "position": 51.6
+          },
+          "area_hub": {
+            "pages": 116,
+            "clicks": 21,
+            "impressions": 2872,
+            "ctr": 0.0073,
+            "position": 21.5
+          },
+          "other": {
+            "pages": 2,
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 13.4
+          }
+        }
+      },
+      "channels_pct": {
+        "organic": 88.1,
+        "direct": 7.1,
+        "social": 0.6,
+        "ai_assistant": 3.4,
+        "referral": 0.8,
+        "paid": 0,
+        "other": 0
+      },
+      "search_channels": {
+        "google": 1616,
+        "bing": 974,
+        "yahoo": 840,
         "direct": 256,
         "ai_assistant": 134,
         "other": 61,

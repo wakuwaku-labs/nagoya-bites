@@ -1,10 +1,10 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-27T22:15:26.825Z",
+  "generatedAt": "2026-12-27T23:57:57.125Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 3910,
+  "total_sessions": 3912,
   "engines": [
     {
       "key": "google",
@@ -45,13 +45,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 838,
-      "pct": 21.4,
+      "sessions": 840,
+      "pct": 21.5,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 835
+          "sessions": 837
         },
         {
           "source": "hk.search.yahoo.com",
@@ -207,13 +207,13 @@
     }
   ],
   "search_only": {
-    "total": 3571,
+    "total": 3573,
     "share": [
       {
         "key": "google",
         "label": "Google",
         "sessions": 1616,
-        "pct_of_search": 45.3
+        "pct_of_search": 45.2
       },
       {
         "key": "bing",
@@ -224,7 +224,7 @@
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 838,
+        "sessions": 840,
         "pct_of_search": 23.5
       },
       {
@@ -245,7 +245,7 @@
     "from": "2026-12-24",
     "to": "2026-12-27",
     "delta": {
-      "google": -36,
+      "google": -35,
       "bing": -85,
       "yahoo": -17,
       "direct": -24,
