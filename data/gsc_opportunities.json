@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:15:26.780Z",
+  "generatedAt": "2026-12-27T23:57:57.078Z",
   "source": "data/gsc_metrics.json",
   "ready": true,
   "note": null,
@@ -7,41 +7,50 @@
     "ctrFix": [
       {
         "query": "名古屋 1人飲み 男",
-        "impressions": 89,
+        "impressions": 91,
         "clicks": 7,
         "position": 3.1,
-        "ctr": 7.87,
+        "ctr": 7.69,
         "expectedCtr": 10.7,
-        "missedClicks": 2.5
+        "missedClicks": 2.7
       }
     ],
     "ctrFixGeoless": [
       {
         "query": "山本屋本店 総本家 違い",
-        "impressions": 1560,
-        "clicks": 27,
-        "position": 7.9,
-        "ctr": 1.73,
-        "expectedCtr": 3.3,
-        "missedClicks": 24.2
+        "impressions": 1623,
+        "clicks": 29,
+        "position": 7.8,
+        "ctr": 1.79,
+        "expectedCtr": 3.4,
+        "missedClicks": 25.5
       },
       {
         "query": "山本屋総本家 本店 違い",
-        "impressions": 632,
+        "impressions": 656,
         "clicks": 8,
-        "position": 7.5,
-        "ctr": 1.27,
-        "expectedCtr": 3.6,
-        "missedClicks": 14.7
+        "position": 7.4,
+        "ctr": 1.22,
+        "expectedCtr": 3.7,
+        "missedClicks": 16.1
+      },
+      {
+        "query": "山本屋総本家 山本屋本店 違い",
+        "impressions": 898,
+        "clicks": 21,
+        "position": 7.7,
+        "ctr": 2.34,
+        "expectedCtr": 3.4,
+        "missedClicks": 9.9
       },
       {
         "query": "チャーシューメンススル",
-        "impressions": 470,
+        "impressions": 474,
         "clicks": 4,
         "position": 9.5,
-        "ctr": 0.85,
+        "ctr": 0.84,
         "expectedCtr": 2.7,
-        "missedClicks": 8.5
+        "missedClicks": 8.6
       }
     ],
     "rankPush": []
@@ -50,84 +59,84 @@
     "ctrFix": [
       {
         "page": "/features/nagoya-miso-nikomi-udon.html",
-        "impressions": 6670,
-        "clicks": 146,
+        "impressions": 7029,
+        "clicks": 154,
         "position": 7.5,
         "ctr": 2.19,
         "expectedCtr": 3.6,
-        "missedClicks": 94
+        "missedClicks": 99.1
       },
       {
         "page": "/features/nagoya-tebasaki.html",
-        "impressions": 1944,
+        "impressions": 2003,
         "clicks": 35,
-        "position": 5.9,
-        "ctr": 1.8,
-        "expectedCtr": 5.1,
-        "missedClicks": 64.2
+        "position": 6.1,
+        "ctr": 1.75,
+        "expectedCtr": 4.9,
+        "missedClicks": 63.1
       },
       {
         "page": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
-        "impressions": 1912,
-        "clicks": 21,
-        "position": 9.1,
-        "ctr": 1.1,
-        "expectedCtr": 2.8,
-        "missedClicks": 31.9
+        "impressions": 1956,
+        "clicks": 22,
+        "position": 9.2,
+        "ctr": 1.12,
+        "expectedCtr": 2.7,
+        "missedClicks": 31.7
       },
       {
         "page": "/stores/salt-bakery.html",
-        "impressions": 1149,
+        "impressions": 1163,
         "clicks": 16,
         "position": 7.8,
-        "ctr": 1.39,
+        "ctr": 1.38,
         "expectedCtr": 3.4,
-        "missedClicks": 22.6
+        "missedClicks": 23
       },
       {
         "page": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
-        "impressions": 737,
+        "impressions": 748,
         "clicks": 13,
-        "position": 7.6,
-        "ctr": 1.76,
-        "expectedCtr": 3.5,
-        "missedClicks": 13
+        "position": 7.7,
+        "ctr": 1.74,
+        "expectedCtr": 3.4,
+        "missedClicks": 12.7
       },
       {
         "page": "/journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html",
-        "impressions": 530,
+        "impressions": 536,
         "clicks": 14,
         "position": 6.9,
-        "ctr": 2.64,
+        "ctr": 2.61,
         "expectedCtr": 4.1,
-        "missedClicks": 7.7
+        "missedClicks": 8
       },
       {
         "page": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
-        "impressions": 550,
-        "clicks": 24,
+        "impressions": 563,
+        "clicks": 25,
         "position": 5.4,
-        "ctr": 4.36,
+        "ctr": 4.44,
         "expectedCtr": 5.6,
-        "missedClicks": 6.8
+        "missedClicks": 6.5
       }
     ],
     "ctrFixGeoless": [],
     "rankPush": [
       {
         "page": "/features/nagoya-yakitori.html",
-        "impressions": 1230,
-        "clicks": 28,
+        "impressions": 1248,
+        "clicks": 31,
         "position": 10.4,
-        "ctr": 2.28,
-        "upsideClicks": 6.4
+        "ctr": 2.48,
+        "upsideClicks": 4
       }
     ]
   },
   "howto": "ctrFix=1ページ目・低CTR→タイトル/メタ改善 / ctrFixGeoless=地名なし全国クエリ(SEO-061)→検索者の大半が名古屋在住とは限らず低CTRが正常。追うなら要検証 / rankPush=2〜3ページ目・高需要→順位改善（内容/内部リンク）。採否は CLAUDE.md の Moat/Strategic Skip で triage。",
   "summary": {
     "queryCtrFix": 1,
-    "queryCtrFixGeoless": 3,
+    "queryCtrFixGeoless": 4,
     "queryRankPush": 0,
     "pageCtrFix": 7,
     "pageRankPush": 1,
