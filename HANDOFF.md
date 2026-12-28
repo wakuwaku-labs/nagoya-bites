@@ -1,27 +1,23 @@
 status: done
 
-# note 自動投稿の Chrome を分ける（Ondine #4161）
+# トップの見た目の軽い指摘を直す（Ondine #3020）
 
 ## 目的
-note の自動投稿が、本人の普段の Chrome を使わないようにする。
+#3014 の design-qa で出た、トップの軽い所見5件を直す。
 
 ## 完了条件
-分けたブラウザで note に NAGOYA BITES として入れ、main に合流し、翌朝の投稿が分けたブラウザで出る。
+5件それぞれを直すか理由を書く／スマホ幅・PC幅で design-qa 合格／写真の決まり・npm test・audit_design_system --check。
 
 ## できていること
-- 原因: 12/11 に共有の置き場所から Chrome for Testing が消え、12/12〜12/27 は普段の Chrome に戻っていた
-- 専用の置き場所・投稿前の入れ直し・見張り役の知らせ（docs/decisions/0086 の追記）。PR #954
-- 窓ありで開いて、NAGOYA BITES のログインと com.google.chrome.for.testing（別アプリ扱い）を実測
-- main で落ちていた誘導ページへのリンク2ページも直した
+- 5件を直した。design-qa の再検査は合格（~/orca/projects/AI組織設計/design/qa-log/2026-12-29-0020-nb-3020-top-minor-fixes.md）。
+- ジャンル名の誤字「伝統적」→「伝統的」を直した。
 
 ## 次にやること
-- 12/28 朝の投稿の後、data/note_post_health.json の browser が test か確かめる（chrome なら見張り役が Issue を出す）
-
-## 試したが駄目だったこと
-- 投稿の直前に自動で入れ直す作り: 回線が遅いと持ち時間を使い切る
+なし。
 
 ## 守るルール・判断メモ
-- 記事の図の描画（scripts/lib/og_figure_png.js）は note ではないので範囲外（普段の Chrome のまま）
+- ジャンル特集は2枚のまま（2026-08-03 に占有量を絞った判断）。PC は横長カードにして中央にそろえた。
+- 話題店の写真の中身（料理か外観か）は機械で判定しない（CLAUDE.md の写真の決まり）。
 
 ## 関連ファイル
-scripts/lib/note_browser.js / scripts/note_login.js / scripts/post_note.js / scripts/run_journal_local.sh / scripts/check_note_post_health.js
+index.html / scripts/lib/top_picks.js / tests/top_picks.test.js

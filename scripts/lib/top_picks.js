@@ -203,15 +203,16 @@ function renderCard(model, source) {
     ? `<img class="tp-img" src="${esc(img.src)}"${img.srcset ? ` srcset="${esc(img.srcset)}" sizes="${IMG_SIZES[source] || IMG_SIZES.trend_today}"` : ''} alt="${name}" width="280" height="210"${model.eager ? '' : ' loading="lazy"'} decoding="async" onerror="nbImgFallback(this)">`
     : '<span class="tp-none" aria-hidden="true">写真準備中</span>';
   const credit = model.credit
-    ? `<span class="photo-credit" title="写真: ${esc(decodeEntities(model.credit))}（Google マップの利用者が投稿した写真）">📷 ${esc(decodeEntities(model.credit))}</span>`
+    ? `<span class="photo-credit tp-credit" title="写真: ${esc(decodeEntities(model.credit))}（Google マップの利用者が投稿した写真）">📷 ${esc(decodeEntities(model.credit))}</span>`
     : '';
   const meta = [model.area, model.genre].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join('');
   return `    <li class="tp-item"><a class="tp-card" href="${esc(model.href)}" data-store="${name}" data-area="${esc(model.areaRaw || '')}" data-source="${esc(source)}">`
-    + `<span class="tp-photo">${photo}${credit}</span>`
+    + `<span class="tp-photo">${photo}</span>`
     + '<span class="tp-body">'
     + `<span class="tp-name">${name}</span>`
     + (meta ? `<span class="tp-meta">${meta}</span>` : '')
     + (model.reason ? `<span class="tp-reason">${model.reason.split('・').map((p) => `<span>${esc(p)}</span>`).join('・')}</span>` : '')
+    + credit
     + '</span></a></li>';
 }
 

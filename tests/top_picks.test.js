@@ -188,6 +188,7 @@ test('renderCard: 客が投稿した写真には撮影者を出す（&amp; は�
   const html = TP.renderCard(TP.cardModel(store, { href: 'stores/s.html', reason: '', eager: true }), 'trend_today');
   assert.ok(html.includes('📷 世界のユウイチロウ&amp;co</span>'), html);
   assert.ok(!html.includes('&amp;amp;'), '二重に逃がさない');
+  assert.ok(html.indexOf('photo-credit') > html.indexOf('tp-body'), '撮影者は写真に重ねず本文の欄に出す（#3020）');
   const owner = TP.renderCard(TP.cardModel(Object.assign({}, store, { 写真出所: 'places-owner' }), { href: 'x', reason: '', eager: true }), 'trend_today');
   assert.ok(!owner.includes('photo-credit'), 'オーナーが載せた写真にはクレジットを出さない');
   const none = TP.renderCard(model({ photo: '' }), 'trend_today');
