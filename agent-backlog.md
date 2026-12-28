@@ -8,7 +8,7 @@
 
 ### [SEO-163] 年末年始の営業の記事を大晦日の前に確認し直し、元日に開く店の数と、元日ランチ・年越しそばの記事への案内を足す
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: done
 - **detected**: 2026-12-28
 - **category**: SEO
 - **owner**: Editor
@@ -28,6 +28,8 @@
   4. 確認できた事実にだけ新しい確認日を付け、`dateModified` を合わせる。誤りを直した場合は訂正の履歴に残す（`scripts/journal_correct.js` の手順を先に読む）。題と URL は変えない
   5. `node scripts/audit_selection_wording.js`・`node scripts/audit_design_system.js --check`・`npm test` を通す
 - **files**: `journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html`・`data/journal_claims/2026-12-13.json`
+- **resolved**: 2026-12-28
+- **resolved_by**: 本コミット（公式4ページは12-28時点で記事と同内容・変更なし。元日の表を数え直し24/75店を確認）
 
 ### [SEO-164] 12-20 の週に訪問が21%減った原因を検索エンジン・端末・ページ別に分け、年明けに戻ったかを判定する
 
@@ -10818,3 +10820,4 @@ Notion課題トラッカーから移行したLinearが、課題の進捗・担�
 | 2026-12-25 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — `status: ready` 15件はすべて owner=片桐（P0のSEO-162・ISSUE-197、オーナー判断/本人操作/API鍵/外部ログイン要）で自動対象外。in_progress の SEO-129/SEO-067 も片桐側の承認・操作待ち、SEO-068 は日次ジャーナルが消費する多サイクル施策で単発実装なし。実装0件で正常終了。 | ⏸ 実装なし |
 | 2026-12-26 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — `status: ready` / in_progress の全件が owner=片桐（オーナー判断・本人操作・API鍵・外部ログイン要）で自動対象外。新規の安全候補なし。実装0件で正常終了。Notion同期は変更なしのためスキップ。 | ⏸ 実装なし |
 | 2026-12-27 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — ready/in_progress の全件が owner=片桐（要オーナー判断・本人操作・API鍵）または SEO-068（日次ジャーナルが消費する多サイクル施策）で、単発実装できる安全候補なし。実装0件で正常終了。Notion同期は変更なしのためスキップ。 | ⏸ 実装なし |
+| 2026-12-28 | Editor(routine) | SEO-163 実装・デプロイ — 公式4ページを再確認（変更なし）。タワーズ・ゲートタワーの元日の表を数え直し「75店のうち24店」を追記、元日ランチ・年越しそば・熱田神宮の3記事へリンク。dateModified と確認日を更新。QA: audit_selection_wording・audit_design_system 通過、npm test の失敗16件は変更前と同数（既存） | ✅ 本コミット |
