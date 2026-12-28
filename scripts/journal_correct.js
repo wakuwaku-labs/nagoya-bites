@@ -37,7 +37,7 @@ const KIND_LABEL = { correction: '訂正', withdrawal: '取り下げ', restore: 
 
 /** 記事HTMLの「訂正の履歴」欄に1行足す。返り値: 新しい html */
 function addCorrectionLog(html, record) {
-  const day = record.at.slice(0, 10);
+  const day = jstDate(new Date(record.at)); // 日本時間の日付（UTC のままだと 0〜9時の訂正が前の日になる）
   const li = `<li><time datetime="${esc(day)}">${esc(jaDate(day))}</time> ${esc(KIND_LABEL[record.kind] || record.kind)}: ${esc(record.summary)}</li>`;
   // 目印は「開始タグの属性」として探す（CSS の [data-correction-log] などは対象にしない）
   const m = new RegExp('<(\\w+)\\s[^>]*?\\b' + LOG_MARK + '(?=[\\s=/>])[^>]*>').exec(html);

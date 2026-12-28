@@ -37,6 +37,8 @@
  */
 'use strict';
 
+const { reserveLabel } = require('./lib/net_reserve');
+
 const fs = require('fs');
 const path = require('path');
 const { isDeadHotpepper } = require('./lib/dead_links');
@@ -95,7 +97,7 @@ for (const file of files) {
       if (hasReservationLink(before, jcode)) { skipped++; return m; }
       if (!isLinkable(jcode)) return m;
       added++;
-      return m + '\n  <a class="store-link" href="https://www.hotpepper.jp/str' + jcode + '/" target="_blank" rel="noopener">予約はこちら</a>';
+      return m + '\n  <a class="store-link" href="https://www.hotpepper.jp/str' + jcode + '/" target="_blank" rel="noopener">' + reserveLabel(jcode, '予約はこちら') + '</a>';
     })
     .replace(PATTERN_B, (m, jcode) => {
       if (hasReservationLink(before, jcode)) { skipped++; return m; }

@@ -46,6 +46,7 @@ const path = require('path');
 const { reserveExitOnclick, featureStoreOnclick, withReserveAsk, storeNameById } = require('./lib/feature_tracking');
 const { isRedirectStub } = require('./lib/store_orphans');
 const { isDeadHotpepper } = require('./lib/dead_links');
+const { noNetReserve, reserveLabel } = require('./lib/net_reserve');
 
 const ROOT = path.join(__dirname, '..');
 const FEATURES_DIR = path.join(ROOT, 'features');
@@ -249,7 +250,7 @@ function buildCta(stores, slug) {
       <span class="topcta-name">${esc(s.name)}</span>
       <span class="topcta-actions">
         <a class="store-link" href="../stores/${s.jcode}.html" onclick="${featureStoreOnclick(s.jcode, slug)}">店舗詳細</a>
-${isDeadHotpepper(s.jcode) ? '' : `        <a class="store-link" href="https://www.hotpepper.jp/str${s.jcode}/" target="_blank" rel="noopener" onclick="${reserveExitOnclick(storeNameById(s.jcode) || s.name, s.jcode, slug)}">今すぐ予約</a>\n`}      </span>
+${isDeadHotpepper(s.jcode) ? '' : `        <a class="store-link" href="https://www.hotpepper.jp/str${s.jcode}/" target="_blank" rel="noopener" onclick="${reserveExitOnclick(storeNameById(s.jcode) || s.name, s.jcode, slug)}">${reserveLabel(s.jcode, '今すぐ予約')}</a>\n`}      </span>
     </li>`).join('');
 
   // DSN-003: 見た目は assets/css/nb.css の .topcta 一式が所有する。
@@ -257,7 +258,7 @@ ${isDeadHotpepper(s.jcode) ? '' : `        <a class="store-link" href="https://w
   return `${START}
 <aside class="topcta" aria-label="この特集の注目店">
   <div class="topcta-head">この特集の注目店</div>
-  <div class="topcta-sub">本文を読む前に動きたい方へ。この特集の先頭の${stores.length}軒の詳細と予約はこちらから。</div>
+  <div class="topcta-sub">本文を読む前に動きたい方へ。この特集の先頭の${stores.length}軒の詳細${stores.every((s) => noNetReserve(s.jcode)) ? '' : 'と予約'}はこちらから。</div>
   <ul class="topcta-list">${items}
   </ul>
 </aside>
