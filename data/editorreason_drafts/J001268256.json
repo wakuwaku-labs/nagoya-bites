@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "注文後にこねる約15分の焼き上げで肉汁あふれる本格ハンバーグを提供。洋食店仕込みの味わいと米や味噌汁の美味しさが評判です。",
+  "insiderNote": "名古屋で約15年洋食店を営んだ店主がオープン。注文毎のこねるスタイルや50g刻みの増量など、こだわりが光る専門店です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG90vS4m6wWNaYzLm9ymd3vIacxNhJAPkGz8UY58xfOVBswkgoIJhx4zyaxZq4anYcrSvvCzKbBonQ0eqNINgYT2eUx0q8MmouegvoBHeijb6yXkbYbjVo283cdU8Kyx16xXE0=",
+      "snippet_quote": "名古屋で約15年間洋食店を営んできた店主が〜2020年4月にオープンしたハンバーグ専門店",
+      "supports": "店主の経歴とオープン背景"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_30BVjBIjI0twcK2MGAobjP96q3HmnhcIdkWW0sgZixbDvJpiwk6QKBvYFwFlbo5VwLj85rq501hYnac-4TYk34E_HEmj376hMvNKw67ZeXF1",
+      "snippet_quote": "肉の旨味がたっぷり詰まった専門店のハンバーグや、肉汁があふれる美味しいハンバーグが味わえる店",
+      "supports": "地元グルメメディアでの紹介と肉汁の特徴"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で確認できた「ハンバーグ家 Shigezo」に関する業界視点の情報は以下の通りです。\n\n* **店主のこだわり・経歴**\n  * 名古屋で約15年間洋食店を営んできた店主が、かつての常連客からの「店主が作る料理がまた食べたい」という要望に応えるかたちで、2020年4月にオープンしたハンバーグ専門店。\n  * 肩肘張らずに楽しめる洋食店仕込みのハンバーグを提供している。\n\n* **提供スタイルの特徴**\n  * 注文が入ってからハンバーグをこねるスタイルで、厨房からペチペチと音が聞こえる仕様となっている。\n  * ハンバーグの標準サイズは150gで、50g刻みで増量が可能（例：300gまでなど）。\n  * 焼き時間には約15分ほどかけ、箸を入れると肉汁がジュワーとあふれ出る仕上がりになっている。\n  * セットや定食スタイルとして、茶碗でのご飯のほか、サラダや汁物（なめこ汁など）が添えられる。\n\n* **地元グルメメディア等での紹介・評価**\n  * 『ナゴレコ』や『おいでよ名古屋』、『PON-Po（ポンポ）』などの地元グルメメディア・情報発信において、肉の旨味がたっぷり詰まった専門店のハンバーグや、肉汁があふれる美味しいハンバーグが味わえる店として紹介されている。\n  * 料理や味に対する評価として、肉汁の多さや、お肉本来の甘み、ソースとハンバーグの調和、またハンバーグだけでなく米や味噌汁も含めて美味しいといった点がクチコミ等で高く評価されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0BUhxoTFm841KbjDnzlTKhoW45OLo8Bam5GCmJSTWPy7Me5TKxGMzrkSdqZ8ls4EcckX_3bzLd7fubAJOO-HbY324Zx74qjEG2tYL-pxPbng00u0i",
+        "title": "hitosara.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhCYRDcyETv0I7rsNL3AZgFtb8vb0MKX-elflQcc5vhZq4Pqg2wR3HA65Syk6-3oQbwj9zOLIYwRtTx59kreyNe7dbFYfrnSXgljXKgNC3lpnqau15Nxiu1ZFWcG8AppRzhCi6n61NBzl8pm4=",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG90vS4m6wWNaYzLm9ymd3vIacxNhJAPkGz8UY58xfOVBswkgoIJhx4zyaxZq4anYcrSvvCzKbBonQ0eqNINgYT2eUx0q8MmouegvoBHeijb6yXkbYbjVo283cdU8Kyx16xXE0=",
+        "title": "nagoya-meshi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQXHsQMWugTH1WVHO08tK96gwiiN9MfFk3QCykqXF-hZcjUH5niP5_bxAfEAZOHM_1bXBkO8YY9tVOhHX67m3DgojNtoeE5H0qLkS1rICNOtOYEgrhqzamCRTOH78wQPan",
+        "title": "amebaownd.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_30BVjBIjI0twcK2MGAobjP96q3HmnhcIdkWW0sgZixbDvJpiwk6QKBvYFwFlbo5VwLj85rq501hYnac-4TYk34E_HEmj376hMvNKw67ZeXF1",
+        "title": "oinagoya.com"
+      }
+    ]
+  },
+  "store_id": "J001268256",
+  "store_name": "ハンバーグ家 Shigezo",
+  "area": "緑区・南区・天白区・瑞穂区",
+  "genre": "洋食",
+  "rating": "4.2",
+  "generated_at": "2026-12-29T01:32:52.419Z"
+}

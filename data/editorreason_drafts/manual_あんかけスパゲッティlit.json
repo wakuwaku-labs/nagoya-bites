@@ -1,0 +1,56 @@
+{
+  "status": "OK",
+  "editorReason": "キッチンカーから実店舗へ進出した注目店。野菜と牛肉を2日間煮込み冷凍工程を経たこだわりの濃厚ソースと、ラードで炒め香ばしさを引き出した極太麺が魅力です。",
+  "insiderNote": "ケチャップに頼らず野菜と牛肉の旨みを活かしたスパイシーなソースや、高火力で炒めたスモーキーな具材など、細部まで店主の強いこだわりが光る一杯です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwaaJT-TlX8s7P72EgNT8UwCgKGop-3lSHaYtvQUoybIVxTZQXIQ4c78BuGoKxl40Off1UnUJhJrk1_vYSsU9N4DWEsvMFWV2uIru0lIF1FH4=",
+      "snippet_quote": "約3年間のキッチンカー・イベント出店での活躍を経て、名古屋市西区上名古屋に実店舗をオープンした",
+      "supports": "キッチンカーから実店舗へ進出した経歴"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe_g6sXL_mP2825z_Ni1rtfbqBeEcpb6BPYFSysliPCmYayJhvPXE0YpCbcLVQXTwcYZ4hdOAhPyXgiIaxVCSFwbBPGmFmAB89Yb1KnqZ5gJ8Fw0SO0z2_MvUl1V6Zb8biHx7-T9gE",
+      "snippet_quote": "たっぷりの野菜と牛肉を2日間じっくり煮込み、作った後に一度冷凍してから冷蔵する工程を経ることで、味をマイルドにして重みや深みを引き出している",
+      "supports": "ソースの製法とこだわり"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "検索結果から得られた「あんかけスパゲッティ LIT」に関する業界視点の情報は以下の通りです。\n\n* **店主のこだわり**\n  * あんかけパスタが大好きすぎるという店主が、一から手作りしている。\n  * あんかけソースは、たっぷりの野菜と牛肉を2日間じっくり煮込み、作った後に一度冷凍してから冷蔵する工程を経ることで、味をマイルドにして重みや深みを引き出している。\n  * ケチャップに頼らず野菜本来の味や牛肉の繊維・旨みを活かした、酸味を抑えつつピリッとスパイシーでコクのある濃厚なソースに仕上げている。\n  * 麺は2.2mmの極太麺を使用。\n  * 野菜やウィンナーなどの具材は高火力で一気に炒めることで、スモーキーな味わいをプラスしている。\n\n* **提供スタイルの特徴**\n  * 約3年間のキッチンカー・イベント出店での活躍を経て、名古屋市西区上名古屋に実店舗をオープンした。\n  * パスタの麺は揚げずに、多めの豚の油（ラード）で炒め揚げ（またはラードで炒め）にしており、香りがよく、あんかけスパ特有の過度な油っぽさを抑えた仕上がりにしている。\n  * メニューは豊富で、鉄板での提供に変更することも可能。一番のおすすめは王道の「ミラカン」や「ミラネーズ」。\n\n* **地元グルメメディア・紹介での評価**\n  * 「キッチンカーから待望の実店舗へ」としてオープンが取り上げられている。\n  * 食べ歩きブログやグルメ情報等では、トッピングのエビフライや白身魚フライの衣がサクサクであること、ウインナーに焦げ目がつくほど香ばしく炒められていることなどが紹介されている。\n  * ソースはトロみが強すぎず弱すぎず絶妙な濃度で、胡椒の刺激がキリッと効いて具材の旨みを引き立て、食べ進めるほどに味の層が深まると評価されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwaaJT-TlX8s7P72EgNT8UwCgKGop-3lSHaYtvQUoybIVxTZQXIQ4c78BuGoKxl40Off1UnUJhJrk1_vYSsU9N4DWEsvMFWV2uIru0lIF1FH4=",
+        "title": "socialtower.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe_g6sXL_mP2825z_Ni1rtfbqBeEcpb6BPYFSysliPCmYayJhvPXE0YpCbcLVQXTwcYZ4hdOAhPyXgiIaxVCSFwbBPGmFmAB89Yb1KnqZ5gJ8Fw0SO0z2_MvUl1V6Zb8biHx7-T9gE",
+        "title": "kodawarin.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJTPqmPWIeKVjpAfxGLMm_EANFxVlFaPqU1L-h-dtcnzU78GbaevD8Lw4oEDOYf6pQSxeIMvJaClZUcMVGT1g5KPyk414VjoTUoxQTOCrj66BhDjYG5GTyw4ggWYU=",
+        "title": "iwakuralunch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRO0LqJ9DOQtKKhHfFeoyCeOEtU2Pkoq0EYH70ZBwhz_Jip8Myl938VLBdzC174wlZXuor1n6AKHocbYSXeimhCny3GbUgldET7kugTcLscKZB6QkBhdsqRvUdFiL_c2u3dw==",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyVxy70abqgMwYH5cE2UySGjP7SzylEmrtKlUp7MMoU4aeosRqpNzY_BUNpm4Ue1dFDKaE2Lg8IJJ8SdX6BDQ_vlOd9jixiA-JoHkB6Dln5p0xEaP_T7nte_iY_wJd94FG23LcnQudy0f6uxDm",
+        "title": "livedoor.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj-xSKjPQH7mNF7uXFdmtZrA0tPTdnoNqDQhmY6l7r7H2aQRcd3W6zpJBhLShlBIlXxSTGkmfxkhEUB4qY48zJF1NLrf5CzXLgtyXrH421vT3MjraB4iPvlkcMa9Kqpdmg7oJf5vnsTK2zi-8Z",
+        "title": "retty.me"
+      }
+    ]
+  },
+  "store_id": "manual_あんかけスパゲッティlit",
+  "store_name": "あんかけスパゲッティ LIT",
+  "area": "名古屋市西区",
+  "genre": "あんかけスパゲッティ専門店",
+  "rating": "4.5",
+  "generated_at": "2026-12-29T01:33:18.454Z"
+}

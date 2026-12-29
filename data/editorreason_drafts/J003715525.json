@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "守山区の閑静なエリアに位置し、店主自慢のデミグラスハンバーグやカニクリームコロッケなど本格的な洋食をリーズナブルな価格で提供している点に定評があります。",
+  "insiderNote": "大人が満足する本格的なデミグラスソースの味わいに加え、クオリティの高いキッズプレートも用意されており、子連れ家族層の利用にも適した店舗です。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBLYz-5mSebYBqm-s7L7YR5PHONfZ3dJaQZkXanB2T8CI6_g3O91LVIn9_2S7hi46-EEv6lEVjnpEBSM-K6P8-8tOHz_3x08vhSAokeXVETNuDevkGUrwMMs-qXeM=",
+      "snippet_quote": "店主自慢のデミグラスハンバーグ",
+      "supports": "店主自慢のデミグラスハンバーグが提供されていることの裏付け"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCIAs2xOFukgJaCWUnjh3vmfoJH1cXa-2GF7MBS9OOquwMpE_x5jJTAXnBr4pvxB0uTId3lJRO4TIouRb-BlYI7ogV2qmCHT8RM8cUT-HBxiMeQCByPuaF",
+      "snippet_quote": "こだわりのカニクリームコロッケ",
+      "supports": "こだわりのカニクリームコロッケが提供されていることの裏付け"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索の結果から得られた、名古屋市の飲食店「絆洋食店」に関する業界視点の情報は以下の通りです。\n\n* **店主のこだわり・料理の特徴**\n  * メニューは店主独自の調理法で仕上げられており、味に自信を持っていると紹介されています。\n  * 看板メニューやおすすめとして、「店主自慢のデミグラスハンバーグ」、「こだわりのカニクリームコロッケ」、「スペシャルランチ＆スペシャルディナー」などが提供されています。\n  * 本格的なデミグラスソースが香るハンバーグは、大人の舌を満足させるクオリティを持つとされています。\n\n* **提供スタイル・利用シーンの特徴**\n  * 守山区の閑静なエリア（名鉄瀬戸線 喜多山駅近く）に位置しています。\n  * 子連れ家族向けの店舗として紹介されることがあり、大人が満足する本格的な味に加え、キッズプレートのクオリティも高いと評価されています。\n  * 豊富なメニューをリーズナブルな価格設定でランチやディナーにて提供しています。\n\n* **メディアでの紹介**\n  * 地元メディアでは、グリーンシティコム（そらまめチャンネル）の番組内で取材・紹介された実績があります。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBLYz-5mSebYBqm-s7L7YR5PHONfZ3dJaQZkXanB2T8CI6_g3O91LVIn9_2S7hi46-EEv6lEVjnpEBSM-K6P8-8tOHz_3x08vhSAokeXVETNuDevkGUrwMMs-qXeM=",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCIAs2xOFukgJaCWUnjh3vmfoJH1cXa-2GF7MBS9OOquwMpE_x5jJTAXnBr4pvxB0uTId3lJRO4TIouRb-BlYI7ogV2qmCHT8RM8cUT-HBxiMeQCByPuaF",
+        "title": "owst.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOoq0_92yQhVm2ayoPgIV8FdoVoWq-LTO1SvBNw7DOjvw1bP2Vede40jVGViyDoogKljHtNgDsZBDHDplT1IDFbbcn-aq_nFMhUJJb49mTDF1_Q_0bHOZpZgPr-UH5gP3mOzzw5TnQMsEfsDWjRoGZmc8bhoTOxM2oP7h3HmkHjbi5Lofggw==",
+        "title": "kodomono-data.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvTcN0wL54teRffqkGOyZTA7VHHPDeonO3AfyVHkFioe9tZANaGeCrYIjGVJEVNgxC9w91XyfQtza1_rXlwPfMtmpoUuXSluNY6xky_A913KSxoSGKVhqAChglNUfKi_AJOe2aJpb06_958Or7klod",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUb0RbR-fSANAYdXCXVEjpopaUDEL1QH6NLLVxRHZUYZHQ2A_ggXDOn7M81GGpwldMOJ3riwBbMHS7hZbCrqx-jy-gNeQxHclZXpVOmXsncZ31Is3nXnge8NG42nyE0bkGmx6i-AznCdU=",
+        "title": "gctv.co.jp"
+      }
+    ]
+  },
+  "store_id": "J003715525",
+  "store_name": "絆洋食店",
+  "area": "大曽根･千種･今池･池下･守山区",
+  "genre": "洋食",
+  "rating": "4.3",
+  "generated_at": "2026-12-29T01:32:47.023Z"
+}

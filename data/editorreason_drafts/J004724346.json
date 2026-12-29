@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "銘柄和豚100%を使用し、独自のトリミングと低温調理で丁寧に仕込む新感覚のハンバーグ専門店として注目を集めています。",
+  "insiderNote": "挽肉を使わず、部位の組み合わせや低温調理による火入れにこだわり。提供まで約17〜20分をかけ、最初は塩などで肉の旨味を堪能するスタイル。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.95,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHALTRCSkPXftuawfqJd90pBwGjceAJzS-xKq38VU16Gl9w0jbeo61KVUA7oaeRdtUMGZqcx5G_brDMUTazM_OD7lEex0KGqqhMohujz4RxdSwOCMFkveSsBClV",
+      "snippet_quote": "上小田井駅近く（mozoワンダーシティ付近）にある新感覚の銘柄和豚ハンバーグ専門店として紹介されている。",
+      "supports": "上小田井駅付近の新感覚の銘柄和豚ハンバーグ専門店であること"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtP87B-wRZE33KZXcwn_tYzDQoHglXxLnsl0-4BwXVpVKL0o-Zx80IViHicDexRaDeJvmkXKFeKix0C6dpAMzwxpml91mQbq7CotvXStXf924Bj3HFHxyaN6SaLYACuQ==",
+      "snippet_quote": "挽肉を使用せず、銘柄和豚（知多三元豚など）100%を使用したハンバーグを提供している。",
+      "supports": "挽肉を使用せず銘柄和豚100%のハンバーグを提供していること"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "Google検索で確認できた、名古屋の飲食店「ブランチハンバーグ」に関する業界視点の情報は以下の通りです。\n\n* **店主・素材へのこだわり**\n  * 挽肉を使用せず、銘柄和豚（知多三元豚など）100%を使用したハンバーグを提供している。\n  * 銘柄和豚のお肉を3〜4割ほどトリミングして脂身を調整し、最適な赤身肉を組み合わせて作られている。\n* **提供スタイルの特徴**\n  * 低温調理でじっくりと火入れを行い、オーダーを受けてから焼き上げるため、提供までに約17〜20分ほどの時間がかかる。\n  * メインのハンバーグの前に「ブランチサラダ」が提供されるスタイル（セットによる）があり、オリジナル生ドレッシングや卵、フライドオニオンなどが取り入れられている。\n  * 焼き上がったハンバーグは白っぽい色をしており、最初はソースを掛けずに塩（ミネラルハーヴェスト塩など）やブラックペッパー、フライドガーリックなどで味わう食べ方が推奨されている。その後、複数種類から選べるソース（トマトバターソースなど）で楽しむスタイルとなっている。\n* **地元グルメメディア等での紹介**\n  * 「名古屋情報通」などの地元グルメメディアやブログ等で、上小田井駅近く（mozoワンダーシティ付近）にある新感覚の銘柄和豚ハンバーグ専門店として紹介されている。\n  * 店内は木目の温もりを感じる、おしゃれで落ち着いた和モダンな空間（約14坪・16席）として設計・紹介されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtP87B-wRZE33KZXcwn_tYzDQoHglXxLnsl0-4BwXVpVKL0o-Zx80IViHicDexRaDeJvmkXKFeKix0C6dpAMzwxpml91mQbq7CotvXStXf924Bj3HFHxyaN6SaLYACuQ==",
+        "title": "note.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeviV-hX59yZLL9EYNZnAKgBfNw6a0MQd0tR6DJGuTUODLCvbf2SJOIK8iIp-vPxCT2eve_Tmt7JGSxpn866aal6Ay0A2i-_Wb_BmeCap2ebl6tcKlA2CNR4XplJklAaNymKhH7PcAJm2DjRyn",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1EbMQjdxZz0a_nh2gVI1jo4J-k4cv5yBf8uw_Uy6n4rn6z5VuWDk_7fCjaKaPtNFJWTjITrd5YYj9X3hPRI5ixbN6ZCNx7l02IaW1aC1NbutGL2JJjp_-eZwDrqeEeU4QrzzkRDk=",
+        "title": "ameblo.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHALTRCSkPXftuawfqJd90pBwGjceAJzS-xKq38VU16Gl9w0jbeo61KVUA7oaeRdtUMGZqcx5G_brDMUTazM_OD7lEex0KGqqhMohujz4RxdSwOCMFkveSsBClV",
+        "title": "jouhou.nagoya"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPJ0sGiHZyosIjZWSzuccLpdoREM6qexDr5ValQZkKNa0gdPVRgnh_K5iUFavttfGSEV8WwbzpcjaANmt8GtH8DF3uTCFa-CLiVMllph4-QMcMNd9GFiT6lw==",
+        "title": "boaroad.com"
+      }
+    ]
+  },
+  "store_id": "J004724346",
+  "store_name": "ブランチハンバーグ",
+  "area": "名古屋（名古屋駅/西区/中村区）",
+  "genre": "洋食",
+  "rating": "4.6",
+  "generated_at": "2026-12-29T01:32:42.496Z"
+}

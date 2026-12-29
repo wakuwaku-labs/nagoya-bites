@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "editorReason": "地下鉄植田駅近くに位置し、手作りの温かい本格洋食を驚きのコスパで提供するお店。隠れ名物のドリアや、100種類以上の豊富なアルコールメニューが魅力です。",
+  "insiderNote": "カクテルやウイスキー、日本酒など100種類以上のアルコールを揃え、おひとり様から貸切パーティープランまで多彩なシーンに対応しています。",
+  "visitStatus": "desk_automated",
+  "confidence": 0.9,
+  "sources_used": [
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8U7MNoNoZq81S90G89d_ZVyAgurN-y8vuk53PxzvwHMkJm38UPZZ-5aChF27-4ADOa1cttDRHuucO_fyeaDHCyp4YhllDCS2zmnHesNxiaHHE5Txo37XtfpvZEw==",
+      "snippet_quote": "地下鉄鶴舞線 植田駅から徒歩約1〜2分",
+      "supports": "駅からのアクセス情報"
+    },
+    {
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRGdpo69oQ5LY9mivdrAzHaEU9pyzTEQgM-VH7NMjAG9_iXYkBt-cTcbzqzwrqZ67zg5UNm4Z9uNrqLeaQkB3BbWPgp7CPh-0AY0Am2fuEraiPtHQWTx4p3rMCYeLY7yu3Fx0dhCkx-L9Y9ODMQKyFzx7Mr0PJxH39OKGggA==",
+      "snippet_quote": "手作りの温かい料理や、家庭では難しい一品をリーズナブルに、驚きのコスパで提供",
+      "supports": "料理のコンセプトやコスパの特徴"
+    }
+  ],
+  "warnings": [],
+  "extractor": "gemini_search_grounding_v1",
+  "_debug": {
+    "researchText": "検索結果から得られた「洋食屋 Hibi」に関する情報は以下の通りです。\n\n* **所在地**：愛知県名古屋市天白区植田1丁目1707（地下鉄鶴舞線 植田駅から徒歩約1〜2分）\n* **提供スタイル・コンセプトの特徴**：\n  * 「手作りの温かい料理」や、家庭では難しい一品をリーズナブルに、驚きのコスパで提供することを掲げている。\n  * アルコールメニューにこだわりがあり、カクテル、ウイスキー、梅酒、焼酎、日本酒、ワインなど100種類以上を豊富に取り揃えている。\n  * 店内は、小さなお店ながら個室感の演出を心がけて作られており、おひとり様でも気兼ねなく利用できる席や、少人数から最大28名程度までの貸切・パーティープランに対応している。\n* **地元グルメメディア・専門家による紹介**：\n  * ニュースサイト（Yahoo!ニュースのエキスパート記事など）において、「駅前の本格洋食屋さん」として取り上げられており、隠れ名物として「ビーフシチューと野菜、玉子のドリア」などが紹介されている。",
+    "groundingUrls": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8U7MNoNoZq81S90G89d_ZVyAgurN-y8vuk53PxzvwHMkJm38UPZZ-5aChF27-4ADOa1cttDRHuucO_fyeaDHCyp4YhllDCS2zmnHesNxiaHHE5Txo37XtfpvZEw==",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRGdpo69oQ5LY9mivdrAzHaEU9pyzTEQgM-VH7NMjAG9_iXYkBt-cTcbzqzwrqZ67zg5UNm4Z9uNrqLeaQkB3BbWPgp7CPh-0AY0Am2fuEraiPtHQWTx4p3rMCYeLY7yu3Fx0dhCkx-L9Y9ODMQKyFzx7Mr0PJxH39OKGggA==",
+        "title": "hotpepper.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwJ-GmMMjp5wl6n0AZtR0PBS4XOeBFgtJeLw-m8cZ34Sge_tZinfExc8iUK_76CZeKuFau8s98XHC1Tj5rpM50efFD5sdR-xysHBsxFImCJZcn1DDnrXF3OM3y7C1XzC3cyXck9CwNScjexjA=",
+        "title": "retty.me"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmOlM4NYHZbMWGqRe1oql1jcjzc-WE3jM105ODiPmFffb8iR11nSC3lQ6CwmprPEkxsO5KCMlh7AkQpqNUlB_aD3joRiKPCyFirFzkkyAth-o=",
+        "title": "oops.jp"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaikTwP76-4TD3daSIuJu7bjjiMU3WfX58wNKS9lhuf0qGHaf_jAhNXU1gjwulOnYM9uk7YTWNvFQ5IuVcSzq06GBKQTHApktL9SePFmzgSQg1t0slagZ65s6iDuNY9o7CVHAHOv2xhCuf1qkH4-UaVkv_PeFoT3hGxgmXAt8zqfhj7DupEInA1TKk95r5qLv31r7-nMfOSTSTa4HjC41vB3rjALBDOpLGIUhXMiT_6V9JkEvgYLQH5xbrDh8bjwHMvs-c9J3azVICSmnMWKaJtRV0BB6cVop7ATle0p0bDLqn5PQmLgsstM9XBvvo61vsUS1mNIa7dgSUKDXNSeGOxE13XtQV5KyuD2MUBjKq25TbgHyJx9nzLL2IoHAWyvVuy7w=",
+        "title": "yuhei-tonosho.com"
+      }
+    ]
+  },
+  "store_id": "J001169140",
+  "store_name": "洋食屋 Hibi",
+  "area": "緑区・南区・天白区・瑞穂区",
+  "genre": "洋食",
+  "rating": "4",
+  "generated_at": "2026-12-29T01:32:56.951Z"
+}
