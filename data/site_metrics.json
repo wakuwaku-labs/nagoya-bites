@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T19:13:40.657Z",
+  "generatedAt": "2026-12-29T23:08:13.902Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3466,
-    "pageViews": 4991,
-    "sessions": 3919,
-    "avgSessionDuration": 133.6,
-    "bounceRate": 0.269,
+    "activeUsers": 3474,
+    "pageViews": 5003,
+    "sessions": 3927,
+    "avgSessionDuration": 133.8,
+    "bounceRate": 0.268,
     "pagesPerSession": 1.27
   },
   "dailyReference": {
@@ -349,8 +349,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3430,
-      "direct": 272,
+      "organic": 3441,
+      "direct": 273,
       "social": 24,
       "ai_assistant": 137,
       "referral": 36,
@@ -371,17 +371,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1615
+      "sessions": 1622
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 972
+      "sessions": 975
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 824
+      "sessions": 825
     },
     {
       "source": "(direct)",
@@ -421,7 +421,7 @@
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 8
+      "sessions": 9
     },
     {
       "source": "x",
@@ -517,8 +517,8 @@
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 306,
-      "sessions": 294
+      "pageViews": 312,
+      "sessions": 300
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -527,22 +527,22 @@
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 110,
-      "sessions": 103
+      "pageViews": 111,
+      "sessions": 104
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 99,
-      "sessions": 95
+      "pageViews": 100,
+      "sessions": 96
     }
   ],
   "cta": {
-    "outboundClicks": 442,
+    "outboundClicks": 445,
     "ctaClickRate": 11.3,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 206
+        "clicks": 209
       },
       {
         "domain": "www.google.com",
@@ -607,7 +607,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 344,
+      "organic": 347,
       "direct": 61,
       "social": 3,
       "ai_assistant": 32,
@@ -615,8 +615,8 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 10,
-    "ctaClickRate_direct": 22.4,
+    "ctaClickRate_organic": 10.1,
+    "ctaClickRate_direct": 22.3,
     "ctaClickRate_social": 12.5,
     "byPage": [
       {
@@ -688,6 +688,10 @@
         "clicks": 4
       },
       {
+        "path": "/features/nagoya-tebasaki.html",
+        "clicks": 3
+      },
+      {
         "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
         "clicks": 3
       },
@@ -697,6 +701,10 @@
       },
       {
         "path": "/stores/J000395638.html",
+        "clicks": 3
+      },
+      {
+        "path": "/stores/J000725563.html",
         "clicks": 3
       },
       {
@@ -729,14 +737,6 @@
       },
       {
         "path": "/stores/J004445406.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004509859.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004537262.html",
         "clicks": 3
       }
     ],
@@ -832,6 +832,11 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J000725563.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J000989770.html",
         "domain": "www.hotpepper.jp",
         "clicks": 3
@@ -892,6 +897,11 @@
         "clicks": 3
       },
       {
+        "path": "/features/nagoya-tebasaki.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 2
+      },
+      {
         "path": "/journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html",
         "domain": "www.instagram.com",
         "clicks": 2
@@ -918,11 +928,6 @@
       },
       {
         "path": "/stores/J000395638.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J000725563.html",
         "domain": "www.hotpepper.jp",
         "clicks": 2
       },
@@ -1235,11 +1240,6 @@
         "path": "/stores/J000657396.html",
         "domain": "www.hotpepper.jp",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000704066.html",
-        "domain": "www.google.com",
-        "clicks": 1
       }
     ],
     "reservationClicksByPage": [
@@ -1273,6 +1273,10 @@
       },
       {
         "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
+        "clicks": 3
+      },
+      {
+        "path": "/stores/J000725563.html",
         "clicks": 3
       },
       {
@@ -1316,6 +1320,10 @@
         "clicks": 3
       },
       {
+        "path": "/features/nagoya-tebasaki.html",
+        "clicks": 2
+      },
+      {
         "path": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
         "clicks": 2
       },
@@ -1325,10 +1333,6 @@
       },
       {
         "path": "/stores/J000395638.html",
-        "clicks": 2
-      },
-      {
-        "path": "/stores/J000725563.html",
         "clicks": 2
       },
       {
@@ -1456,7 +1460,7 @@
         "clicks": 1
       }
     ],
-    "reservationClicks": 142,
+    "reservationClicks": 145,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 56,
@@ -1482,7 +1486,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3466,
+    "value": 3474,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
