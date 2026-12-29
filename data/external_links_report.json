@@ -1,10 +1,10 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62789,
- "unique": 23224,
+ "links": 62820,
+ "unique": 23237,
  "kinds": {
-  "fetch": 8548,
-  "manual": 7893,
+  "fetch": 8562,
+  "manual": 7892,
   "search": 6750,
   "x-post": 33
  },
@@ -581,9 +581,9 @@
    ]
   },
   "hotpepper:5": {
-   "at": "2026-12-22T02:36:53.154Z",
-   "checked": 760,
-   "ok": 743,
+   "at": "2026-12-29T03:28:11.521Z",
+   "checked": 768,
+   "ok": 747,
    "notOk": [
     {
      "url": "https://www.hotpepper.jp/strJ000015452/",
@@ -597,6 +597,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ001022251/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ001232907/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -641,6 +646,11 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ003599433/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ003818004/",
      "verdict": "broken",
      "reason": "http-404"
@@ -661,12 +671,22 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.hotpepper.jp/strJ004469749/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
      "url": "https://www.hotpepper.jp/strJ004469756/",
      "verdict": "broken",
      "reason": "http-404"
     },
     {
      "url": "https://www.hotpepper.jp/strJ004470551/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004558667/",
      "verdict": "broken",
      "reason": "http-404"
     }
@@ -1110,9 +1130,9 @@
    ]
   },
   "other:5": {
-   "at": "2026-12-22T02:11:04.442Z",
-   "checked": 112,
-   "ok": 100,
+   "at": "2026-12-29T03:00:08.326Z",
+   "checked": 123,
+   "ok": 109,
    "notOk": [
     {
      "url": "https://haera.parco.jp/shop/detail/?cd=000050",
@@ -1155,6 +1175,11 @@
      "reason": "UND_ERR_CONNECT_TIMEOUT"
     },
     {
+     "url": "https://www.konparu.co.jp/takeout/index.html",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
      "url": "https://www.nippon.com/ja/news/yjj2026091500791/",
      "verdict": "broken",
      "reason": "http-404"
@@ -1173,6 +1198,11 @@
      "url": "https://www.pref.aichi.jp/soshiki/engei/aichisan-chikusan.html",
      "verdict": "error",
      "reason": "fetch failed"
+    },
+    {
+     "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159136/index.html",
+     "verdict": "broken",
+     "reason": "http-404"
     }
    ]
   },
