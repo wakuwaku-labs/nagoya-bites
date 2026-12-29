@@ -34,7 +34,7 @@
 
 ### [SEO-164] 12-20 の週に訪問が21%減った原因を検索エンジン・端末・ページ別に分け、年明けに戻ったかを判定する
 
-- **priority**: P2 → **status**: ready
+- **priority**: P2 → **status**: in_progress（2026-12-29: acceptance①は日別合計のみ暫定記録。流入元×端末×ページの内訳はGA4実行待ち、②③は01-16以降）
 - **detected**: 2026-12-28
 - **category**: SEO
 - **owner**: Marketer
