@@ -1,21 +1,21 @@
 {
  "_README": "既存記事の棚卸し台帳（段階5・S5-1・ADR 0069）。scripts/build_article_review_ledger.js が作る。並べ替えの材料で、公開の条件には使わない。gsc は data/gsc_metrics.json の直近28日。確認日は本文に書かれた「◯月◯日確認」の最新（特集の「更新日」は機械の一括更新で進むので使わない）。",
  "generatedFrom": {
-  "gscGeneratedAt": "2026-12-28T01:39:28.336Z",
+  "gscGeneratedAt": "2026-12-28T19:15:20.737Z",
   "gscRange": {
    "startDate": "2026-11-30",
    "endDate": "2026-12-27"
   }
  },
  "totals": {
-  "articles": 308,
+  "articles": 309,
   "features": 70,
-  "journal": 238,
+  "journal": 239,
   "byProblem": {
    "wording_selection": 65,
    "rating_no_count": 70,
    "rank_numbering": 8,
-   "no_confirm_date": 252,
+   "no_confirm_date": 251,
    "no_store_links": 61,
    "orphan": 7,
    "score_display": 3
@@ -33,7 +33,7 @@
    "problems": [
     "wording_selection"
    ],
-   "lastFactCheckedDate": "2026-11-23",
+   "lastFactCheckedDate": "2026-12-29",
    "inboundArticleLinks": 12,
    "inboundHubLinks": 7,
    "storeLinks": 4,
@@ -293,23 +293,6 @@
    "priority": 153.7
   },
   {
-   "path": "journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
-   "kind": "journal",
-   "title": "栄・白川公園『圧釜うどん もちり』一人ランチに、大盛り無料とぶっかけ1,100円から｜NAGOYA BITES Journal",
-   "date": "2026-11-08",
-   "searchClicks28d": 10,
-   "searchImpressions28d": 1284,
-   "searchPosition": 9.1,
-   "problems": [
-    "no_confirm_date"
-   ],
-   "lastFactCheckedDate": null,
-   "inboundArticleLinks": 3,
-   "inboundHubLinks": 1,
-   "storeLinks": 1,
-   "priority": 150.4
-  },
-  {
    "path": "features/hard-to-book.html",
    "kind": "feature",
    "title": "名古屋の予約が取れない店【予約困難な理由と攻略法完全版2026年】｜NAGOYA BITES",
@@ -515,7 +498,7 @@
     "wording_selection"
    ],
    "lastFactCheckedDate": "2026-11-13",
-   "inboundArticleLinks": 11,
+   "inboundArticleLinks": 12,
    "inboundHubLinks": 31,
    "storeLinks": 14,
    "priority": 69.8
@@ -765,8 +748,8 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 307,
-   "inboundHubLinks": 6058,
+   "inboundArticleLinks": 308,
+   "inboundHubLinks": 6059,
    "storeLinks": 0,
    "priority": 42.5
   },
@@ -854,7 +837,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 6,
+   "inboundArticleLinks": 7,
    "inboundHubLinks": 18,
    "storeLinks": 10,
    "priority": 30.1
@@ -1106,8 +1089,8 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 307,
-   "inboundHubLinks": 6090,
+   "inboundArticleLinks": 308,
+   "inboundHubLinks": 6091,
    "storeLinks": 0,
    "priority": 19.2
   },
@@ -1756,7 +1739,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 3,
-   "inboundHubLinks": 5189,
+   "inboundHubLinks": 5190,
    "storeLinks": 0,
    "priority": 8
   },
@@ -2382,7 +2365,7 @@
     "no_confirm_date"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 2,
+   "inboundArticleLinks": 1,
    "inboundHubLinks": 1,
    "storeLinks": 1,
    "priority": 6.3
@@ -2436,8 +2419,8 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 307,
-   "inboundHubLinks": 6096,
+   "inboundArticleLinks": 308,
+   "inboundHubLinks": 6097,
    "storeLinks": 0,
    "priority": 6
   },
@@ -3649,8 +3632,8 @@
     "no_store_links"
    ],
    "lastFactCheckedDate": null,
-   "inboundArticleLinks": 307,
-   "inboundHubLinks": 6058,
+   "inboundArticleLinks": 308,
+   "inboundHubLinks": 6059,
    "storeLinks": 0,
    "priority": 3
   },
@@ -4370,7 +4353,7 @@
    ],
    "lastFactCheckedDate": null,
    "inboundArticleLinks": 67,
-   "inboundHubLinks": 1111,
+   "inboundHubLinks": 1112,
    "storeLinks": 15,
    "priority": 2
   },
@@ -4708,6 +4691,21 @@
    "inboundArticleLinks": 88,
    "inboundHubLinks": 1699,
    "storeLinks": 15,
+   "priority": 0
+  },
+  {
+   "path": "journal/2026-11-08-sakae-mochiri-atsugama-udon-solo-lunch.html",
+   "kind": "journal",
+   "title": "栄・白川公園『圧釜うどん もちり』一人ランチに、大盛り無料とぶっかけ1,100円から｜NAGOYA BITES Journal",
+   "date": "2026-11-08",
+   "searchClicks28d": 10,
+   "searchImpressions28d": 1284,
+   "searchPosition": 9.1,
+   "problems": [],
+   "lastFactCheckedDate": "2026-12-29",
+   "inboundArticleLinks": 3,
+   "inboundHubLinks": 1,
+   "storeLinks": 1,
    "priority": 0
   },
   {
@@ -5109,7 +5107,7 @@
    "searchImpressions28d": 2808,
    "searchPosition": 7.2,
    "problems": [],
-   "lastFactCheckedDate": "2026-12-13",
+   "lastFactCheckedDate": "2026-12-29",
    "inboundArticleLinks": 5,
    "inboundHubLinks": 4,
    "storeLinks": 4,
@@ -5260,7 +5258,7 @@
    "searchPosition": 5.8,
    "problems": [],
    "lastFactCheckedDate": "2026-12-23",
-   "inboundArticleLinks": 8,
+   "inboundArticleLinks": 9,
    "inboundHubLinks": 3,
    "storeLinks": 3,
    "priority": 0
@@ -5290,7 +5288,7 @@
    "searchPosition": 8.5,
    "problems": [],
    "lastFactCheckedDate": "2026-12-25",
-   "inboundArticleLinks": 4,
+   "inboundArticleLinks": 5,
    "inboundHubLinks": 4,
    "storeLinks": 4,
    "priority": 0
@@ -5335,7 +5333,7 @@
    "searchPosition": null,
    "problems": [],
    "lastFactCheckedDate": "2026-12-28",
-   "inboundArticleLinks": 11,
+   "inboundArticleLinks": 10,
    "inboundHubLinks": 5,
    "storeLinks": 5,
    "priority": 0
@@ -5367,6 +5365,21 @@
    "lastFactCheckedDate": "2026-12-28",
    "inboundArticleLinks": 11,
    "inboundHubLinks": 5,
+   "storeLinks": 5,
+   "priority": 0
+  },
+  {
+   "path": "journal/2026-12-29-nagoyajo-kinshachi-yokocho-shogatsu-lunch-5.html",
+   "kind": "journal",
+   "title": "名古屋城のお正月ランチ5選、金シャチ横丁で味噌かつ・ひつまぶし｜矢場とんほか｜NAGOYA BITES Journal",
+   "date": "2026-12-29",
+   "searchClicks28d": 0,
+   "searchImpressions28d": 0,
+   "searchPosition": null,
+   "problems": [],
+   "lastFactCheckedDate": "2026-12-29",
+   "inboundArticleLinks": 4,
+   "inboundHubLinks": 0,
    "storeLinks": 5,
    "priority": 0
   }

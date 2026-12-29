@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-29",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋城のお正月ランチ5選、金シャチ横丁で味噌かつ・ひつまぶし｜矢場とんほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 86,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 4件 (時期,予約,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 114字 +4",
+          "title 38字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -8 / brand_fit -4",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "矢場とん 名古屋城 金シャチ横丁店、元日から味噌かつを家族で",
+      "verdict": "HOLD",
+      "total": 76,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 2
+      },
+      "search_intent_links": [
+        {
+          "kw": "とんかつ",
+          "feature": "features/nagoya-tonkatsu.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 12日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (席,予約,看板,ランチ,気軽) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 71字 +2",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌かつ」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "年末年始のひつまぶし、備長は名古屋城・栄・名駅でいつ開く？",
+      "verdict": "HOLD",
+      "total": 64,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 12,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "ひつまぶし",
+          "feature": "features/nagoya-hitsumabushi.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 26日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 2件 (時期,予約) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 63字 +2",
+          "title 29字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「ひつまぶし」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "鳥開総本家 金シャチ横丁店（名古屋城）名古屋コーチンの親子丼をひとりでも",
+      "verdict": "HOLD",
+      "total": 54,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 39日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 4件 (席,予約,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 69字 +2",
+          "title 36字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "和風ラザニア専門店Y（名古屋城）八丁味噌のラザニアを、テラスのある90席で",
+      "verdict": "HOLD",
+      "total": 50,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 6,
+        "novelty": 5,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 189日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (席,予約,デート,看板,ランチ) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 70字 +2",
+          "title 37字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W53",
+    "slot": 1,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "86点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -8 / brand_fit -4",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "seasonal",
+      "title_draft": "名古屋城のお正月ランチ5選、金シャチ横丁で味噌かつ・ひつまぶし｜矢場とんほか",
+      "lead_draft": "お正月に名古屋城へ行く人へ。門のすぐ前にある金シャチ横丁で、お昼を食べられる店を5軒集めました。味噌かつ、名古屋コーチンの親子丼、ひつまぶし、あんかけスパ、和風のラザニアです。元日から開く店が3軒、2日から開く店が2軒あります。",
+      "angle": "お正月という時期に絞り、名古屋城の前でランチに寄れる店を、看板の料理・席・予約の可否・元日に開くかどうかで紹介する。家族やひとりなどどんな時に合うかと、名古屋城冬まつりの日程も添える",
+      "main_store": {
+        "name": "矢場とん 名古屋城 金シャチ横丁店",
+        "id": "J001221058",
+        "area": "名古屋城",
+        "genre": "味噌かつ"
+      },
+      "sources": [
+        {
+          "label": "金シャチ横丁 年末年始特別営業のお知らせ",
+          "url": "https://kinshachi-yokocho.com/news-topics/opening-hours-for-the-new-year-holidays-2026/"
+        },
+        {
+          "label": "名古屋城 公式サイト（開園情報）",
+          "url": "https://www.nagoyajo.city.nagoya.jp/",
+          "date": "2026-12-28"
+        },
+        {
+          "label": "矢場とん 年末年始営業時間のご案内",
+          "url": "https://www.yabaton.com/news/1414",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "ひつまぶし名古屋備長 年末年始の営業時間について",
+          "url": "https://hitsumabushi.co.jp/news/20261203",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "鳥開総本家 年末年始の店舗営業時間",
+          "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "名古屋市 名古屋城冬まつりの開催について",
+          "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "矢場とん 名古屋城 金シャチ横丁店、元日から味噌かつを家族で",
+      "lead_draft": "名古屋城の正門の前にある、味噌かつの店です。元日も朝10時半から開きます。看板の料理、席の数、予約のことを、お正月の時間と一緒にまとめました。",
+      "angle": "看板の味噌かつ、席の数、予約、家族で気軽に寄れるランチの場面を1軒で紹介する",
+      "main_store": {
+        "name": "矢場とん 名古屋城 金シャチ横丁店",
+        "id": "J001221058",
+        "area": "名古屋城",
+        "genre": "味噌かつ"
+      },
+      "sources": [
+        {
+          "label": "矢場とん 年末年始営業時間のご案内",
+          "url": "https://www.yabaton.com/news/1414",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "金シャチ横丁 年末年始特別営業のお知らせ",
+          "url": "https://kinshachi-yokocho.com/news-topics/opening-hours-for-the-new-year-holidays-2026/"
+        },
+        {
+          "label": "ホットペッパー",
+          "url": "https://www.hotpepper.jp/strJ001221058/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "年末年始のひつまぶし、備長は名古屋城・栄・名駅でいつ開く？",
+      "lead_draft": "お正月にひつまぶしを食べたい人へ。備長の名古屋市内の店が、年末年始のどの日に開くかを、公式のお知らせから店ごとに整理しました。",
+      "angle": "年末年始という時期に、開く日と予約の可否を店ごとに整理する",
+      "main_store": {
+        "name": "ひつまぶし 名古屋 備長 金シャチ横丁店",
+        "id": "J001195895",
+        "area": "名古屋城",
+        "genre": "ひつまぶし"
+      },
+      "sources": [
+        {
+          "label": "ひつまぶし名古屋備長 年末年始の営業時間について",
+          "url": "https://hitsumabushi.co.jp/news/20261203",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "金シャチ横丁 備長",
+          "url": "https://kinshachi-yokocho.com/shop/hitsumabushi_bincho/"
+        },
+        {
+          "label": "ホットペッパー",
+          "url": "https://www.hotpepper.jp/strJ001195895/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "鳥開総本家 金シャチ横丁店（名古屋城）名古屋コーチンの親子丼をひとりでも",
+      "lead_draft": "名古屋城の正門の前で、名古屋コーチンの親子丼を出す鶏料理の店です。元日から3日まで開き、4日は休みです。席の数と値段の目安をまとめました。",
+      "angle": "看板の親子丼、席の数、予約の可否、ひとりのランチに合う理由を1軒で紹介する",
+      "main_store": {
+        "name": "鳥開総本家 金シャチ横丁店",
+        "id": "J001213351",
+        "area": "名古屋城",
+        "genre": "鶏料理"
+      },
+      "sources": [
+        {
+          "label": "鳥開総本家 年末年始の店舗営業時間",
+          "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "金シャチ横丁 鳥開総本家",
+          "url": "https://kinshachi-yokocho.com/shop/torikai/"
+        },
+        {
+          "label": "ホットペッパー",
+          "url": "https://www.hotpepper.jp/strJ001213351/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "today_one",
+      "title_draft": "和風ラザニア専門店Y（名古屋城）八丁味噌のラザニアを、テラスのある90席で",
+      "lead_draft": "名古屋城駅の7番出口を出てすぐ、金シャチ横丁にあるラザニアの店です。元日は昼の2時間半だけ開き、4日は休みです。どんな店かを短く紹介します。",
+      "angle": "看板の和風ラザニア、テラスの席、予約の可否、デートのランチに合う理由を1軒で紹介する",
+      "main_store": {
+        "name": "和風ラザニア専門店Y",
+        "id": "J004633169",
+        "area": "名古屋城",
+        "genre": "ラザニア"
+      },
+      "sources": [
+        {
+          "label": "金シャチ横丁 年末年始特別営業のお知らせ",
+          "url": "https://kinshachi-yokocho.com/news-topics/opening-hours-for-the-new-year-holidays-2026/"
+        },
+        {
+          "label": "金シャチ横丁 和風ラザニア専門店Y",
+          "url": "https://kinshachi-yokocho.com/shop/y_lasagna/"
+        },
+        {
+          "label": "ホットペッパー",
+          "url": "https://www.hotpepper.jp/strJ004633169/",
+          "date": "2026-06-23"
+        }
+      ]
+    }
+  ]
+}

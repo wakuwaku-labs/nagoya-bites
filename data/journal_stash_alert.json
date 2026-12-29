@@ -2,6 +2,15 @@
   "_note": "ジャーナル起動時に他ルーチンの未コミット差分が検出された記録（SEO-104）",
   "entries": [
     {
+      "detected_at": "2026-12-29T09:00:04.925+09:00",
+      "files": [
+        ".agents/skills/source-command-solve-next/",
+        "origin/"
+      ],
+      "action": "skipped_stash",
+      "message": "ジャーナルは退避せず続行。`git stash pop` 等の手動操作は不要。他ルーチンが書いたとみられる差分。"
+    },
+    {
       "detected_at": "2026-12-28T09:00:08.200+09:00",
       "files": [
         ".agents/skills/source-command-solve-next/",
@@ -291,16 +300,6 @@
     },
     {
       "detected_at": "2026-11-27T09:00:05.791+09:00",
-      "files": [
-        "data/hotpepper_photo_sizes.json",
-        ".agents/skills/source-command-solve-next/",
-        "origin/"
-      ],
-      "action": "skipped_stash",
-      "message": "ジャーナルは退避せず続行。`git stash pop` 等の手動操作は不要。他ルーチンが書いたとみられる差分。"
-    },
-    {
-      "detected_at": "2026-11-26T09:00:07.801+09:00",
       "files": [
         "data/hotpepper_photo_sizes.json",
         ".agents/skills/source-command-solve-next/",

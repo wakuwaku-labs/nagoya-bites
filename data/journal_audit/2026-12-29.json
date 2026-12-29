@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-29",
+  "slug": "2026-12-29-nagoyajo-kinshachi-yokocho-shogatsu-lunch-5",
+  "recorded_at": "2026-12-29T00:27:37.533Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_fix",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "unverifiable",
+      "detail": "定番のラザニアは1,078円。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "いつものひつまぶしは3,980円です。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "スモールの「ミラカン」は990円です。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 54,
+        "verified": 51,
+        "unverifiable": 3,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 6,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "86点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -8 / brand_fit -4。1回目は81点のHOLDで、題を短くし、切り口の文を題と同じ「ランチ」に直して採点し直した（足した事実は無い）。直近のX・Instagramの投稿は見つからず0件のまま採点。年始の営業は5店とも公式で確認（矢場とんは表の画像、鳥開はPDFを目視）。あんかけ太郎は閉店時刻が案内によって違うため本文に明記。写真3枚（備長・矢場とん・鳥開のホットペッパー掲載写真）は目視済み。",
+  "sources": [
+    {
+      "url": "https://kinshachi-yokocho.com/news-topics/opening-hours-for-the-new-year-holidays-2026/",
+      "label": "金シャチ横丁 年末年始特別営業のお知らせ",
+      "type": "公式・その他",
+      "date": "12月29日確認",
+      "fetched_at": "2026-12-29T00:27:17.398Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2484,
+        "sha256": "0814430d2a0d138d140f536049a822f4ffcd906674ac2845e4a93528235f5ac2"
+      }
+    },
+    {
+      "url": "https://www.nagoyajo.city.nagoya.jp/",
+      "label": "名古屋城 公式サイト（開園情報・12月28日16時の表示）",
+      "type": "公式・その他",
+      "date": "2026-12-28",
+      "fetched_at": "2026-12-29T00:27:17.571Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5884,
+        "sha256": "6a7972924f5e235cc5879d7babd530841a09fd5b649bfc563628e0409be72140"
+      }
+    },
+    {
+      "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html",
+      "label": "名古屋市 名古屋城冬まつりの開催について",
+      "type": "公式・その他",
+      "date": "2026-11-27",
+      "fetched_at": "2026-12-29T00:27:17.786Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3997,
+        "sha256": "1911c37b53ddecfed0a5e3ff0062cab7ef02e05aa2d35d0705195ca38e114081"
+      }
+    },
+    {
+      "url": "https://www.yabaton.com/news/1414",
+      "label": "矢場とん 年末年始営業時間のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-29T00:27:17.981Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 348,
+        "sha256": "8a5a609417c15fa592f99101efb5a8e84e7f2f893b854ec001698085ac8b343a"
+      }
+    },
+    {
+      "url": "https://www.yabaton.com/stores/nagoyajo-kinshachi-yokocho",
+      "label": "矢場とん 名古屋城 金シャチ横丁店の案内",
+      "type": "公式・その他",
+      "date": "12月29日確認",
+      "fetched_at": "2026-12-29T00:27:18.114Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 809,
+        "sha256": "fd5cad0b1738d5d5740b859da2c172917fde1129adf70efd3d742cfa90c86f01"
+      }
+    },
+    {
+      "url": "https://kinshachi-yokocho.com/shop/yabaton/",
+      "label": "金シャチ横丁 矢場とんの紹介",
+      "type": "公式・その他",
+      "date": "12月29日確認",
+      "fetched_at": "2026-12-29T00:27:18.196Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2038,
+        "sha256": "5be33d22fc1543cec1305ea510530a5ec8a61c70b2f3298fd36db9c3dbd0940f"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001221058/food/",
+      "label": "ホットペッパー 矢場とん 名古屋城 金シャチ横丁店（料理）",
+      "type": "掲載サイト",
+      "date": "12月29日確認",
+      "fetched_at": "2026-12-29T00:27:18.560Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5647,
+        "sha256": "652d59f398260c9c8d59ebdc3622e73c7a2d9d199203d88bd5b306805a1fe7d8"
+      }
+    },
+    {
+      "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+      "label": "鳥開総本家 年末年始の店舗営業時間",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2026-12-29T00:27:19.001Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 104008,
+        "sha256": "a5b0936bb7f539174f769a705d6232d1bb7f765f56d6b5855754417190ea5e29"
+      }
+    },
+    {
+      "url": "https://www.tori-kai.com/shop/kinshachi.html",
+      "label": "鳥開総本家 金シャチ横丁店の案内",
+      "type": "公式・その他",
+      "date": "12月29日確認",
+      "fetched_at": "2026-12-29T00:27:19.384Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1501,
+        "sha256": "6f498889a0fe4efc15ca41c520f4479f402c3823ae4b8ff10b12c9be1ea55dd1"
+      }
+    },
+    {
+      "url": "https://kinshachi-yokocho.com/shop/torikai/",
+      "label": "金シャチ横丁 鳥開総本家の紹介",
+      "type": "公式・その他",
+      "date": "12月29日確認",
+      "fetched_at": "2026-12-29T00:27:19.456Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2141,
+        "sha256": "7f5a9963d510f978377451428149e8cfd78b83f9a4443791bd4fec067108785b"
+      }
+    }
+  ],
+  "findings": []
+}
