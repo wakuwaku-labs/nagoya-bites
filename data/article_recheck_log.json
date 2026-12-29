@@ -1339,8 +1339,8 @@
    "next_due": "2027-03-11"
   },
   "features/nagoya-izakaya.html": {
-   "last_checked": "2026-12-14",
-   "last_checked_at": "2026-12-14T09:30:37.092Z",
+   "last_checked": "2026-12-29",
+   "last_checked_at": "2026-12-29T03:38:26.254Z",
    "outcome": "no_sources",
    "reason": "due",
    "basis": "machine",
@@ -1353,11 +1353,11 @@
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-28"
+   "next_due": "2027-01-12"
   },
   "features/nagoya-ramen.html": {
-   "last_checked": "2026-12-14",
-   "last_checked_at": "2026-12-14T09:30:37.092Z",
+   "last_checked": "2026-12-29",
+   "last_checked_at": "2026-12-29T03:38:26.254Z",
    "outcome": "no_sources",
    "reason": "due",
    "basis": "machine",
@@ -1370,7 +1370,7 @@
     "total": 0
    },
    "findings": [],
-   "next_due": "2026-12-28"
+   "next_due": "2027-01-12"
   },
   "features/no-fake-reviews.html": {
    "last_checked": "2026-12-16",
@@ -1663,23 +1663,48 @@
     }
    ],
    "next_due": "2027-01-09"
+  },
+  "journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html": {
+   "last_checked": "2026-12-29",
+   "last_checked_at": "2026-12-29T03:38:26.254Z",
+   "outcome": "findings",
+   "reason": "pre_open",
+   "basis": "machine",
+   "facts": 31,
+   "verified": 29,
+   "unverifiable": 1,
+   "mismatch": 1,
+   "sources": {
+    "ok": 7,
+    "total": 7
+   },
+   "findings": [
+    {
+     "type": "number_mismatch_ambiguous",
+     "severity": "core",
+     "detail": "出典と数字が違うが、直し方が1つに決まらない（台湾ラーメン: 記事 850 ／ 出典 950）: もうひとつは、8月24日に千種区で復活した系列の下坪店の 台湾ラーメン850円 。",
+     "claim": "もうひとつは、8月24日に千種区で復活した系列の下坪店の 台湾ラーメン850円 。",
+     "reported_at": "2026-12-29"
+    }
+   ],
+   "next_due": "2027-01-12"
   }
  },
  "summary": {
-  "overdue": 166,
+  "overdue": 164,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 166,
-  "oldest_overdue_legacy_days": 235,
-  "due_total": 169,
+  "overdue_legacy": 164,
+  "oldest_overdue_legacy_days": 236,
+  "due_total": 167,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-28",
-  "at": "2026-12-28T00:55:53.012Z",
+  "date": "2026-12-29",
+  "at": "2026-12-29T03:38:26.254Z",
   "mode": "record",
-  "due": 169,
+  "due": 167,
   "processed": 3,
   "alerts": 1,
   "applied": 0
