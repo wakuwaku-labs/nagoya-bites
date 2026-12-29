@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T19:15:12.808Z",
+  "generatedAt": "2026-12-28T23:55:50.930Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3460,
-    "pageViews": 4972,
-    "sessions": 3907,
-    "avgSessionDuration": 133.8,
-    "bounceRate": 0.272,
+    "activeUsers": 3469,
+    "pageViews": 4988,
+    "sessions": 3915,
+    "avgSessionDuration": 133.6,
+    "bounceRate": 0.271,
     "pagesPerSession": 1.27
   },
   "dailyReference": {
@@ -344,11 +344,11 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3445,
-      "direct": 272,
+      "organic": 3452,
+      "direct": 273,
       "social": 24,
       "ai_assistant": 137,
-      "referral": 33,
+      "referral": 34,
       "paid": 0,
       "other": 0
     },
@@ -357,7 +357,7 @@
       "direct": 7,
       "social": 0.6,
       "ai_assistant": 3.5,
-      "referral": 0.8,
+      "referral": 0.9,
       "paid": 0,
       "other": 0
     }
@@ -366,12 +366,12 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1612
+      "sessions": 1618
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 982
+      "sessions": 983
     },
     {
       "source": "yahoo",
@@ -381,7 +381,7 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 239
+      "sessions": 240
     },
     {
       "source": "chatgpt.com",
@@ -439,17 +439,17 @@
       "sessions": 5
     },
     {
+      "source": "search.portal.auone.jp",
+      "medium": "referral",
+      "sessions": 3
+    },
+    {
       "source": "facebook.com",
       "medium": "referral",
       "sessions": 2
     },
     {
       "source": "hk.search.yahoo.com",
-      "medium": "referral",
-      "sessions": 2
-    },
-    {
-      "source": "search.portal.auone.jp",
       "medium": "referral",
       "sessions": 2
     },
@@ -507,18 +507,18 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 460,
-      "sessions": 449
+      "pageViews": 461,
+      "sessions": 450
     },
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 282,
-      "sessions": 266
+      "pageViews": 283,
+      "sessions": 267
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 259,
-      "sessions": 249
+      "pageViews": 262,
+      "sessions": 252
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -532,12 +532,12 @@
     }
   ],
   "cta": {
-    "outboundClicks": 438,
-    "ctaClickRate": 11.2,
+    "outboundClicks": 441,
+    "ctaClickRate": 11.3,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 200
+        "clicks": 203
       },
       {
         "domain": "www.google.com",
@@ -602,7 +602,7 @@
     ],
     "note": null,
     "byChannel": {
-      "organic": 341,
+      "organic": 344,
       "direct": 59,
       "social": 4,
       "ai_assistant": 32,
@@ -610,8 +610,8 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 9.9,
-    "ctaClickRate_direct": 21.7,
+    "ctaClickRate_organic": 10,
+    "ctaClickRate_direct": 21.6,
     "ctaClickRate_social": 16.7,
     "byPage": [
       {
@@ -699,6 +699,10 @@
         "clicks": 3
       },
       {
+        "path": "/stores/J001277921.html",
+        "clicks": 3
+      },
+      {
         "path": "/stores/J003851859.html",
         "clicks": 3
       },
@@ -728,10 +732,6 @@
       },
       {
         "path": "/stores/J004698842.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004745170.html",
         "clicks": 3
       }
     ],
@@ -933,6 +933,11 @@
       },
       {
         "path": "/stores/J001225618.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 2
+      },
+      {
+        "path": "/stores/J001277921.html",
         "domain": "www.hotpepper.jp",
         "clicks": 2
       },
@@ -1152,6 +1157,11 @@
         "clicks": 1
       },
       {
+        "path": "/stores/J000027413.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000107401.html",
         "domain": "www.google.com",
         "clicks": 1
@@ -1224,16 +1234,6 @@
       {
         "path": "/stores/J000934941.html",
         "domain": "www.hotpepper.jp",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000953281.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 1
-      },
-      {
-        "path": "/stores/J000954776.html",
-        "domain": "www.google.com",
         "clicks": 1
       }
     ],
@@ -1331,6 +1331,10 @@
         "clicks": 2
       },
       {
+        "path": "/stores/J001277921.html",
+        "clicks": 2
+      },
+      {
         "path": "/stores/J003450049.html",
         "clicks": 2
       },
@@ -1411,6 +1415,10 @@
         "clicks": 1
       },
       {
+        "path": "/stores/J000027413.html",
+        "clicks": 1
+      },
+      {
         "path": "/stores/J000397154.html",
         "clicks": 1
       },
@@ -1437,13 +1445,9 @@
       {
         "path": "/stores/J000934941.html",
         "clicks": 1
-      },
-      {
-        "path": "/stores/J000953281.html",
-        "clicks": 1
       }
     ],
-    "reservationClicks": 137,
+    "reservationClicks": 139,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 51,
@@ -1469,7 +1473,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3460,
+    "value": 3469,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
