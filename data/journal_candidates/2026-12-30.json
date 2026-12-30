@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-30",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋・栄の大晦日ディナー5選、伏見も夜に営業する店｜丸八・世界の山ちゃん・なだ万ほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 92,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 7件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 8件 (比較,エリア,予約,シーン,価格帯,雰囲気,看板,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 109字 +4",
+          "title 43字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "92点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "丸八 伏見別邸（名古屋・伏見）で名古屋めし、大晦日も元日も休まない食堂",
+      "verdict": "HOLD",
+      "total": 76,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 2,
+        "search_intent": 0
+      },
+      "search_intent_links": [],
+      "explain": {
+        "recency": [
+          "最新ソース 2日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 4件 (席,予約,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 102字 +4",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "エリア語なし → +0",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "名古屋・栄で大晦日の夜ごはん、18時を過ぎても開く店の探し方",
+      "verdict": "HOLD",
+      "total": 72,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 12,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 0日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (予約) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 86字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "なだ万 名古屋東急ホテル店（栄）で大晦日のディナー、家族で囲む年末年始の懐石",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 8,
+        "uniqueness": 10,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 5
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 2件 (予約,雰囲気) → 10"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 86字 +4",
+          "title 38字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語がリードのみ「個室」+1",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "焼肉レストラン Shachi サチ（栄）で焼肉、年末も休まない炭火の店",
+      "verdict": "HOLD",
+      "total": 67,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 15,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "焼肉",
+          "feature": "features/nagoya-yakiniku.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 19日前 → 12"
+        ],
+        "topicality": [
+          "出典が偏っている媒体 nagoya-info.jp は独立ドメインに数えない（別媒体・一次発表で裏を取ると加点）",
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 3件 (席,雰囲気,看板) → 15"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 89字 +4",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「焼肉」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "デート",
+    "week": "2026-W53",
+    "slot": 2,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "92点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋・栄の大晦日ディナー5選、伏見も夜に営業する店｜丸八・世界の山ちゃん・なだ万ほか",
+      "lead_draft": "大晦日の夜、名古屋の街なかでごはんを食べたい人へ。12月31日の夜も開くと案内している店を、栄と伏見から5つ集めました。名古屋めし、手羽先、焼肉、懐石、ホテルのブッフェ。家族でもひとりでも、過ごし方に合わせて選べます。",
+      "angle": "大晦日は商業施設の飲食店が18時で閉まる。栄・伏見エリアで夜も開くと案内のある5店を比較し、看板の料理・雰囲気・予約の要るなし・価格帯の目安から、家族やひとりなどシーン別の使い分けを示す",
+      "main_store": {
+        "name": "なだ万 名古屋東急ホテル店",
+        "id": "J000430214",
+        "area": "栄",
+        "genre": "日本料理"
+      },
+      "sources": [
+        {
+          "label": "丸八 伏見別邸 公式",
+          "url": "https://nagoyamaruhachi.jproject-shop.jp/fushimi-bettei/2026/12/28/new-year-2027/",
+          "date": "2026-12-28"
+        },
+        {
+          "label": "世界の山ちゃん 年末年始営業のお知らせ",
+          "url": "https://www.yamachan.co.jp/info/newyear_2026.php"
+        },
+        {
+          "label": "ホットペッパー 世界の山ちゃん 本店別館",
+          "url": "https://www.hotpepper.jp/strJ004724360/",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "名古屋東急ホテル 年末年始のご案内",
+          "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159727/index.html",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "ヒルトン名古屋 プレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000154.000034342.html",
+          "date": "2026-10-02"
+        },
+        {
+          "label": "中京テレビNEWS",
+          "url": "https://news.yahoo.co.jp/articles/b1baaf5987b5d5a1e7c47b23f19c514ed87067c7",
+          "date": "2026-12-30"
+        },
+        {
+          "label": "鉄道ファン railf.jp",
+          "url": "https://railf.jp/news/2026/12/03/221500.html",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "丸八 伏見別邸（名古屋・伏見）で名古屋めし、大晦日も元日も休まない食堂",
+      "lead_draft": "伏見駅から歩いて1分ほど、名古屋観光ホテルの1階にある食堂です。みそかつ、台湾ラーメン、手羽先、ひつまぶし。4つの店の名物を、ひとつのテーブルで頼めます。大晦日も元日もいつもの時間に開くと案内しています。",
+      "angle": "4つの名店の看板料理を一度に頼める食堂。170席の雰囲気、予約の要るなし、年末年始に家族で使いやすい理由",
+      "main_store": {
+        "name": "名古屋めし食堂 丸八 伏見別邸",
+        "id": "J004678792",
+        "area": "伏見",
+        "genre": "名古屋めし"
+      },
+      "sources": [
+        {
+          "label": "丸八 伏見別邸 公式",
+          "url": "https://nagoyamaruhachi.jproject-shop.jp/fushimi-bettei/2026/12/28/new-year-2027/",
+          "date": "2026-12-28"
+        },
+        {
+          "label": "丸八 伏見別邸 店舗情報",
+          "url": "https://nagoyamaruhachi.jproject-shop.jp/fushimi-bettei/"
+        },
+        {
+          "label": "ホットペッパー 丸八 伏見別邸",
+          "url": "https://www.hotpepper.jp/strJ004678792/",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "today_one",
+      "title_draft": "なだ万 名古屋東急ホテル店（栄）で大晦日のディナー、家族で囲む年末年始の懐石",
+      "lead_draft": "栄駅から歩いて5分、名古屋東急ホテルの2階にある日本料理の店です。大晦日から1月4日まで、年末年始だけの献立を出します。個室もあり、家族で静かに年を越す前の食事に向きます。",
+      "angle": "年末年始だけの懐石の献立、個室の雰囲気、予約と入店の時刻、家族やお祝いに合う理由",
+      "main_store": {
+        "name": "なだ万 名古屋東急ホテル店",
+        "id": "J000430214",
+        "area": "栄",
+        "genre": "日本料理"
+      },
+      "sources": [
+        {
+          "label": "名古屋東急ホテル 年末年始のご案内",
+          "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159727/index.html",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "ホットペッパー なだ万 名古屋東急ホテル店",
+          "url": "https://www.hotpepper.jp/strJ000430214/"
+        },
+        {
+          "label": "名古屋コンシェルジュ 伏見・栄エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "焼肉レストラン Shachi サチ（栄）で焼肉、年末も休まない炭火の店",
+      "lead_draft": "栄駅から歩いて2分ほど、炭火で焼く焼肉の店です。定休日は無く、大晦日も元日も開けると案内しています。厚切りのヒレステーキがおすすめに並びます。仕事納めの後や、年末の家族の食事に。",
+      "angle": "炭火焼肉の看板メニュー、70席のテーブル席の雰囲気、たばこの条件、年末の夜に合う理由",
+      "main_store": {
+        "name": "焼肉レストラン Shachi サチ",
+        "id": "J004723025",
+        "area": "栄",
+        "genre": "焼肉"
+      },
+      "sources": [
+        {
+          "label": "ホットペッパー 焼肉レストラン Shachi サチ",
+          "url": "https://www.hotpepper.jp/strJ004723025/",
+          "date": "2026-12-11"
+        },
+        {
+          "label": "楽天ぐるなび 焼肉レストラン sachi 幸",
+          "url": "https://r.gnavi.co.jp/9u23zm8t0000/"
+        },
+        {
+          "label": "名古屋コンシェルジュ 伏見・栄エリア",
+          "url": "https://www.nagoya-info.jp/area/sakae/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "名古屋・栄で大晦日の夜ごはん、18時を過ぎても開く店の探し方",
+      "lead_draft": "大晦日は、栄の商業施設の飲食店が18時に閉まります。夜に食べるなら、ホテルの中の店か、通りに面した店が頼りです。公式の案内で12月31日の時間を確かめる手順をまとめました。",
+      "angle": "大晦日に夜の営業を確かめる手順、予約の要るなし、終夜運転の地下鉄での帰り方",
+      "main_store": {
+        "name": "世界の山ちゃん 本店別館",
+        "id": "J004724360",
+        "area": "栄",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "中京テレビNEWS",
+          "url": "https://news.yahoo.co.jp/articles/b1baaf5987b5d5a1e7c47b23f19c514ed87067c7",
+          "date": "2026-12-30"
+        },
+        {
+          "label": "鉄道ファン railf.jp",
+          "url": "https://railf.jp/news/2026/12/03/221500.html",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "世界の山ちゃん 年末年始営業のお知らせ",
+          "url": "https://www.yamachan.co.jp/info/newyear_2026.php"
+        }
+      ]
+    }
+  ]
+}

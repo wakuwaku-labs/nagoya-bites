@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-30",
+  "slug": "2026-12-30-sakae-fushimi-omisoka-dinner-5",
+  "recorded_at": "2026-12-30T00:29:01.605Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "auto_publish",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 39,
+        "verified": 39,
+        "unverifiable": 0,
+        "mismatch": 0,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 7,
+        "hedge_dropped": 0,
+        "issues": 0,
+        "core_issues": 0
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "92点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / writability -2",
+  "sources": [
+    {
+      "url": "https://nagoyamaruhachi.jproject-shop.jp/fushimi-bettei/2026/12/28/new-year-2027/",
+      "label": "丸八 伏見別邸 公式「名古屋の年末年始営業」",
+      "type": "公式・その他",
+      "date": "2026-12-28",
+      "fetched_at": "2026-12-30T00:28:42.039Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1825,
+        "sha256": "0e8e844f012e2a885149a6f040f59ed8bd4cfade8c0aab7800d90fa5e64840fb"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004678792/",
+      "label": "ホットペッパー 丸八 伏見別邸",
+      "type": "掲載サイト",
+      "date": "2026-12-20",
+      "fetched_at": "2026-12-30T00:28:42.521Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 7616,
+        "sha256": "ba6249b4c0415a1c00c5ca9b56b50753c2088932b47847ff056bb6acb1205d0e"
+      }
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000154.000034342.html",
+      "label": "ヒルトン名古屋 プレスリリース（PR TIMES）",
+      "type": "報道用の発表",
+      "date": "2026-10-02",
+      "fetched_at": "2026-12-30T00:28:42.724Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6777,
+        "sha256": "353c31bebb862349de3f5d61057e034959119bcdd1377978c912cd0715c34de0"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001208244/",
+      "label": "ホットペッパー インプレイス3-3",
+      "type": "掲載サイト",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-30T00:28:42.993Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6549,
+        "sha256": "f48c9af111058ff183a413f9e441e19c8c63f43a5a1cbbee605fb5f0e83ad0d5"
+      }
+    },
+    {
+      "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+      "label": "世界の山ちゃん 年末年始営業のお知らせ",
+      "type": "公式・その他",
+      "date": "12月30日確認",
+      "fetched_at": "2026-12-30T00:28:43.144Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4589,
+        "sha256": "ff7a4e4105d07e29e6d8ed0f7395be0ac79f1425aea9fcb0ddf21671c091cffe"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004724360/",
+      "label": "ホットペッパー 世界の山ちゃん 本店別館",
+      "type": "掲載サイト",
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-30T00:28:43.429Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8062,
+        "sha256": "a2ee9a357192ebc3dd78810a7cb81d1792669e9f97f35b23a868d978bf094319"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004723025/",
+      "label": "ホットペッパー 焼肉レストラン Shachi サチ",
+      "type": "掲載サイト",
+      "date": "2026-12-11",
+      "fetched_at": "2026-12-30T00:28:43.610Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6496,
+        "sha256": "d92985bb31bb350d2e18582d5998fc6b6b6efc0ac2c9097d7acb103960a4dba5"
+      }
+    },
+    {
+      "url": "https://www.tokyuhotels.co.jp/nagoya-h/information/159727/index.html",
+      "label": "名古屋東急ホテル 年末年始のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-24",
+      "fetched_at": "2026-12-30T00:28:43.891Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4728,
+        "sha256": "55054d37a089fd30705f05cf4746be4e95c81bfe824d965153eab1ea84b0fc90"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000430214/",
+      "label": "ホットペッパー なだ万 名古屋東急ホテル店",
+      "type": "掲載サイト",
+      "date": "12月30日確認",
+      "fetched_at": "2026-12-30T00:28:44.117Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5317,
+        "sha256": "93cbfe880013dc430a91f37f329d04136c16c41caaecb5019ebb3e33cfb358fa"
+      }
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/b1baaf5987b5d5a1e7c47b23f19c514ed87067c7",
+      "label": "中京テレビNEWS（Yahoo!ニュース）商業施設の年末年始の営業時間",
+      "type": "公式・その他",
+      "date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:28:44.364Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 3232,
+        "sha256": "06276243b3cc9c62b90b9b7abba3dfaf1e7061a72059ae2929a81fdaa080609d"
+      }
+    }
+  ],
+  "findings": []
+}
