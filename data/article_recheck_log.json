@@ -988,8 +988,8 @@
    "next_due": "2027-02-27"
   },
   "journal/2026-10-03-fushimi-jardin-pierre-herme-afternoon-tea.html": {
-   "last_checked": "2026-12-16",
-   "last_checked_at": "2026-12-15T15:23:44.692Z",
+   "last_checked": "2026-12-30",
+   "last_checked_at": "2026-12-30T01:53:39.274Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -1017,7 +1017,7 @@
      "reported_at": "2026-12-01"
     }
    ],
-   "next_due": "2026-12-30"
+   "next_due": "2027-01-13"
   },
   "journal/2026-11-03-kakuozan-amelie-french-date-course.html": {
    "last_checked": "2026-12-01",
@@ -1037,8 +1037,8 @@
    "next_due": "2027-02-28"
   },
   "journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html": {
-   "last_checked": "2026-12-16",
-   "last_checked_at": "2026-12-15T15:23:44.692Z",
+   "last_checked": "2026-12-30",
+   "last_checked_at": "2026-12-30T01:53:39.274Z",
    "outcome": "findings",
    "reason": "due",
    "basis": "machine",
@@ -1059,7 +1059,7 @@
      "reported_at": "2026-12-01"
     }
    ],
-   "next_due": "2026-12-30"
+   "next_due": "2027-01-13"
   },
   "journal/2026-06-14-yoroniku-nagoya-haera.html": {
    "last_checked": "2026-12-04",
@@ -1688,25 +1688,42 @@
     }
    ],
    "next_due": "2027-01-12"
+  },
+  "journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html": {
+   "last_checked": "2026-12-30",
+   "last_checked_at": "2026-12-30T01:53:39.274Z",
+   "outcome": "ok",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 39,
+   "verified": 38,
+   "unverifiable": 1,
+   "mismatch": 0,
+   "sources": {
+    "ok": 9,
+    "total": 10
+   },
+   "findings": [],
+   "next_due": "2027-01-29"
   }
  },
  "summary": {
-  "overdue": 164,
+  "overdue": 167,
   "overdue_ledger": 0,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 164,
-  "oldest_overdue_legacy_days": 236,
-  "due_total": 167,
+  "overdue_legacy": 167,
+  "oldest_overdue_legacy_days": 237,
+  "due_total": 170,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-29",
-  "at": "2026-12-29T03:38:26.254Z",
+  "date": "2026-12-30",
+  "at": "2026-12-30T01:53:39.274Z",
   "mode": "record",
-  "due": 167,
+  "due": 170,
   "processed": 3,
-  "alerts": 1,
+  "alerts": 0,
   "applied": 0
  },
  "_README": "公開後の鮮度の見直し（S5-5）の記録。scripts/recheck_due_articles.js が毎日の夜間の検査で更新する。articles は記事のパスごとの直近の結果（次の見直す日・照合の件数・見つけた変更）。根拠確認率（trust_metrics）はここの facts/verified も読む。"
