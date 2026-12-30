@@ -2,27 +2,29 @@
   "ok": true,
   "dry_run": false,
   "status": 200,
-  "sent": 4,
+  "sent": 6,
   "response": "",
   "breakdown": {
     "cap": 200,
     "fixed": 3,
-    "journal": 1,
+    "journal": 2,
     "stores": {
       "selected": 0,
       "pending": 0,
       "comment_not_on_page": 0
     },
     "hubs": {
-      "selected": 0,
-      "pending": 0
+      "selected": 1,
+      "pending": 1
     }
   },
   "urls": [
     "https://nagoya-bites.com/",
     "https://nagoya-bites.com/journal/",
     "https://nagoya-bites.com/features/",
-    "https://nagoya-bites.com/journal/2026-12-29-nagoyajo-kinshachi-yokocho-shogatsu-lunch-5.html"
+    "https://nagoya-bites.com/journal/2026-12-29-nagoyajo-kinshachi-yokocho-shogatsu-lunch-5.html",
+    "https://nagoya-bites.com/journal/2026-12-30-sakae-fushimi-omisoka-dinner-5.html",
+    "https://nagoya-bites.com/stores/area/kanayama/izakaya-budget-3000.html"
   ],
-  "logged_at": "2026-12-30T00:13:44.041Z"
+  "logged_at": "2026-12-30T00:56:16.907Z"
 }
