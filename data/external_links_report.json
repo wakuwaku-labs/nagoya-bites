@@ -1,9 +1,9 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62808,
- "unique": 23234,
+ "links": 62841,
+ "unique": 23240,
  "kinds": {
-  "fetch": 8559,
+  "fetch": 8565,
   "manual": 7892,
   "search": 6750,
   "x-post": 33
@@ -693,9 +693,9 @@
    ]
   },
   "hotpepper:6": {
-   "at": "2026-12-23T00:56:17.114Z",
-   "checked": 693,
-   "ok": 674,
+   "at": "2026-12-30T01:48:48.487Z",
+   "checked": 696,
+   "ok": 676,
    "notOk": [
     {
      "url": "https://www.hotpepper.jp/strJ000390388/",
@@ -704,6 +704,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ000805062/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ001052666/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -1207,9 +1212,9 @@
    ]
   },
   "other:6": {
-   "at": "2026-12-23T00:32:04.882Z",
-   "checked": 126,
-   "ok": 119,
+   "at": "2026-12-30T01:23:15.161Z",
+   "checked": 137,
+   "ok": 127,
    "notOk": [
     {
      "url": "https://hamoni.jp/shop/8fZqaCGVKFLi2QCYKbRR",
@@ -1242,9 +1247,24 @@
      "reason": "http-404"
     },
     {
+     "url": "https://www.yamamotoyahonten.co.jp/about/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
      "url": "https://x.com/CityNagoyajo/status/1954383348790681727",
      "verdict": "broken",
      "reason": "http-404"
+    },
+    {
+     "url": "https://yamamotoyahonten.co.jp/about/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "url": "https://yamamotoyahonten.co.jp/notice/600.html",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
     }
    ]
   },
