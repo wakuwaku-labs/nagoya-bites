@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T19:14:52.352Z",
+  "generatedAt": "2026-12-30T23:18:24.880Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3476,
-    "pageViews": 4991,
-    "sessions": 3943,
-    "avgSessionDuration": 130.5,
-    "bounceRate": 0.262,
-    "pagesPerSession": 1.27
+    "activeUsers": 3496,
+    "pageViews": 5013,
+    "sessions": 3964,
+    "avgSessionDuration": 130.2,
+    "bounceRate": 0.264,
+    "pagesPerSession": 1.26
   },
   "dailyReference": {
     "date": "2026-12-29",
@@ -354,8 +354,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3449,
-      "direct": 279,
+      "organic": 3468,
+      "direct": 281,
       "social": 24,
       "ai_assistant": 137,
       "referral": 36,
@@ -376,22 +376,22 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1652
+      "sessions": 1666
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 938
+      "sessions": 939
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 838
+      "sessions": 842
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 244
+      "sessions": 246
     },
     {
       "source": "chatgpt.com",
@@ -522,13 +522,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 458,
-      "sessions": 450
+      "pageViews": 461,
+      "sessions": 453
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 360,
-      "sessions": 348
+      "pageViews": 366,
+      "sessions": 353
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -626,7 +626,7 @@
       "other": 0
     },
     "ctaClickRate_organic": 9.5,
-    "ctaClickRate_direct": 22.2,
+    "ctaClickRate_direct": 22.1,
     "ctaClickRate_social": 8.3,
     "byPage": [
       {
@@ -1502,7 +1502,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3476,
+    "value": 3496,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
