@@ -1,9 +1,9 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62840,
- "unique": 23239,
+ "links": 62877,
+ "unique": 23248,
  "kinds": {
-  "fetch": 8561,
+  "fetch": 8570,
   "manual": 7893,
   "search": 6752,
   "x-post": 33
@@ -11,9 +11,9 @@
  "massHosts": [],
  "slices": {
   "hotpepper:0": {
-   "at": "2026-12-24T00:48:39.630Z",
-   "checked": 680,
-   "ok": 662,
+   "at": "2026-12-31T01:29:06.856Z",
+   "checked": 686,
+   "ok": 667,
    "notOk": [
     {
      "url": "https://www.hotpepper.jp/strJ000846352/",
@@ -62,6 +62,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ003985252/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ004004548/course_cnod17/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -800,12 +805,17 @@
    ]
   },
   "other:0": {
-   "at": "2026-12-24T00:25:32.855Z",
-   "checked": 117,
-   "ok": 106,
+   "at": "2026-12-31T01:05:30.424Z",
+   "checked": 125,
+   "ok": 111,
    "notOk": [
     {
      "url": "https://hitosara.com/0006088860/",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://job.inshokuten.com/foodistMagazine/career/open/detail/85",
      "verdict": "refused",
      "reason": "http-403"
     },
@@ -816,6 +826,11 @@
     },
     {
      "url": "https://restaurant.ikyu.com/123825",
+     "verdict": "refused",
+     "reason": "http-403"
+    },
+    {
+     "url": "https://tabi-mag.jp/ai0310/",
      "verdict": "refused",
      "reason": "http-403"
     },
@@ -833,6 +848,11 @@
      "url": "https://www.kab.co.jp/news/article/17104212",
      "verdict": "broken",
      "reason": "http-404"
+    },
+    {
+     "url": "https://www.konparu.co.jp/menu/",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
     },
     {
      "url": "https://www.ozmall.co.jp/restaurant/7675/?PD=256",
