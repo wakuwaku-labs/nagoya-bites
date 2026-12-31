@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T16:51:02.029Z",
+  "generatedAt": "2026-12-31T19:14:29.025Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3495,
-    "pageViews": 5014,
-    "sessions": 3900,
-    "avgSessionDuration": 132.8,
-    "bounceRate": 0.255,
-    "pagesPerSession": 1.29
+    "activeUsers": 3521,
+    "pageViews": 5042,
+    "sessions": 3924,
+    "avgSessionDuration": 132.3,
+    "bounceRate": 0.256,
+    "pagesPerSession": 1.28
   },
   "dailyReference": {
     "date": "2026-12-30",
@@ -359,8 +359,8 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3462,
-      "direct": 279,
+      "organic": 3491,
+      "direct": 281,
       "social": 25,
       "ai_assistant": 137,
       "referral": 33,
@@ -381,7 +381,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1711
+      "sessions": 1734
     },
     {
       "source": "bing",
@@ -391,12 +391,12 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 846
+      "sessions": 852
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 250
+      "sessions": 251
     },
     {
       "source": "chatgpt.com",
@@ -424,6 +424,11 @@
       "sessions": 13
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 10
+    },
+    {
       "source": "duckduckgo",
       "medium": "organic",
       "sessions": 10
@@ -432,11 +437,6 @@
       "source": "ecosia.org",
       "medium": "organic",
       "sessions": 10
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 9
     },
     {
       "source": "x",
@@ -517,13 +517,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 465,
-      "sessions": 457
+      "pageViews": 466,
+      "sessions": 459
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 422,
-      "sessions": 410
+      "pageViews": 439,
+      "sessions": 427
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -620,8 +620,8 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 9.5,
-    "ctaClickRate_direct": 21.5,
+    "ctaClickRate_organic": 9.4,
+    "ctaClickRate_direct": 21.4,
     "ctaClickRate_social": 8,
     "byPage": [
       {
@@ -1495,7 +1495,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3495,
+    "value": 3521,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
