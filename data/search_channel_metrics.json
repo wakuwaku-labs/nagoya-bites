@@ -1,21 +1,21 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2026-12-31T19:14:34.911Z",
+  "generatedAt": "2026-12-31T23:12:39.257Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 3967,
+  "total_sessions": 3991,
   "engines": [
     {
       "key": "google",
       "label": "Google",
-      "sessions": 1735,
-      "pct": 43.7,
+      "sessions": 1752,
+      "pct": 43.9,
       "sources": [
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1734
+          "sessions": 1751
         },
         {
           "source": "search.google.com",
@@ -28,7 +28,7 @@
       "key": "bing",
       "label": "Bing",
       "sessions": 885,
-      "pct": 22.3,
+      "pct": 22.2,
       "sources": [
         {
           "source": "bing",
@@ -40,13 +40,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 855,
-      "pct": 21.6,
+      "sessions": 860,
+      "pct": 21.5,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 852
+          "sessions": 857
         },
         {
           "source": "hk.search.yahoo.com",
@@ -63,13 +63,13 @@
     {
       "key": "direct",
       "label": "直接/不明",
-      "sessions": 261,
+      "sessions": 262,
       "pct": 6.6,
       "sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 251
+          "sessions": 252
         },
         {
           "source": "(not set)",
@@ -81,13 +81,13 @@
     {
       "key": "ai_assistant",
       "label": "生成AI（ChatGPT/Perplexity/Claude/Gemini/Copilot）",
-      "sessions": 137,
+      "sessions": 138,
       "pct": 3.5,
       "sources": [
         {
           "source": "chatgpt.com",
           "medium": "ai-assistant",
-          "sessions": 78
+          "sessions": 79
         },
         {
           "source": "openai",
@@ -207,30 +207,30 @@
     }
   ],
   "search_only": {
-    "total": 3622,
+    "total": 3645,
     "share": [
       {
         "key": "google",
         "label": "Google",
-        "sessions": 1735,
-        "pct_of_search": 47.9
+        "sessions": 1752,
+        "pct_of_search": 48.1
       },
       {
         "key": "bing",
         "label": "Bing",
         "sessions": 885,
-        "pct_of_search": 24.4
+        "pct_of_search": 24.3
       },
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 855,
+        "sessions": 860,
         "pct_of_search": 23.6
       },
       {
         "key": "ai_assistant",
         "label": "生成AI（ChatGPT/Perplexity/Claude/Gemini/Copilot）",
-        "sessions": 137,
+        "sessions": 138,
         "pct_of_search": 3.8
       },
       {
@@ -245,10 +245,10 @@
     "from": "2026-12-30",
     "to": "2026-12-31",
     "delta": {
-      "google": 45,
+      "google": 68,
       "bing": -55,
-      "yahoo": 4,
-      "direct": -2,
+      "yahoo": 10,
+      "direct": 0,
       "ai_assistant": 0,
       "other": -3,
       "social": 1,
@@ -258,7 +258,7 @@
   "blind_spots": [
     {
       "issue": "gsc_only_covers_google",
-      "detail": "GSC が見えるのは Google の 1735 セッションのみ。Bing(885) + 生成AI(137) の 1022 セッションは既存の改善ループの外側にある。",
+      "detail": "GSC が見えるのは Google の 1752 セッションのみ。Bing(885) + 生成AI(138) の 1023 セッションは既存の改善ループの外側にある。",
       "action": "Bing Webmaster Tools の登録（要オーナー操作）と IndexNow 送信の有効化、AI引用面は llms.txt の維持で対応する"
     }
   ],

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T19:14:29.025Z",
+  "generatedAt": "2026-12-31T23:12:32.326Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3521,
-    "pageViews": 5042,
-    "sessions": 3924,
-    "avgSessionDuration": 132.3,
-    "bounceRate": 0.256,
+    "activeUsers": 3539,
+    "pageViews": 5072,
+    "sessions": 3955,
+    "avgSessionDuration": 132,
+    "bounceRate": 0.259,
     "pagesPerSession": 1.28
   },
   "dailyReference": {
@@ -359,10 +359,10 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3491,
-      "direct": 281,
+      "organic": 3513,
+      "direct": 282,
       "social": 25,
-      "ai_assistant": 137,
+      "ai_assistant": 138,
       "referral": 33,
       "paid": 0,
       "other": 0
@@ -381,7 +381,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1734
+      "sessions": 1751
     },
     {
       "source": "bing",
@@ -391,17 +391,17 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 852
+      "sessions": 857
     },
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 251
+      "sessions": 252
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 78
+      "sessions": 79
     },
     {
       "source": "openai",
@@ -517,13 +517,13 @@
   "topPages": [
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 466,
-      "sessions": 459
+      "pageViews": 468,
+      "sessions": 461
     },
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 439,
-      "sessions": 427
+      "pageViews": 447,
+      "sessions": 435
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -542,12 +542,12 @@
     }
   ],
   "cta": {
-    "outboundClicks": 426,
-    "ctaClickRate": 10.9,
+    "outboundClicks": 429,
+    "ctaClickRate": 10.8,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
-        "clicks": 211
+        "clicks": 213
       },
       {
         "domain": "www.google.com",
@@ -582,6 +582,10 @@
         "clicks": 3
       },
       {
+        "domain": "www.houraiken.com",
+        "clicks": 2
+      },
+      {
         "domain": "www.tiktok.com",
         "clicks": 2
       },
@@ -602,17 +606,13 @@
         "clicks": 1
       },
       {
-        "domain": "www.houraiken.com",
-        "clicks": 1
-      },
-      {
         "domain": "(unattributed)",
         "clicks": 3
       }
     ],
     "note": null,
     "byChannel": {
-      "organic": 329,
+      "organic": 332,
       "direct": 60,
       "social": 2,
       "ai_assistant": 33,
@@ -620,8 +620,8 @@
       "paid": 0,
       "other": 0
     },
-    "ctaClickRate_organic": 9.4,
-    "ctaClickRate_direct": 21.4,
+    "ctaClickRate_organic": 9.5,
+    "ctaClickRate_direct": 21.3,
     "ctaClickRate_social": 8,
     "byPage": [
       {
@@ -673,19 +673,19 @@
         "clicks": 6
       },
       {
+        "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
+        "clicks": 5
+      },
+      {
+        "path": "/stores/J000989770.html",
+        "clicks": 5
+      },
+      {
         "path": "/features/meieki.html",
         "clicks": 4
       },
       {
         "path": "/journal/2026-10-10-shinsakae-chihiro-kashiten-nagoya-first.html",
-        "clicks": 4
-      },
-      {
-        "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-        "clicks": 4
-      },
-      {
-        "path": "/stores/J000989770.html",
         "clicks": 4
       },
       {
@@ -706,6 +706,10 @@
       },
       {
         "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
+        "clicks": 3
+      },
+      {
+        "path": "/journal/2026-12-25-atsuta-jingu-hatsumode-ganjitsu-4.html",
         "clicks": 3
       },
       {
@@ -738,10 +742,6 @@
       },
       {
         "path": "/stores/J004445406.html",
-        "clicks": 3
-      },
-      {
-        "path": "/stores/J004509859.html",
         "clicks": 3
       }
     ],
@@ -792,6 +792,11 @@
         "clicks": 5
       },
       {
+        "path": "/stores/J000989770.html",
+        "domain": "www.hotpepper.jp",
+        "clicks": 5
+      },
+      {
         "path": "/stores/J004090123.html",
         "domain": "www.hotpepper.jp",
         "clicks": 5
@@ -822,11 +827,6 @@
         "clicks": 4
       },
       {
-        "path": "/stores/J000989770.html",
-        "domain": "www.hotpepper.jp",
-        "clicks": 4
-      },
-      {
         "path": "/stores/area/kanayama/yakiniku.html",
         "domain": "www.hotpepper.jp",
         "clicks": 4
@@ -839,6 +839,11 @@
       {
         "path": "/journal/2026-10-10-shinsakae-chihiro-kashiten-nagoya-first.html",
         "domain": "chihirosweets.myshopify.com",
+        "clicks": 3
+      },
+      {
+        "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
+        "domain": "www.hotpepper.jp",
         "clicks": 3
       },
       {
@@ -918,12 +923,12 @@
       },
       {
         "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-        "domain": "www.hotpepper.jp",
+        "domain": "www.towers.jp",
         "clicks": 2
       },
       {
-        "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-        "domain": "www.towers.jp",
+        "path": "/journal/2026-12-25-atsuta-jingu-hatsumode-ganjitsu-4.html",
+        "domain": "www.houraiken.com",
         "clicks": 2
       },
       {
@@ -1162,11 +1167,6 @@
         "clicks": 1
       },
       {
-        "path": "/journal/2026-12-25-atsuta-jingu-hatsumode-ganjitsu-4.html",
-        "domain": "www.houraiken.com",
-        "clicks": 1
-      },
-      {
         "path": "/journal/2026-12-26-meieki-morning-ogura-toast-5.html",
         "domain": "tsubamepan.jp",
         "clicks": 1
@@ -1265,6 +1265,10 @@
         "clicks": 5
       },
       {
+        "path": "/stores/J000989770.html",
+        "clicks": 5
+      },
+      {
         "path": "/stores/J004090123.html",
         "clicks": 5
       },
@@ -1277,15 +1281,15 @@
         "clicks": 4
       },
       {
-        "path": "/stores/J000989770.html",
-        "clicks": 4
-      },
-      {
         "path": "/stores/area/kanayama/yakiniku.html",
         "clicks": 4
       },
       {
         "path": "/journal/2026-10-01-sakae-yabamisen-matsuzakaya-solo.html",
+        "clicks": 3
+      },
+      {
+        "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
         "clicks": 3
       },
       {
@@ -1326,10 +1330,6 @@
       },
       {
         "path": "/journal/2026-10-13-fushimi-himonoya-kanbee-teishoku.html",
-        "clicks": 2
-      },
-      {
-        "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
         "clicks": 2
       },
       {
@@ -1469,7 +1469,7 @@
         "clicks": 1
       }
     ],
-    "reservationClicks": 150,
+    "reservationClicks": 152,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
       "ctaEvents": 53,
@@ -1495,7 +1495,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3521,
+    "value": 3539,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
