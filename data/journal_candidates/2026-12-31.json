@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-31",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "栄の初売りランチ5選、1月2日に開くラシック・三越の店｜八十八商店・ひさごほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 92,
+      "breakdown": {
+        "recency": 25,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 1日前 → 25"
+        ],
+        "topicality": [
+          "独立ドメイン 5件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 8件 (比較,エリア,予約,シーン,価格帯,雰囲気,看板,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 101字 +4",
+          "title 39字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "gate_note": "92点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / writability -2",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "東洋軒 名古屋三越店（栄）でランチ、名物ブラックカレーと街を見渡す席",
+      "verdict": "HOLD",
+      "total": 84,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 6日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (席,予約,シーン,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 84字 +4",
+          "title 34字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "天ぷらひさご ラシック店（栄）でお正月のランチ、カウンターで揚げたてを",
+      "verdict": "HOLD",
+      "total": 74,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 8
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        },
+        {
+          "kw": "一人飲み",
+          "feature": "features/nagoya-solo-dining.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 22日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 5件 (席,予約,シーン,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 83字 +4",
+          "title 35字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "タイトルにシーン語「カウンター」+4",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名古屋の初売りはいつから？栄の百貨店の開店時刻とランチの時間",
+      "verdict": "HOLD",
+      "total": 69,
+      "breakdown": {
+        "recency": 18,
+        "topicality": 12,
+        "uniqueness": 5,
+        "brand_fit": 15,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 9日前 → 18"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (予約) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 89字 +4",
+          "title 30字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "栄のマルエイガレリアで三が日のごはん、1月2日に開く店",
+      "verdict": "HOLD",
+      "total": 55,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 5,
+        "brand_fit": 11,
+        "writability": 10,
+        "novelty": 5,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "栄",
+          "feature": "features/sakae.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 16日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(seasonal) 1件 (予約) → 5"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 83字 +4",
+          "title 27字 +3"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「栄」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "ひとり飲み・ひとりごはん",
+    "week": "2026-W53",
+    "slot": 3,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "92点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / writability -2",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "栄の初売りランチ5選、1月2日に開くラシック・三越の店｜八十八商店・ひさごほか",
+      "lead_draft": "お正月の買い物のあと、どこでお昼を食べるか迷う人へ。栄の初売りは1月2日の朝9時から。同じ日に開くラシックと名古屋栄三越の中から、鯛めし、ハンバーグ、天ぷら、フレンチおでん、洋食の5つの店を集めました。",
+      "angle": "1月2日の初売りの日に、買い物と同じ建物の中で食べられる店を、看板料理・席・雰囲気・予約のしやすさ・価格帯・シーンで比較し、使い分けを示す。エリアは栄のラシックと三越",
+      "main_store": {
+        "name": "鯛めし 八十八商店 ラシック",
+        "id": "J001178025",
+        "area": "栄",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "名古屋栄三越 開店時の入店に関するご案内",
+          "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail02812.html",
+          "date": "2026-12-30"
+        },
+        {
+          "label": "名古屋栄三越 レストラン＆カフェ 年末年始営業時間",
+          "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail0891.html",
+          "date": "2026-12-25"
+        },
+        {
+          "label": "ラシック 年末年始営業時間のご案内",
+          "url": "https://www.lachic.jp/nagoya/news_list/news026.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "名古屋三越 プレスリリース（PR TIMES）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000030.000185183.html",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "松坂屋名古屋店 営業時間",
+          "url": "https://www.matsuzakaya.co.jp/nagoya/hours.html"
+        },
+        {
+          "label": "ホットペッパー マ・メゾン キッチン",
+          "url": "https://www.hotpepper.jp/strJ000797054/",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "theme": "today_one",
+      "title_draft": "天ぷらひさご ラシック店（栄）でお正月のランチ、カウンターで揚げたてを",
+      "lead_draft": "栄のラシック8階にある、大正7年創業の天ぷらの店です。カウンター9席では、目の前で揚げた天ぷらを一品ずつ出しています。1月2日の初売りの日も、昼は11時から開きます。",
+      "angle": "どんな雰囲気の席で看板の天ぷらを食べられるか、予約と1月2日の時間、合うシーンを読み解く",
+      "main_store": {
+        "name": "天ぷらひさご ラシック店",
+        "id": "J003806084",
+        "area": "栄",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "ラシック 年末年始営業時間のご案内",
+          "url": "https://www.lachic.jp/nagoya/news_list/news026.html",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "ラシック 8階フロアガイド",
+          "url": "https://www.lachic.jp/content/lachic2/nagoya/shops/floor_08.html"
+        },
+        {
+          "label": "ホットペッパー 天ぷらひさご",
+          "url": "https://www.hotpepper.jp/strJ003806084/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "theme": "seasonal",
+      "title_draft": "名古屋の初売りはいつから？栄の百貨店の開店時刻とランチの時間",
+      "lead_draft": "名古屋・栄の百貨店は、初売りの日が店によって違います。三越とラシックは1月2日、松坂屋は1月3日から。レストランが開く時刻は売り場とずれるので、お昼の予定と合わせて整理しました。",
+      "angle": "季節の行事の初売りと、レストランが開く時刻のずれを予約の可否とあわせて整理する",
+      "main_store": {
+        "name": "東洋軒 名古屋三越店",
+        "id": "J003942866",
+        "area": "栄",
+        "genre": "洋食"
+      },
+      "sources": [
+        {
+          "label": "名古屋三越 プレスリリース（PR TIMES）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000030.000185183.html",
+          "date": "2026-12-22"
+        },
+        {
+          "label": "松坂屋名古屋店 営業時間",
+          "url": "https://www.matsuzakaya.co.jp/nagoya/hours.html"
+        },
+        {
+          "label": "ラシック 年末年始営業時間のご案内",
+          "url": "https://www.lachic.jp/nagoya/news_list/news026.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "東洋軒 名古屋三越店（栄）でランチ、名物ブラックカレーと街を見渡す席",
+      "lead_draft": "名古屋栄三越の9階にある洋食の店です。名物は、色の黒いブラックカレー。113席の広い店内からは栄の街並みが見えます。1月2日の初売りの日は、食事が11時から始まります。",
+      "angle": "看板のブラックカレーと席の雰囲気、予約の取り方、家族や買い物帰りのシーンに合う理由",
+      "main_store": {
+        "name": "東洋軒 名古屋三越店",
+        "id": "J003942866",
+        "area": "栄",
+        "genre": "洋食"
+      },
+      "sources": [
+        {
+          "label": "名古屋栄三越 レストラン＆カフェ 年末年始営業時間",
+          "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail0891.html",
+          "date": "2026-12-25"
+        },
+        {
+          "label": "東洋軒 公式",
+          "url": "https://www.touyouken.co.jp/mitsukoshi/"
+        },
+        {
+          "label": "ホットペッパー 東洋軒 名古屋三越店",
+          "url": "https://www.hotpepper.jp/strJ003942866/",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "theme": "seasonal",
+      "title_draft": "栄のマルエイガレリアで三が日のごはん、1月2日に開く店",
+      "lead_draft": "栄のマルエイガレリアは、1月2日と3日は20時まで開きます。元日は全館休みです。定食、スパゲティ、うどんなど、店ごとに時間が違うので、公式の案内をもとにまとめました。",
+      "angle": "季節の三が日に開く店を、席と予約の有無から整理する",
+      "main_store": {
+        "name": "TSUKUMO食堂 マルエイガレリア店",
+        "id": "J004089613",
+        "area": "栄",
+        "genre": "和食"
+      },
+      "sources": [
+        {
+          "label": "マルエイガレリア 年末年始営業時間のご案内",
+          "url": "https://maruei-galleria.jp/news/818/",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "ホットペッパー TSUKUMO食堂",
+          "url": "https://www.hotpepper.jp/strJ004089613/"
+        },
+        {
+          "label": "マルエイガレリア 公式",
+          "url": "https://maruei-galleria.jp/"
+        }
+      ]
+    }
+  ]
+}

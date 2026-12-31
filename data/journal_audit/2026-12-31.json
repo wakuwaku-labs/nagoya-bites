@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-31",
+  "slug": "2026-12-31-sakae-hatsuuri-lunch-lachic-mitsukoshi-5",
+  "recorded_at": "2026-12-31T00:23:26.859Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 19 ／ 記事 —）: 1月2日は11時から20時。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "行く前のひとこと: いつものランチは 1人1,800円くらい から。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 51,
+        "verified": 49,
+        "unverifiable": 1,
+        "mismatch": 1,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 9,
+        "hedge_dropped": 0,
+        "issues": 1,
+        "core_issues": 1
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 0,
+      "verified_findings": 0
+    }
+  },
+  "score": "92点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -6 / writability -2",
+  "sources": [
+    {
+      "url": "https://www.lachic.jp/nagoya/news_list/news026.html",
+      "label": "ラシック 年末年始営業時間のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-09",
+      "fetched_at": "2026-12-31T00:23:06.686Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1131,
+        "sha256": "94fb287e44268e9cadba7de2879d9edd92b92b5d38d7f58cb90c7d82e8df8eff"
+      }
+    },
+    {
+      "url": "https://www.lachic.jp/content/dam/lachic2/nagoya/pdf/26-27_lachic_eigyoujikan.pdf",
+      "label": "ラシック 7階・8階 店別の年末年始営業時間（PDF）",
+      "type": "公式・その他",
+      "date": "12月31日確認",
+      "fetched_at": "2026-12-31T00:23:06.790Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 135537,
+        "sha256": "18bb1fef0ac54d8e36cf808fae88b3d4c015ca559096bfa4c45b6d188baab780"
+      }
+    },
+    {
+      "url": "https://www.lachic.jp/content/lachic2/nagoya/shops/floor_07.html",
+      "label": "ラシック 7階の店の案内",
+      "type": "公式・その他",
+      "date": "12月31日確認",
+      "fetched_at": "2026-12-31T00:23:06.968Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 6382,
+        "sha256": "665dbbbaf49ab7bb0944587cd183e8bb09ac403b3b10a0a788cc46ee2c9a5754"
+      }
+    },
+    {
+      "url": "https://www.lachic.jp/content/lachic2/nagoya/shops/floor_08.html",
+      "label": "ラシック 8階の店の案内",
+      "type": "公式・その他",
+      "date": "12月31日確認",
+      "fetched_at": "2026-12-31T00:23:07.096Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4851,
+        "sha256": "d6f0fccf229e08202d58417a9cf766d4531168e6e8b2a548c402b2363826b862"
+      }
+    },
+    {
+      "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail0891.html",
+      "label": "名古屋栄三越 レストラン＆カフェ 年末年始営業時間のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-25",
+      "fetched_at": "2026-12-31T00:23:07.281Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 2050,
+        "sha256": "6bcd31c63aeb5db3c7237a77e91b330c67f6528acf14b7541682605bc77af0aa"
+      }
+    },
+    {
+      "url": "https://www.mitsukoshi.mistore.jp/nagoya/news_list/news_detail02812.html",
+      "label": "名古屋栄三越 1月2日 開店時の入店に関するご案内",
+      "type": "公式・その他",
+      "date": "2026-12-30",
+      "fetched_at": "2026-12-31T00:23:07.385Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1024,
+        "sha256": "65d30e19ed76fd4b30feb2bc76aed230e55ba990fbbb1ab75aa7babbd032a7ff"
+      }
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000030.000185183.html",
+      "label": "名古屋三越 プレスリリース（PR TIMES）",
+      "type": "報道用の発表",
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-31T00:23:07.758Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4527,
+        "sha256": "655084168b4e9206e28313f47626d96f5de47682cb22dfde7229afc423a1f3e0"
+      }
+    },
+    {
+      "url": "https://www.matsuzakaya.co.jp/nagoya/hours.html",
+      "label": "松坂屋名古屋店 営業時間",
+      "type": "公式・その他",
+      "date": "12月31日確認",
+      "fetched_at": "2026-12-31T00:23:07.943Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1458,
+        "sha256": "6fd7bb4eb931a3f8620bd8110fd99f9ebf3d32179aea57de3052a10e7901f7a3"
+      }
+    },
+    {
+      "url": "https://www.touyouken.co.jp/mitsukoshi/",
+      "label": "東洋軒 公式 名古屋三越店",
+      "type": "公式・その他",
+      "date": "12月31日確認",
+      "fetched_at": "2026-12-31T00:23:08.362Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1783,
+        "sha256": "69c11a39bce9ccb9557bab827d8e5ebe1ef8cd91aff6b0174c3dc090af591a0d"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ001178025/",
+      "label": "ホットペッパー 鯛めし 八十八商店 ラシック",
+      "type": "掲載サイト",
+      "date": "12月31日確認",
+      "fetched_at": "2026-12-31T00:23:08.658Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4022,
+        "sha256": "19479333901c9536be68022d1b6ce579bc9da1d3bc6eadea504af8bba6eba1c5"
+      }
+    }
+  ],
+  "findings": []
+}
