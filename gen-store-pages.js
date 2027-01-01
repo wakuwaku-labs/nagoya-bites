@@ -27,6 +27,7 @@ const { isDeadPhotoUrl } = require('./scripts/lib/dead_photo_urls');
 const { canShowCallButton } = require('./scripts/lib/phone_link');
 const { nbMapUrl, nbMapLinkKind } = require('./scripts/lib/map_link');
 const { isDeadHotpepper, isDeadUrl } = require('./scripts/lib/dead_links');
+const { noNetReserve, reserveLabel } = require('./scripts/lib/net_reserve');
 const { CALL_SCRIPT } = require('./scripts/lib/call_button_snippet');
 const IG_MAX_POSTS_PER_STORE = (loadIgPostPolicy().thresholds && loadIgPostPolicy().thresholds.maxPostsPerStore) || 1;
 
@@ -156,6 +157,7 @@ function mapClickAttr(name, slug, gmUrl, location = 'store_page') {
 }
 
 // ── 行動バー（I-14b・スマホの画面の下に固定する予約・電話・地図）──
+// ネット予約を受けない店（ホットペッパー）と、受付を確かめられない食べログは「予約」と書かない（Ondine #4223）。
 // 出すボタンは計画 7.3 節の表のとおり、店の種類で4通り。一番手（塗り）は、予約先があれば予約、無ければ電話
 // （出せる店だけ）、どちらも無ければ地図。予約先はホットペッパーを先に、無ければ食べログ。行き先をボタンに書く。
 // 押しても何も起きないボタンは作らない: 電話は callOk（紐付けを確かめられた店・scripts/lib/phone_link.js）の店だけ。
@@ -170,9 +172,9 @@ const BAR_MAP_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2
 function buildActionBar({ name, slug, hpId, hpUrl, tbUrl, placeId, callOk, gmUrl }) {
   const nameAttr = escapeHtml(name);
   const reserve = hpUrl
-    ? { href: hpUrl, label: 'ホットペッパーで予約', domain: 'www.hotpepper.jp', storeId: hpId }
+    ? { href: hpUrl, label: reserveLabel(hpId, 'ホットペッパーで予約'), domain: 'www.hotpepper.jp', storeId: hpId }
     : tbUrl
-      ? { href: tbUrl, label: '食べログで予約・確認', domain: 'tabelog.com', storeId: hpId || placeId }
+      ? { href: tbUrl, label: '食べログで見る', domain: 'tabelog.com', storeId: hpId || placeId }
       : null;
   const cls = (primary) => `nb-bar-btn ${primary ? 'nb-bar-primary' : 'nb-bar-sub'}`;
   const tel = (primary) => `<button type="button" class="${cls(primary)} nb-bar-tel" data-call-loc="${BAR_LOCATION}" onclick="nbCallStore(event,'${jsAttr(placeId)}','${jsAttr(name)}',this)" aria-label="${nameAttr}に電話する">${BAR_PHONE_ICON}<span>電話する</span></button>`;
@@ -190,7 +192,7 @@ function buildActionBar({ name, slug, hpId, hpUrl, tbUrl, placeId, callOk, gmUrl
   // 電話の結果（番号が無い・閉業・上限など）を出す行。ボタンと同じ親の中に置く（nbCallStore がそこへ書く）。読み上げのため先に空で置く
   if (callOk) parts.push('<p class="nb-call-status" role="status"></p>');
   // 読み上げの名前は、実際に出すボタンだけを並べる（電話が出ない店に「電話」を名乗らせない）
-  const barNames = [reserve ? '予約' : '', callOk ? '電話' : '', '地図'].filter(Boolean).join('・');
+  const barNames = [reserve ? (reserve.label.includes('予約') ? '予約' : reserve.label.replace('で見る', '')) : '', callOk ? '電話' : '', '地図'].filter(Boolean).join('・');
   return `<div class="nb-action-bar" role="region" aria-label="${nameAttr}の${barNames}">\n  ${parts.join('\n  ')}\n</div>`;
 }
 
@@ -613,7 +615,7 @@ function buildDescription(s) {
   }
 
   // Part6: 複数媒体を1ページで見比べられる価値（尺が余ったときだけ）
-  const tail = '予約・地図・口コミを1ページで確認できます';
+  const tail = `${noNetReserve(s['ホットペッパーID']) ? '' : '予約・'}地図・口コミを1ページで確認できます`;
 
   // 説明文はモバイル SERP で約120字に切られる。中途半端な「…」を出さないよう
   // 文の区切りで積み上げ、上限（130字）を超える手前で止める。
@@ -849,7 +851,7 @@ function renderStorePage(s, slug, relatedStores, listedFeatures, listedJournals)
   if (tel) jsonLd.telephone = tel;
   const geo = buildGeo(s);
   if (geo) jsonLd.geo = geo;
-  if (hpUrl) jsonLd.acceptsReservations = true;
+  if (hpUrl && !noNetReserve(hpId)) jsonLd.acceptsReservations = true;
   const sameAs = [];
   if (igUrl) sameAs.push(igUrl);
   if (tbUrl) sameAs.push(tbUrl);
@@ -1020,7 +1022,7 @@ ${igAllUrls.map((_, i) => `        <span class="ig-carousel-dot${i === 0 ? ' act
 
   const tagPills = tags.map(t => `<span class="tag">${t}</span>`).join('');
   const linksHtml = [
-    hpUrl && `<a class="link-btn hp" href="${hpUrl}" target="_blank" rel="noopener noreferrer" onclick="${reserveExitAttr('cta_click', name, hpId, 'www.hotpepper.jp')}">ホットペッパーで予約</a>`,
+    hpUrl && `<a class="link-btn hp" href="${hpUrl}" target="_blank" rel="noopener noreferrer" onclick="${reserveExitAttr('cta_click', name, hpId, 'www.hotpepper.jp')}">${reserveLabel(hpId, 'ホットペッパーで予約')}</a>`,
     !hpUrl && !hpDead && s['ホットペッパー掲載URL'] && !isDeadUrl(s['ホットペッパー掲載URL']) && `<a class="link-btn hp" href="${escapeHtml(s['ホットペッパー掲載URL'])}" target="_blank" rel="noopener noreferrer">ホットペッパー</a>`,
     gmUrl && `<a class="link-btn gm" href="${escapeHtml(gmUrl)}" target="_blank" rel="noopener noreferrer" onclick="${mapClickAttr(name, slug, gmUrl)}">Googleマップ</a>`,
     igUrl && `<a class="link-btn ig" href="${igUrl}" target="_blank" rel="noopener noreferrer">Instagram</a>`,
@@ -1216,7 +1218,7 @@ ${buildPrecheck(s)}
   ${tagPills ? `<div class="tags">${tagPills}</div>` : ''}
 ${trustBreakdownHtml}
   <div class="links-section">
-    <h2>予約・情報を確認</h2>
+    <h2>${hpUrl && noNetReserve(hpId) ? '情報を確認' : '予約・情報を確認'}</h2>
     ${linksHtml}
   </div>
 

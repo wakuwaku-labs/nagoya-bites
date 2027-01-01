@@ -69,6 +69,27 @@ jobs:
           done
           [ "$PUSHED" = "1" ] || { echo "::error::5回リトライしてもpushできませんでした"; exit 1; }
 
+      # ネット予約を受けない店（Ondine #4223）。まだ確かめていない店と、今日の組（1/7）を開く
+      - name: ネット予約を受け付けているかを確かめ、ボタンの言葉を直す
+        if: always()
+        run: |
+          node scripts/check_hotpepper_net_reserve.js --write
+          node scripts/apply_net_reserve_labels.js
+          git config user.name "NAGOYA BITES Link Check"
+          git config user.email "link-check@nagoya-bites"
+          git add data/hotpepper_no_net_reserve.json features journal stores
+          git diff --staged --quiet && exit 0
+          git commit -m "chore(reserve): ネット予約の受付の確認 $(TZ=Asia/Tokyo date +%Y-%m-%d) [skip actions]"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin main; then
+              git push && exit 0
+            else
+              git rebase --abort 2>/dev/null || true
+            fi
+            sleep $((i * 5))
+          done
+          echo "::error::5回リトライしてもpushできませんでした"; exit 1
+
       - name: 止まっていないか・直せない物が残っていないかを判定
         if: always()
         run: node scripts/audit_external_links.js --health --json /tmp/external-links-health.json || true

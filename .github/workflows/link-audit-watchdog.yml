@@ -122,3 +122,14 @@ jobs:
               const { data: created } = await github.rest.issues.create({ owner, repo, title, body, labels: [label] });
               core.warning(`食べログのリンク照合が止まっています。Issue #${created.number} を起票しました（最後に取得できた日 ${last}）`);
             }
+
+  # ネット予約の受付の確認（Ondine #4223・external-links.yml）が止まったら、失敗の通知メールで知らせる
+  net-reserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/check_hotpepper_net_reserve.js --health

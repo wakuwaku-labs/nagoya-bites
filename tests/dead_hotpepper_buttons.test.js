@@ -34,10 +34,10 @@ test('店舗ページ: 掲載終了の店は hotpepper.jp/str を1つも書か�
   assert.ok(HP_RE.test(live), '台帳に無い店は今までどおり書く');
 });
 
-test('店舗ページ: 掲載終了で食べログのある店は「食べログで予約・確認」、どちらも無ければ地図', () => {
+test('店舗ページ: 掲載終了で食べログのある店は「食べログで見る」、どちらも無ければ地図', () => {
   const { renderStorePage } = require(path.join(ROOT, 'gen-store-pages.js'));
   const tb = renderStorePage(mk(DEAD_ID, { '食べログURL': 'https://tabelog.com/aichi/A2301/A230101/23000001/' }), 'dead-tb', [], []);
-  assert.match(tb, /nb-bar-reserve[^>]*>[^<]*食べログで予約・確認/);
+  assert.match(tb, /nb-bar-reserve[^>]*>[^<]*食べログで見る/);
   assert.ok(!HP_RE.test(tb));
   const none = renderStorePage(mk(DEAD_ID), 'dead-none', [], []);
   assert.ok(!/nb-bar-reserve/.test(none), '予約ボタンは出ない');

@@ -71,6 +71,7 @@ const fs = require('fs');
 const path = require('path');
 const { nbMapUrl, nbMapLinkKind } = require('./lib/map_link');
 const { isDeadHotpepper } = require('./lib/dead_links');
+const { reserveLabel } = require('./lib/net_reserve');
 const https = require('https');
 // ヒーロー写真の帰属判定は scripts/lib/hero_photo_gate.js に一元化（2026-08-17 の事故）
 const { judgeHero } = require('./lib/hero_photo_gate');
@@ -170,7 +171,7 @@ function buildStores(stores) {
     // （SEO-049 で判明したモーダルの排他分岐と同じ失敗を繰り返さない）
     const rec = s.id ? hpMap.get(s.id) : null;
     const reserveHtml = (rec && !isDeadHotpepper(rec['ホットペッパーID']))
-      ? `<a class="store-link store-link-reserve" href="https://www.hotpepper.jp/str${esc(rec['ホットペッパーID'])}/" target="_blank" rel="noopener noreferrer" onclick="(window.nbReserveExit||trackEvent)('cta_reserve',{store_name:'${jsEsc(s.name)}',store_id:'${esc(rec['ホットペッパーID'])}',link_domain:'www.hotpepper.jp',location:'journal'})">この店を予約する</a>`
+      ? `<a class="store-link store-link-reserve" href="https://www.hotpepper.jp/str${esc(rec['ホットペッパーID'])}/" target="_blank" rel="noopener noreferrer" onclick="(window.nbReserveExit||trackEvent)('cta_reserve',{store_name:'${jsEsc(s.name)}',store_id:'${esc(rec['ホットペッパーID'])}',link_domain:'www.hotpepper.jp',location:'journal'})">${reserveLabel(rec['ホットペッパーID'], 'この店を予約する')}</a>`
       : '';
     const mapUrl = gmapSearchUrl(s.name, s.area, rec);
     const mapHtml = s.name

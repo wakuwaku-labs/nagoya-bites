@@ -1,19 +1,46 @@
 'use strict';
 /**
- * scripts/lib/net_reserve.js — ネット予約を受け付けていない店のボタンの言葉（SEO-162・Ondine #4003）
+ * scripts/lib/net_reserve.js — ネット予約を受け付けていない店のボタンの言葉（SEO-162・Ondine #4003・#4223）
  *
  * ホットペッパーにページがあっても、ネット予約を受けない店がある。その店のリンクに「今すぐ予約」と書くと、
  * 押した先で予約できない。台帳（data/hotpepper_no_net_reserve.json）に載っている店だけ言葉を変える。
+ * 台帳を書くのは scripts/check_hotpepper_net_reserve.js（手で書かない）。
  */
 const fs = require('fs');
 const path = require('path');
 
 const LEDGER_PATH = path.join(__dirname, '..', '..', 'data', 'hotpepper_no_net_reserve.json');
 const VIEW_LABEL = 'ホットペッパーで見る';
+const COMMENT = 'ホットペッパーの店のページでネット予約を受け付けていない店（stores: 店のID → 初めて確かめた日）。公開ページのボタンは「予約」と書かず「ホットペッパーで見る」にする。reservable は受け付けていると確かめた店。書くのは scripts/check_hotpepper_net_reserve.js（手で書かない）';
+
+const sortKeys = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
+
+function loadLedger(file = LEDGER_PATH) {
+  // 壊れた JSON は黙って空にしない（空にすると「予約」のボタンが全部戻る）
+  const raw = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+  return { stores: raw.stores || {}, reservable: raw.reservable || {}, lastRun: raw.lastRun || null };
+}
+
+function saveLedger(ledger, file = LEDGER_PATH) {
+  const out = { _comment: COMMENT, lastRun: ledger.lastRun, stores: sortKeys(ledger.stores), reservable: sortKeys(ledger.reservable) };
+  fs.writeFileSync(file, JSON.stringify(out, null, 1) + '\n');
+}
+
+/**
+ * ホットペッパーの店のページの HTML から 'none'（ネット予約を受けない）/ 'ok' / 'unknown' を返す。
+ * 「受け付けていません」の欄があり、予約を始めるボタンが1つも無いときだけ none
+ */
+function classifyReservePage(html) {
+  const s = String(html || '');
+  const refused = /class="noReserveText">現在[^<]*予約を受け付けていません/.test(s);
+  const button = /jscOpenReserveModalTrigger|jscInputReserveConditionModalTrigger/.test(s);
+  if (refused) return button ? 'unknown' : 'none';
+  return button ? 'ok' : 'unknown';
+}
 
 let cached = null;
 function noNetReserve(jcode) {
-  if (!cached) cached = new Set(Object.keys(JSON.parse(fs.readFileSync(LEDGER_PATH, 'utf8')).stores));
+  if (!cached) cached = new Set(Object.keys(loadLedger().stores));
   return cached.has(String(jcode || '').toUpperCase());
 }
 
@@ -22,4 +49,20 @@ function reserveLabel(jcode, label) {
   return noNetReserve(jcode) ? VIEW_LABEL : label;
 }
 
-module.exports = { noNetReserve, reserveLabel, VIEW_LABEL, LEDGER_PATH };
+// 生の URL と、アフィリエイト経由の URL エンコードされた形の両方
+const ANCHOR = /<a\b([^>]*?href="[^"]*hotpepper\.jp(?:\/|%2[Ff])str(J\d+)[^"]*"[^>]*)>([^<]*)<\/a>/g;
+
+/**
+ * 書き出し済みの HTML の、ネット予約を受けない店へのリンクから「予約」の言葉を外す（純関数）。
+ * 生成器が作り直さないページ（手書きの特集・過去の記事）はこれで直す
+ */
+function relabelHtml(html, isNone = noNetReserve) {
+  return String(html).replace(ANCHOR, (m, attrs, id, text) => {
+    if (!isNone(id) || !/予約|空席/.test(text)) return m;
+    const arrow = /\s*→\s*$/.exec(text);
+    const fixed = attrs.replace(/(aria-label|title)="[^"]*(予約|空席)[^"]*"/g, `$1="${VIEW_LABEL}"`);
+    return `<a${fixed}>${VIEW_LABEL}${arrow ? ' →' : ''}</a>`;
+  });
+}
+
+module.exports = { noNetReserve, reserveLabel, classifyReservePage, relabelHtml, loadLedger, saveLedger, VIEW_LABEL, LEDGER_PATH };
