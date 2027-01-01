@@ -1718,23 +1718,89 @@
    },
    "findings": [],
    "next_due": "2027-01-29"
+  },
+  "journal/2026-12-24-nagoya-toshikoshi-soba-omisoka-4.html": {
+   "last_checked": "2027-01-01",
+   "last_checked_at": "2027-01-01T01:55:13.134Z",
+   "outcome": "findings",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 33,
+   "verified": 32,
+   "unverifiable": 1,
+   "mismatch": 0,
+   "sources": {
+    "ok": 10,
+    "total": 10
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-12-30）を過ぎた記述: 予約は12月30日まで です。",
+     "claim": "予約は12月30日まで です。",
+     "reported_at": "2027-01-01"
+    },
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2026-12-30）を過ぎた記述: 持ち帰りの予約は12月30日まで。",
+     "claim": "持ち帰りの予約は12月30日まで。",
+     "reported_at": "2027-01-01"
+    }
+   ],
+   "next_due": "2027-01-15"
+  },
+  "journal/2026-12-22-sakae-ankake-spa-nenmatsu-lunch-4.html": {
+   "last_checked": "2027-01-01",
+   "last_checked_at": "2027-01-01T01:55:13.134Z",
+   "outcome": "ok",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 26,
+   "verified": 24,
+   "unverifiable": 2,
+   "mismatch": 0,
+   "sources": {
+    "ok": 10,
+    "total": 10
+   },
+   "findings": [],
+   "next_due": "2027-01-31"
+  },
+  "journal/2026-12-23-sakae-hitsumabushi-nenmatsu-lunch-4.html": {
+   "last_checked": "2027-01-01",
+   "last_checked_at": "2027-01-01T01:55:13.134Z",
+   "outcome": "ok",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 28,
+   "verified": 27,
+   "unverifiable": 1,
+   "mismatch": 0,
+   "sources": {
+    "ok": 9,
+    "total": 10
+   },
+   "findings": [],
+   "next_due": "2027-01-31"
   }
  },
  "summary": {
-  "overdue": 175,
-  "overdue_ledger": 3,
+  "overdue": 178,
+  "overdue_ledger": 1,
   "oldest_overdue_ledger_days": 0,
-  "overdue_legacy": 172,
-  "oldest_overdue_legacy_days": 238,
-  "due_total": 178,
+  "overdue_legacy": 177,
+  "oldest_overdue_legacy_days": 239,
+  "due_total": 181,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2026-12-31",
-  "at": "2026-12-31T01:38:15.544Z",
+  "date": "2027-01-01",
+  "at": "2027-01-01T01:55:13.134Z",
   "mode": "record",
-  "due": 178,
+  "due": 181,
   "processed": 3,
   "alerts": 1,
   "applied": 0
