@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T16:37:25.341Z",
+  "generatedAt": "2027-01-01T19:15:10.297Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3509,
-    "pageViews": 4995,
-    "sessions": 3935,
-    "avgSessionDuration": 131.4,
-    "bounceRate": 0.26,
+    "activeUsers": 3520,
+    "pageViews": 5008,
+    "sessions": 3953,
+    "avgSessionDuration": 131.1,
+    "bounceRate": 0.261,
     "pagesPerSession": 1.27
   },
   "dailyReference": {
@@ -364,7 +364,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3475,
+      "organic": 3486,
       "direct": 269,
       "social": 26,
       "ai_assistant": 134,
@@ -386,17 +386,17 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1752
+      "sessions": 1758
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 860
+      "sessions": 863
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 845
+      "sessions": 847
     },
     {
       "source": "(direct)",
@@ -522,13 +522,13 @@
   "topPages": [
     {
       "path": "/journal/2026-12-13-nagoya-nenmatsu-nenshi-eigyo-izakaya-check.html",
-      "pageViews": 510,
-      "sessions": 496
+      "pageViews": 513,
+      "sessions": 499
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 470,
-      "sessions": 463
+      "pageViews": 471,
+      "sessions": 464
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -537,18 +537,18 @@
     },
     {
       "path": "/features/nagoya-unaju.html",
-      "pageViews": 108,
-      "sessions": 101
+      "pageViews": 110,
+      "sessions": 102
     },
     {
       "path": "/features/nagoya-tebasaki.html",
-      "pageViews": 95,
-      "sessions": 91
+      "pageViews": 97,
+      "sessions": 93
     }
   ],
   "cta": {
     "outboundClicks": 424,
-    "ctaClickRate": 10.8,
+    "ctaClickRate": 10.7,
     "byDomain": [
       {
         "domain": "www.hotpepper.jp",
@@ -1508,7 +1508,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3509,
+    "value": 3520,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
