@@ -1,17 +1,17 @@
 {
  "_README": "S7-1 信頼の指標（scripts/trust_metrics.js が毎日作る。週のレポート GAS が読む）。設定は data/trust_metrics_policy.json。history は7日ごとの記録（悪化の見張りが前の週と比べるのに使う）。",
- "date": "2026-12-31",
- "generated_at": "2026-12-31T01:56:49.359Z",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T02:08:36.511Z",
  "policy_version": 1,
  "indicators": {
   "evidence_rate": {
-   "value": 0.8159,
-   "numerator": 2553,
+   "value": 0.8162,
+   "numerator": 2554,
    "denominator": 3129,
    "measured_articles": 109,
    "public_articles": 313,
-   "article_mean": 0.729,
-   "mismatch_facts": 16,
+   "article_mean": 0.7293,
+   "mismatch_facts": 14,
    "facts_per_article": 28.7,
    "note": "台帳のある記事だけ。台帳の無い記事は数えていない（measured_articles が数えた本数）"
   },
@@ -24,48 +24,48 @@
    "recent": {
     "days": 30,
     "numerator": 0,
-    "denominator": 34,
+    "denominator": 33,
     "value": 0
    },
    "note": "「確認できなかったこと」の札または見出しがある記事。全項目を確認できた記事も「なし」になる（計画 1-7 の数え方のまま）"
   },
   "misinformation_rate": {
-   "value": 0.0106,
+   "value": 0.0108,
    "numerator": 1,
-   "denominator": 94,
-   "measured_articles": 94,
+   "denominator": 93,
+   "measured_articles": 93,
    "public_articles": 233,
    "window_days": 90,
    "events_in_window": 1,
    "note": "公開から90日以内のジャーナル記事のうち、訂正・取り下げの記録がある記事。events_in_window は直近90日に訂正・取り下げの記録がついた記事の本数（古い記事の見直しで見つけたものも入る）。特集は訂正の台帳が無く対象外"
   },
   "freshness_rate": {
-   "value": 0.2464,
-   "numerator": 52,
-   "denominator": 211,
-   "measured_articles": 211,
+   "value": 0.2394,
+   "numerator": 51,
+   "denominator": 213,
+   "measured_articles": 213,
    "public_articles": 311,
    "window_days": 90,
-   "no_confirm_date": 159,
+   "no_confirm_date": 162,
    "note": "検索に出ている記事のうち、本文の確認日が90日以内の割合。確認日の無い記事は鮮度なしとして数える（棚卸し台帳 S5-1 と同じ読み方）"
   },
   "analysis_rate": {
-   "value": 0.3866,
-   "numerator": 121,
+   "value": 0.3802,
+   "numerator": 119,
    "denominator": 313,
    "measured_articles": 313,
    "public_articles": 313,
    "breakdown": {
     "calculation": 4,
-    "comparison": 107,
-    "general_rule": 24
+    "comparison": 106,
+    "general_rule": 23
    },
    "note": "式・比較（表または比べる言い回し）・一般則の言い回しのどれかがある記事。機械が見つけられる形だけを数え、質は毎月10本の読み手の所見で見る"
   }
  },
  "fact_sentences": {
   "articles": 313,
-  "total": 10275,
+  "total": 10259,
   "per_article_avg": 32.8,
   "ledger_facts": 3129,
   "ledger_articles": 109,
@@ -80,21 +80,21 @@
  },
  "recheck": {
   "last_run": {
-   "date": "2026-12-31",
-   "at": "2026-12-31T01:38:15.544Z",
+   "date": "2027-01-01",
+   "at": "2027-01-01T01:55:13.134Z",
    "mode": "record",
-   "due": 178,
+   "due": 181,
    "processed": 3,
    "alerts": 1,
    "applied": 0
   },
   "summary": {
-   "overdue": 175,
-   "overdue_ledger": 3,
+   "overdue": 178,
+   "overdue_ledger": 1,
    "oldest_overdue_ledger_days": 0,
-   "overdue_legacy": 172,
-   "oldest_overdue_legacy_days": 238,
-   "due_total": 178,
+   "overdue_legacy": 177,
+   "oldest_overdue_legacy_days": 239,
+   "due_total": 181,
    "no_base_date": 3,
    "pending_findings": 0
   }
