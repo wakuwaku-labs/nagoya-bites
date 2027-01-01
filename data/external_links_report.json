@@ -113,9 +113,9 @@
    ]
   },
   "hotpepper:1": {
-   "at": "2026-12-25T00:44:09.512Z",
-   "checked": 742,
-   "ok": 726,
+   "at": "2027-01-01T01:50:27.688Z",
+   "checked": 741,
+   "ok": 725,
    "notOk": [
     {
      "url": "https://www.hotpepper.jp/strJ000823853/",
@@ -882,14 +882,19 @@
    ]
   },
   "other:1": {
-   "at": "2026-12-25T00:18:01.676Z",
-   "checked": 130,
-   "ok": 117,
+   "at": "2027-01-01T01:26:30.767Z",
+   "checked": 139,
+   "ok": 125,
    "notOk": [
     {
      "url": "https://news.yahoo.co.jp/articles/9608dfc96d0dead0bd2436c15604c0e7ed1f8c4e",
      "verdict": "broken",
      "reason": "http-404"
+    },
+    {
+     "url": "https://ondankataisaku.env.go.jp/decokatsu/coolbiz/article/action_detail_007.html",
+     "verdict": "error",
+     "reason": "http-503"
     },
     {
      "url": "https://restaurant.ikyu.com/120323",
@@ -933,8 +938,8 @@
     },
     {
      "url": "https://www.nsk-eki.com/info/detail/?cd=000082",
-     "verdict": "refused",
-     "reason": "http-403"
+     "verdict": "error",
+     "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
     },
     {
      "url": "https://www.ozmall.co.jp/restaurant/8709/afternoontea/",
