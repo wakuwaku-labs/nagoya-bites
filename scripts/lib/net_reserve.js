@@ -28,14 +28,16 @@ function saveLedger(ledger, file = LEDGER_PATH) {
 
 /**
  * ホットペッパーの店のページの HTML から 'none'（ネット予約を受けない）/ 'ok' / 'unknown' を返す。
- * 「受け付けていません」の欄があり、予約を始めるボタンが1つも無いときだけ none
+ * none は予約を始めるボタンが1つも無く、かつ「受け付けていません」の欄があるか、空席の欄そのものが無い店のページ
  */
 function classifyReservePage(html) {
   const s = String(html || '');
   const refused = /class="noReserveText">現在[^<]*予約を受け付けていません/.test(s);
   const button = /jscOpenReserveModalTrigger|jscInputReserveConditionModalTrigger/.test(s);
   if (refused) return button ? 'unknown' : 'none';
-  return button ? 'ok' : 'unknown';
+  if (button) return 'ok';
+  // 空席の欄が無い形の店のページ（掲載だけの店）。店のページだと分かる目印があるときに限る
+  return /class="shopName/.test(s) && !/reservationStatus/.test(s) ? 'none' : 'unknown';
 }
 
 let cached = null;

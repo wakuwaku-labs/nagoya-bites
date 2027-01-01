@@ -47,6 +47,7 @@ test('ページの判定: 受付なしの欄があって予約のボタンが無
   assert.strictEqual(R.classifyReservePage(button), 'ok');
   assert.strictEqual(R.classifyReservePage(refused + button), 'unknown');
   assert.strictEqual(R.classifyReservePage('<html>エラー</html>'), 'unknown');
+  assert.strictEqual(R.classifyReservePage('<h1 class="shopName">店</h1>'), 'none');
 });
 
 test('台帳の更新: 受付を始めた店は外し、判定できない回は前の記録を残す', () => {

@@ -26,6 +26,8 @@ const SLICES = 7;
 const STALE_DAYS = 3;
 // 開いた店のうち、判定できない割合がこれを超えたら、ページの形が変わったとみなして失敗させる
 const UNKNOWN_LIMIT = 0.3;
+// 「受けない」が急に多いときも形の変化を疑う（2027-01-02 の全店の実測は 28%）
+const NONE_LIMIT = 0.6;
 const UA = 'Mozilla/5.0 (compatible; NagoyaBitesLinkCheck/1.0)';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -101,6 +103,7 @@ async function main() {
   const delay = Number(value('--delay', 700));
   const count = { none: 0, ok: 0, gone: 0, unknown: 0 };
   const date = today();
+  // 全店（--all）は途中でも保存する。毎日の分は、形の変化を疑う結果なら書かないよう最後にだけ書く
   const save = () => { if (has('--write')) R.saveLedger(ledger); };
   let next = 0;
   let done = 0;
@@ -111,16 +114,16 @@ async function main() {
       count[state]++;
       applyResult(ledger, id, state, date);
       if (value('--only')) console.log(id, state);
-      if (++done % 100 === 0) { save(); console.log(`${done}/${ids.length} ${JSON.stringify(count)}`); }
+      if (++done % 100 === 0) { if (has('--all')) save(); console.log(`${done}/${ids.length} ${JSON.stringify(count)}`); }
       await sleep(delay);
     }
   }));
-  const broken = ids.length >= 20 && count.unknown / ids.length > UNKNOWN_LIMIT;
+  const broken = ids.length >= 100 && (count.unknown / ids.length > UNKNOWN_LIMIT || count.none / ids.length > NONE_LIMIT);
   if (!broken && !value('--only')) ledger.lastRun = { at: new Date().toISOString(), checked: ids.length, ...count };
-  save();
+  if (!broken) save();
   console.log(`確認 ${ids.length}店: 予約を受けない ${count.none} / 受ける ${count.ok} / ページ無し ${count.gone} / 判定できない ${count.unknown}。台帳の合計 ${Object.keys(ledger.stores).length}店`);
   if (broken) {
-    console.error('判定できない店が多すぎます。ホットペッパーのページの形が変わった可能性があります');
+    console.error('判定できない店か「予約を受けない」店が多すぎます。ホットペッパーのページの形が変わった可能性があります（台帳は書き換えていません）');
     process.exit(1);
   }
 }
