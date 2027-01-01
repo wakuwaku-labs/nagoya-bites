@@ -1,18 +1,18 @@
 {
   "places": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "status": "ok",
     "quota_reached_streak": 0,
     "reason": "",
-    "api_calls": 0,
-    "quota_day": "2026-12-31",
-    "api_calls_day": 8,
+    "api_calls": 25,
+    "quota_day": "2027-01-01",
+    "api_calls_day": 25,
     "daily_budget": 200,
-    "sku_month": "2026-12",
+    "sku_month": "2027-01",
     "sku_calls_month": {
-      "textsearch": 265,
-      "details": 325,
-      "photo": 302
+      "textsearch": 14,
+      "details": 11,
+      "photo": 7
     },
     "sku_monthly_budget": {
       "textsearch": 4000,
@@ -21,21 +21,21 @@
     },
     "sku_exhausted": "",
     "skipped_by_daily_budget": false,
-    "responded": 0,
+    "responded": 25,
     "failed": 0,
-    "attempted": 0,
-    "adopted": 0,
-    "recorded_at": "2026-12-31T23:57:03.764Z"
+    "attempted": 14,
+    "adopted": 7,
+    "recorded_at": "2027-01-01T16:14:00.128Z"
   },
   "hotpepper": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "status": "ok",
     "reason": "",
     "responded": 1,
     "failed": 0,
     "attempted": 1,
     "adopted": 0,
-    "recorded_at": "2026-12-31T16:51:20.192Z"
+    "recorded_at": "2027-01-01T16:14:01.945Z"
   },
   "journal_photos": {
     "sku_month": "2026-10",
