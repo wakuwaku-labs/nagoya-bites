@@ -184,6 +184,17 @@
     "alertAfterDays": 3,
     "help": "昼の投稿（1日の2本目・リンクなし・docs/decisions/0095）。2026-12-21 に本人が「リンクなしで1日1本足す（月約70円）」を承認。Mac 側（scripts/write_x_second.js）が今日の記事から短い問いかけを書き、x-second.yml が slot〜until（JST）の間に1回だけ送る（scripts/post_second_to_x.js）。過ぎた日・文面が無い日は出さない。リンクは付けない（付けると1本の料金が約13倍）。minChars〜maxChars は全角の字数。alertAfterDays 日続けて出ていなければ見張りが知らせる（0 で鳴らさない）。止めるときは enabled を false にする1行だけ"
   },
+  "budget": {
+    "enabled": true,
+    "since": "2027-01-02",
+    "burnWindowDays": 14,
+    "minMeasuredDays": 3,
+    "minHorizonDays": 7,
+    "releaseMarginDays": 2,
+    "urgentDays": 4,
+    "staleHours": 48,
+    "help": "X の利用枠の見込み（Ondine #4287・docs/decisions/0098）。毎朝 x-budget.yml が残高を読み、直近 burnWindowDays 日の減り方（測れた長さが minMeasuredDays 日に届くまでは Secrets の X_BUDGET_CONFIG の見積もり）で、月末（最低 minHorizonDays 日先）まで足りるかを見込む。足りない日は昼の2本目と競合の数字の取得を休み、18:00 の投稿を優先する（投稿を増やす・18:00 を休むことはしない）。足りない状態から戻すのは releaseMarginDays 日の余裕ができてから。urgentDays 日を切ったらもう一度知らせる。staleHours 時間読めていなければ x-post-watchdog が知らせる。止めるときは enabled を false にする1行だけ"
+  },
   "maxWeightedLength": 280,
   "duplicateWindowDays": 30,
   "livePage": {

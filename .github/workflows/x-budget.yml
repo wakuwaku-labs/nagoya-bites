@@ -1,0 +1,98 @@
+name: NAGOYA BITES — X の利用枠の見込み
+
+# Ondine #4287・docs/decisions/0098-x-budget-forecast.md
+#   毎朝、X の残高を読み（無料・投稿しない）、月末まで足りない見込みの日は昼の2本目などを休む印を data/x_budget.json に付けて Issue で知らせる。
+#   定時実行は数時間遅れるので、記事の公開（9時台の push）でも動かし、昼 12:00 の投稿より前に済ませる。
+#   このジョブ自体が止まった・残高を読めない日が続いたときは、別の見張り（x-post-watchdog.yml）が知らせる。
+
+on:
+  schedule:
+    - cron: '10 20 * * *'  # 05:10 JST 意図（記事が休みの日の分）
+  push:
+    branches: [main]
+    paths: ['data/journal_published.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: x-budget
+  cancel-in-progress: false
+
+jobs:
+  budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 残りを確かめる（金額は出さない）
+        id: check
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_BUDGET_CONFIG: ${{ secrets.X_BUDGET_CONFIG }}
+        run: |
+          set +e
+          node scripts/x_budget.js --write | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "exit=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: 結果をコミット（読めなかった記録も残す）
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/x_budget.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "chore: X の利用枠の見込みを更新 [skip actions]"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "::error::data/x_budget.json を push できませんでした"
+          exit 1
+
+      - name: Issue を起票・更新・クローズ
+        if: always() && steps.check.outputs.exit == '0'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const B = require(`${process.env.GITHUB_WORKSPACE}/scripts/x_budget.js`);
+            const b = B.read();
+            const want = B.issueOf(b);
+            const { owner, repo } = context.repo;
+            const label = 'x-budget';
+            const { data: issues } = await github.rest.issues.listForRepo({ owner, repo, state: 'open', labels: label, per_page: 20 });
+            const existing = issues[0];
+            if (!want) {
+              if (existing && b.status === 'ok') {
+                await github.rest.issues.createComment({ owner, repo, issue_number: existing.number, body: '✅ 月末まで足りる見込みに戻りました。昼の2本目も再開します。自動でクローズします。' });
+                await github.rest.issues.update({ owner, repo, issue_number: existing.number, state: 'closed' });
+              }
+              return;
+            }
+            if (existing) {
+              await github.rest.issues.update({ owner, repo, issue_number: existing.number, title: want.title, body: want.body });
+              // 本文の書き換えはメールにならない。残りわずかになった最初の日だけコメントで知らせる
+              if (want.title.startsWith('🔴') && !existing.title.startsWith('🔴')) {
+                await github.rest.issues.createComment({ owner, repo, issue_number: existing.number, body: `🔴 残りわずかです（あと約 ${b.days_left} 日）。買い足さないと 18:00 の投稿も止まります。` });
+              }
+              return;
+            }
+            try { await github.rest.issues.getLabel({ owner, repo, name: label }); }
+            catch (_) { await github.rest.issues.createLabel({ owner, repo, name: label, color: 'fbca04', description: 'X の利用枠の見込み（x-budget.yml）' }); }
+            await github.rest.issues.create({ owner, repo, title: want.title, body: want.body, labels: [label] });
+
+      - name: 読めなかったときはジョブを失敗にする
+        if: steps.check.outputs.exit != '0'
+        run: |
+          echo "::error::X の残高を読めませんでした。理由は data/x_budget.json の reason を見てください（投稿はふだんどおり続きます）"
+          exit 1

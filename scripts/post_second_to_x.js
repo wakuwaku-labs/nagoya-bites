@@ -23,6 +23,7 @@ const path = require('path');
 const X = require('./lib/x_post');
 const { credentials, findEntry, todayJst } = require('./post_journal_to_x');
 const { gitPull } = require('./x_post_wait');
+const { holdToday } = require('./x_budget');
 
 const TWEET_URL = 'https://api.x.com/2/tweets';
 const DRAFT_DIR = 'data/x_second_drafts';
@@ -113,6 +114,10 @@ async function run({ date: argDate, live = false, wait = false, root = X.ROOT, e
     const t = now().getTime();
     if (t < at(date, cfg.slot)) return done('before_slot');
     if (t > at(date, cfg.until)) return done('window_passed');
+    // 月末まで利用枠が足りない見込みの日は休み、18:00 の投稿に残す（docs/decisions/0098）
+    if (holdToday(root, date)) {
+      return done('budget_hold', { row: { date, slug: ledgerSlug(date), kind: 'second', status: 'held', text: '', reason: 'budget_hold', attempted_at: now().toISOString() } });
+    }
   }
 
   const entry = findEntry(date, root);
@@ -162,9 +167,9 @@ async function run({ date: argDate, live = false, wait = false, root = X.ROOT, e
   return { ok: false, code: 'unknown', reason, date, row: { ...base, status: 'unknown', reason } };
 }
 
-/** 台帳に足す。毎日の投稿は末尾に足すので、衝突しないよう最後の行の1つ前に入れる。同じ日の失敗の行は置き換える */
+/** 台帳に足す。毎日の投稿は末尾に足すので、衝突しないよう最後の行の1つ前に入れる。同じ日の失敗・休みの行は置き換える */
 function insertRow(log, row) {
-  const posts = (log.posts || []).filter((p) => !(p.kind === 'second' && p.date === row.date && p.status === 'failed'));
+  const posts = (log.posts || []).filter((p) => !(p.kind === 'second' && p.date === row.date && ['failed', 'held'].includes(p.status)));
   if (sentToday({ posts }, row.date)) return { ...log, posts };
   posts.splice(Math.max(posts.length - 1, 0), 0, row);
   return { ...log, posts };

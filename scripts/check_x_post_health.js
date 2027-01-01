@@ -65,6 +65,8 @@ function check({ root = X.ROOT, now = new Date() } = {}) {
   if (du) problems.push(du);
   const su = secondUnsent(policy, pub, log, today);
   if (su) problems.push(su);
+  const bs = budgetStale(policy, readJson(root, 'data/x_budget.json', {}), now);
+  if (bs) problems.push(bs);
   return { ok: problems.length === 0, status: problems.length ? 'problem' : 'ok', mode: policy.mode, today, last_run: health, problems };
 }
 
@@ -76,11 +78,24 @@ function secondUnsent(policy, pub, log, today) {
   const days = [...new Set((pub.entries || []).filter((e) => e.slug && e.status !== 'withdrawn' && e.date >= (c.since || '') && e.date < today).map((e) => e.date))].sort().slice(-n);
   if (days.length < n) return null;
   const rowOf = (d) => (log.posts || []).filter((p) => p.kind === 'second' && p.date === d).pop();
-  if (days.some((d) => { const r = rowOf(d); return r && (r.status === 'posted' || r.status === 'duplicate'); })) return null;
+  if (days.some((d) => { const r = rowOf(d); return r && ['posted', 'duplicate', 'held'].includes(r.status); })) return null;
   return {
     kind: 'second_unsent', date: days[days.length - 1], slug: 'x-second',
     title: `昼の2本目の投稿が ${n} 日続けて出ていない`,
     reason: days.map((d) => { const r = rowOf(d); return `${d}: ${r ? `${r.status} ${r.reason || ''}`.trim() : '送った記録なし'}`; }).join(' / '),
+  };
+}
+
+/** 利用枠の残りを staleHours 時間読めていなければ、その問題を返す（x-budget.yml が動いていない・残高を読めない） */
+function budgetStale(policy, budget, now) {
+  const c = policy.budget || {};
+  if (c.enabled !== true || !(c.staleHours > 0)) return null;
+  const from = Date.parse(budget.last_ok_at || '') || Date.parse(`${c.since}T00:00:00+09:00`);
+  if (!Number.isFinite(from) || now.getTime() - from < c.staleHours * 3600000) return null;
+  return {
+    kind: 'budget_stale', date: jstDate(now.getTime()), slug: 'x-budget',
+    title: 'X の利用枠の残りを読めていない',
+    reason: `最後に読めた時刻: ${budget.last_ok_at || 'なし'}${budget.reason ? ` / ${budget.reason}` : ''}`,
   };
 }
 
@@ -119,6 +134,7 @@ function issueBody(r) {
     if (p.reason) lines.push(`- 理由: ${String(p.reason).slice(0, 300)}`);
     if (p.kind === 'draft_unused') lines.push('- 対処: 投稿は題名＋記事のポイントの定型で続いています。理由が draft_missing なら Mac 側で書けていません（~/nagoya-bites/.local-logs/ の「X 用の文面」の行を確認。Claude の認証切れ・利用上限・時間切れ・claude の --safe-mode / --tools の変更）。それ以外なら検査に落ちているので docs/x-post-prompt.md を直してください（docs/decisions/0047-x-post-drafts.md）。');
     else if (p.kind === 'second_unsent') lines.push('- 対処: 18:00 の投稿とは別の、昼 12:00 の投稿の問題です。「送った記録なし」なら文面が書けていない（~/nagoya-bites/.local-logs/ の「X の昼の投稿の文面」の行）か、記事の公開が 15:00 より遅い日です。Actions の「X 昼の投稿」の要約も見てください。止めるなら data/x_post_policy.json の secondPost.enabled を false にします（docs/decisions/0095-x-second-post.md）。');
+    else if (p.kind === 'budget_stale') lines.push('- 対処: 投稿はふだんどおり続いています。Actions の「X の利用枠の見込み」の最新の実行を見てください。動いていなければ Run workflow、残高を読めていなければ X の鍵か X 側の窓口の変更です（docs/decisions/0098-x-budget-forecast.md）。');
     else if (p.kind === 'blocked') lines.push('- 対処: 文面の検査に落ちたため送っていません。題名に使わない言い方（data/selection_wording_policy.json）が残っていないか確かめ、必要なら data/x_post_policy.json の titleRewrites に置き換えを足してください。');
     else if (FIX[p.error_class]) lines.push(`- 対処: ${FIX[p.error_class]}`);
     else lines.push('- 対処: Actions の「X 自動投稿」の最新の実行の要約を見てください。X 側の一時的な不調なら次の起動で自動で投稿されます。直したあと手動で実行する場合は Actions → X 自動投稿 → Run workflow。');
@@ -137,4 +153,4 @@ if (require.main === module) {
   process.exitCode = r.ok ? 0 : 1;
 }
 
-module.exports = { check, issueBody, draftUnused, secondUnsent };
+module.exports = { check, issueBody, draftUnused, secondUnsent, budgetStale };
