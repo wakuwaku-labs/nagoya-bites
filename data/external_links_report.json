@@ -1,9 +1,9 @@
 {
  "_comment": "外部リンクを実際に開いた結果。scripts/audit_external_links.js が書く（手で書かない）。合計は --summary で出す",
- "links": 62887,
- "unique": 23249,
+ "links": 62888,
+ "unique": 23248,
  "kinds": {
-  "fetch": 8570,
+  "fetch": 8569,
   "manual": 7893,
   "search": 6753,
   "x-post": 33
@@ -200,9 +200,9 @@
    ]
   },
   "hotpepper:2": {
-   "at": "2026-12-26T00:33:07.679Z",
+   "at": "2027-01-01T17:23:40.514Z",
    "checked": 734,
-   "ok": 703,
+   "ok": 702,
    "notOk": [
     {
      "url": "https://www.hotpepper.jp/strJ000108015/",
@@ -231,6 +231,11 @@
     },
     {
      "url": "https://www.hotpepper.jp/strJ001271961/",
+     "verdict": "broken",
+     "reason": "http-404"
+    },
+    {
+     "url": "https://www.hotpepper.jp/strJ002648347/",
      "verdict": "broken",
      "reason": "http-404"
     },
@@ -959,9 +964,9 @@
    ]
   },
   "other:2": {
-   "at": "2026-12-26T00:03:13.029Z",
-   "checked": 126,
-   "ok": 112,
+   "at": "2027-01-01T16:54:27.098Z",
+   "checked": 135,
+   "ok": 120,
    "notOk": [
     {
      "url": "https://kinshachi-yokocho.com/news-topics/autumn-limited-menu-2025/",
@@ -1012,6 +1017,11 @@
      "url": "https://www.kihachi.jp/restaurant-cafe/shoplist/sakae/",
      "verdict": "error",
      "reason": "site-maintenance"
+    },
+    {
+     "url": "https://www.konparu.co.jp/contents/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B(08-09)%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93.pdf",
+     "verdict": "error",
+     "reason": "UND_ERR_CONNECT_TIMEOUT"
     },
     {
      "url": "https://www.pref.aichi.jp/press-release/2026aichisake-2.html",
