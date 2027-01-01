@@ -31,3 +31,58 @@ test('訂正の履歴の日付は日本時間（深夜の訂正が前の日に�
   const out = addCorrectionLog('<article>x</article>', { at: '2026-12-28T15:50:07.000Z', kind: 'correction', summary: 's' });
   assert.ok(out.includes('datetime="2026-12-29">2026年12月29日'), out);
 });
+
+// ── Ondine #4223 ──
+
+const R = require('../scripts/lib/net_reserve');
+const C = require('../scripts/check_hotpepper_net_reserve');
+
+const NONE_ID = Object.keys(R.loadLedger().stores)[0];
+
+test('ページの判定: 受付なしの欄があって予約のボタンが無いときだけ「受けない」', () => {
+  const refused = '<p class="noReserveText">現在ネット予約を受け付けていません</p>';
+  const button = '<button class="seatConfirmReserveBtn jscOpenReserveModalTrigger">';
+  assert.strictEqual(R.classifyReservePage(refused), 'none');
+  assert.strictEqual(R.classifyReservePage(refused.replace('ネット', '通常')), 'none');
+  assert.strictEqual(R.classifyReservePage(button), 'ok');
+  assert.strictEqual(R.classifyReservePage(refused + button), 'unknown');
+  assert.strictEqual(R.classifyReservePage('<html>エラー</html>'), 'unknown');
+  assert.strictEqual(R.classifyReservePage('<h1 class="shopName">店</h1>'), 'none');
+});
+
+test('台帳の更新: 受付を始めた店は外し、判定できない回は前の記録を残す', () => {
+  const ledger = { stores: {}, reservable: {} };
+  C.applyResult(ledger, 'J000000001', 'none', '2027-01-02');
+  C.applyResult(ledger, 'J000000001', 'unknown', '2027-01-03');
+  C.applyResult(ledger, 'J000000001', 'gone', '2027-01-03');
+  assert.deepStrictEqual(ledger.stores, { J000000001: '2027-01-02' });
+  C.applyResult(ledger, 'J000000001', 'ok', '2027-01-04');
+  assert.deepStrictEqual(ledger, { stores: {}, reservable: { J000000001: 1 } });
+});
+
+test('検査が止まったら知らせる', () => {
+  const now = new Date('2027-01-10T00:00:00Z');
+  assert.strictEqual(C.healthProblems({ lastRun: { at: '2027-01-09T00:00:00Z' } }, now).length, 0);
+  assert.strictEqual(C.healthProblems({ lastRun: { at: '2027-01-01T00:00:00Z' } }, now).length, 1);
+  assert.strictEqual(C.healthProblems({}, now).length, 1);
+});
+
+test('書き出し済みのリンク: 受けない店だけ「予約」を外す（矢印・アフィリエイト・aria-label も）', () => {
+  const none = (id) => id === 'J000000001';
+  const a = (id, text, extra = '') => `<a class="x" href="https://www.hotpepper.jp/str${id}/"${extra}>${text}</a>`;
+  assert.strictEqual(R.relabelHtml(a('J000000001', '予約はこちら →'), none), a('J000000001', 'ホットペッパーで見る →'));
+  assert.strictEqual(R.relabelHtml(a('J000000001', '予約・空席確認', ' aria-label="Aを予約"'), none), a('J000000001', 'ホットペッパーで見る', ' aria-label="ホットペッパーで見る"'));
+  assert.ok(R.relabelHtml('<a href="https://ck.jp/?vc_url=https%3A%2F%2Fwww.hotpepper.jp%2FstrJ000000001%2F">今すぐ予約</a>', none).includes('>ホットペッパーで見る<'));
+  assert.strictEqual(R.relabelHtml(a('J000000002', '今すぐ予約'), none), a('J000000002', '今すぐ予約'));
+  assert.strictEqual(R.relabelHtml(a('J000000001', '店の公式情報'), none), a('J000000001', '店の公式情報'));
+});
+
+test('店舗ページ: ネット予約を受けない店は、帯・リンク欄・構造化データで「予約」と言わない', () => {
+  const { renderStorePage } = require('../gen-store-pages.js');
+  const s = { '店名': 'テスト店', 'ジャンル': '居酒屋', 'エリア': '栄', '都道府県': '愛知県', 'ホットペッパーID': NONE_ID };
+  const html = renderStorePage(s, 'no-net', [], []);
+  assert.ok(html.includes('>ホットペッパーで見る</a>'));
+  assert.ok(!html.includes('ホットペッパーで予約'));
+  assert.ok(!html.includes('acceptsReservations'));
+  assert.ok(!html.includes('<h2>予約・'));
+});

@@ -21,6 +21,7 @@ const crypto = require('crypto');
 const siteChrome = require('./lib/site_chrome');
 const { loadStores } = require('./lib/load_stores');
 const { isDeadHotpepper } = require('./lib/dead_links');
+const { reserveLabel } = require('./lib/net_reserve');
 const {
   loadPolicy, planPages, parsePriceBand, accessSummary, areaSlugsOf, openStores, normalizeGenre,
 } = require('./lib/area_genre_pages');
@@ -279,7 +280,7 @@ function storeCard(s, idx, depth, TRUST_POLICY, applicableConditions) {
             ${summary ? `<p class="store-desc">${esc(summary)}</p>` : ''}
             <div class="store-cta-row">
               <a class="store-link" href="${prefix}stores/${esc(slug)}.html">詳細を見る</a>
-              ${hpUrl ? `<a class="store-link store-link-reserve" href="${hpUrl}" target="_blank" rel="noopener noreferrer" onclick="${hubReserveOnclick(name, hpId)}">ホットペッパーで予約</a>` : ''}
+              ${hpUrl ? `<a class="store-link store-link-reserve" href="${hpUrl}" target="_blank" rel="noopener noreferrer" onclick="${hubReserveOnclick(name, hpId)}">${reserveLabel(hpId, 'ホットペッパーで予約')}</a>` : ''}
             </div>
           </div>
         </li>`;

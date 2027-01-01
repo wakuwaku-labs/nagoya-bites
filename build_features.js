@@ -13,6 +13,7 @@ const fs = require('fs');
 const path = require('path');
 const { isPlacesPhotoUrl } = require('./scripts/lib/places_photo_url');
 const { isDeadHotpepper } = require('./scripts/lib/dead_links');
+const { reserveLabel } = require('./scripts/lib/net_reserve');
 
 const HTML = path.join(__dirname, 'index.html');
 const FEATURES_DIR = path.join(__dirname, 'features');
@@ -519,7 +520,7 @@ function generateStoreCard(store, index, config) {
           <div class="store-tags">${tagsHtml}</div>
           <div class="store-actions">
             <a class="store-link store-link-internal" href="${escapeHtml(internalUrl)}">詳細ページを見る →</a>
-            <a class="store-link" href="${escapeHtml(externalUrl)}" target="_blank" rel="noopener">予約はこちら →</a>
+            <a class="store-link" href="${escapeHtml(externalUrl)}" target="_blank" rel="noopener">${externalUrl.includes('hotpepper.jp') ? reserveLabel(store['ホットペッパーID'], '予約はこちら') : '地図で見る'} →</a>
           </div>
         </div>
       </div>`;

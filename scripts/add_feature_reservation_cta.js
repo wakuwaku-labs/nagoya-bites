@@ -103,12 +103,12 @@ for (const file of files) {
       if (hasReservationLink(before, jcode)) { skipped++; return m; }
       if (!isLinkable(jcode)) return m;
       added++;
-      return m + ' <a href="https://www.hotpepper.jp/str' + jcode + '/" class="link" target="_blank" rel="noopener">ホットペッパーで予約</a>';
+      return m + ' <a href="https://www.hotpepper.jp/str' + jcode + '/" class="link" target="_blank" rel="noopener">' + reserveLabel(jcode, 'ホットペッパーで予約') + '</a>';
     })
     .replace(PATTERN_C, (m, jcode) => {
       if (before.includes('hotpepper.jp/str' + jcode) || !isLinkable(jcode)) return m;
       added++;
-      return m + '\n          <a href="https://www.hotpepper.jp/str' + jcode + '/" class="shop-reserve-link" target="_blank" rel="noopener">予約・空席確認</a>';
+      return m + '\n          <a href="https://www.hotpepper.jp/str' + jcode + '/" class="shop-reserve-link" target="_blank" rel="noopener">' + reserveLabel(jcode, '予約・空席確認') + '</a>';
     });
 
   if (dryRun) {

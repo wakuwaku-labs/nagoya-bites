@@ -83,7 +83,7 @@ test('予約先なし＋電話も出せない店: [地図を開く（塗り）] 
 
 test('食べログだけの店: 予約先は食べログ。行き先を書く。ホットペッパーもあれば、ホットペッパーを先にする', () => {
   const only = buttons(bar({ ...TB, callOk: true }));
-  assert.deepEqual(only.map((x) => x.text), ['食べログで予約・確認', '電話する', '地図']);
+  assert.deepEqual(only.map((x) => x.text), ['食べログで見る', '電話する', '地図']);
   assert.match(only[0].attrs, /href="https:\/\/tabelog\.com\//);
   const both = buttons(bar({ ...HP, ...TB }));
   assert.deepEqual(both.map((x) => x.text), ['ホットペッパーで予約', '地図'], '食べログは本文のリンク欄に残るだけで、帯には並べない');
@@ -146,7 +146,7 @@ test('読み上げ: region の名前は、実際に出すボタンだけを並�
   const nameOf = (html) => (html.match(/^<div class="nb-action-bar" role="region" aria-label="([^"]*)"/) || [])[1];
   assert.equal(nameOf(bar({ ...HP, callOk: true })), 'テスト酒場の予約・電話・地図');
   assert.equal(nameOf(bar({ ...HP })), 'テスト酒場の予約・地図');
-  assert.equal(nameOf(bar({ ...TB })), 'テスト酒場の予約・地図', '食べログだけの店も予約を出す');
+  assert.equal(nameOf(bar({ ...TB })), 'テスト酒場の食べログ・地図', '食べログだけの店は「予約」と名乗らない');
   assert.equal(nameOf(bar({ callOk: true })), 'テスト酒場の電話・地図');
   assert.equal(nameOf(bar({})), 'テスト酒場の地図');
   for (const over of [{ ...HP, callOk: true }, { ...HP }, { callOk: true }, {}]) {

@@ -429,6 +429,12 @@ jobs:
         # （canonical + meta refresh）に置き換える。削除は行わない（削除は手動 --delete-orphans）。
         run: node gen-store-pages.js --redirect-orphans --check-orphans
 
+      - name: ネット予約を受けない店のボタンから「予約」を外す（Ondine #4223・冪等・日次・通信なし）
+        # 台帳 data/hotpepper_no_net_reserve.json は external-links.yml が毎日書く。生成器が作り直さないページ
+        # （手書きの特集・過去の記事）はここで直す。後から特集・記事を足すステップより後に置く。
+        run: node scripts/apply_net_reserve_labels.js
+        continue-on-error: true
+
       - name: ジャーナル店舗カード→店舗ページ内部リンク張り替え（SEO-110）
         # gen-store-pages.js の直後に置く理由: stores/*.html が最新状態になってから
         # 正引き索引を構築することで、当日新規生成されたページも対象に含まれる。
@@ -631,6 +637,8 @@ jobs:
           # 特集本体(features/*.html)も commit 対象。月次ロスター更新の掲載店入替を反映する。
           git add features/ || true
           git add stores/ || true
+          # ネット予約を受けない店の言葉を直した記事（apply_net_reserve_labels.js）
+          git add journal/ || true
           git diff --cached --quiet || git commit -m "chore: auto-update store data [skip actions]"
           # ISSUE-100: 他ワークフロー（editorreason-batch / daily-store-add 等）が同時に main へ
           # push すると git push が rejected になる。旧リトライは `git pull --rebase`（--autostash無し）
