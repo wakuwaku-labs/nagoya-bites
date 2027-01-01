@@ -1,10 +1,10 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2027-01-01T16:13:44.552Z",
+  "generatedAt": "2027-01-01T16:37:31.607Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 3939,
+  "total_sessions": 3940,
   "engines": [
     {
       "key": "google",
@@ -27,13 +27,13 @@
     {
       "key": "yahoo",
       "label": "Yahoo!",
-      "sessions": 862,
+      "sessions": 863,
       "pct": 21.9,
       "sources": [
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 859
+          "sessions": 860
         },
         {
           "source": "hk.search.yahoo.com",
@@ -51,7 +51,7 @@
       "key": "bing",
       "label": "Bing",
       "sessions": 845,
-      "pct": 21.5,
+      "pct": 21.4,
       "sources": [
         {
           "source": "bing",
@@ -207,25 +207,25 @@
     }
   ],
   "search_only": {
-    "total": 3603,
+    "total": 3604,
     "share": [
       {
         "key": "google",
         "label": "Google",
         "sessions": 1753,
-        "pct_of_search": 48.7
+        "pct_of_search": 48.6
       },
       {
         "key": "yahoo",
         "label": "Yahoo!",
-        "sessions": 862,
+        "sessions": 863,
         "pct_of_search": 23.9
       },
       {
         "key": "bing",
         "label": "Bing",
         "sessions": 845,
-        "pct_of_search": 23.5
+        "pct_of_search": 23.4
       },
       {
         "key": "ai_assistant",
@@ -245,14 +245,14 @@
     "from": "2026-12-31",
     "to": "2027-01-01",
     "delta": {
-      "google": 0,
-      "yahoo": 0,
-      "bing": 0,
-      "direct": 0,
-      "ai_assistant": 0,
-      "other": 0,
-      "social": 0,
-      "duckduckgo": 0
+      "google": 1,
+      "yahoo": 2,
+      "bing": -40,
+      "direct": -4,
+      "ai_assistant": -4,
+      "other": -7,
+      "social": 1,
+      "duckduckgo": -1
     }
   },
   "blind_spots": [
