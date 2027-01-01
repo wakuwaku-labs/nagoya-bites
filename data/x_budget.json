@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "_comment": "X の利用枠の見込み（scripts/x_budget.js が毎朝書く）。hold が true の日は昼の2本目と競合の数字の取得を休む。金額は公開しないため、残高の記録は暗号化してある",
+  "date": "2027-01-02",
+  "checked_at": "2027-01-01T16:07:56.106Z",
+  "status": "short",
+  "hold": true,
+  "urgent": false,
+  "limit": "balance",
+  "days_left": 11,
+  "days_needed": 30,
+  "runs_out_on": "2027-01-13",
+  "burn_source": "estimate",
+  "last_ok_at": "2027-01-01T16:07:56.106Z",
+  "history_enc": "Q/mSqLUZfj2aGRQ/zCDns8agOhz5F9h1Je9VKprSh2hh3rEmZhoH7Un2hbdT8x9KH3Jd7Lagm2xlQZVtww=="
+}

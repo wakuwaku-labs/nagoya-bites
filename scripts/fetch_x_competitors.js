@@ -17,6 +17,7 @@ const fs = require('fs');
 const path = require('path');
 const X = require('./lib/x_post');
 const M = require('./fetch_x_metrics');
+const { holdToday } = require('./x_budget');
 
 const USER_READ_USD = 0.010;   // ユーザー 1 件の読み取り
 const POST_READ_USD = 0.005;   // 他人の投稿 1 件の読み取り
@@ -201,6 +202,8 @@ async function run({ root = X.ROOT, env = process.env, fetchImpl = fetch, now = 
     log(`付け直し: ${redone}件／保存済み ${ids.length}件／今月の使用額 $${spent.toFixed(3)}（上限 $${capUsd}）`);
     return finish(stop ? (redone ? 'budget' : 'error') : 'ok', stop);
   }
+  // 利用枠が足りない見込みの日は休み、18:00 の投稿に残す（docs/decisions/0098。手動の付け直しは除く）
+  if (!retag && holdToday(root, new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10))) return finish('budget', '利用枠が月末まで足りない見込みのため今回は休み');
   const cred = M.credentials(env);
   if (!cred) return finish('error', '鍵（X_API_KEY など4つの Secrets）が揃っていません');
 
