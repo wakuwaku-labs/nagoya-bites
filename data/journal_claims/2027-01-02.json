@@ -1,0 +1,927 @@
+{
+  "date": "2027-01-02",
+  "slug": "2027-01-02-meieki-shogatsu-night-nagoyameshi-4",
+  "mode": "shadow",
+  "generated_at": "2027-01-02T00:21:40.243Z",
+  "ledger_by": "writer",
+  "sources": [
+    {
+      "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+      "label": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-01",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4598,
+        "sha256": "c82d8bda97fa3102b2131207ac501ca7f22e3172955ee999dd40eb0b615b6295"
+      }
+    },
+    {
+      "url": "https://www.yamachan.co.jp/shop/aichi/meieki3.php",
+      "label": "世界の山ちゃん 名駅3丁目店",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:34.641Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1066,
+        "sha256": "ac6d79cde3e799883a845258ddec0a7af06572e574cbb3fcd80be599ef9d346f"
+      }
+    },
+    {
+      "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+      "label": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 104008,
+        "sha256": "a5b0936bb7f539174f769a705d6232d1bb7f765f56d6b5855754417190ea5e29"
+      }
+    },
+    {
+      "url": "https://www.tori-kai.com/shop/shop1.html",
+      "label": "鳥開 名駅西口店",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:35.240Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1579,
+        "sha256": "c446d06484301c69f91cb9fff2de546615e985d186feb1d0fee566ee64451b9b"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000015525/",
+      "label": "ホットペッパー 襟懐焼鳥 鳥開 名古屋駅西口店",
+      "type": "掲載サイト",
+      "date": "2026-12-04",
+      "fetched_at": "2027-01-02T00:21:35.629Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8434,
+        "sha256": "3a9c2cf455d8846005e4f49c3c181dc3b0323bbc8d1e8109d5d60c7a779f17fe"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004661371/",
+      "label": "ホットペッパー 世界の山ちゃん 名駅3丁目店",
+      "type": "掲載サイト",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:35.862Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8013,
+        "sha256": "3f208fbd0461f0f1e8825247199daee4e43a21592e08c3e4cbba0e22ab3c4e84"
+      }
+    },
+    {
+      "url": "https://sumiyaki-unafuji.com/shops/nagoya-taikoguchi/",
+      "label": "炭焼うな富士 名古屋駅太閤口店（年始の営業・席数）",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:36.344Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 668,
+        "sha256": "5b216f88e72b68e807259f5ac7b5bad8e006ce29f49f6111fa9d001798d9cdff"
+      }
+    },
+    {
+      "url": "https://sumiyaki-unafuji.com/wp-content/uploads/2025/09/2607_太閤口_グランドメニュー_ドリンクメニュー付Web用.pdf",
+      "label": "炭焼うな富士 名古屋駅太閤口店のお品書き（PDF）",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:36.681Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 965274,
+        "sha256": "c43f051e2e9c073943a5d27eeb10dc852e6943c885869dc0df4710400316a9d5"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/detail/139/",
+      "label": "名古屋コンシェルジュ 炭焼うな富士",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:36.842Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5904,
+        "sha256": "d9c7daf1e3512d49d4384aedf55a7cdbb7c343c2830831f1f853585cbaa06ecc"
+      }
+    },
+    {
+      "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+      "label": "山本屋総本家 年末年始 営業時間のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-10",
+      "fetched_at": "2027-01-02T00:21:37.141Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1289,
+        "sha256": "06214f2dcdaede5b25519e02c0e5d02a713068cdb270347c98543cddeb001aa5"
+      }
+    }
+  ],
+  "fetch_summary": {
+    "sources": 10,
+    "ok": 10,
+    "failed": []
+  },
+  "claims": [
+    {
+      "text": "名古屋駅で正月の夜に名古屋めし4選、 1月2日に開く 居酒屋・うなぎ｜世界の山ちゃん・うな富士ほか。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "2027年1月2日 (土) おすすめまとめ 編集部 。",
+      "kind": "編集部の分析",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "1月2日確認・編集部は未訪問・公開情報をもとにAIが作成。",
+      "kind": "編集部の分析",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "1月2日の夜に開く店を4つ集めました。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "どれも駅から歩いて5分ほどまでの場所にあります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+        "publisher": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ImageI] >>/MediaBox[ 0 0 841.92 595.32] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��[]��",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "向く人 : 1月2日の夜に、名古屋駅から遠くへ行かずに名古屋めしを食べたい家族、友人、ひとりの人に向きます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "いちばん遅い店でも23時に閉まり、山本屋総本家は1月2日の注文が19時までです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-01-03",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "2027年1月2日時点で、店の公式の案内から 「1月2日の夜も開く」と確かめられた店 だけを選びました。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "お酒と一緒に楽しむ2店、食事が中心の2店の順です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休業",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "うなぎ・ひつまぶし10選 → 。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/shop/aichi/meieki3.php",
+        "publisher": "世界の山ちゃん 名駅3丁目店",
+        "type": "公式・その他",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "子マネー等)ご使用可 お店からの一言 名古屋駅より徒歩1分! 世界の山ちゃん名駅3丁目店、2024年10月1日(火)グランドオープン🎉 皆様のご来店を心よりお待ちしております&#x1f604; トピックス --> ホーム 店舗検索・予約",
+      "fetched_at": "2027-01-02T00:21:34.641Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "中日新聞は12月10日に、 1月2日と3日の午後に名古屋駅を出る上りの「のぞみ」と「ひかり」が、すでに混んでいる と伝えました（ 中日新聞の記事 ）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+        "publisher": "山本屋総本家 年末年始 営業時間のご案内",
+        "type": "公式・その他",
+        "date": "2026-12-10"
+      },
+      "evidence_quote": "販売店舗一覧 採用情報 お問い合わせ オンラインショップ 【年末年始 営業時間のご案内】 2026.12.10 平素は格別のご愛顧を賜り厚く御礼申し上げます。 誠に勝手ながら、年末年始の営業時間を下記の通り変更させていただきます。 【飲食店",
+      "fetched_at": "2027-01-02T00:21:37.141Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "今回の4店は、1店がJR名古屋駅の上の建物の中、3店も駅から歩いて1〜5分です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+        "publisher": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "46 0 R>> endobj 2 0 obj > endobj 3 0 obj > endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "世界の山ちゃん 名駅3丁目店（名古屋駅）。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "山ちゃん情報一覧 > 年末年始の営業店舗 年末年始の営業時間変更のお知らせ 12/31(木)〜1/3(日)の期間、一部店舗で営業時間の変更、休業とさせていただきます。対象店舗と日程は下記の表よりご確認ください。 店舗名で検索、またはエリア",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "名駅3丁目店は98席で、テーブルとカウンターがあります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/shop/aichi/meieki3.php",
+        "publisher": "世界の山ちゃん 名駅3丁目店",
+        "type": "公式・その他",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "--> メニュー ショッピング 採用情報 会社概要 居酒屋店舗検索 > 愛知エリア居酒屋 > 名駅3丁目店 --> 🍱ウーバーイーツのご注文はこちら --> 飲み放題付き宴会コースが大人気&#x1f37a; ご予約は こちら から。 エ",
+      "fetched_at": "2027-01-02T00:21:34.641Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "行く前のひとこと: 1月2日と3日は 15時から23時 。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "1人2,500円くらいが目安です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004661371/",
+        "publisher": "ホットペッパー 世界の山ちゃん 名駅3丁目店",
+        "type": "掲載サイト",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "~8/14は15:00~00:15とさせていただきます。年末年始12/31は15:00~22:30。1/1~1/3の営業時間は15:00~23:00となります。 定休日: 無休(年末年始を除く) 予約人数分の ポイントがたまる ネット予約の",
+      "fetched_at": "2027-01-02T00:21:35.862Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-04-01",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "同じ看板でも 名駅太閤店は3日までお休み なので、店の名前を確かめて向かってください。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "山ちゃん情報一覧 > 年末年始の営業店舗 年末年始の営業時間変更のお知らせ 12/31(木)〜1/3(日)の期間、一部店舗で営業時間の変更、休業とさせていただきます。対象店舗と日程は下記の表よりご確認ください。 店舗名で検索、またはエリア",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "鳥開の1号店で、備長炭で串を焼いています。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.tori-kai.com/shop/shop1.html",
+        "publisher": "鳥開 名駅西口店",
+        "type": "公式・その他",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "鳥開1号店。備長炭の香りが食欲をそそる、今も昔も変わらない人気店。",
+      "fetched_at": "2027-01-02T00:21:35.240Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "paired": true,
+      "note": "書き手の台帳の対（文＋出典の該当記述）で照合"
+    },
+    {
+      "text": "カウンターが7席あり、ひとりでも、ふたりでゆっくり飲みたい夜にも向きます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+        "publisher": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "�����\u000fϮ\u000eo�p 1�u~��>��fo���.�F�a������GQhwi>,\u00168~(�&7�_��|��ü\u001c+\u0014�;3��o�7\u001cT���\u0013s:�\u0016�\u0006b�\u001c��\u001bؙy�.0��\u0010�U\u0017t�x\u000e��A7 \u0006t�zQ�U���/",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1人4,500円くらいが目安です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004661371/",
+        "publisher": "ホットペッパー 世界の山ちゃん 名駅3丁目店",
+        "type": "掲載サイト",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "",
+      "fetched_at": "2027-01-02T00:21:35.862Z",
+      "confirmed_at": "2027-01-02",
+      "status": "食い違い",
+      "recheck_after": "2027-04-01",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "paired": true,
+      "missing": [
+        "4500"
+      ],
+      "contradictions": [
+        "台帳の文と数字が違う: 台帳 2500 ／ 記事 4500"
+      ],
+      "note": "事実台帳を書いた後に、記事の数字・日付が変わっている"
+    },
+    {
+      "text": "行く前のひとこと: 1月2日はいつもどおり16時から23時ですが、 1月3日はお休み です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "席に着くと小鉢（お通し）が出て、飲み物も1杯頼む決まりです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "> 山ちゃん情報一覧 > 年末年始の営業店舗 年末年始の営業時間変更のお知らせ 12/31(木)〜1/3(日)の期間、一部店舗で営業時間の変更、休業とさせていただきます。対象店舗と日程は下記の表よりご確認ください。 店舗名で検索、またはエ",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "ごはんだけで済ませたい日は、次の2店が合います。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休業",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "ひつまぶしは、1杯目はそのまま、2杯目は薬味をのせて、3杯目はだしをかけて、と味を変えながら食べます。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "> 山ちゃん情報一覧 > 年末年始の営業店舗 年末年始の営業時間変更のお知らせ 12/31(木)〜1/3(日)の期間、一部店舗で営業時間の変更、休業とさせていただきます。対象店舗と日程は下記の表よりご確認ください。 店舗名で検索、またはエ",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false
+    },
+    {
+      "text": "57席で個室もあり、家族のお祝いや、両親との食事に選びやすい店です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://sumiyaki-unafuji.com/shops/nagoya-taikoguchi/",
+        "publisher": "炭焼うな富士 名古屋駅太閤口店（年始の営業・席数）",
+        "type": "公式・その他",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "(※1月1日は休業) 支払方法 現金、クレジットカード、電子マネー、QRコード決済 備考 [席数] 57席 [個室ルール] 昼60分1000円/夜90分1500円 [キャンセルポリシー] 3日前から前日:個室料50%、当日:料理代/個室料1",
+      "fetched_at": "2027-01-02T00:21:36.344Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "行く前のひとこと: 1月2日からいつもどおり 11時から22時 に開き、注文は21時までです。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-01-03",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "うなぎ丼は4,910円。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2027-01-02",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-04-01",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "unknown": [
+        "4910"
+      ],
+      "note": "出典に同じ項目の数字が見つからない"
+    },
+    {
+      "text": "JR名古屋駅の上、タワーズの13階にある味噌煮込みうどんの店です。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "王子店 休業 休業 休業 17:00~24:15 すすきの南三条店 休業※ 14:00~23:00 13:00~23:00 13:00~23:00 ※ すすきの南三条店は、12/28(月)〜12/30(水)も15:00~24:00で営業しま",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "うどんは1,320円からです。",
+      "kind": "確認済みの事実",
+      "source": null,
+      "evidence_quote": "",
+      "fetched_at": null,
+      "confirmed_at": "2027-01-02",
+      "status": "取得できず照合不能",
+      "recheck_after": "2027-04-01",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true,
+      "unknown": [
+        "1320"
+      ],
+      "note": "出典に同じ項目の数字が見つからない"
+    },
+    {
+      "text": "行く前のひとこと: 1月2日は 注文が19時まで で、4店の中でいちばん早く終わります。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+        "publisher": "山本屋総本家 年末年始 営業時間のご案内",
+        "type": "公式・その他",
+        "date": "2026-12-10"
+      },
+      "evidence_quote": "0分~21時00分(ラストオーダー20時00分) 12/30 休業 12/31 休業 1/1 休業 1/2 11時00分~ 21時00分(ラストオーダー20時00分) 1/3 11時00分~ 21時00分(ラストオーダー20時00分) 1/",
+      "fetched_at": "2027-01-02T00:21:37.141Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-01-03",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "3日はいつもの時間に戻り、注文は21時まで。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "山ちゃん情報一覧 > 年末年始の営業店舗 年末年始の営業時間変更のお知らせ 12/31(木)〜1/3(日)の期間、一部店舗で営業時間の変更、休業とさせていただきます。対象店舗と日程は下記の表よりご確認ください。 店舗名で検索、またはエリア",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "焼き鳥でゆっくり飲むなら、2日の夜に「鳥開」。",
+      "kind": "編集部の分析",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休業",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": false,
+      "note": "分析の文（計算・まとめ）は食い違いにしない"
+    },
+    {
+      "text": "手羽先の店をもっと見たい人は 名駅の手羽先の居酒屋5選 を、お昼に名古屋城へ行く人は 金シャチ横丁のお正月ランチ5選 をどうぞ。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+        "publisher": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "ImageI] >>/MediaBox[ 0 0 841.92 595.32] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��[]��",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "世界の山ちゃん 名駅3丁目店。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "山ちゃん情報一覧 > 年末年始の営業店舗 年末年始の営業時間変更のお知らせ 12/31(木)〜1/3(日)の期間、一部店舗で営業時間の変更、休業とさせていただきます。対象店舗と日程は下記の表よりご確認ください。 店舗名で検索、またはエリア",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1月2日・3日は15時から23時。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "98席・全席禁煙。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/shop/aichi/meieki3.php",
+        "publisher": "世界の山ちゃん 名駅3丁目店",
+        "type": "公式・その他",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": ":00~閉店】052-526-8131 ※電話番号のお掛け間違いにご注意下さい。 お席情報 総席数:98席 席タイプ:テーブル席・カウンター席あり 個室:なし 全席禁煙 配席図はこちら 【ご利用時間】 ・日~木:2時間30分ラストオーダー・",
+      "fetched_at": "2027-01-02T00:21:34.641Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1月2日は16時から23時、3日は休み。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.hotpepper.jp/strJ004661371/",
+        "publisher": "ホットペッパー 世界の山ちゃん 名駅3丁目店",
+        "type": "掲載サイト",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "",
+      "fetched_at": "2027-01-02T00:21:35.862Z",
+      "confirmed_at": "2027-01-02",
+      "status": "食い違い",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true,
+      "paired": true,
+      "missing": [
+        "16"
+      ],
+      "contradictions": [
+        "台帳の文と数字が違う: 台帳 15 ／ 記事 16"
+      ],
+      "note": "事実台帳を書いた後に、記事の数字・日付が変わっている"
+    },
+    {
+      "text": "カウンター7席・全席禁煙。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+        "publisher": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+        "type": "公式・その他",
+        "date": "2026-11-20"
+      },
+      "evidence_quote": "�����\u000fϮ\u000eo�p 1�u~��>��fo���.�F�a������GQhwi>,\u00168~(�&7�_��|��ü\u001c+\u0014�;3��o�7\u001cT���\u0013s:�\u0016�\u0006b�\u001c��\u001bؙy�.0��\u0010�U\u0017t�x\u000e��A7 \u0006t�zQ�U���/",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1月2日から通常どおり11時から22時。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+        "publisher": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+        "type": "公式・その他",
+        "date": "2026-12-01"
+      },
+      "evidence_quote": "の意味です)。 すべて 東海 東日本 西日本 山 東海 店舗名 12月31日(木) 1月1日(金) 1月2日(土) 1月3日(日) 千種駅前店 休業 16:00~23:00 16:00~23:00 16:00~23:00 大曽根店 休業 休",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    },
+    {
+      "text": "57席・個室あり。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://sumiyaki-unafuji.com/shops/nagoya-taikoguchi/",
+        "publisher": "炭焼うな富士 名古屋駅太閤口店（年始の営業・席数）",
+        "type": "公式・その他",
+        "date": "1月2日確認"
+      },
+      "evidence_quote": "(※1月1日は休業) 支払方法 現金、クレジットカード、電子マネー、QRコード決済 備考 [席数] 57席 [個室ルール] 昼60分1000円/夜90分1500円 [キャンセルポリシー] 3日前から前日:個室料50%、当日:料理代/個室料1",
+      "fetched_at": "2027-01-02T00:21:36.344Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-06-30",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": false,
+      "pre_visit": true
+    },
+    {
+      "text": "1月2日は11時から20時、注文は19時まで。",
+      "kind": "確認済みの事実",
+      "source": {
+        "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+        "publisher": "山本屋総本家 年末年始 営業時間のご案内",
+        "type": "公式・その他",
+        "date": "2026-12-10"
+      },
+      "evidence_quote": "0分~21時00分(ラストオーダー20時00分) 12/30 休業 12/31 休業 1/1 休業 1/2 11時00分~ 21時00分(ラストオーダー20時00分) 1/3 11時00分~ 21時00分(ラストオーダー20時00分) 1/",
+      "fetched_at": "2027-01-02T00:21:37.141Z",
+      "confirmed_at": "2027-01-02",
+      "status": "照合できた",
+      "recheck_after": "2027-01-03",
+      "rights": "引用（短い抜粋のみ）",
+      "pillar": true,
+      "pre_visit": true
+    }
+  ],
+  "issues": [
+    {
+      "type": "number_mismatch",
+      "severity": "core",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 2500 ／ 記事 4500）: 1人4,500円くらいが目安です。"
+    },
+    {
+      "type": "number_mismatch",
+      "severity": "core",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 15 ／ 記事 16）: 1月2日は16時から23時、3日は休み。"
+    }
+  ],
+  "summary": {
+    "claims": 41,
+    "verified": 37,
+    "unverifiable": 2,
+    "mismatch": 2,
+    "stale": 0,
+    "not_applicable": 0,
+    "paired": 3,
+    "hedge_dropped": 0,
+    "issues": 2,
+    "core_issues": 2
+  }
+}

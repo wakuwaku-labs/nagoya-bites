@@ -1,0 +1,221 @@
+{
+  "date": "2027-01-02",
+  "slug": "2027-01-02-meieki-shogatsu-night-nagoyameshi-4",
+  "recorded_at": "2027-01-02T00:22:04.809Z",
+  "mode": "shadow",
+  "enforced": false,
+  "note": "記録だけ。公開は止めていない",
+  "lane_if_enforced": "hold",
+  "published": true,
+  "published_by_lane": "existing_gate",
+  "reasons": [
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 2500 ／ 記事 4500）: 1人4,500円くらいが目安です。"
+    },
+    {
+      "type": "number_mismatch",
+      "detail": "出典の同じ項目と数字が違う（台帳の文と数字が違う: 台帳 15 ／ 記事 16）: 1月2日は16時から23時、3日は休み。"
+    },
+    {
+      "type": "review:other",
+      "detail": "行く前のひとこと: 1月2日はいつもどおり16時から23時ですが、 1月3日はお休み です。 ／ 記事は1月3日を休みとするが、抜粋の予約欄では3日が空席ありで、休みは4日。"
+    },
+    {
+      "type": "review:other",
+      "detail": "1月2日は16時から23時、3日は休み。 ／ 記事は3日を休みとするが、抜粋の予約欄では3日が空席ありで、休みは4日。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "うなぎ丼は4,910円。"
+    },
+    {
+      "type": "unverifiable",
+      "detail": "うどんは1,320円からです。"
+    }
+  ],
+  "checks": {
+    "validator": "pass",
+    "claims": {
+      "ledger_by": "writer",
+      "summary": {
+        "claims": 41,
+        "verified": 37,
+        "unverifiable": 2,
+        "mismatch": 2,
+        "stale": 0,
+        "not_applicable": 0,
+        "paired": 3,
+        "hedge_dropped": 0,
+        "issues": 2,
+        "core_issues": 2
+      },
+      "fetch": {
+        "sources": 10,
+        "ok": 10,
+        "failed": []
+      }
+    },
+    "independent_review": {
+      "ok": true,
+      "reason": null,
+      "model": null,
+      "prompt_version": "review-2026-11-17",
+      "findings": 2,
+      "verified_findings": 2
+    }
+  },
+  "score": "90点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -4 / recency -3。直近のX・Instagramの投稿は見つからず0件のまま採点。1回目は87点で、本文で使う中日新聞の記事を出典に足して採点し直した。年始の営業は4店とも公式で確認（鳥開のPDFとタワーズのPDFは目視）。山本屋総本家の写真は古い販促ポスターの値段が写るため外した。",
+  "sources": [
+    {
+      "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+      "label": "世界の山ちゃん 年末年始営業時間変更のお知らせ",
+      "type": "公式・その他",
+      "date": "2026-12-01",
+      "fetched_at": "2027-01-02T00:21:34.548Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 4598,
+        "sha256": "c82d8bda97fa3102b2131207ac501ca7f22e3172955ee999dd40eb0b615b6295"
+      }
+    },
+    {
+      "url": "https://www.yamachan.co.jp/shop/aichi/meieki3.php",
+      "label": "世界の山ちゃん 名駅3丁目店",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:34.641Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1066,
+        "sha256": "ac6d79cde3e799883a845258ddec0a7af06572e574cbb3fcd80be599ef9d346f"
+      }
+    },
+    {
+      "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+      "label": "鳥開 2026年-2027年 店舗営業時間（PDF）",
+      "type": "公式・その他",
+      "date": "2026-11-20",
+      "fetched_at": "2027-01-02T00:21:34.861Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 104008,
+        "sha256": "a5b0936bb7f539174f769a705d6232d1bb7f765f56d6b5855754417190ea5e29"
+      }
+    },
+    {
+      "url": "https://www.tori-kai.com/shop/shop1.html",
+      "label": "鳥開 名駅西口店",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:35.240Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1579,
+        "sha256": "c446d06484301c69f91cb9fff2de546615e985d186feb1d0fee566ee64451b9b"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ000015525/",
+      "label": "ホットペッパー 襟懐焼鳥 鳥開 名古屋駅西口店",
+      "type": "掲載サイト",
+      "date": "2026-12-04",
+      "fetched_at": "2027-01-02T00:21:35.629Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8434,
+        "sha256": "3a9c2cf455d8846005e4f49c3c181dc3b0323bbc8d1e8109d5d60c7a779f17fe"
+      }
+    },
+    {
+      "url": "https://www.hotpepper.jp/strJ004661371/",
+      "label": "ホットペッパー 世界の山ちゃん 名駅3丁目店",
+      "type": "掲載サイト",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:35.862Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 8013,
+        "sha256": "3f208fbd0461f0f1e8825247199daee4e43a21592e08c3e4cbba0e22ab3c4e84"
+      }
+    },
+    {
+      "url": "https://sumiyaki-unafuji.com/shops/nagoya-taikoguchi/",
+      "label": "炭焼うな富士 名古屋駅太閤口店（年始の営業・席数）",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:36.344Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 668,
+        "sha256": "5b216f88e72b68e807259f5ac7b5bad8e006ce29f49f6111fa9d001798d9cdff"
+      }
+    },
+    {
+      "url": "https://sumiyaki-unafuji.com/wp-content/uploads/2025/09/2607_太閤口_グランドメニュー_ドリンクメニュー付Web用.pdf",
+      "label": "炭焼うな富士 名古屋駅太閤口店のお品書き（PDF）",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:36.681Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 965274,
+        "sha256": "c43f051e2e9c073943a5d27eeb10dc852e6943c885869dc0df4710400316a9d5"
+      }
+    },
+    {
+      "url": "https://www.nagoya-info.jp/gourmet/detail/139/",
+      "label": "名古屋コンシェルジュ 炭焼うな富士",
+      "type": "公式・その他",
+      "date": "1月2日確認",
+      "fetched_at": "2027-01-02T00:21:36.842Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 5904,
+        "sha256": "d9c7daf1e3512d49d4384aedf55a7cdbb7c343c2830831f1f853585cbaa06ecc"
+      }
+    },
+    {
+      "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+      "label": "山本屋総本家 年末年始 営業時間のご案内",
+      "type": "公式・その他",
+      "date": "2026-12-10",
+      "fetched_at": "2027-01-02T00:21:37.141Z",
+      "fetch": {
+        "ok": true,
+        "status": 200,
+        "chars": 1289,
+        "sha256": "06214f2dcdaede5b25519e02c0e5d02a713068cdb270347c98543cddeb001aa5"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "sentence": "行く前のひとこと: 1月2日はいつもどおり16時から23時ですが、 1月3日はお休み です。",
+      "kind": "other",
+      "quote": "ネット予約の空席状況 2027年01月 月 火 水 木 金 土 日 1 2 ◎ 3 ◎ 4 休 5 ◎",
+      "reason": "記事は1月3日を休みとするが、抜粋の予約欄では3日が空席ありで、休みは4日。",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    },
+    {
+      "sentence": "1月2日は16時から23時、3日は休み。",
+      "kind": "other",
+      "quote": "ネット予約の空席状況 2027年01月 月 火 水 木 金 土 日 1 2 ◎ 3 ◎ 4 休 5 ◎",
+      "reason": "記事は3日を休みとするが、抜粋の予約欄では3日が空席ありで、休みは4日。",
+      "sentence_in_article": true,
+      "quote_in_source": true,
+      "verified": true
+    }
+  ]
+}

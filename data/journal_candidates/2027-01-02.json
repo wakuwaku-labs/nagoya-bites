@@ -1,0 +1,482 @@
+{
+  "date": "2027-01-02",
+  "weights": {
+    "recency": 25,
+    "topicality": 25,
+    "uniqueness": 20,
+    "brand_fit": 15,
+    "writability": 10,
+    "novelty": 5,
+    "search_intent": 10
+  },
+  "gate_policy": {
+    "auto_publish_min": 100,
+    "review_publish_min": 85
+  },
+  "pass_threshold": 100,
+  "ranked": [
+    {
+      "id": "c1",
+      "title_draft": "名古屋駅で正月の夜に名古屋めし4選、1月2日に開く居酒屋・うなぎ｜世界の山ちゃん・うな富士ほか",
+      "verdict": "PASS_WITH_NOTE",
+      "total": 90,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 15,
+        "uniqueness": 20,
+        "brand_fit": 15,
+        "writability": 7,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 6件 → 15",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 8件 (比較,エリア,予約,シーン,価格帯,雰囲気,看板,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源（公式発表/一次報道） 1件 → +4"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 131字 +4",
+          "title 47字（SERP切れ/短すぎ）→ +0"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -4 / recency -3",
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c2",
+      "title_draft": "名古屋駅で新幹線の前に夕ごはん、1月3日に開く名古屋めし3選｜うな富士・山本屋総本家ほか",
+      "verdict": "HOLD",
+      "total": 79,
+      "breakdown": {
+        "recency": 22,
+        "topicality": 12,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 2,
+        "search_intent": 4
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 4日前 → 22"
+        ],
+        "topicality": [
+          "独立ドメイン 3件 → 12",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 5件 (比較,エリア,予約,シーン,価格帯) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 100字 +4",
+          "title 44字 +1"
+        ],
+        "novelty": [
+          "過去に掲載歴のある店（90日超） → 2"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "ジャンル語なし → +0"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c4",
+      "title_draft": "襟懐焼鳥 鳥開 名古屋駅西口店、名古屋コーチンの串をカウンターで一人飲み",
+      "verdict": "HOLD",
+      "total": 74,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 10
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "一人飲み",
+          "feature": "features/nagoya-solo-dining.html"
+        },
+        {
+          "kw": "焼き鳥",
+          "feature": "features/nagoya-yakitori.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 29日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 6件 (価格帯,席,予約,シーン,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 94字 +4",
+          "title 36字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "タイトルにシーン語「一人飲み」+4",
+          "タイトルにジャンル語「焼鳥」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c5",
+      "title_draft": "山本屋総本家 JRセントラルタワーズ店（名古屋駅）味噌煮込みうどんを家族の夕ごはんに",
+      "verdict": "HOLD",
+      "total": 70,
+      "breakdown": {
+        "recency": 12,
+        "topicality": 8,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "味噌煮込みうどん",
+          "feature": "features/nagoya-miso-nikomi-udon.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 21日前 → 12"
+        ],
+        "topicality": [
+          "独立ドメイン 2件 → 8",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(today_one) 6件 (価格帯,席,予約,シーン,雰囲気,看板) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 92字 +4",
+          "title 42字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名古屋駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「味噌煮込みうどん」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    },
+    {
+      "id": "c3",
+      "title_draft": "名駅・錦・金山で三が日に開く手羽先の居酒屋4選｜世界の山ちゃんの店ごとの時間",
+      "verdict": "HOLD",
+      "total": 54,
+      "breakdown": {
+        "recency": 0,
+        "topicality": 4,
+        "uniqueness": 20,
+        "brand_fit": 11,
+        "writability": 8,
+        "novelty": 5,
+        "search_intent": 6
+      },
+      "search_intent_links": [
+        {
+          "kw": "名駅",
+          "feature": "features/meieki.html"
+        },
+        {
+          "kw": "居酒屋",
+          "feature": "features/nagoya-izakaya.html"
+        }
+      ],
+      "explain": {
+        "recency": [
+          "最新ソース 32日前 → 0"
+        ],
+        "topicality": [
+          "独立ドメイン 1件 → 4",
+          "話題の証跡URL 0件 → 0"
+        ],
+        "uniqueness": [
+          "独自性キーワード(weekly_digest) 6件 (比較,エリア,シーン,雰囲気,看板,使い分け) → 20"
+        ],
+        "brand_fit": [
+          "ベース11",
+          "一次情報源なし → +0（公式発表・一次報道を1件でも押さえると +4）"
+        ],
+        "writability": [
+          "main_store あり +3",
+          "lead 98字 +4",
+          "title 38字 +1"
+        ],
+        "novelty": [
+          "初掲載の店 → 5"
+        ],
+        "search_intent": [
+          "タイトルにエリア語「名駅」+4",
+          "シーン語なし → +0",
+          "タイトルにジャンル語「居酒屋」+2"
+        ]
+      },
+      "plan_topic_bonus": 0
+    }
+  ],
+  "disqualified": [],
+  "selected_id": "c1",
+  "selected_verdict": "PASS_WITH_NOTE",
+  "plan_topic": {
+    "topic": "宴会・忘年会",
+    "week": "2026-W53",
+    "slot": 5,
+    "bonus": 2
+  },
+  "plan_topic_changed_selection": false,
+  "selected_gate_note": "90点（自動公開ライン 100点）。主な不足: topicality -10 / search_intent -4 / recency -3",
+  "saturated_sources": [
+    "nagoya-info.jp"
+  ],
+  "fallback_needed": false,
+  "inputs": [
+    {
+      "id": "c1",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅で正月の夜に名古屋めし4選、1月2日に開く居酒屋・うなぎ｜世界の山ちゃん・うな富士ほか",
+      "lead_draft": "三が日の夜、名古屋駅で名古屋めしを食べたい人へ。1月2日の夜に開くと案内している店を、手羽先・うなぎ・味噌煮込みうどん・名古屋コーチンの焼き鳥で1軒ずつ、4つ集めました。帰省の集まりにも、新幹線に乗る前の夕ごはんにも。店によって閉まる時刻と3日の休みが違います。",
+      "angle": "名古屋駅エリアで三が日の夜に開く店を、料理の種類で使い分けできるように比較。看板の料理、店の雰囲気、席、予約のしやすさ、1人の価格帯、向くシーンを並べ、閉まる時刻と1月3日の休みを注意点として添える",
+      "main_store": {
+        "name": "世界の山ちゃん 名駅3丁目店",
+        "id": "J004661371",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "世界の山ちゃん 年末年始営業時間変更のお知らせ（公式）",
+          "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "炭焼うな富士 名古屋駅太閤口店（公式）",
+          "url": "https://sumiyaki-unafuji.com/shops/nagoya-taikoguchi/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "山本屋総本家 年末年始 営業時間のご案内（公式）",
+          "url": "https://yamamotoya.co.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%80%80%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "鳥開 2026年-2027年 店舗営業時間（公式PDF）",
+          "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "中日新聞 JR東海が年末年始の新幹線予約状況を発表",
+          "url": "https://www.chunichi.co.jp/article/1351740",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "CBCテレビ（Yahoo!ニュース）Uターンラッシュは1月3日の見込み",
+          "url": "https://news.yahoo.co.jp/articles/6364ff6fe0cea2238f8c2c0a7c9963cdb6725f2d",
+          "date": "2026-12-29"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c2",
+      "theme": "weekly_digest",
+      "title_draft": "名古屋駅で新幹線の前に夕ごはん、1月3日に開く名古屋めし3選｜うな富士・山本屋総本家ほか",
+      "lead_draft": "1月3日に名古屋駅から新幹線で帰る人へ。乗る前の夕ごはんに、改札の近くで名古屋めしを食べられる店を3つ集めました。うなぎ、味噌煮込みうどん、手羽先。どれも1月3日の夜に開くと公式に案内している店です。",
+      "angle": "名古屋駅エリアで新幹線の前に寄れる店を比較し、駅からの近さ、席、予約の可否、価格帯、向くシーンを並べる",
+      "main_store": {
+        "name": "炭焼うな富士 名古屋駅太閤口店",
+        "id": "store-e782ade784bce381",
+        "area": "名古屋駅",
+        "genre": "うなぎ"
+      },
+      "sources": [
+        {
+          "label": "炭焼うな富士 名古屋駅太閤口店（公式）",
+          "url": "https://sumiyaki-unafuji.com/shops/nagoya-taikoguchi/",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "山本屋総本家 店舗一覧（公式）",
+          "url": "https://yamamotoya.co.jp/shoplist/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "CBCテレビ（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/6364ff6fe0cea2238f8c2c0a7c9963cdb6725f2d",
+          "date": "2026-12-29"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c3",
+      "theme": "weekly_digest",
+      "title_draft": "名駅・錦・金山で三が日に開く手羽先の居酒屋4選｜世界の山ちゃんの店ごとの時間",
+      "lead_draft": "お正月に手羽先で一杯、と思っても、同じ看板でも店によって休みが違います。世界の山ちゃんの名駅・錦・金山の店について、1月2日と3日の開く時刻を公式の表で確かめ、席の様子と合わせて4店を並べました。",
+      "angle": "同じ看板の店を、エリア・席・雰囲気・向くシーンで使い分けできるように比較する",
+      "main_store": {
+        "name": "世界の山ちゃん 名駅西口店",
+        "id": "J000701789",
+        "area": "名古屋駅",
+        "genre": "居酒屋"
+      },
+      "sources": [
+        {
+          "label": "世界の山ちゃん 年末年始営業時間変更のお知らせ（公式）",
+          "url": "https://www.yamachan.co.jp/info/newyear_2026.php",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "世界の山ちゃん 名駅西口店（公式）",
+          "url": "https://www.yamachan.co.jp/shop/aichi/meinishi.php",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "世界の山ちゃん 名駅3丁目店（公式）",
+          "url": "https://www.yamachan.co.jp/shop/aichi/meieki3.php",
+          "date": "2026-12-01"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c4",
+      "theme": "today_one",
+      "title_draft": "襟懐焼鳥 鳥開 名古屋駅西口店、名古屋コーチンの串をカウンターで一人飲み",
+      "lead_draft": "名古屋コーチンの焼き鳥と親子丼の店です。名古屋駅の西口から歩いて5分ほど。備長炭で焼く串を、カウンター7席とテーブルで食べられます。席に着くと小鉢が出て、飲み物を1杯頼む決まりがあります。",
+      "angle": "どんな店か、看板の料理、席と雰囲気、予約、1人の価格帯、ひとりのシーンに合う理由",
+      "main_store": {
+        "name": "襟懐焼鳥 鳥開 名古屋駅西口店",
+        "id": "J000015525",
+        "area": "名古屋駅",
+        "genre": "焼き鳥"
+      },
+      "sources": [
+        {
+          "label": "鳥開 名駅西口店（公式）",
+          "url": "https://www.tori-kai.com/shop/shop1.html",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "ホットペッパー 襟懐焼鳥 鳥開 名古屋駅西口店",
+          "url": "https://www.hotpepper.jp/strJ000015525/",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "鳥開 2026年-2027年 店舗営業時間（公式PDF）",
+          "url": "https://www.tori-kai.com/wp/wp-content/themes/torikai/images/pdf/2026-2027-tokai.pdf",
+          "date": "2026-11-20"
+        }
+      ],
+      "trending_signals": {}
+    },
+    {
+      "id": "c5",
+      "theme": "today_one",
+      "title_draft": "山本屋総本家 JRセントラルタワーズ店（名古屋駅）味噌煮込みうどんを家族の夕ごはんに",
+      "lead_draft": "名古屋駅の真上、JRセントラルタワーズの13階にある味噌煮込みうどんの店です。粉と水だけで打つ固めの麺を、土鍋でぐつぐつ煮て出します。予約はできないので、時間に余裕がある日に向きます。",
+      "angle": "どんな店か、看板の料理、席と雰囲気、予約の可否、1人の価格帯、家族のシーンに合う理由",
+      "main_store": {
+        "name": "山本屋総本家 ＪＲセントラルタワーズ店",
+        "id": "J000394409",
+        "area": "名古屋駅",
+        "genre": "味噌煮込みうどん"
+      },
+      "sources": [
+        {
+          "label": "山本屋総本家 うどんについて（公式）",
+          "url": "https://yamamotoya.co.jp/about/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "山本屋総本家 店舗一覧（公式）",
+          "url": "https://yamamotoya.co.jp/shoplist/",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "JRセントラルタワーズ 年末年始の営業（公式）",
+          "url": "https://www.towers.jp/restaurant/news/254",
+          "date": "2026-12-12"
+        }
+      ],
+      "trending_signals": {}
+    }
+  ]
+}
