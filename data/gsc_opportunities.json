@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:17:40.971Z",
+  "generatedAt": "2027-01-01T23:59:26.677Z",
   "source": "data/gsc_metrics.json",
   "ready": true,
   "note": null,
@@ -7,50 +7,50 @@
     "ctrFix": [
       {
         "query": "名古屋 1人飲み 男",
-        "impressions": 80,
+        "impressions": 82,
         "clicks": 7,
         "position": 2.9,
-        "ctr": 8.75,
+        "ctr": 8.54,
         "expectedCtr": 11.4,
-        "missedClicks": 2.1
+        "missedClicks": 2.3
       }
     ],
     "ctrFixGeoless": [
       {
         "query": "山本屋本店 総本家 違い",
-        "impressions": 1681,
+        "impressions": 1724,
         "clicks": 30,
         "position": 7.4,
-        "ctr": 1.78,
+        "ctr": 1.74,
         "expectedCtr": 3.7,
-        "missedClicks": 31.9
+        "missedClicks": 33.4
       },
       {
         "query": "山本屋総本家 本店 違い",
-        "impressions": 669,
-        "clicks": 11,
+        "impressions": 687,
+        "clicks": 12,
         "position": 7,
-        "ctr": 1.64,
+        "ctr": 1.75,
         "expectedCtr": 4,
-        "missedClicks": 15.8
+        "missedClicks": 15.5
       },
       {
         "query": "山本屋総本家 山本屋本店 違い",
-        "impressions": 921,
+        "impressions": 940,
         "clicks": 25,
         "position": 7,
-        "ctr": 2.71,
+        "ctr": 2.66,
         "expectedCtr": 4,
-        "missedClicks": 11.9
+        "missedClicks": 12.6
       },
       {
         "query": "lowel sweets",
-        "impressions": 210,
+        "impressions": 211,
         "clicks": 4,
         "position": 8.1,
         "ctr": 1.9,
         "expectedCtr": 3.2,
-        "missedClicks": 2.6
+        "missedClicks": 2.7
       }
     ],
     "rankPush": []
@@ -59,34 +59,34 @@
     "ctrFix": [
       {
         "page": "/features/nagoya-miso-nikomi-udon.html",
-        "impressions": 7574,
-        "clicks": 169,
-        "position": 7.1,
-        "ctr": 2.23,
-        "expectedCtr": 3.9,
-        "missedClicks": 128
+        "impressions": 7797,
+        "clicks": 175,
+        "position": 7,
+        "ctr": 2.24,
+        "expectedCtr": 4,
+        "missedClicks": 137.2
       },
       {
         "page": "/features/nagoya-tebasaki.html",
-        "impressions": 1843,
+        "impressions": 1890,
         "clicks": 32,
         "position": 6.3,
-        "ctr": 1.74,
+        "ctr": 1.69,
         "expectedCtr": 4.7,
-        "missedClicks": 54.6
+        "missedClicks": 56.9
       },
       {
         "page": "/journal/2026-11-10-higashibetsuin-chashumen-susuru-solo-lunch.html",
-        "impressions": 1672,
+        "impressions": 1675,
         "clicks": 18,
         "position": 9.4,
-        "ctr": 1.08,
+        "ctr": 1.07,
         "expectedCtr": 2.7,
-        "missedClicks": 26.8
+        "missedClicks": 27
       },
       {
         "page": "/stores/salt-bakery.html",
-        "impressions": 916,
+        "impressions": 917,
         "clicks": 14,
         "position": 8.2,
         "ctr": 1.53,
@@ -95,32 +95,23 @@
       },
       {
         "page": "/journal/2026-11-03-kakuozan-amelie-french-date-course.html",
-        "impressions": 521,
+        "impressions": 533,
         "clicks": 21,
-        "position": 5.5,
-        "ctr": 4.03,
-        "expectedCtr": 5.5,
-        "missedClicks": 7.7
-      },
-      {
-        "page": "/journal/2026-10-12-nakagawa-machinaka-shokudo-omusubi.html",
-        "impressions": 487,
-        "clicks": 13,
-        "position": 6.8,
-        "ctr": 2.67,
-        "expectedCtr": 4.2,
-        "missedClicks": 7.5
+        "position": 5.6,
+        "ctr": 3.94,
+        "expectedCtr": 5.4,
+        "missedClicks": 7.8
       }
     ],
     "ctrFixGeoless": [],
     "rankPush": [
       {
         "page": "/features/nagoya-yakitori.html",
-        "impressions": 1103,
-        "clicks": 25,
+        "impressions": 1126,
+        "clicks": 27,
         "position": 10.7,
-        "ctr": 2.27,
-        "upsideClicks": 5.8
+        "ctr": 2.4,
+        "upsideClicks": 4.5
       }
     ]
   },
@@ -129,7 +120,7 @@
     "queryCtrFix": 1,
     "queryCtrFixGeoless": 4,
     "queryRankPush": 0,
-    "pageCtrFix": 6,
+    "pageCtrFix": 5,
     "pageRankPush": 1,
     "topPageCtrFix": [
       "/features/nagoya-miso-nikomi-udon.html",

@@ -8,7 +8,7 @@
 
 ### [SEO-165] 店舗ページの営業時間が60字で途中で切れている店（最大228店）を直し、日曜や夜の時間まで表示する
 
-- **priority**: P1 → **status**: ready
+- **priority**: P1 → **status**: partial
 - **detected**: 2027-01-02
 - **category**: SEO
 - **owner**: DataKeeper
@@ -29,6 +29,8 @@
   5. 途中で切れた営業時間を見つけるテストを足す。`npm test` は再生成より前に走るので、生成済みのページではなく関数とデータの規則を検査する
   6. 本番の `stores/J003784086.html` で、日曜の時間が最後まで出ることを確かめる
 - **files**: `build.js`・`gen-store-pages.js`・`data/stores.json`（ビルドで再生成）・`tests/`
+- **2027-01-02 進捗（routine・クラウド実行）**: ①原因: `build.js` も表示側も60字で切っていない（`hpShopToStoreRecord` は `shop.open` をそのまま入れる）。スプレッドシート由来の値が60字で切れて入っている（228店・stores.json で確認）。シート側の切れ元は未確認。②③実装済み: `scripts/lib/hours_truncation.js`（60字ちょうどで、「）」か完全な時刻で終わらない値だけを切れと判定）・`build.js` の `fixTruncatedHours`（同じID・店名と支店名の照合を通った API の `open` が切れた断片で始まるときだけ埋める。推測で補わない）。埋められない店は読める部分＋「（続きは店の掲載ページで確認）」にし、店舗ページと index.html の構造化データ `openingHours` には出さない。④この環境は HOTPEPPER_API_KEY が無く API で埋められないため、stores.json の切れ196店を読める部分だけにした（32店は文として終わる正しい値と判定して触らない）。API で埋められる分は次回の通常ビルドで自動的に埋まる（件数は build のログ「途中で切れた営業時間（SEO-165）」）。⑤テスト `tests/hours_truncation.test.js` 追加（npm test の失敗16件は着手前から同数）
+- **残り**: 次回ビルド後に API で埋まった数・埋まらなかった数をログから記録する（acceptance 4）／本番 `stores/J003784086.html` の日曜の時間を確認する（acceptance 6・デプロイ後）
 
 ### [SEO-163] 年末年始の営業の記事を大晦日の前に確認し直し、元日に開く店の数と、元日ランチ・年越しそばの記事への案内を足す
 
@@ -10852,3 +10854,4 @@ Notion課題トラッカーから移行したLinearが、課題の進捗・担�
 | 2026-12-27 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — ready/in_progress の全件が owner=片桐（要オーナー判断・本人操作・API鍵）または SEO-068（日次ジャーナルが消費する多サイクル施策）で、単発実装できる安全候補なし。実装0件で正常終了。Notion同期は変更なしのためスキップ。 | ⏸ 実装なし |
 | 2026-12-28 | Editor(routine) | SEO-163 実装・デプロイ — 公式4ページを再確認（変更なし）。タワーズ・ゲートタワーの元日の表を数え直し「75店のうち24店」を追記、元日ランチ・年越しそば・熱田神宮の3記事へリンク。dateModified と確認日を更新。QA: audit_selection_wording・audit_design_system 通過、npm test の失敗16件は変更前と同数（既存） | ✅ 本コミット |
 | 2026-12-31 | Orchestrator(朝9時自律バッチ) | 安全タスク調査 — `status: ready` 14件はすべて owner=片桐（オーナー判断・本人操作・API鍵・制約8）で自動対象外。in_progress も片桐側の操作待ちか多サイクル施策。実装0件で正常終了。Notion同期は変更なしのためスキップ。 | ⏸ 実装なし |
+| 2027-01-02 | DataKeeper(routine) | SEO-165 切れた営業時間の検出・API補完・表示補正（APIキー無しのため一部は次回ビルド待ち） | ✅ 部分完了 |

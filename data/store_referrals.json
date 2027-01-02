@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:17:28.983Z",
+  "generatedAt": "2027-01-01T23:59:13.848Z",
   "lookbackDays": 30,
   "definitions": {
     "exits": "予約送客: その店の予約導線（HotPepper・食べログの店舗ページ、電話）を押した回数。GA4 で検算できる事実",
@@ -8,11 +8,11 @@
   },
   "totals": {
     "exits": {
-      "hotpepper": 213,
+      "hotpepper": 202,
       "tabelog": 26,
       "tel": 3,
       "other": 0,
-      "total": 242
+      "total": 231
     },
     "reports": {
       "yes": 0,
@@ -110,24 +110,6 @@
       }
     },
     {
-      "store_name": "しら河 浄心本店",
-      "exits": {
-        "hotpepper": 5,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 5
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "ひつまぶし 名古屋 備長 大名古屋ビルヂング店",
       "exits": {
         "hotpepper": 5,
@@ -153,6 +135,24 @@
         "tel": 0,
         "other": 0,
         "total": 5
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
+      "store_name": "しら河 浄心本店",
+      "exits": {
+        "hotpepper": 4,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 4
       },
       "reports": {
         "yes": 0,
@@ -255,24 +255,6 @@
     },
     {
       "store_name": "土鍋と肴 余白 名古屋駅店",
-      "exits": {
-        "hotpepper": 3,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 3
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "肉たらし 栄店",
       "exits": {
         "hotpepper": 3,
         "tabelog": 0,
@@ -471,24 +453,6 @@
     },
     {
       "store_name": "ときわ屋 名古屋駅西口店",
-      "exits": {
-        "hotpepper": 2,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 2
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "トロ壱 名古屋駅前店",
       "exits": {
         "hotpepper": 2,
         "tabelog": 0,
@@ -1172,24 +1136,6 @@
       }
     },
     {
-      "store_name": "pizza Ricarica ピッツァ リカーリカ",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "Rob dining Vearth ロブダイニング バース 栄店",
       "exits": {
         "hotpepper": 1,
@@ -1263,24 +1209,6 @@
     },
     {
       "store_name": "イチ晴ダイフク 名駅店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "インドアバーベキュー名古屋駅西店",
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
@@ -1604,6 +1532,24 @@
       }
     },
     {
+      "store_name": "トロ壱 名古屋駅前店",
+      "exits": {
+        "hotpepper": 1,
+        "tabelog": 0,
+        "tel": 0,
+        "other": 0,
+        "total": 1
+      },
+      "reports": {
+        "yes": 0,
+        "no": 0
+      },
+      "thisMonth": {
+        "exits": 0,
+        "reportsYes": 0
+      }
+    },
+    {
       "store_name": "ハンバーグ家 Shigezo",
       "exits": {
         "hotpepper": 1,
@@ -1821,24 +1767,6 @@
     },
     {
       "store_name": "牛もつ鍋と野菜巻串 奥だや 名駅店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "居酒屋 炭ス すみす 名古屋駅前店",
       "exits": {
         "hotpepper": 1,
         "tabelog": 0,
@@ -2270,24 +2198,6 @@
       }
     },
     {
-      "store_name": "世界の山ちゃん 矢場町店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "昔の矢場とん 大須",
       "exits": {
         "hotpepper": 1,
@@ -2630,24 +2540,6 @@
       }
     },
     {
-      "store_name": "肉と地酒 元 gen 栄店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
       "store_name": "日本料理 おぎ原",
       "exits": {
         "hotpepper": 0,
@@ -2695,24 +2587,6 @@
       "reports": {
         "yes": 0,
         "no": 1
-      },
-      "thisMonth": {
-        "exits": 0,
-        "reportsYes": 0
-      }
-    },
-    {
-      "store_name": "風来坊 錦呉服通店",
-      "exits": {
-        "hotpepper": 1,
-        "tabelog": 0,
-        "tel": 0,
-        "other": 0,
-        "total": 1
-      },
-      "reports": {
-        "yes": 0,
-        "no": 0
       },
       "thisMonth": {
         "exits": 0,
@@ -2853,9 +2727,9 @@
     "geoSearch": "現在地: トップの「現在地」ボタンを押した回数と結果（granted・denied・unsupported・error）。位置・エリア名は送っていない"
   },
   "actions": {
-    "reserve": 239,
+    "reserve": 228,
     "reserveBySite": {
-      "hotpepper": 213,
+      "hotpepper": 202,
       "tabelog": 26,
       "other": 0
     },

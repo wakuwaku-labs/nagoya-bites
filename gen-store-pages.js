@@ -847,7 +847,7 @@ function renderStorePage(s, slug, relatedStores, listedFeatures, listedJournals)
   };
   if (priceRangeSym) jsonLd.priceRange = priceRangeSym;
   else if (price) jsonLd.priceRange = price;
-  if (hours) jsonLd.openingHours = hours;
+  if (hours && require('./scripts/lib/hours_truncation').isCompleteHours(hours)) jsonLd.openingHours = hours; // SEO-165: 切れた値は構造化データに入れない
   if (tel) jsonLd.telephone = tel;
   const geo = buildGeo(s);
   if (geo) jsonLd.geo = geo;
