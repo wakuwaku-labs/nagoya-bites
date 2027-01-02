@@ -1,26 +1,26 @@
 {
  "_README": "S7-1 信頼の指標（scripts/trust_metrics.js が毎日作る。週のレポート GAS が読む）。設定は data/trust_metrics_policy.json。history は7日ごとの記録（悪化の見張りが前の週と比べるのに使う）。",
- "date": "2027-01-01",
- "generated_at": "2027-01-01T02:08:36.511Z",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T02:12:52.141Z",
  "policy_version": 1,
  "indicators": {
   "evidence_rate": {
-   "value": 0.8162,
-   "numerator": 2554,
-   "denominator": 3129,
-   "measured_articles": 109,
-   "public_articles": 313,
-   "article_mean": 0.7293,
-   "mismatch_facts": 14,
-   "facts_per_article": 28.7,
+   "value": 0.8172,
+   "numerator": 2588,
+   "denominator": 3167,
+   "measured_articles": 110,
+   "public_articles": 314,
+   "article_mean": 0.7308,
+   "mismatch_facts": 16,
+   "facts_per_article": 28.8,
    "note": "台帳のある記事だけ。台帳の無い記事は数えていない（measured_articles が数えた本数）"
   },
   "unconfirmed_disclosure_rate": {
    "value": 0.0064,
    "numerator": 2,
-   "denominator": 313,
-   "measured_articles": 313,
-   "public_articles": 313,
+   "denominator": 314,
+   "measured_articles": 314,
+   "public_articles": 314,
    "recent": {
     "days": 30,
     "numerator": 0,
@@ -34,27 +34,27 @@
    "numerator": 1,
    "denominator": 93,
    "measured_articles": 93,
-   "public_articles": 233,
+   "public_articles": 234,
    "window_days": 90,
    "events_in_window": 1,
    "note": "公開から90日以内のジャーナル記事のうち、訂正・取り下げの記録がある記事。events_in_window は直近90日に訂正・取り下げの記録がついた記事の本数（古い記事の見直しで見つけたものも入る）。特集は訂正の台帳が無く対象外"
   },
   "freshness_rate": {
-   "value": 0.2394,
-   "numerator": 51,
-   "denominator": 213,
-   "measured_articles": 213,
-   "public_articles": 311,
+   "value": 0.243,
+   "numerator": 52,
+   "denominator": 214,
+   "measured_articles": 214,
+   "public_articles": 312,
    "window_days": 90,
    "no_confirm_date": 162,
    "note": "検索に出ている記事のうち、本文の確認日が90日以内の割合。確認日の無い記事は鮮度なしとして数える（棚卸し台帳 S5-1 と同じ読み方）"
   },
   "analysis_rate": {
-   "value": 0.3802,
+   "value": 0.379,
    "numerator": 119,
-   "denominator": 313,
-   "measured_articles": 313,
-   "public_articles": 313,
+   "denominator": 314,
+   "measured_articles": 314,
+   "public_articles": 314,
    "breakdown": {
     "calculation": 4,
     "comparison": 106,
@@ -64,11 +64,11 @@
   }
  },
  "fact_sentences": {
-  "articles": 313,
-  "total": 10259,
+  "articles": 314,
+  "total": 10301,
   "per_article_avg": 32.8,
-  "ledger_facts": 3129,
-  "ledger_articles": 109,
+  "ledger_facts": 3167,
+  "ledger_articles": 110,
   "note": "数字・日付・価格を含む文の数（記事の本文から機械で取り出す。台帳の事実の文とは別の数え方で、記事ごとの増減を見る）"
  },
  "reader_voice": {
@@ -80,21 +80,21 @@
  },
  "recheck": {
   "last_run": {
-   "date": "2027-01-01",
-   "at": "2027-01-01T01:55:13.134Z",
+   "date": "2027-01-02",
+   "at": "2027-01-02T01:58:13.264Z",
    "mode": "record",
-   "due": 181,
+   "due": 185,
    "processed": 3,
    "alerts": 1,
    "applied": 0
   },
   "summary": {
-   "overdue": 178,
-   "overdue_ledger": 1,
-   "oldest_overdue_ledger_days": 0,
+   "overdue": 182,
+   "overdue_ledger": 5,
+   "oldest_overdue_ledger_days": 1,
    "overdue_legacy": 177,
-   "oldest_overdue_legacy_days": 239,
-   "due_total": 181,
+   "oldest_overdue_legacy_days": 240,
+   "due_total": 185,
    "no_base_date": 3,
    "pending_findings": 0
   }
