@@ -58,6 +58,9 @@ test('台帳の更新: 受付を始めた店は外し、判定できない回は
   assert.deepStrictEqual(ledger.stores, { J000000001: '2027-01-02' });
   C.applyResult(ledger, 'J000000001', 'ok', '2027-01-04');
   assert.deepStrictEqual(ledger, { stores: {}, reservable: { J000000001: 1 } });
+  // ページが消えた店は、受け付けていた店でも「予約」と書かない
+  C.applyResult(ledger, 'J000000001', 'gone', '2027-01-05');
+  assert.deepStrictEqual(ledger, { stores: { J000000001: '2027-01-05' }, reservable: {} });
 });
 
 test('検査が止まったら知らせる', () => {
@@ -85,4 +88,11 @@ test('店舗ページ: ネット予約を受けない店は、帯・リンク欄
   assert.ok(!html.includes('ホットペッパーで予約'));
   assert.ok(!html.includes('acceptsReservations'));
   assert.ok(!html.includes('<h2>予約・'));
+});
+
+test('作り直されない古い店のページ: 見出し・構造化データ・読み上げ名からも「予約」を外す', () => {
+  const old = '<meta name="description" content="栄の居酒屋。予約・地図・口コミを1ページで確認できます。">{"url": "x",\n    "acceptsReservations": true,\n    "a": 1}<h2>予約・情報を確認</h2><div class="nb-action-bar" role="region" aria-label="店の予約・電話・地図">';
+  const next = R.relabelStorePage(old);
+  assert.ok(!next.includes('予約'), next);
+  assert.ok(!next.includes('acceptsReservations'));
 });

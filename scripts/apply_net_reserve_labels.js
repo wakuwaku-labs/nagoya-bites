@@ -6,14 +6,15 @@
  *   node scripts/apply_net_reserve_labels.js --check  # 残っていれば exit 1
  */
 const fs = require('fs');
-const { relabelHtml } = require('./lib/net_reserve');
+const { relabelHtml, relabelStorePage, noNetReserve } = require('./lib/net_reserve');
 const { listPublishedPages } = require('./lib/published_pages');
 
 const check = process.argv.includes('--check');
 const changed = [];
 for (const p of listPublishedPages()) {
   const html = fs.readFileSync(p.abs, 'utf8');
-  const next = relabelHtml(html);
+  const store = /^stores\/(J\d+)\.html$/.exec(p.rel);
+  const next = store && noNetReserve(store[1]) ? relabelStorePage(relabelHtml(html)) : relabelHtml(html);
   if (next === html) continue;
   changed.push(p.rel);
   if (!check) fs.writeFileSync(p.abs, next);
