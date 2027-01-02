@@ -1,21 +1,21 @@
 {
   "ok": true,
   "ready": true,
-  "generatedAt": "2027-01-02T05:47:07.510Z",
+  "generatedAt": "2027-01-02T06:09:36.179Z",
   "source": "data/site_metrics.json",
   "lookbackDays": 30,
-  "total_sessions": 3976,
+  "total_sessions": 3978,
   "engines": [
     {
       "key": "google",
       "label": "Google",
-      "sessions": 1772,
+      "sessions": 1774,
       "pct": 44.6,
       "sources": [
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1771
+          "sessions": 1773
         },
         {
           "source": "search.google.com",
@@ -207,12 +207,12 @@
     }
   ],
   "search_only": {
-    "total": 3641,
+    "total": 3643,
     "share": [
       {
         "key": "google",
         "label": "Google",
-        "sessions": 1772,
+        "sessions": 1774,
         "pct_of_search": 48.7
       },
       {
@@ -245,20 +245,20 @@
     "from": "2027-01-01",
     "to": "2027-01-02",
     "delta": {
-      "google": 1,
-      "yahoo": 1,
-      "bing": 1,
-      "direct": 0,
-      "ai_assistant": 0,
-      "other": 0,
+      "google": 7,
+      "yahoo": 5,
+      "bing": 4,
+      "direct": -2,
+      "ai_assistant": 1,
+      "other": 1,
       "social": 0,
-      "duckduckgo": 0
+      "duckduckgo": 1
     }
   },
   "blind_spots": [
     {
       "issue": "gsc_only_covers_google",
-      "detail": "GSC が見えるのは Google の 1772 セッションのみ。Bing(851) + 生成AI(136) の 987 セッションは既存の改善ループの外側にある。",
+      "detail": "GSC が見えるのは Google の 1774 セッションのみ。Bing(851) + 生成AI(136) の 987 セッションは既存の改善ループの外側にある。",
       "action": "Bing Webmaster Tools の登録（要オーナー操作）と IndexNow 送信の有効化、AI引用面は llms.txt の維持で対応する"
     }
   ],
