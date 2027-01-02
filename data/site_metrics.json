@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:17:34.512Z",
+  "generatedAt": "2027-01-01T23:59:20.362Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
     "activeUsers": 3527,
-    "pageViews": 5016,
-    "sessions": 3960,
-    "avgSessionDuration": 131,
+    "pageViews": 5017,
+    "sessions": 3962,
+    "avgSessionDuration": 130.9,
     "bounceRate": 0.262,
     "pagesPerSession": 1.27
   },
@@ -364,7 +364,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3493,
+      "organic": 3494,
       "direct": 269,
       "social": 26,
       "ai_assistant": 135,
@@ -386,7 +386,7 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 1764
+      "sessions": 1765
     },
     {
       "source": "yahoo",
@@ -527,8 +527,8 @@
     },
     {
       "path": "/features/nagoya-miso-nikomi-udon.html",
-      "pageViews": 472,
-      "sessions": 465
+      "pageViews": 473,
+      "sessions": 466
     },
     {
       "path": "/features/nagoya-solo-dining.html",
@@ -1485,17 +1485,17 @@
     "reservationClicks": 155,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 58,
-      "reservationOutbound": 60,
-      "naiveSum": 118,
-      "deduped": 60,
-      "overlap": 58,
+      "ctaEvents": 47,
+      "reservationOutbound": 49,
+      "naiveSum": 96,
+      "deduped": 49,
+      "overlap": 47,
       "bySite": [
         {
           "site": "hotpepper.jp",
-          "cta": 57,
-          "outbound": 59,
-          "deduped": 59
+          "cta": 46,
+          "outbound": 48,
+          "deduped": 48
         },
         {
           "site": "tabelog.com",
