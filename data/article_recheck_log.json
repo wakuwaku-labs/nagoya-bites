@@ -193,8 +193,8 @@
    "next_due": "2027-03-20"
   },
   "journal/2026-11-02-meieki-takashimaya-kamakura-beniya-butter-no-itoko.html": {
-   "last_checked": "2026-12-19",
-   "last_checked_at": "2026-12-19T00:17:49.515Z",
+   "last_checked": "2027-01-02",
+   "last_checked_at": "2027-01-02T01:58:13.264Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -203,7 +203,7 @@
    "unverifiable": 8,
    "mismatch": 0,
    "sources": {
-    "ok": 8,
+    "ok": 9,
     "total": 9
    },
    "findings": [
@@ -257,11 +257,11 @@
      "reported_at": "2026-12-05"
     }
    ],
-   "next_due": "2027-01-02"
+   "next_due": "2027-01-16"
   },
   "journal/2026-10-30-hisaya-taichung-yeshi-osu-sarikaka.html": {
-   "last_checked": "2026-12-19",
-   "last_checked_at": "2026-12-19T00:17:49.515Z",
+   "last_checked": "2027-01-02",
+   "last_checked_at": "2027-01-02T01:58:13.264Z",
    "outcome": "findings",
    "reason": "limited",
    "basis": "machine",
@@ -270,7 +270,7 @@
    "unverifiable": 0,
    "mismatch": 0,
    "sources": {
-    "ok": 5,
+    "ok": 6,
     "total": 6
    },
    "findings": [
@@ -289,7 +289,7 @@
      "reported_at": "2026-11-21"
     }
    ],
-   "next_due": "2027-01-02"
+   "next_due": "2027-01-16"
   },
   "journal/2026-11-01-meito-nishiyama-pizzeria-belo-solo-lunch.html": {
    "last_checked": "2026-12-22",
@@ -1784,23 +1784,48 @@
    },
    "findings": [],
    "next_due": "2027-01-31"
+  },
+  "journal/2026-12-29-nagoyajo-kinshachi-yokocho-shogatsu-lunch-5.html": {
+   "last_checked": "2027-01-02",
+   "last_checked_at": "2027-01-02T01:58:13.264Z",
+   "outcome": "findings",
+   "reason": "ledger_due",
+   "basis": "ledger",
+   "facts": 49,
+   "verified": 46,
+   "unverifiable": 3,
+   "mismatch": 0,
+   "sources": {
+    "ok": 10,
+    "total": 10
+   },
+   "findings": [
+    {
+     "type": "period_ended",
+     "severity": "core",
+     "detail": "期間の終わり（2027-01-01）を過ぎた記述: 名古屋城の案内 では、 12月29日から1月1日まで休園 です。",
+     "claim": "名古屋城の案内 では、 12月29日から1月1日まで休園 です。",
+     "reported_at": "2027-01-02"
+    }
+   ],
+   "next_due": "2027-01-16"
   }
  },
  "summary": {
-  "overdue": 178,
-  "overdue_ledger": 1,
-  "oldest_overdue_ledger_days": 0,
+  "overdue": 182,
+  "overdue_ledger": 5,
+  "oldest_overdue_ledger_days": 1,
   "overdue_legacy": 177,
-  "oldest_overdue_legacy_days": 239,
-  "due_total": 181,
+  "oldest_overdue_legacy_days": 240,
+  "due_total": 185,
   "no_base_date": 3,
   "pending_findings": 0
  },
  "last_run": {
-  "date": "2027-01-01",
-  "at": "2027-01-01T01:55:13.134Z",
+  "date": "2027-01-02",
+  "at": "2027-01-02T01:58:13.264Z",
   "mode": "record",
-  "due": 181,
+  "due": 185,
   "processed": 3,
   "alerts": 1,
   "applied": 0
