@@ -6310,7 +6310,7 @@ function openM(i, source) {
       },
       'url': hpAlive(r) ? 'https://www.hotpepper.jp/str' + r['ホットペッパーID'] + '/' : undefined,
       'image': r['写真URL'] || undefined,
-      'openingHours': r['営業時間'] || undefined,
+      'openingHours': (r['営業時間'] && r['営業時間'].indexOf('（続きは店の掲載ページで確認）') < 0) ? r['営業時間'] : undefined, // SEO-165: 切れた値は出さない
       'description': r['おすすめポイント'] || r['editorReason'] || undefined
       // aggregateRating は出さない（Google の方針: 他のサイトの評価を集めて載せない・SEO-139）
     };

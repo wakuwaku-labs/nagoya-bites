@@ -692,6 +692,26 @@ function refillPhotosFromApi(stores, hpShops) {
   return filled;
 }
 
+// 途中で切れた営業時間（スプレッドシートの値が60字で切れている店・SEO-165）を直す。
+// 同じ ID の API の open が切れた断片で始まるときだけ API の値で埋める（店名・支店名も照合）。
+// 埋められない店は、最後まで読める部分だけ残して「続きは店の掲載ページで確認」と分かる形にする。
+function fixTruncatedHours(stores, hpShops) {
+  const H = require('./scripts/lib/hours_truncation');
+  const { namesMatch, branchConflict } = require('./scripts/lib/store_name_match');
+  const byId = new Map((hpShops || []).filter(s => s && s.id).map(s => [s.id, s]));
+  const r = { cut: 0, filled: 0, trimmed: 0 };
+  for (const s of stores || []) {
+    if (!H.isTruncatedHours(s['営業時間'])) continue;
+    r.cut++;
+    const shop = byId.get(s['ホットペッパーID']);
+    const ok = shop && namesMatch(s['店名'], shop.name).ok && !branchConflict(s['店名'], shop.name);
+    const fixed = H.fixHours(s['営業時間'], ok ? shop.open : '');
+    s['営業時間'] = fixed.hours;
+    if (fixed.action === 'filled') r.filled++; else r.trimmed++;
+  }
+  return r;
+}
+
 // ────────────────────────────────────────────────────
 // 手動キュレーション店舗（data/manual_stores.json）
 // ────────────────────────────────────────────────────
@@ -1151,6 +1171,11 @@ async function main() {
     console.log(`来店前に確かめたいこと（S2-2）: 照合 ${r.matched}店中 いずれかあり ${r.withAny}店 / ${Object.entries(r.stats).map(([k, v]) => `${k} ${v}`).join(' / ')}`);
   }
   console.log(`写真の取り直し（シートの写真が使えない店を API の写真で補う）: ${refillPhotosFromApi(gsGate.kept, hpShops)}店`);
+
+  {
+    const r = fixTruncatedHours(gsGate.kept, hpShops);
+    console.log(`途中で切れた営業時間（SEO-165）: ${r.cut}店 → API で埋めた ${r.filled}店 / 読める部分だけにした ${r.trimmed}店`);
+  }
 
   // 結合（Google Sheets → Hot Pepper新規の順）
   let mergedStores = gsGate.kept.concat(newStores);
@@ -2278,7 +2303,7 @@ async function main() {
 }
 
 // tests/ から射影関数を単体テストできるように export する（require 時は main() を走らせない）
-module.exports = { hpShopToStoreRecord, refillPhotosFromApi, manualStoreToRecord, mergeManualStores, hpAvailability, normalizePhotoUrl, slimStoreForOutput };
+module.exports = { hpShopToStoreRecord, refillPhotosFromApi, fixTruncatedHours, manualStoreToRecord, mergeManualStores, hpAvailability, normalizePhotoUrl, slimStoreForOutput };
 
 if (require.main === module) {
   main().catch(e => { console.error(e.message); process.exit(1); });
