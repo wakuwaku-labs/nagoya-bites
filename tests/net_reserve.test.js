@@ -96,3 +96,10 @@ test('作り直されない古い店のページ: 見出し・構造化データ
   assert.ok(!next.includes('予約'), next);
   assert.ok(!next.includes('acceptsReservations'));
 });
+
+test('食べログのボタンは「予約」と書かない。出典の記事の題は変えない', () => {
+  const button = '<a class="store-link" href="https://tabelog.com/aichi/A2301/1/" target="_blank">食べログで詳細・予約を確認</a>';
+  assert.ok(R.relabelTabelog(button).endsWith('>食べログで見る</a>'));
+  const source = '<a href="https://tabelog.com/matome/658/">食べログ「名古屋市内の予約が難しいお店」まとめ</a>';
+  assert.strictEqual(R.relabelTabelog(source), source);
+});

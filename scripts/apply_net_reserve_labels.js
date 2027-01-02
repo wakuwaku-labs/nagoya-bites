@@ -6,15 +6,18 @@
  *   node scripts/apply_net_reserve_labels.js --check  # 残っていれば exit 1
  */
 const fs = require('fs');
-const { relabelHtml, relabelStorePage, noNetReserve } = require('./lib/net_reserve');
+const { relabelHtml, relabelTabelog, relabelStorePage, noNetReserve } = require('./lib/net_reserve');
 const { listPublishedPages } = require('./lib/published_pages');
 
 const check = process.argv.includes('--check');
 const changed = [];
 for (const p of listPublishedPages()) {
   const html = fs.readFileSync(p.abs, 'utf8');
-  const store = /^stores\/(J\d+)\.html$/.exec(p.rel);
-  const next = store && noNetReserve(store[1]) ? relabelStorePage(relabelHtml(html)) : relabelHtml(html);
+  const store = /^stores\/([^/]+)\.html$/.exec(p.rel);
+  let next = relabelTabelog(relabelHtml(html));
+  if (store && noNetReserve(store[1])) next = relabelStorePage(next);
+  // 食べログだけの古い店のページも、見出しなどから「予約」を外す
+  else if (store && relabelTabelog(html) !== html) next = relabelStorePage(next, '食べログ');
   if (next === html) continue;
   changed.push(p.rel);
   if (!check) fs.writeFileSync(p.abs, next);
