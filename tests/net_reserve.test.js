@@ -103,3 +103,8 @@ test('食べログのボタンは「予約」と書かない。出典の記事�
   const source = '<a href="https://tabelog.com/matome/658/">食べログ「名古屋市内の予約が難しいお店」まとめ</a>';
   assert.strictEqual(R.relabelTabelog(source), source);
 });
+
+test('毎日の自動実行は全店を開く（受付を止めた店を翌日には拾う）', () => {
+  const yml = fs.readFileSync(path.join(ROOT, '.github', 'workflows', 'external-links.yml'), 'utf8');
+  assert.match(yml, /check_hotpepper_net_reserve\.js --all --write/);
+});

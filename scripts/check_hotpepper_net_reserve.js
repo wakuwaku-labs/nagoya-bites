@@ -7,11 +7,12 @@
  * ページが消えた店（404・410）も台帳に載せる。どちらとも言えないページ（形が変わった・つながらない）は、前の記録を変えない。
  *
  * 台帳 data/hotpepper_no_net_reserve.json は公開ページの「予約」の言葉を決める（scripts/lib/net_reserve.js）。
- * 毎日は「まだ一度も確かめていない店」と「今日の組（1/7）」だけを開く。店は後から受付を始めたり止めたりするので1週間で1周する。
+ * 毎日の自動実行は全店を開く（--all）。1/7 ずつだと、受付を止めた店が最大1週間「予約」のまま残った（2027-01-02）。
+ * --all を付けないときは「まだ一度も確かめていない店」と「今日の組（1/7）」だけを開く（手で軽く回す用）。
  *
  * 使い方:
- *   node scripts/check_hotpepper_net_reserve.js --write          # 今日の分（毎日の自動実行）
- *   node scripts/check_hotpepper_net_reserve.js --all --write    # 全店（最初の1回・やり直し）
+ *   node scripts/check_hotpepper_net_reserve.js --all --write    # 全店（毎日の自動実行）
+ *   node scripts/check_hotpepper_net_reserve.js --write          # 今日の組だけ
  *   node scripts/check_hotpepper_net_reserve.js --only J001,J002 # 指定の店を開いて結果を表示
  *   node scripts/check_hotpepper_net_reserve.js --health         # 検査が止まっていれば exit 1（外部へは問い合わせない）
  */

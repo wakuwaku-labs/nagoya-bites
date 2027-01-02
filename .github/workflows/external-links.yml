@@ -32,7 +32,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -69,11 +69,11 @@ jobs:
           done
           [ "$PUSHED" = "1" ] || { echo "::error::5回リトライしてもpushできませんでした"; exit 1; }
 
-      # ネット予約を受けない店（Ondine #4223）。まだ確かめていない店と、今日の組（1/7）を開く
+      # ネット予約を受けない店（Ondine #4223）。受付は店がいつでも止められるので、毎日全店を開く（1/7 ずつでは最大1週間古い）
       - name: ネット予約を受け付けているかを確かめ、ボタンの言葉を直す
         if: always()
         run: |
-          node scripts/check_hotpepper_net_reserve.js --write
+          node scripts/check_hotpepper_net_reserve.js --all --write --workers 3 --delay 500
           node scripts/apply_net_reserve_labels.js
           git config user.name "NAGOYA BITES Link Check"
           git config user.email "link-check@nagoya-bites"
