@@ -4,7 +4,7 @@
  * scripts/check_hotpepper_net_reserve.js — ホットペッパーの店のページを開き、ネット予約を受けない店を台帳に載せる（Ondine #4223）
  *
  * 見分け方: ページに「現在ネット予約を受け付けていません」などの欄（noReserveText）があり、予約のボタンが1つも無い。
- * どちらとも言えないページ（掲載終了・形が変わった・つながらない）は、前の記録を変えない。
+ * ページが消えた店（404・410）も台帳に載せる。どちらとも言えないページ（形が変わった・つながらない）は、前の記録を変えない。
  *
  * 台帳 data/hotpepper_no_net_reserve.json は公開ページの「予約」の言葉を決める（scripts/lib/net_reserve.js）。
  * 毎日は「まだ一度も確かめていない店」と「今日の組（1/7）」だけを開く。店は後から受付を始めたり止めたりするので1週間で1周する。
@@ -62,7 +62,8 @@ async function fetchState(id) {
 
 /** 1店ずつの結果を台帳に当てる（純関数） */
 function applyResult(ledger, id, state, date) {
-  if (state === 'none') {
+  // ページが消えた店（gone）も予約はできない。ページが戻って受付を確かめられたら 'ok' で外れる
+  if (state === 'none' || state === 'gone') {
     if (!ledger.stores[id]) ledger.stores[id] = date;
     delete ledger.reservable[id];
   } else if (state === 'ok') {

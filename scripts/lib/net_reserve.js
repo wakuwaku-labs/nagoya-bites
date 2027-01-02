@@ -11,7 +11,7 @@ const path = require('path');
 
 const LEDGER_PATH = path.join(__dirname, '..', '..', 'data', 'hotpepper_no_net_reserve.json');
 const VIEW_LABEL = 'ホットペッパーで見る';
-const COMMENT = 'ホットペッパーの店のページでネット予約を受け付けていない店（stores: 店のID → 初めて確かめた日）。公開ページのボタンは「予約」と書かず「ホットペッパーで見る」にする。reservable は受け付けていると確かめた店。書くのは scripts/check_hotpepper_net_reserve.js（手で書かない）';
+const COMMENT = 'ホットペッパーの店のページでネット予約を受け付けていない店・ページが消えた店（stores: 店のID → 初めて確かめた日）。公開ページのボタンは「予約」と書かず「ホットペッパーで見る」にする。reservable は受け付けていると確かめた店。書くのは scripts/check_hotpepper_net_reserve.js（手で書かない）';
 
 const sortKeys = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
 
@@ -67,4 +67,17 @@ function relabelHtml(html, isNone = noNetReserve) {
   });
 }
 
-module.exports = { noNetReserve, reserveLabel, classifyReservePage, relabelHtml, loadLedger, saveLedger, VIEW_LABEL, LEDGER_PATH };
+/**
+ * 受けない店の、店のページそのもの（stores/<ID>.html）の見出し・説明文・読み上げ名・構造化データからも「予約」を外す。
+ * 一覧から外れた古い店のページは gen-store-pages.js が作り直さないので、ここで直す
+ */
+function relabelStorePage(html) {
+  return String(html)
+    .replace(/,\s*"acceptsReservations": true(?=\s*[,}])/g, '')
+    .replace(/"acceptsReservations": true,\s*/g, '')
+    .replace('<h2>予約・情報を確認</h2>', '<h2>情報を確認</h2>')
+    .replace(/(class="nb-action-bar" role="region" aria-label="[^"]*の)予約・/, '$1ホットペッパー・')
+    .replace(/(content="[^"]*)予約・(地図・口コミを1ページで確認できます)/g, '$1$2');
+}
+
+module.exports = { relabelStorePage, noNetReserve, reserveLabel, classifyReservePage, relabelHtml, loadLedger, saveLedger, VIEW_LABEL, LEDGER_PATH };
