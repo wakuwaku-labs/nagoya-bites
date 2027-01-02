@@ -9,7 +9,7 @@
 - データ規模: <!-- AUTO-GENERATED:store_count:start -->約5,000<!-- AUTO-GENERATED:store_count:end -->店の構造化データ + <!-- AUTO-GENERATED:feature_count:start -->65本<!-- AUTO-GENERATED:feature_count:end -->の特集記事 + 日次ジャーナル
 - 数値の出典と更新日（日付は UTC）:<!-- AUTO-GENERATED:data_sources:start -->
   - 店舗数・エリア別/ジャンル別の内訳: https://nagoya-bites.com/data/stores.json から営業中の店だけを数えた値（この数値に更新した日: 2027-01-01）
-  - エリア×ジャンル×条件ページの本数と掲載店数: https://nagoya-bites.com/data/area_genre_pages_manifest.json の値（ページの内容が最後に変わった日: 2027-01-01）
+  - エリア×ジャンル×条件ページの本数と掲載店数: https://nagoya-bites.com/data/area_genre_pages_manifest.json の値（ページの内容が最後に変わった日: 2027-01-02）
   - 特集記事の本数: https://nagoya-bites.com/features/ 配下の記事ページの数（一覧ページと編集規約などの案内ページを除く）
 <!-- AUTO-GENERATED:data_sources:end -->
 - 信頼性の根拠（検査は機械が行う参考であり、事実の正しさの保証ではない）: 公開情報（ホットペッパーグルメ・Googleなど）をもとにし、実在と営業の確認・口コミ信頼度（機械採点）を併記している
@@ -68,7 +68,7 @@
 <!-- AUTO-GENERATED:area_genre_hubs:start -->
 SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores/area/配下）が799本公開されている（索引1本 + エリアハブ10本 + エリア×ジャンルハブ101本 + 条件付きハブ687本）。
 起点: https://nagoya-bites.com/stores/area/index.html
-本数と掲載店数の出典: https://nagoya-bites.com/data/area_genre_pages_manifest.json（ページの内容が最後に変わった日: 2027-01-01）
+本数と掲載店数の出典: https://nagoya-bites.com/data/area_genre_pages_manifest.json（ページの内容が最後に変わった日: 2027-01-02）
 
 代表例（掲載店舗数が多い順）:
 - 名駅（名古屋駅）×居酒屋: https://nagoya-bites.com/stores/area/meieki/izakaya.html（537店）
@@ -198,7 +198,7 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - イタリアン・フレンチ・62店: https://nagoya-bites.com/stores/area/nishiki-fushimi/italian-french.html ／ 条件別11本: koshitsu(16) late-night(13) sunday(22) smoking-ok(20) non-smoking(39) nomihodai(30) group-30(34) walk-3(25) lunch(28) budget-5000-plus(37) parking(8)
 - バー・カクテル・60店: https://nagoya-bites.com/stores/area/nishiki-fushimi/bar.html ／ 条件別8本: late-night(47) sunday(22) smoking-ok(43) non-smoking(17) nomihodai(18) group-30(10) walk-3(19) budget-3000(19)
 - カフェ・スイーツ・47店: https://nagoya-bites.com/stores/area/nishiki-fushimi/cafe.html ／ 条件別8本: sunday(23) non-smoking(38) nomihodai(11) group-30(16) walk-3(17) lunch(19) budget-3000(33) parking(10)
-- 焼肉・ホルモン・38店: https://nagoya-bites.com/stores/area/nishiki-fushimi/yakiniku.html ／ 条件別10本: koshitsu(12) late-night(11) sunday(12) smoking-ok(16) non-smoking(8) nomihodai(16) group-30(14) walk-3(9) lunch(8) budget-5000-plus(20)
+- 焼肉・ホルモン・38店: https://nagoya-bites.com/stores/area/nishiki-fushimi/yakiniku.html ／ 条件別10本: koshitsu(12) late-night(12) sunday(12) smoking-ok(16) non-smoking(8) nomihodai(16) group-30(14) walk-3(9) lunch(8) budget-5000-plus(20)
 - 中華・27店: https://nagoya-bites.com/stores/area/nishiki-fushimi/chinese.html ／ 条件別9本: koshitsu(12) sunday(11) smoking-ok(9) non-smoking(16) nomihodai(17) group-30(17) lunch(19) budget-3000(11) budget-5000-plus(9)
 - 洋食・21店: https://nagoya-bites.com/stores/area/nishiki-fushimi/yoshoku.html ／ 条件別3本: non-smoking(16) lunch(13) budget-5000-plus(9)
 - 韓国料理・15店: https://nagoya-bites.com/stores/area/nishiki-fushimi/korean.html ／ 条件別2本: smoking-ok(9) group-30(9)
@@ -208,7 +208,7 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 ### 栄・870店: https://nagoya-bites.com/stores/area/sakae/index.html
 - 居酒屋・337店: https://nagoya-bites.com/stores/area/sakae/izakaya.html ／ 条件別13本: koshitsu(55) late-night(83) sunday(66) smoking-ok(99) non-smoking(86) nomihodai(138) tabehodai(39) group-30(118) walk-3(115) lunch(62) budget-3000(107) budget-5000-plus(33) parking(13)
 - ダイニングバー・バル・94店: https://nagoya-bites.com/stores/area/sakae/dining-bar.html ／ 条件別13本: koshitsu(24) late-night(38) sunday(45) smoking-ok(42) non-smoking(38) nomihodai(59) tabehodai(12) group-30(57) walk-3(33) lunch(22) budget-3000(23) budget-5000-plus(16) parking(12)
-- 焼肉・ホルモン・81店: https://nagoya-bites.com/stores/area/sakae/yakiniku.html ／ 条件別5本: late-night(28) nomihodai(8) walk-3(25) budget-3000(9) budget-5000-plus(30)
+- 焼肉・ホルモン・81店: https://nagoya-bites.com/stores/area/sakae/yakiniku.html ／ 条件別5本: late-night(29) nomihodai(8) walk-3(25) budget-3000(9) budget-5000-plus(30)
 - 和食・74店: https://nagoya-bites.com/stores/area/sakae/washoku.html ／ 条件別12本: koshitsu(19) late-night(8) sunday(22) smoking-ok(15) non-smoking(42) nomihodai(30) group-30(26) walk-3(27) lunch(34) budget-3000(19) budget-5000-plus(25) parking(15)
 - バー・カクテル・55店: https://nagoya-bites.com/stores/area/sakae/bar.html ／ 条件別8本: koshitsu(8) late-night(35) sunday(30) smoking-ok(41) non-smoking(13) nomihodai(22) group-30(9) budget-3000(20)
 - カフェ・スイーツ・50店: https://nagoya-bites.com/stores/area/sakae/cafe.html ／ 条件別9本: late-night(8) sunday(28) smoking-ok(12) non-smoking(30) nomihodai(13) group-30(14) walk-3(12) lunch(19) budget-3000(33)
@@ -221,7 +221,7 @@ SEO-094で新設したエリア×ジャンル×条件の一覧ページ（stores
 - 創作料理・11店: https://nagoya-bites.com/stores/area/sakae/sosaku.html
 
 ### 矢場町・大須・上前津・677店: https://nagoya-bites.com/stores/area/yabacho-osu/index.html
-- 居酒屋・196店: https://nagoya-bites.com/stores/area/yabacho-osu/izakaya.html ／ 条件別13本: koshitsu(54) late-night(37) sunday(77) smoking-ok(96) non-smoking(91) nomihodai(134) tabehodai(34) group-30(115) walk-3(61) lunch(65) budget-3000(70) budget-5000-plus(23) parking(15)
+- 居酒屋・196店: https://nagoya-bites.com/stores/area/yabacho-osu/izakaya.html ／ 条件別13本: koshitsu(54) late-night(36) sunday(77) smoking-ok(96) non-smoking(91) nomihodai(134) tabehodai(34) group-30(115) walk-3(61) lunch(65) budget-3000(70) budget-5000-plus(23) parking(15)
 - ダイニングバー・バル・86店: https://nagoya-bites.com/stores/area/yabacho-osu/dining-bar.html ／ 条件別13本: koshitsu(20) late-night(39) sunday(51) smoking-ok(49) non-smoking(35) nomihodai(60) tabehodai(11) group-30(55) walk-3(23) lunch(23) budget-3000(29) budget-5000-plus(14) parking(9)
 - カフェ・スイーツ・72店: https://nagoya-bites.com/stores/area/yabacho-osu/cafe.html ／ 条件別10本: late-night(9) sunday(45) smoking-ok(14) non-smoking(55) nomihodai(13) group-30(18) walk-3(18) lunch(28) budget-3000(56) parking(9)
 - バー・カクテル・60店: https://nagoya-bites.com/stores/area/yabacho-osu/bar.html ／ 条件別8本: koshitsu(8) late-night(35) sunday(34) smoking-ok(45) non-smoking(14) nomihodai(23) group-30(9) budget-3000(23)

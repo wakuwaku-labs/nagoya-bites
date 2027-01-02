@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T23:59:20.362Z",
+  "generatedAt": "2027-01-02T00:31:43.496Z",
   "lookbackDays": 30,
   "excludesForeignDirect": true,
   "totals": {
-    "activeUsers": 3527,
-    "pageViews": 5017,
+    "activeUsers": 3529,
+    "pageViews": 5020,
     "sessions": 3962,
     "avgSessionDuration": 130.9,
     "bounceRate": 0.262,
@@ -364,7 +364,7 @@
   },
   "channels": {
     "sessions": {
-      "organic": 3494,
+      "organic": 3496,
       "direct": 269,
       "social": 26,
       "ai_assistant": 135,
@@ -391,12 +391,12 @@
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 864
+      "sessions": 865
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 847
+      "sessions": 848
     },
     {
       "source": "(direct)",
@@ -532,8 +532,8 @@
     },
     {
       "path": "/features/nagoya-solo-dining.html",
-      "pageViews": 272,
-      "sessions": 256
+      "pageViews": 273,
+      "sessions": 257
     },
     {
       "path": "/features/nagoya-unaju.html",
@@ -1485,17 +1485,17 @@
     "reservationClicks": 155,
     "reservationOverlap7d": {
       "dateRange": "7daysAgo〜yesterday",
-      "ctaEvents": 47,
-      "reservationOutbound": 49,
-      "naiveSum": 96,
-      "deduped": 49,
-      "overlap": 47,
+      "ctaEvents": 58,
+      "reservationOutbound": 60,
+      "naiveSum": 118,
+      "deduped": 60,
+      "overlap": 58,
       "bySite": [
         {
           "site": "hotpepper.jp",
-          "cta": 46,
-          "outbound": 48,
-          "deduped": 48
+          "cta": 57,
+          "outbound": 59,
+          "deduped": 59
         },
         {
           "site": "tabelog.com",
@@ -1508,7 +1508,7 @@
   },
   "stageAssessment": {
     "metric": "activeUsers",
-    "value": 3527,
+    "value": 3529,
     "stage": "healthy",
     "thresholds": {
       "phase0": 500,
