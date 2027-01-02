@@ -67,17 +67,23 @@ function relabelHtml(html, isNone = noNetReserve) {
   });
 }
 
+// 食べログは受付を確かめられないので、自分のボタン（「食べログで…予約…」）は「食べログで見る」にする。出典として引く記事の題は触らない
+const TABELOG_BUTTON = /(<a\b[^>]*?href="https:\/\/tabelog\.com\/[^"]*"[^>]*>)食べログで[^<]*予約[^<]*(<\/a>)/g;
+function relabelTabelog(html) {
+  return String(html).replace(TABELOG_BUTTON, '$1食べログで見る$2');
+}
+
 /**
  * 受けない店の、店のページそのもの（stores/<ID>.html）の見出し・説明文・読み上げ名・構造化データからも「予約」を外す。
  * 一覧から外れた古い店のページは gen-store-pages.js が作り直さないので、ここで直す
  */
-function relabelStorePage(html) {
+function relabelStorePage(html, site = 'ホットペッパー') {
   return String(html)
     .replace(/,\s*"acceptsReservations": true(?=\s*[,}])/g, '')
     .replace(/"acceptsReservations": true,\s*/g, '')
     .replace('<h2>予約・情報を確認</h2>', '<h2>情報を確認</h2>')
-    .replace(/(class="nb-action-bar" role="region" aria-label="[^"]*の)予約・/, '$1ホットペッパー・')
+    .replace(/(class="nb-action-bar" role="region" aria-label="[^"]*の)予約・/, `$1${site}・`)
     .replace(/(content="[^"]*)予約・(地図・口コミを1ページで確認できます)/g, '$1$2');
 }
 
-module.exports = { relabelStorePage, noNetReserve, reserveLabel, classifyReservePage, relabelHtml, loadLedger, saveLedger, VIEW_LABEL, LEDGER_PATH };
+module.exports = { relabelTabelog, relabelStorePage, noNetReserve, reserveLabel, classifyReservePage, relabelHtml, loadLedger, saveLedger, VIEW_LABEL, LEDGER_PATH };
